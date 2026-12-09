@@ -50,7 +50,7 @@ def html_temizle(html):
         return ''
     html = re.sub(r'<[^>]+>', ' ', html)
     html = re.sub(r'\s+', ' ', html)
-    return html.strip()[:600]
+    return html.strip()[:1500]  # 600'den 1500'e çıkardık — daha uzun özet
 
 # ══════════════════════════════════════════════
 # GROQ API HAVUZ SİSTEMİ
@@ -480,8 +480,8 @@ def main():
             'baslik':     item['baslik'],
             'slug':       slug,
             'ozet':       item['ozet'],
-            'icerik':     f"<p>{item['ozet']}</p>"
-                          + (f'\n<p><strong>Kaynak:</strong> <a href="{item["link"]}" target="_blank" rel="noopener">{kaynak["ad"]}</a></p>' if item['link'] else ''),
+            'icerik':     (f"<p>{item['ozet']}</p>\n" if item['ozet'] else '')
+                          + f'<p><strong>Kaynak:</strong> <a href="{item["link"]}" target="_blank" rel="noopener">{kaynak["ad"]}</a> — Haberin tamamını okumak için tıklayın.</p>',
             'gorsel':     gorsel,
             'video_url':  video,
             'kategori':   kat,
