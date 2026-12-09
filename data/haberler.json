@@ -295,14 +295,20 @@
       "ozet": "Ordu'nun Kumru ilçesinin belediye başkanı Yusuf Yalçuva, çiftlerin çocuk sahibi olmasını teşvik etmek için bir kampanya başlatmış ve 10 çocuk sahibi olan ailelere sıfır kilometre araç verileceğini vaa",
       "icerik": "<p>Ordu'nun Kumru ilçesinin belediye başkanı Yusuf Yalçuva, çiftlerin çocuk sahibi olmasını teşvik etmek için bir kampanya başlatmış ve 10 çocuk sahibi olan ailelere sıfır kilometre araç verileceğini vaa</p><p><a href=\"https://www.hurriyet.com.tr/gundem/10-cocuk-yapana-sifir-otomobil-sozu-vermisti-baskandan-ailelere-yeni-destek-43407239\" target=\"_blank\" rel=\"noopener\">Devamı için: Hürriyet</a></p>",
       "gorsel": "https://image.hurimg.com/i/hurriyet/90/620x350/6b18f6fa2e3f29d06ac1640c.jpg",
-      "kategori": "Gündem",
+      "kategori": "",
       "kaynak": "Hürriyet",
       "kaynak_url": "https://www.hurriyet.com.tr/gundem/10-cocuk-yapana-sifir-otomobil-sozu-vermisti-baskandan-ailelere-yeni-destek-43407239",
       "tarih": "2026-12-09 06:37:37",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": false,
+      "slider": false,
+      "son_dakika": false,
+      "manset": false,
+      "guncelleme": "2026-12-09T12:55:24.590Z"
     }
   ]
 }
