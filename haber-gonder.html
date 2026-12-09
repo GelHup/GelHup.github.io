@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="acik">
+<head>
+<script>(function(){var t=localStorage.getItem('gelhup-tema')||'acik';document.documentElement.setAttribute('data-tema',t);})()</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haber Gönder - GelHupGitHup</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--k:#cc0000;--k2:#e60000;--bg:#f4f4f4;--bg2:#fff;--bg3:#f0f0f0;--s:rgba(0,0,0,.1);--s2:rgba(0,0,0,.06);--m:#111;--m2:#444;--m3:#888;--r:8px;--max:700px}
+[data-tema="koyu"]{--bg:#0f0f0f;--bg2:#1a1a1a;--bg3:#242424;--s:rgba(255,255,255,.08);--m:#f0f0f0;--m2:#aaa;--m3:#666}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--m);font-size:15px;line-height:1.6;min-height:100vh}
+a{color:var(--k)}button{font:inherit;cursor:pointer;border:none}
+.hdr{background:var(--bg2);border-bottom:3px solid var(--k);padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.logo{display:flex;align-items:center;gap:.5rem}.logo img{height:40px}
+.logo-t .ad{font-size:.95rem;font-weight:900}.logo-t .ad span:first-child{color:#111}[data-tema="koyu"] .logo-t .ad span:first-child{color:#fff}.logo-t .ad span:last-child{color:var(--k)}.logo-t .sub{font-size:.5rem;letter-spacing:.1em;color:var(--m3);text-transform:uppercase}
+.sag{display:flex;gap:.5rem}.btn-s{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .7rem;border-radius:var(--r);font-size:.75rem;font-weight:600;color:var(--m2);background:var(--bg3)}
+.wrap{max-width:var(--max);margin:2rem auto;padding:0 1rem 3rem}
+h1{font-size:1.5rem;font-weight:900;margin-bottom:.3rem;display:flex;align-items:center;gap:.5rem}h1 i{color:var(--k)}
+.alt{font-size:.85rem;color:var(--m3);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--s)}
+.kart{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:1.5rem}
+.fg{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.8rem}
+.fl{font-size:.75rem;font-weight:700;color:var(--m2)}
+.fi{background:var(--bg3);border:1px solid var(--s);color:var(--m);padding:.6rem .9rem;border-radius:var(--r);font-size:.85rem;font-family:inherit;outline:none;width:100%}
+.fi:focus{border-color:var(--k)}
+textarea.fi{resize:vertical;min-height:120px}
+.btn-k{background:var(--k);color:#fff;padding:.7rem 2rem;border-radius:var(--r);font-weight:800;font-size:.88rem;border:none;cursor:pointer;width:100%;margin-top:.5rem;transition:all .2s}
+.btn-k:hover{background:var(--k2)}
+.basari{background:rgba(39,174,96,.1);border:1px solid rgba(39,174,96,.3);color:#27ae60;padding:.8rem;border-radius:var(--r);font-size:.85rem;font-weight:600;display:none;margin-top:.8rem}
+.bilgi{background:rgba(52,152,219,.08);border:1px solid rgba(52,152,219,.2);border-radius:var(--r);padding:.8rem 1rem;font-size:.8rem;color:#3498db;margin-bottom:1rem;display:flex;gap:.5rem}
+.foot{background:#1a1a1a;color:#64748b;padding:1rem;text-align:center;font-size:.75rem;border-top:3px solid var(--k)}
+.foot a{color:#64748b}.foot a:hover{color:var(--k)}.f-l{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.4rem}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <a href="/" class="logo"><img src="/logo.png" onerror="this.style.display='none'"><div class="logo-t"><div class="ad"><span>GELHUP</span><span>GITHUP</span></div><div class="sub">HABER & TEKNOLOJİ</div></div></a>
+  <div class="sag">
+    <button class="btn-s" onclick="document.documentElement.setAttribute('data-tema',document.documentElement.getAttribute('data-tema')==='acik'?'koyu':'acik');localStorage.setItem('gelhup-tema',document.documentElement.getAttribute('data-tema'))"><i class="fa-solid fa-circle-half-stroke"></i></button>
+    <a href="/" class="btn-s"><i class="fa-solid fa-house"></i> Ana Sayfa</a>
+  </div>
+</header>
+<div class="wrap">
+  <h1><i class="fa-solid fa-newspaper"></i> Haber Gönder</h1>
+  <p class="alt">Bulunduğunuz bölgede yaşanan önemli olayları bizimle paylaşabilirsiniz. Editörlerimiz inceleyerek yayınlar.</p>
+  <div class="bilgi"><i class="fa-solid fa-circle-info"></i> Gönderdiğiniz haberler editörlerimiz tarafından incelendikten sonra yayınlanır. Kişisel bilgileriniz paylaşılmaz.</div>
+  <div class="kart">
+    <div class="fg"><label class="fl">Adınız *</label><input type="text" class="fi" id="hg-ad" placeholder="Ad Soyad"></div>
+    <div class="fg"><label class="fl">E-posta *</label><input type="email" class="fi" id="hg-email" placeholder="ornek@mail.com"></div>
+    <div class="fg"><label class="fl">Haber Başlığı *</label><input type="text" class="fi" id="hg-baslik" placeholder="Haberin kısa başlığı"></div>
+    <div class="fg"><label class="fl">Kategori</label>
+      <select class="fi" id="hg-kat">
+        <option>Yerel</option><option>Gündem</option><option>Siyaset</option><option>Ekonomi</option>
+        <option>Spor</option><option>Magazin</option><option>Teknoloji</option><option>Sağlık</option><option>Diğer</option>
+      </select>
+    </div>
+    <div class="fg"><label class="fl">Haber İçeriği *</label><textarea class="fi" id="hg-icerik" placeholder="Haberin detaylarını buraya yazın..."></textarea></div>
+    <div class="fg"><label class="fl">Fotoğraf/Video Linki (opsiyonel)</label><input type="url" class="fi" id="hg-gorsel" placeholder="https://..."></div>
+    <button class="btn-k" onclick="haberGonder()"><i class="fa-solid fa-paper-plane"></i> Haberi Gönder</button>
+    <div class="basari" id="hg-basari"><i class="fa-solid fa-check-circle"></i> Haberiniz alındı! Editörlerimiz inceleyecek ve uygun görülürse yayınlanacak.</div>
+  </div>
+</div>
+<footer class="foot"><div>© 2024 GelHupGitHup</div><div class="f-l"><a href="/">Ana Sayfa</a><a href="/iletisim.html">İletişim</a><a href="/gizlilik.html">Gizlilik</a></div></footer>
+<script>
+function haberGonder(){
+  const ad=document.getElementById('hg-ad').value.trim();
+  const email=document.getElementById('hg-email').value.trim();
+  const baslik=document.getElementById('hg-baslik').value.trim();
+  const icerik=document.getElementById('hg-icerik').value.trim();
+  if(!ad||!email||!baslik||!icerik){alert('Lütfen zorunlu alanları doldurun.');return;}
+  const gonderiler=JSON.parse(localStorage.getItem('gelhup-haber-gonder')||'[]');
+  gonderiler.push({ad,email,baslik,kategori:document.getElementById('hg-kat').value,icerik,gorsel:document.getElementById('hg-gorsel').value,tarih:new Date().toISOString(),durum:'bekliyor'});
+  localStorage.setItem('gelhup-haber-gonder',JSON.stringify(gonderiler));
+  ['hg-ad','hg-email','hg-baslik','hg-icerik','hg-gorsel'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('hg-basari').style.display='block';
+  setTimeout(()=>document.getElementById('hg-basari').style.display='none',6000);
+}
+</script>
+</body>
+</html>
