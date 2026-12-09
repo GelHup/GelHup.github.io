@@ -8,18 +8,7 @@
   "kayit_acik": true,
   "breaking_aktif": true,
   "yorum_limit": 100,
-  "kufur_listesi": [
-    "sik",
-    "amk",
-    "oç",
-    "bok",
-    "göt",
-    "pic",
-    "piç",
-    "sürt",
-    "mk",
-    "oc"
-  ],
+  "kufur_listesi": ["sik","amk","oç","bok","göt","pic","piç","sürt","mk","oc"],
   "reklamlar": {
     "reklam-ust": "",
     "reklam-sidebar": "",
@@ -43,7 +32,7 @@
   "kunye": {
     "yayin_adi": "GelHup",
     "gyy": "",
-    "syim": "Gelip Gitmez",
+    "syim": "",
     "email": "kodmatik25@gmail.com",
     "tel": "",
     "adres": "Türkiye",
