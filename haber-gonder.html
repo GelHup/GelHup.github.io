@@ -4,75 +4,278 @@
 <script>(function(){var t=localStorage.getItem('gelhup-tema')||'acik';document.documentElement.setAttribute('data-tema',t);})()</script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Haber Gönder - GelHupGitHup</title>
+<meta name="description" content="Haberinizi GelHupGitHup'a gönderin. Yerel haberler, özel haberler.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
-:root{--k:#cc0000;--k2:#e60000;--bg:#f4f4f4;--bg2:#fff;--bg3:#f0f0f0;--s:rgba(0,0,0,.1);--s2:rgba(0,0,0,.06);--m:#111;--m2:#444;--m3:#888;--r:8px;--max:700px}
-[data-tema="koyu"]{--bg:#0f0f0f;--bg2:#1a1a1a;--bg3:#242424;--s:rgba(255,255,255,.08);--m:#f0f0f0;--m2:#aaa;--m3:#666}
+:root{--k:#cc0000;--k2:#e60000;--bg:#f4f4f4;--bg2:#fff;--bg3:#f0f0f0;--s:rgba(0,0,0,.1);--s2:rgba(0,0,0,.06);--m:#111;--m2:#444;--m3:#888;--r:8px;--max:800px}
+[data-tema="koyu"]{--bg:#0f0f0f;--bg2:#1a1a1a;--bg3:#242424;--s:rgba(255,255,255,.08);--s2:rgba(255,255,255,.05);--m:#f0f0f0;--m2:#aaa;--m3:#666}
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--m);font-size:15px;line-height:1.6;min-height:100vh}
 a{color:var(--k)}button{font:inherit;cursor:pointer;border:none}
 .hdr{background:var(--bg2);border-bottom:3px solid var(--k);padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.1)}
-.logo{display:flex;align-items:center;gap:.5rem}.logo img{height:40px}
-.logo-t .ad{font-size:.95rem;font-weight:900}.logo-t .ad span:first-child{color:#111}[data-tema="koyu"] .logo-t .ad span:first-child{color:#fff}.logo-t .ad span:last-child{color:var(--k)}.logo-t .sub{font-size:.5rem;letter-spacing:.1em;color:var(--m3);text-transform:uppercase}
+.logo{display:flex;align-items:center;gap:.5rem}.logo img{height:40px;object-fit:contain}
+.logo-t .ad{font-size:.95rem;font-weight:900}.logo-t .ad span:first-child{color:#111}
+[data-tema="koyu"] .logo-t .ad span:first-child{color:#fff}.logo-t .ad span:last-child{color:var(--k)}
+.logo-t .sub{font-size:.5rem;letter-spacing:.1em;color:var(--m3);text-transform:uppercase}
 .sag{display:flex;gap:.5rem}.btn-s{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .7rem;border-radius:var(--r);font-size:.75rem;font-weight:600;color:var(--m2);background:var(--bg3)}
 .wrap{max-width:var(--max);margin:2rem auto;padding:0 1rem 3rem}
-h1{font-size:1.5rem;font-weight:900;margin-bottom:.3rem;display:flex;align-items:center;gap:.5rem}h1 i{color:var(--k)}
+.h1{font-size:1.5rem;font-weight:900;margin-bottom:.3rem;display:flex;align-items:center;gap:.5rem}.h1 i{color:var(--k)}
 .alt{font-size:.85rem;color:var(--m3);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--s)}
-.kart{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:1.5rem}
+.bilgi{background:rgba(52,152,219,.08);border:1px solid rgba(52,152,219,.2);border-radius:var(--r);padding:.8rem 1rem;font-size:.8rem;color:#3498db;margin-bottom:1.2rem;display:flex;gap:.5rem;align-items:flex-start}
+.kart{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:1.5rem;margin-bottom:1rem}
+.kart-h{font-size:.88rem;font-weight:800;color:var(--m);margin-bottom:1rem;display:flex;align-items:center;gap:.5rem;padding-bottom:.5rem;border-bottom:1px solid var(--s)}
+.kart-h i{color:var(--k)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+@media(max-width:600px){.grid2{grid-template-columns:1fr}}
 .fg{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.8rem}
 .fl{font-size:.75rem;font-weight:700;color:var(--m2)}
+.fl .z{color:var(--k)}
 .fi{background:var(--bg3);border:1px solid var(--s);color:var(--m);padding:.6rem .9rem;border-radius:var(--r);font-size:.85rem;font-family:inherit;outline:none;width:100%}
 .fi:focus{border-color:var(--k)}
-textarea.fi{resize:vertical;min-height:120px}
-.btn-k{background:var(--k);color:#fff;padding:.7rem 2rem;border-radius:var(--r);font-weight:800;font-size:.88rem;border:none;cursor:pointer;width:100%;margin-top:.5rem;transition:all .2s}
+textarea.fi{resize:vertical;min-height:140px}
+.ipucu{font-size:.7rem;color:var(--m3);margin-top:.2rem}
+.etiket-wrap{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.4rem;min-height:30px}
+.etiket-chip{display:inline-flex;align-items:center;gap:.35rem;background:rgba(204,0,0,.1);border:1px solid rgba(204,0,0,.2);color:var(--k);padding:.2rem .6rem;border-radius:999px;font-size:.72rem;font-weight:600}
+.etiket-chip button{background:none;color:var(--k);font-size:.7rem;line-height:1;padding:0 .1rem}
+.link-alan{background:var(--bg3);border:1px solid var(--s);border-radius:var(--r);padding:.6rem .9rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem}
+.link-alan i{color:var(--k);flex-shrink:0}
+.link-alan input{background:none;border:none;color:var(--m);font-size:.82rem;font-family:inherit;outline:none;flex:1}
+.link-ekle-btn{background:rgba(204,0,0,.1);border:1px solid rgba(204,0,0,.2);color:var(--k);padding:.4rem .8rem;border-radius:var(--r);font-size:.75rem;font-weight:700;cursor:pointer;transition:all .15s}
+.link-ekle-btn:hover{background:rgba(204,0,0,.2)}
+.btn-k{background:var(--k);color:#fff;padding:.8rem 2rem;border-radius:var(--r);font-weight:800;font-size:.9rem;border:none;cursor:pointer;width:100%;margin-top:.5rem;transition:all .2s;display:flex;align-items:center;justify-content:center;gap:.5rem}
 .btn-k:hover{background:var(--k2)}
-.basari{background:rgba(39,174,96,.1);border:1px solid rgba(39,174,96,.3);color:#27ae60;padding:.8rem;border-radius:var(--r);font-size:.85rem;font-weight:600;display:none;margin-top:.8rem}
-.bilgi{background:rgba(52,152,219,.08);border:1px solid rgba(52,152,219,.2);border-radius:var(--r);padding:.8rem 1rem;font-size:.8rem;color:#3498db;margin-bottom:1rem;display:flex;gap:.5rem}
+.basari{background:rgba(39,174,96,.1);border:1px solid rgba(39,174,96,.3);color:#27ae60;padding:1rem;border-radius:var(--r);font-size:.88rem;font-weight:700;display:none;margin-top:.8rem;text-align:center}
+.onizleme{background:var(--bg3);border:1px solid var(--s);border-radius:var(--r);padding:.8rem 1rem;margin-top:.5rem;font-size:.8rem;color:var(--m2);display:none}
 .foot{background:#1a1a1a;color:#64748b;padding:1rem;text-align:center;font-size:.75rem;border-top:3px solid var(--k)}
-.foot a{color:#64748b}.foot a:hover{color:var(--k)}.f-l{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.4rem}
+.foot a{color:#64748b}.foot a:hover{color:var(--k)}.fl2{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.4rem}
 </style>
 </head>
 <body>
 <header class="hdr">
-  <a href="/" class="logo"><img src="/logo.png" onerror="this.style.display='none'"><div class="logo-t"><div class="ad"><span>GELHUP</span><span>GITHUP</span></div><div class="sub">HABER & TEKNOLOJİ</div></div></a>
+  <a href="/" class="logo">
+    <img src="/logo.png" alt="GelHupGitHup" onerror="this.style.display='none'">
+    <div class="logo-t"><div class="ad"><span>GELHUP</span><span>GITHUP</span></div><div class="sub">HABER & TEKNOLOJİ</div></div>
+  </a>
   <div class="sag">
     <button class="btn-s" onclick="document.documentElement.setAttribute('data-tema',document.documentElement.getAttribute('data-tema')==='acik'?'koyu':'acik');localStorage.setItem('gelhup-tema',document.documentElement.getAttribute('data-tema'))"><i class="fa-solid fa-circle-half-stroke"></i></button>
     <a href="/" class="btn-s"><i class="fa-solid fa-house"></i> Ana Sayfa</a>
   </div>
 </header>
+
 <div class="wrap">
-  <h1><i class="fa-solid fa-newspaper"></i> Haber Gönder</h1>
-  <p class="alt">Bulunduğunuz bölgede yaşanan önemli olayları bizimle paylaşabilirsiniz. Editörlerimiz inceleyerek yayınlar.</p>
-  <div class="bilgi"><i class="fa-solid fa-circle-info"></i> Gönderdiğiniz haberler editörlerimiz tarafından incelendikten sonra yayınlanır. Kişisel bilgileriniz paylaşılmaz.</div>
+  <div class="h1"><i class="fa-solid fa-newspaper"></i> Haber Gönder</div>
+  <p class="alt">Bulunduğunuz bölgede yaşanan önemli olayları bizimle paylaşın. Editörlerimiz inceleyip yayınlar.</p>
+  
+  <div class="bilgi"><i class="fa-solid fa-circle-info" style="margin-top:.1rem"></i><div>Gönderilen haberler editörlerimiz tarafından incelenir. Kişisel bilgileriniz üçüncü taraflarla paylaşılmaz. Fotoğraf ve video için direkt link verebilirsiniz.</div></div>
+
+  <!-- HABERCI BİLGİLERİ -->
   <div class="kart">
-    <div class="fg"><label class="fl">Adınız *</label><input type="text" class="fi" id="hg-ad" placeholder="Ad Soyad"></div>
-    <div class="fg"><label class="fl">E-posta *</label><input type="email" class="fi" id="hg-email" placeholder="ornek@mail.com"></div>
-    <div class="fg"><label class="fl">Haber Başlığı *</label><input type="text" class="fi" id="hg-baslik" placeholder="Haberin kısa başlığı"></div>
-    <div class="fg"><label class="fl">Kategori</label>
-      <select class="fi" id="hg-kat">
-        <option>Yerel</option><option>Gündem</option><option>Siyaset</option><option>Ekonomi</option>
-        <option>Spor</option><option>Magazin</option><option>Teknoloji</option><option>Sağlık</option><option>Diğer</option>
-      </select>
+    <div class="kart-h"><i class="fa-solid fa-user"></i> Haberci Bilgileri</div>
+    <div class="grid2">
+      <div class="fg"><label class="fl">Ad Soyad <span class="z">*</span></label><input type="text" class="fi" id="hg-ad" placeholder="Ad Soyad"></div>
+      <div class="fg"><label class="fl">E-posta <span class="z">*</span></label><input type="email" class="fi" id="hg-email" placeholder="ornek@mail.com"></div>
+      <div class="fg"><label class="fl">Telefon</label><input type="tel" class="fi" id="hg-tel" placeholder="+90 5XX XXX XX XX"><div class="ipucu">Doğrulama için kullanılabilir</div></div>
+      <div class="fg"><label class="fl">Şehir / İlçe</label><input type="text" class="fi" id="hg-sehir" placeholder="İstanbul, Kadıköy"></div>
     </div>
-    <div class="fg"><label class="fl">Haber İçeriği *</label><textarea class="fi" id="hg-icerik" placeholder="Haberin detaylarını buraya yazın..."></textarea></div>
-    <div class="fg"><label class="fl">Fotoğraf/Video Linki (opsiyonel)</label><input type="url" class="fi" id="hg-gorsel" placeholder="https://..."></div>
-    <button class="btn-k" onclick="haberGonder()"><i class="fa-solid fa-paper-plane"></i> Haberi Gönder</button>
-    <div class="basari" id="hg-basari"><i class="fa-solid fa-check-circle"></i> Haberiniz alındı! Editörlerimiz inceleyecek ve uygun görülürse yayınlanacak.</div>
+  </div>
+
+  <!-- HABER BİLGİLERİ -->
+  <div class="kart">
+    <div class="kart-h"><i class="fa-solid fa-newspaper"></i> Haber Bilgileri</div>
+    <div class="fg"><label class="fl">Haber Başlığı <span class="z">*</span></label><input type="text" class="fi" id="hg-baslik" placeholder="Haberin dikkat çekici başlığı" oninput="onizleGuncelle()"></div>
+    <div class="grid2">
+      <div class="fg"><label class="fl">Kategori <span class="z">*</span></label>
+        <select class="fi" id="hg-kat">
+          <option value="">Seçin...</option>
+          <option>Yerel</option><option>Gündem</option><option>Siyaset</option>
+          <option>Ekonomi</option><option>Spor</option><option>Magazin</option>
+          <option>Teknoloji</option><option>Sağlık</option><option>Kültür-Sanat</option>
+          <option>Yaşam</option><option>Dünya</option><option>Diğer</option>
+        </select>
+      </div>
+      <div class="fg"><label class="fl">Haber Tarihi / Zamanı</label><input type="datetime-local" class="fi" id="hg-tarih"></div>
+    </div>
+    <div class="fg"><label class="fl">Haber Özeti <span class="z">*</span></label><textarea class="fi" id="hg-ozet" rows="2" placeholder="Haberin 1-2 cümlelik özeti..." oninput="onizleGuncelle()"></textarea></div>
+    <div class="fg"><label class="fl">Haber İçeriği <span class="z">*</span></label><textarea class="fi" id="hg-icerik" rows="8" placeholder="Haberin tüm detaylarını buraya yazın. Ne oldu, nerede oldu, kimler etkilendi, ne zaman gerçekleşti..."></textarea></div>
+    
+    <!-- ETİKETLER -->
+    <div class="fg">
+      <label class="fl">Etiketler</label>
+      <div style="display:flex;gap:.4rem">
+        <input type="text" class="fi" id="etiket-inp" placeholder="Etiket ekle... (Enter ile ekle)" onkeydown="if(event.key==='Enter'){event.preventDefault();etiketEkle()}" style="flex:1">
+        <button class="link-ekle-btn" onclick="etiketEkle()"><i class="fa-solid fa-plus"></i> Ekle</button>
+      </div>
+      <div class="etiket-wrap" id="etiket-liste"></div>
+      <div class="ipucu">Konuyla ilgili anahtar kelimeler: yerel, kaza, yangın, seçim vb.</div>
+    </div>
+  </div>
+
+  <!-- GÖRSEL / VİDEO LİNKLERİ -->
+  <div class="kart">
+    <div class="kart-h"><i class="fa-solid fa-images"></i> Görsel & Video Linkleri</div>
+    <p style="font-size:.8rem;color:var(--m3);margin-bottom:1rem">Fotoğraf veya video linklerini buraya ekleyin. Google Drive, YouTube, Instagram, Twitter vb. linkler kabul edilir.</p>
+    
+    <div class="fg">
+      <label class="fl">Görsel Linkleri</label>
+      <div id="gorsel-liste"></div>
+      <div class="link-alan">
+        <i class="fa-solid fa-image"></i>
+        <input type="url" id="gorsel-inp" placeholder="https://drive.google.com/... veya https://...jpg">
+      </div>
+      <button class="link-ekle-btn" onclick="gorselEkle()"><i class="fa-solid fa-plus"></i> Görsel Link Ekle</button>
+      <div class="ipucu">Google Drive, Dropbox, İmgur, direkt .jpg/.png linkleri</div>
+    </div>
+    
+    <div class="fg" style="margin-top:.8rem">
+      <label class="fl">Video Linkleri</label>
+      <div id="video-liste"></div>
+      <div class="link-alan">
+        <i class="fa-brands fa-youtube" style="color:#ff0000"></i>
+        <input type="url" id="video-inp" placeholder="https://youtube.com/... veya https://youtu.be/...">
+      </div>
+      <button class="link-ekle-btn" onclick="videoEkle()"><i class="fa-solid fa-plus"></i> Video Link Ekle</button>
+      <div class="ipucu">YouTube, TikTok, Twitter/X video linkleri kabul edilir</div>
+    </div>
+  </div>
+
+  <!-- ÖNİZLEME -->
+  <div class="kart" id="onizleme-kart" style="display:none">
+    <div class="kart-h"><i class="fa-solid fa-eye"></i> Haber Önizleme</div>
+    <div id="onizleme-icerik"></div>
+  </div>
+
+  <button class="btn-k" onclick="haberGonder()"><i class="fa-solid fa-paper-plane"></i> Haberi Gönder</button>
+  <div class="basari" id="hg-basari">
+    <i class="fa-solid fa-check-circle" style="font-size:1.5rem;display:block;margin-bottom:.5rem"></i>
+    Haberiniz başarıyla alındı!<br>
+    <span style="font-size:.8rem;font-weight:400;opacity:.85">Editörlerimiz en kısa sürede inceleyecek ve uygun görülürse yayınlanacak.</span>
   </div>
 </div>
-<footer class="foot"><div>© 2024 GelHupGitHup</div><div class="f-l"><a href="/">Ana Sayfa</a><a href="/iletisim.html">İletişim</a><a href="/gizlilik.html">Gizlilik</a></div></footer>
+
+<footer class="foot">
+  <div>© 2024 GelHupGitHup</div>
+  <div class="fl2"><a href="/">Ana Sayfa</a><a href="/iletisim.html">İletişim</a><a href="/gizlilik.html">Gizlilik</a></div>
+</footer>
+
 <script>
+// Tarih varsayılanı
+document.getElementById('hg-tarih').value = new Date().toISOString().slice(0,16);
+
+// Etiketler
+const etiketler = [];
+function etiketEkle(){
+  const v = document.getElementById('etiket-inp').value.trim();
+  if(!v || etiketler.includes(v)) return;
+  if(etiketler.length >= 10){ alert('En fazla 10 etiket ekleyebilirsiniz.'); return; }
+  etiketler.push(v);
+  document.getElementById('etiket-inp').value = '';
+  etiketRender();
+}
+function etiketSil(i){ etiketler.splice(i,1); etiketRender(); }
+function etiketRender(){
+  document.getElementById('etiket-liste').innerHTML = etiketler.map((e,i)=>
+    `<span class="etiket-chip">#${e} <button onclick="etiketSil(${i})">×</button></span>`).join('');
+}
+
+// Görsel/video linkler
+const gorselLinkler = [];
+const videoLinkler = [];
+
+function gorselEkle(){
+  const v = document.getElementById('gorsel-inp').value.trim();
+  if(!v || gorselLinkler.includes(v)) return;
+  gorselLinkler.push(v);
+  document.getElementById('gorsel-inp').value='';
+  linkRender('gorsel-liste', gorselLinkler, 'gorsel');
+}
+function videoEkle(){
+  const v = document.getElementById('video-inp').value.trim();
+  if(!v || videoLinkler.includes(v)) return;
+  videoLinkler.push(v);
+  document.getElementById('video-inp').value='';
+  linkRender('video-liste', videoLinkler, 'video');
+}
+function linkRender(elId, liste, tip){
+  const el = document.getElementById(elId);
+  el.innerHTML = liste.map((l,i)=>`
+    <div class="link-alan" style="margin-bottom:.4rem">
+      <i class="fa-solid fa-${tip==='gorsel'?'image':'play-circle'}" style="color:var(--k)"></i>
+      <span style="flex:1;font-size:.78rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${l}</span>
+      <button onclick="${tip}LinkSil(${i})" style="color:#e74c3c;background:none;border:none;cursor:pointer;font-size:.8rem"><i class="fa-solid fa-trash"></i></button>
+    </div>`).join('');
+}
+function gorselLinkSil(i){ gorselLinkler.splice(i,1); linkRender('gorsel-liste',gorselLinkler,'gorsel'); }
+function videoLinkSil(i){ videoLinkler.splice(i,1); linkRender('video-liste',videoLinkler,'video'); }
+
+// Önizleme
+function onizleGuncelle(){
+  const baslik = document.getElementById('hg-baslik').value;
+  const ozet = document.getElementById('hg-ozet').value;
+  if(!baslik && !ozet) { document.getElementById('onizleme-kart').style.display='none'; return; }
+  document.getElementById('onizleme-kart').style.display='block';
+  document.getElementById('onizleme-icerik').innerHTML = `
+    <div style="border-left:3px solid var(--k);padding:.5rem .8rem;background:var(--bg3);border-radius:0 var(--r) var(--r) 0;margin-bottom:.5rem">
+      <div style="font-size:.88rem;color:var(--m3);margin-bottom:.2rem">Başlık:</div>
+      <div style="font-size:1rem;font-weight:800;color:var(--m)">${baslik||'—'}</div>
+    </div>
+    ${ozet?`<div style="font-size:.82rem;color:var(--m2);line-height:1.6">${ozet}</div>`:''}
+  `;
+}
+
+// Gönder
 function haberGonder(){
-  const ad=document.getElementById('hg-ad').value.trim();
-  const email=document.getElementById('hg-email').value.trim();
-  const baslik=document.getElementById('hg-baslik').value.trim();
-  const icerik=document.getElementById('hg-icerik').value.trim();
-  if(!ad||!email||!baslik||!icerik){alert('Lütfen zorunlu alanları doldurun.');return;}
-  const gonderiler=JSON.parse(localStorage.getItem('gelhup-haber-gonder')||'[]');
-  gonderiler.push({ad,email,baslik,kategori:document.getElementById('hg-kat').value,icerik,gorsel:document.getElementById('hg-gorsel').value,tarih:new Date().toISOString(),durum:'bekliyor'});
-  localStorage.setItem('gelhup-haber-gonder',JSON.stringify(gonderiler));
-  ['hg-ad','hg-email','hg-baslik','hg-icerik','hg-gorsel'].forEach(id=>document.getElementById(id).value='');
+  const ad = document.getElementById('hg-ad').value.trim();
+  const email = document.getElementById('hg-email').value.trim();
+  const baslik = document.getElementById('hg-baslik').value.trim();
+  const ozet = document.getElementById('hg-ozet').value.trim();
+  const icerik = document.getElementById('hg-icerik').value.trim();
+  const kat = document.getElementById('hg-kat').value;
+  
+  if(!ad) { alert('Ad Soyad zorunlu'); return; }
+  if(!email) { alert('E-posta zorunlu'); return; }
+  if(!baslik) { alert('Haber başlığı zorunlu'); return; }
+  if(!ozet) { alert('Haber özeti zorunlu'); return; }
+  if(!icerik) { alert('Haber içeriği zorunlu'); return; }
+  if(!kat) { alert('Kategori seçin'); return; }
+
+  const haber = {
+    id: Date.now().toString(),
+    // Haberci bilgileri
+    haberci_ad: ad,
+    haberci_email: email,
+    haberci_tel: document.getElementById('hg-tel').value,
+    haberci_sehir: document.getElementById('hg-sehir').value,
+    // Haber bilgileri
+    baslik,
+    ozet,
+    icerik,
+    kategori: kat,
+    tarih: document.getElementById('hg-tarih').value || new Date().toISOString(),
+    etiketler: [...etiketler],
+    gorsel_linkler: [...gorselLinkler],
+    video_linkler: [...videoLinkler],
+    // Meta
+    gonderim_tarihi: new Date().toISOString(),
+    durum: 'bekliyor'
+  };
+
+  // localStorage'a kaydet
+  const liste = JSON.parse(localStorage.getItem('gelhup-haber-gonder') || '[]');
+  liste.push(haber);
+  localStorage.setItem('gelhup-haber-gonder', JSON.stringify(liste));
+
+  // Formu temizle
+  ['hg-ad','hg-email','hg-tel','hg-sehir','hg-baslik','hg-ozet','hg-icerik'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('hg-kat').value='';
+  etiketler.length=0; gorselLinkler.length=0; videoLinkler.length=0;
+  etiketRender(); 
+  linkRender('gorsel-liste',[],'gorsel');
+  linkRender('video-liste',[],'video');
+  document.getElementById('onizleme-kart').style.display='none';
+  
+  // Başarı mesajı
   document.getElementById('hg-basari').style.display='block';
-  setTimeout(()=>document.getElementById('hg-basari').style.display='none',6000);
+  window.scrollTo({top:0,behavior:'smooth'});
+  setTimeout(()=>document.getElementById('hg-basari').style.display='none', 8000);
 }
 </script>
 </body>
