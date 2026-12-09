@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="acik">
+<head>
+<script>(function(){var t=localStorage.getItem('gelhup-tema')||'acik';document.documentElement.setAttribute('data-tema',t);})()</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gizlilik Politikası - GelHupGitHup</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--k:#cc0000;--bg:#f4f4f4;--bg2:#fff;--bg3:#f0f0f0;--s:rgba(0,0,0,.1);--s2:rgba(0,0,0,.06);--m:#111;--m2:#444;--m3:#888;--r:8px;--max:800px}
+[data-tema="koyu"]{--bg:#0f0f0f;--bg2:#1a1a1a;--bg3:#242424;--s:rgba(255,255,255,.08);--m:#f0f0f0;--m2:#aaa;--m3:#666}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--m);font-size:15px;line-height:1.75;min-height:100vh}
+a{color:var(--k)}button{font:inherit;cursor:pointer;border:none}
+.hdr{background:var(--bg2);border-bottom:3px solid var(--k);padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.logo{display:flex;align-items:center;gap:.5rem}.logo img{height:40px}
+.logo-t .ad{font-size:.95rem;font-weight:900}.logo-t .ad span:first-child{color:#111}[data-tema="koyu"] .logo-t .ad span:first-child{color:#fff}.logo-t .ad span:last-child{color:var(--k)}.logo-t .sub{font-size:.5rem;letter-spacing:.1em;color:var(--m3);text-transform:uppercase}
+.sag{display:flex;gap:.5rem}.btn{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .7rem;border-radius:var(--r);font-size:.75rem;font-weight:600;color:var(--m2);background:var(--bg3)}
+.wrap{max-width:var(--max);margin:2rem auto;padding:0 1rem 3rem}
+h1{font-size:1.6rem;font-weight:900;margin-bottom:.3rem;display:flex;align-items:center;gap:.6rem}h1 i{color:var(--k)}
+.tarih{font-size:.82rem;color:var(--m3);margin-bottom:2rem}
+h2{font-size:1rem;font-weight:800;color:var(--m);margin:1.5rem 0 .5rem;padding-left:.7rem;border-left:3px solid var(--k)}
+p{font-size:.88rem;color:var(--m2);margin-bottom:.7rem}
+ul{font-size:.88rem;color:var(--m2);padding-left:1.3rem;margin-bottom:.7rem}li{margin-bottom:.3rem}
+.foot{background:#1a1a1a;color:#64748b;padding:1rem;text-align:center;font-size:.75rem;border-top:3px solid var(--k)}
+.foot a{color:#64748b}.foot a:hover{color:var(--k)}.fl{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.4rem}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <a href="/" class="logo"><img src="/logo.png" onerror="this.style.display='none'"><div class="logo-t"><div class="ad"><span>GELHUP</span><span>GITHUP</span></div><div class="sub">HABER & TEKNOLOJİ</div></div></a>
+  <div class="sag">
+    <button class="btn" onclick="document.documentElement.setAttribute('data-tema',document.documentElement.getAttribute('data-tema')==='acik'?'koyu':'acik');localStorage.setItem('gelhup-tema',document.documentElement.getAttribute('data-tema'))"><i class="fa-solid fa-circle-half-stroke"></i></button>
+    <a href="/" class="btn"><i class="fa-solid fa-house"></i> Ana Sayfa</a>
+  </div>
+</header>
+<div class="wrap">
+  <h1><i class="fa-solid fa-shield-halved"></i> Gizlilik Politikası</h1>
+  <p class="tarih">Son güncelleme: Aralık 2024</p>
+  <h2>1. Toplanan Bilgiler</h2>
+  <p>GelHupGitHup, sitemizdeki ziyaretler sırasında tarayıcı bilgileri ve sayfa görüntüleme verileri toplayabilir. Bu veriler yalnızca site performansını iyileştirmek amacıyla kullanılır.</p>
+  <h2>2. Çerezler (Cookies)</h2>
+  <p>Sitemiz, kullanıcı tercihlerini (tema, dil) kaydetmek için yalnızca yerel depolama (localStorage) kullanır. Üçüncü taraf izleme çerezleri kullanılmaz.</p>
+  <h2>3. Yorum ve Üyelik</h2>
+  <p>Yorum yaparken veya üye olurken girdiğiniz bilgiler (ad, e-posta) yalnızca yerel depolama alanında saklanır ve üçüncü taraflarla paylaşılmaz.</p>
+  <h2>4. Üçüncü Taraf Bağlantılar</h2>
+  <p>Sitemizde yer alan haberlerde kaynak sitelere bağlantılar bulunabilir. Bu sitelerin gizlilik politikalarından sorumlu değiliz.</p>
+  <h2>5. Reklam</h2>
+  <p>Google AdSense ve benzeri reklam hizmetleri kullanıldığında, bu hizmetlerin kendi gizlilik politikaları geçerlidir.</p>
+  <h2>6. İletişim</h2>
+  <p>Gizlilik politikamızla ilgili sorularınız için: <a href="/iletisim.html">İletişim sayfamızı</a> ziyaret edin.</p>
+</div>
+<footer class="foot"><div>© 2024 GelHupGitHup</div><div class="fl"><a href="/">Ana Sayfa</a><a href="/kunye.html">Künye</a><a href="/iletisim.html">İletişim</a></div></footer>
+</body>
+</html>
