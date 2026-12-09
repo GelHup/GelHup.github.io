@@ -48,11 +48,11 @@
       "begeni": 0,
       "begenmeme": 0,
       "etiketler": [],
-      "one_cikan": false,
-      "slider": false,
-      "son_dakika": false,
-      "manset": false,
-      "guncelleme": "2026-12-09T13:01:51.588Z"
+      "one_cikan": true,
+      "slider": true,
+      "son_dakika": true,
+      "manset": true,
+      "guncelleme": "2026-12-09T13:02:05.581Z"
     },
     {
       "id": "179681974344923",
