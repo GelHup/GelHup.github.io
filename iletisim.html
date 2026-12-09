@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="acik">
+<head>
+<script>(function(){var t=localStorage.getItem('gelhup-tema')||'acik';document.documentElement.setAttribute('data-tema',t);})()</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İletişim - GelHupGitHup</title>
+<meta name="description" content="GelHupGitHup ile iletişime geçin. Haber gönderin, reklam verin, öneri bildirin.">
+<link rel="canonical" href="https://gelhup.github.io/iletisim.html">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--k:#cc0000;--k2:#e60000;--bg:#f4f4f4;--bg2:#fff;--bg3:#f0f0f0;--s:rgba(0,0,0,.1);--s2:rgba(0,0,0,.06);--m:#111;--m2:#444;--m3:#888;--nav-bg:#222;--r:8px;--max:900px}
+[data-tema="koyu"]{--bg:#0f0f0f;--bg2:#1a1a1a;--bg3:#242424;--s:rgba(255,255,255,.08);--s2:rgba(255,255,255,.05);--m:#f0f0f0;--m2:#aaa;--m3:#666;--nav-bg:#111}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--m);font-size:15px;line-height:1.6;min-height:100vh}
+a{color:var(--k);text-decoration:none}button{font:inherit;cursor:pointer;border:none}
+.header{background:var(--bg2);border-bottom:3px solid var(--k);padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.logo{display:flex;align-items:center;gap:.5rem}
+.logo img{height:40px}
+.logo-txt .ad{font-size:.95rem;font-weight:900}
+.logo-txt .ad span:first-child{color:#111}[data-tema="koyu"] .logo-txt .ad span:first-child{color:#fff}
+.logo-txt .ad span:last-child{color:var(--k)}
+.logo-txt .sub{font-size:.5rem;letter-spacing:.1em;color:var(--m3);text-transform:uppercase}
+.hdr-sag{display:flex;gap:.5rem}
+.btn-s{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .7rem;border-radius:var(--r);font-size:.75rem;font-weight:600;color:var(--m2);background:var(--bg3);transition:all .15s}
+.btn-s:hover{color:var(--k)}
+.wrap{max-width:var(--max);margin:2rem auto;padding:0 1rem 3rem}
+.sayfa-h{font-size:1.6rem;font-weight:900;color:var(--m);margin-bottom:.3rem;display:flex;align-items:center;gap:.6rem}
+.sayfa-h i{color:var(--k)}
+.sayfa-alt{font-size:.88rem;color:var(--m3);margin-bottom:2rem;padding-bottom:1rem;border-bottom:1px solid var(--s)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(max-width:600px){.grid2{grid-template-columns:1fr}}
+.kart{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:1.5rem}
+.kart-h{font-size:.9rem;font-weight:800;color:var(--m);margin-bottom:1rem;display:flex;align-items:center;gap:.5rem}
+.kart-h i{color:var(--k)}
+.form-g{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.8rem}
+.form-l{font-size:.75rem;font-weight:700;color:var(--m2)}
+.form-i{background:var(--bg3);border:1px solid var(--s);color:var(--m);padding:.6rem .9rem;border-radius:var(--r);font-size:.85rem;font-family:inherit;outline:none;width:100%}
+.form-i:focus{border-color:var(--k)}
+textarea.form-i{resize:vertical;min-height:120px}
+.btn-k{background:var(--k);color:#fff;padding:.7rem 2rem;border-radius:var(--r);font-weight:800;font-size:.88rem;transition:all .2s;border:none;cursor:pointer;width:100%}
+.btn-k:hover{background:var(--k2)}
+.bilgi-satir{display:flex;align-items:flex-start;gap:.8rem;padding:.7rem 0;border-bottom:1px solid var(--s2)}
+.bilgi-satir:last-child{border-bottom:none}
+.bilgi-ikon{width:36px;height:36px;background:rgba(204,0,0,.08);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--k);font-size:.85rem;flex-shrink:0}
+.bilgi-baslik{font-size:.78rem;font-weight:700;color:var(--m);margin-bottom:.15rem}
+.bilgi-deger{font-size:.82rem;color:var(--m2)}
+.bilgi-deger a{color:var(--k)}
+.basari{background:rgba(39,174,96,.1);border:1px solid rgba(39,174,96,.3);color:#27ae60;padding:.8rem 1rem;border-radius:var(--r);font-size:.85rem;font-weight:600;display:none;margin-top:.8rem}
+.footer{background:#1a1a1a;color:#64748b;padding:1rem;text-align:center;font-size:.75rem;border-top:3px solid var(--k)}
+.footer a{color:#64748b}.footer a:hover{color:var(--k)}
+.f-links{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.4rem}
+</style>
+</head>
+<body>
+<header class="header">
+  <a href="/" class="logo">
+    <img src="/logo.png" alt="GelHupGitHup" onerror="this.style.display='none'">
+    <div class="logo-txt">
+      <div class="ad"><span>GELHUP</span><span>GITHUP</span></div>
+      <div class="sub">HABER &amp; TEKNOLOJİ</div>
+    </div>
+  </a>
+  <div class="hdr-sag">
+    <button class="btn-s" onclick="document.documentElement.setAttribute('data-tema',document.documentElement.getAttribute('data-tema')==='acik'?'koyu':'acik');localStorage.setItem('gelhup-tema',document.documentElement.getAttribute('data-tema'))"><i class="fa-solid fa-circle-half-stroke"></i></button>
+    <a href="/" class="btn-s"><i class="fa-solid fa-house"></i> Ana Sayfa</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="sayfa-h"><i class="fa-solid fa-envelope"></i> İletişim</div>
+  <p class="sayfa-alt">Haber göndermek, reklam vermek veya öneri bildirmek için aşağıdaki formu kullanabilirsiniz.</p>
+
+  <div class="grid2">
+    <div class="kart">
+      <div class="kart-h"><i class="fa-solid fa-paper-plane"></i> Mesaj Gönder</div>
+      <div class="form-g"><label class="form-l">Ad Soyad *</label><input type="text" class="form-i" id="ad" placeholder="Ad Soyad"></div>
+      <div class="form-g"><label class="form-l">E-posta *</label><input type="email" class="form-i" id="email" placeholder="ornek@mail.com"></div>
+      <div class="form-g"><label class="form-l">Konu</label>
+        <select class="form-i" id="konu">
+          <option>Genel Bilgi</option>
+          <option>Haber Gönder</option>
+          <option>Reklam & İş Birliği</option>
+          <option>Şikayet & Öneri</option>
+          <option>Yanlış Haber Bildirimi</option>
+          <option>Diğer</option>
+        </select>
+      </div>
+      <div class="form-g"><label class="form-l">Mesajınız *</label><textarea class="form-i" id="mesaj" placeholder="Mesajınızı buraya yazın..."></textarea></div>
+      <button class="btn-k" onclick="gonder()"><i class="fa-solid fa-paper-plane"></i> Mesajı Gönder</button>
+      <div class="basari" id="basari"><i class="fa-solid fa-check-circle"></i> Mesajınız iletildi! En kısa sürede dönüş yapacağız.</div>
+    </div>
+
+    <div class="kart">
+      <div class="kart-h"><i class="fa-solid fa-address-card"></i> İletişim Bilgileri</div>
+      <div id="iletisim-bilgi">
+        <div class="bilgi-satir">
+          <div class="bilgi-ikon"><i class="fa-solid fa-envelope"></i></div>
+          <div><div class="bilgi-baslik">E-posta</div><div class="bilgi-deger"><a href="mailto:iletisim@gelhup.github.io">iletisim@gelhup.github.io</a></div></div>
+        </div>
+        <div class="bilgi-satir">
+          <div class="bilgi-ikon"><i class="fa-brands fa-github"></i></div>
+          <div><div class="bilgi-baslik">GitHub</div><div class="bilgi-deger"><a href="https://github.com/GelHup" target="_blank">github.com/GelHup</a></div></div>
+        </div>
+        <div class="bilgi-satir">
+          <div class="bilgi-ikon"><i class="fa-solid fa-clock"></i></div>
+          <div><div class="bilgi-baslik">Çalışma Saatleri</div><div class="bilgi-deger">Pazartesi - Cumartesi<br>09:00 - 18:00</div></div>
+        </div>
+        <div class="bilgi-satir">
+          <div class="bilgi-ikon"><i class="fa-solid fa-rss"></i></div>
+          <div><div class="bilgi-baslik">RSS Feed</div><div class="bilgi-deger"><a href="/rss.xml">Haberleri RSS ile takip et</a></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div>© 2024 GelHupGitHup</div>
+  <div class="f-links"><a href="/">Ana Sayfa</a><a href="/hakkimizda.html">Hakkımızda</a><a href="/kunye.html">Künye</a><a href="/gizlilik.html">Gizlilik</a></div>
+</footer>
+
+<script>
+// Adminden gelen iletişim bilgilerini yükle
+async function iletisimBilgiYukle(){
+  try{
+    const r = await fetch('https://raw.githubusercontent.com/GelHup/GelHup.github.io/main/data/ayarlar.json?t='+Date.now());
+    const a = await r.json();
+    if(a.kunye){
+      const k = a.kunye;
+      const el = document.getElementById('iletisim-bilgi');
+      let html = '';
+      if(k.email) html += `<div class="bilgi-satir"><div class="bilgi-ikon"><i class="fa-solid fa-envelope"></i></div><div><div class="bilgi-baslik">E-posta</div><div class="bilgi-deger"><a href="mailto:${k.email}">${k.email}</a></div></div></div>`;
+      if(k.tel) html += `<div class="bilgi-satir"><div class="bilgi-ikon"><i class="fa-solid fa-phone"></i></div><div><div class="bilgi-baslik">Telefon</div><div class="bilgi-deger">${k.tel}</div></div></div>`;
+      if(k.adres) html += `<div class="bilgi-satir"><div class="bilgi-ikon"><i class="fa-solid fa-location-dot"></i></div><div><div class="bilgi-baslik">Adres</div><div class="bilgi-deger">${k.adres}</div></div></div>`;
+      html += `<div class="bilgi-satir"><div class="bilgi-ikon"><i class="fa-solid fa-clock"></i></div><div><div class="bilgi-baslik">Çalışma Saatleri</div><div class="bilgi-deger">Pazartesi - Cumartesi, 09:00 - 18:00</div></div></div>`;
+      if(html) el.innerHTML = html;
+    }
+  }catch{}
+}
+iletisimBilgiYukle();
+
+function gonder(){
+  const ad=document.getElementById('ad').value.trim();
+  const email=document.getElementById('email').value.trim();
+  const mesaj=document.getElementById('mesaj').value.trim();
+  if(!ad||!email||!mesaj){alert('Lütfen zorunlu alanları doldurun.');return;}
+  // localStorage'a kaydet
+  const mesajlar=JSON.parse(localStorage.getItem('gelhup-mesajlar')||'[]');
+  mesajlar.push({ad,email,konu:document.getElementById('konu').value,mesaj,tarih:new Date().toISOString()});
+  localStorage.setItem('gelhup-mesajlar',JSON.stringify(mesajlar));
+  document.getElementById('ad').value='';
+  document.getElementById('email').value='';
+  document.getElementById('mesaj').value='';
+  document.getElementById('basari').style.display='block';
+  setTimeout(()=>document.getElementById('basari').style.display='none',5000);
+}
+</script>
+</body>
+</html>
