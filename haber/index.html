@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="koyu">
+<head>
+<script>(function(){var t=localStorage.getItem('gelhup-tema')||'koyu';document.documentElement.setAttribute('data-tema',t);})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#cc0000">
+<title id="meta-title">Haber - GelHup</title>
+<meta id="meta-desc" name="description" content="GelHup güncel haberler">
+<meta id="meta-kw" name="keywords" content="haber,güncel,gelhup">
+<meta id="og-title" property="og:title" content="GelHup Haber">
+<meta id="og-desc" property="og:description" content="">
+<meta id="og-img" property="og:image" content="">
+<meta id="og-url" property="og:url" content="">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link id="canonical" rel="canonical" href="">
+<script id="schema-ld" type="application/ld+json">{}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--k:#cc0000;--k2:#e60000;--bg:#0f0f0f;--bg2:#1a1a1a;--bg3:#242424;--s:rgba(255,255,255,.08);--s2:rgba(255,255,255,.05);--m:#f0f0f0;--m2:#aaa;--m3:#666;--r:8px;--max:900px}
+[data-tema="acik"]{--bg:#f4f4f4;--bg2:#fff;--bg3:#f0f0f0;--s:rgba(0,0,0,.1);--s2:rgba(0,0,0,.06);--m:#111;--m2:#444;--m3:#888}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg);color:var(--m);font-size:16px;line-height:1.6;min-height:100vh}
+a{color:var(--k);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto;display:block}
+button{font:inherit;cursor:pointer;border:none}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:200;background:rgba(15,15,15,.95);backdrop-filter:blur(14px);border-bottom:3px solid var(--k);padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+[data-tema="acik"] .nav{background:rgba(255,255,255,.95)}
+.nav-logo{font-size:1.4rem;font-weight:900;color:var(--k)}
+.nav-sag{display:flex;align-items:center;gap:.6rem}
+.tema-btn{background:var(--bg3);border:1px solid var(--s);color:var(--m2);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;transition:all .2s}
+.tema-btn:hover{border-color:var(--k);color:var(--k)}
+.nav-ana{display:inline-flex;align-items:center;gap:.4rem;background:var(--k);color:#fff;padding:.4rem .9rem;border-radius:var(--r);font-size:.78rem;font-weight:700;transition:all .2s}
+.nav-ana:hover{background:var(--k2);text-decoration:none;color:#fff}
+
+/* WRAP */
+.wrap{max-width:1200px;margin:0 auto;padding:1.5rem 1rem}
+.icerik-grid{display:grid;grid-template-columns:1fr 300px;gap:2rem}
+@media(max-width:900px){.icerik-grid{grid-template-columns:1fr}}
+
+/* BREADCRUMB */
+.breadcrumb{display:flex;align-items:center;gap:.4rem;font-size:.75rem;color:var(--m3);margin-bottom:1.2rem;flex-wrap:wrap}
+.breadcrumb a{color:var(--m2)}
+.breadcrumb a:hover{color:var(--k)}
+.breadcrumb i{font-size:.6rem}
+
+/* HABER DETAY */
+.haber-detay{}
+.haber-kat{display:inline-block;background:var(--k);color:#fff;font-size:.7rem;font-weight:800;padding:.2rem .6rem;border-radius:3px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.7rem}
+.haber-baslik{font-size:clamp(1.4rem,3vw,2rem);font-weight:900;line-height:1.25;color:var(--m);margin-bottom:1rem;letter-spacing:-.02em}
+.haber-ozet{font-size:1rem;color:var(--m2);line-height:1.7;margin-bottom:1rem;font-weight:500;border-left:3px solid var(--k);padding-left:.9rem;background:var(--bg3);padding:.7rem .9rem;border-radius:0 var(--r) var(--r) 0}
+.haber-meta{display:flex;align-items:center;gap:1rem;font-size:.78rem;color:var(--m3);margin-bottom:1.2rem;flex-wrap:wrap;padding-bottom:.8rem;border-bottom:1px solid var(--s)}
+.haber-meta span{display:flex;align-items:center;gap:.35rem}
+.haber-meta .kaynak{color:var(--k);font-weight:600}
+
+/* MEDYA GALERİ */
+.medya-ana{position:relative;border-radius:var(--r);overflow:hidden;margin-bottom:1.2rem;background:var(--bg3);aspect-ratio:16/9}
+.medya-ana img{width:100%;height:100%;object-fit:cover}
+.medya-ana video,.medya-ana iframe{width:100%;height:100%;border:none}
+.medya-sayac{position:absolute;bottom:.5rem;right:.5rem;background:rgba(0,0,0,.7);color:#fff;font-size:.7rem;padding:.2rem .5rem;border-radius:3px}
+.galeri-nav{position:absolute;top:50%;transform:translateY(-50%);display:flex;justify-content:space-between;width:100%;padding:0 .5rem;pointer-events:none}
+.galeri-ok{background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.2);color:#fff;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;pointer-events:all;transition:all .2s;font-size:.8rem}
+.galeri-ok:hover{background:var(--k)}
+.galeri-thumbler{display:flex;gap:.4rem;margin-bottom:1rem;overflow-x:auto;padding-bottom:.3rem;scrollbar-width:thin}
+.galeri-thumb{width:70px;height:50px;border-radius:4px;overflow:hidden;flex-shrink:0;cursor:pointer;border:2px solid transparent;transition:all .15s}
+.galeri-thumb.aktif{border-color:var(--k)}
+.galeri-thumb img{width:100%;height:100%;object-fit:cover}
+
+/* HABER İÇERİK */
+.haber-icerik{font-size:.95rem;color:var(--m2);line-height:1.85;margin-bottom:1.5rem}
+.haber-icerik h2{font-size:1.2rem;font-weight:800;color:var(--m);margin:1.5rem 0 .5rem}
+.haber-icerik h3{font-size:1rem;font-weight:700;color:var(--m);margin:1.2rem 0 .4rem}
+.haber-icerik p{margin-bottom:.8rem}
+.haber-icerik ul,
+.haber-icerik ol{padding-left:1.5rem;margin-bottom:.8rem}
+.haber-icerik li{margin-bottom:.3rem}
+.haber-icerik a{color:var(--k);font-weight:600}
+.haber-icerik blockquote{border-left:3px solid var(--k);padding:.5rem 1rem;background:var(--bg3);border-radius:0 var(--r) var(--r) 0;margin:1rem 0;font-style:italic;color:var(--m2)}
+.haber-icerik img{border-radius:var(--r);margin:1rem 0}
+
+/* KAYNAK */
+.haber-kaynak{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:.7rem 1rem;margin-bottom:1.5rem;display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--m3)}
+.haber-kaynak a{color:var(--k);font-weight:600}
+
+/* ETİKETLER */
+.haber-etiketler{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.5rem}
+.etiket{background:var(--bg3);border:1px solid var(--s);color:var(--m3);padding:.25rem .65rem;border-radius:999px;font-size:.72rem;font-weight:600;transition:all .15s}
+.etiket:hover{border-color:var(--k);color:var(--k);text-decoration:none}
+
+/* BEĞENİ */
+.begeni-bar{display:flex;align-items:center;gap:.7rem;padding:1rem;background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);margin-bottom:1.5rem}
+.begeni-bar span{font-size:.82rem;color:var(--m3);margin-right:auto}
+.beg-btn{display:flex;align-items:center;gap:.45rem;padding:.5rem 1.1rem;border-radius:999px;border:1px solid var(--s);background:var(--bg3);color:var(--m2);font-size:.82rem;font-weight:700;transition:all .2s}
+.beg-btn:hover{border-color:var(--k)}
+.beg-btn.aktif-beg{background:rgba(39,174,96,.12);border-color:#27ae60;color:#27ae60}
+.beg-btn.aktif-beg-no{background:rgba(231,76,60,.12);border-color:#e74c3c;color:#e74c3c}
+.beg-sayac{font-weight:800}
+.paylasim-bar{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.paylasim-bar span{font-size:.78rem;color:var(--m3);font-weight:700;margin-right:.2rem}
+.sh{display:inline-flex;align-items:center;gap:.35rem;padding:.4rem .8rem;border-radius:999px;border:1px solid var(--s);background:var(--bg3);color:var(--m3);font-size:.75rem;font-weight:600;transition:all .15s;cursor:pointer}
+.sh:hover{text-decoration:none}
+.sh-wa:hover{border-color:#25D366;color:#25D366}
+.sh-tw:hover{border-color:#1DA1F2;color:#1DA1F2}
+.sh-fb:hover{border-color:#1877F2;color:#1877F2}
+.sh-tg:hover{border-color:#2CA5E0;color:#2CA5E0}
+.sh-cp:hover{border-color:var(--k);color:var(--k)}
+.sh.copied{border-color:#27ae60!important;color:#27ae60!important}
+
+/* YORUMLAR */
+.yorumlar-bolum{margin-bottom:1.5rem}
+.b-baslik{font-size:.95rem;font-weight:800;color:var(--m);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--s);display:flex;align-items:center;gap:.5rem}
+.b-baslik::before{content:'';width:4px;height:16px;background:var(--k);border-radius:2px}
+.yorum-form{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:1rem;margin-bottom:1rem}
+.yorum-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-bottom:.7rem}
+@media(max-width:600px){.yorum-form-grid{grid-template-columns:1fr}}
+.yf-input{background:var(--bg3);border:1px solid var(--s);color:var(--m);padding:.6rem .9rem;border-radius:var(--r);font-size:.85rem;font-family:inherit;width:100%;outline:none}
+.yf-input:focus{border-color:var(--k)}
+.yf-input::placeholder{color:var(--m3)}
+.yf-textarea{background:var(--bg3);border:1px solid var(--s);color:var(--m);padding:.6rem .9rem;border-radius:var(--r);font-size:.85rem;font-family:inherit;width:100%;resize:vertical;min-height:90px;outline:none}
+.yf-textarea:focus{border-color:var(--k)}
+.yf-submit{background:var(--k);color:#fff;padding:.6rem 1.5rem;border-radius:var(--r);font-weight:800;font-size:.85rem;transition:all .2s}
+.yf-submit:hover{background:var(--k2)}
+.yorum-liste{display:flex;flex-direction:column;gap:.7rem}
+.yorum-kart{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:.9rem}
+.yorum-ust{display:flex;align-items:center;gap:.7rem;margin-bottom:.4rem}
+.yorum-avatar{width:34px;height:34px;border-radius:50%;background:var(--k);display:flex;align-items:center;justify-content:center;font-size:.82rem;font-weight:800;color:#fff;flex-shrink:0}
+.yorum-ad{font-size:.85rem;font-weight:700;color:var(--m)}
+.yorum-tarih{font-size:.7rem;color:var(--m3);margin-left:auto}
+.yorum-metin{font-size:.85rem;color:var(--m2);line-height:1.6}
+.yorum-beg{display:flex;gap:.5rem;margin-top:.5rem}
+.yorum-beg-btn{display:flex;align-items:center;gap:.3rem;font-size:.72rem;color:var(--m3);background:var(--bg3);border:1px solid var(--s);padding:.2rem .55rem;border-radius:999px;transition:all .15s}
+.yorum-beg-btn:hover{border-color:var(--k);color:var(--k)}
+.yorum-yok{text-align:center;color:var(--m3);font-size:.85rem;padding:1.5rem;background:var(--bg3);border-radius:var(--r)}
+.bekliyor-badge{background:rgba(243,156,18,.12);border:1px solid rgba(243,156,18,.3);color:#f39c12;font-size:.68rem;padding:.1rem .4rem;border-radius:3px;font-weight:700;margin-left:.4rem}
+
+/* İLGİLİ HABERLER */
+.ilgili-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+@media(max-width:600px){.ilgili-grid{grid-template-columns:1fr}}
+.ilgili-kart{display:flex;gap:.6rem;background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:.6rem;cursor:pointer;transition:all .2s}
+.ilgili-kart:hover{border-color:rgba(204,0,0,.3)}
+.ilgili-gorsel{width:72px;height:52px;border-radius:4px;overflow:hidden;flex-shrink:0}
+.ilgili-gorsel img{width:100%;height:100%;object-fit:cover}
+.ilgili-baslik{font-size:.78rem;font-weight:600;color:var(--m);line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ilgili-meta{font-size:.68rem;color:var(--m3);margin-top:.25rem}
+
+/* SIDEBAR */
+.sidebar{display:flex;flex-direction:column;gap:1.2rem}
+.sw{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);overflow:hidden}
+.sw-t{background:var(--k);color:#fff;padding:.55rem .9rem;font-size:.78rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;display:flex;align-items:center;gap:.4rem}
+.sw-b{padding:.8rem}
+.popluer-liste{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+.popluer-item{display:flex;gap:.6rem;cursor:pointer;align-items:flex-start}
+.popluer-item:hover .popluer-baslik{color:var(--k)}
+.popluer-num{font-size:1.1rem;font-weight:900;color:var(--s);line-height:1;min-width:20px}
+.popluer-item:nth-child(1) .popluer-num{color:var(--k)}
+.popluer-item:nth-child(2) .popluer-num{color:#e67e00}
+.popluer-baslik{font-size:.78rem;font-weight:600;color:var(--m);line-height:1.35}
+.reklam-alan{background:var(--bg3);border:1px dashed var(--s);border-radius:var(--r);min-height:250px;display:flex;align-items:center;justify-content:center;font-size:.72rem;color:var(--m3);overflow:hidden}
+
+/* FOOTER */
+.footer{background:var(--bg2);border-top:3px solid var(--k);margin-top:2rem;padding:1.5rem 0 1rem;text-align:center;font-size:.78rem;color:var(--m3)}
+.footer a{color:var(--m3)}
+.footer a:hover{color:var(--k)}
+.footer-links{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.5rem}
+
+/* TOAST */
+#toast-w{position:fixed;top:1rem;right:1rem;z-index:9999;display:flex;flex-direction:column;gap:.4rem;pointer-events:none}
+.toast{display:flex;align-items:center;gap:.6rem;padding:.6rem .9rem;border-radius:8px;font-size:.78rem;font-weight:700;pointer-events:all;animation:tIn .2s ease;box-shadow:0 6px 24px rgba(0,0,0,.5);border:1px solid;min-width:220px}
+.toast.out{animation:tOut .25s ease forwards}
+@keyframes tIn{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:none}}
+@keyframes tOut{to{opacity:0;transform:translateX(20px)}}
+.toast-ok{background:#0d2818;border-color:#27ae60;color:#6ee7b7}
+.toast-err{background:#2a0d0d;border-color:#e74c3c;color:#fca5a5}
+.toast-info{background:#0d1a2a;border-color:#3498db;color:#93c5fd}
+
+/* YÜKLEME */
+#yukleniyor{text-align:center;padding:4rem;color:var(--m3)}
+#haber-icerik-wrap{display:none}
+#haber-bulunamadi{display:none;text-align:center;padding:3rem}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="nav-logo">GelHup</a>
+  <div class="nav-sag">
+    <button class="tema-btn" onclick="temaToggle()" id="tema-ikon-btn"><i class="fa-solid fa-moon" id="tema-ikon"></i></button>
+    <a href="/" class="nav-ana"><i class="fa-solid fa-house"></i> Ana Sayfa</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <!-- YÜKLENİYOR -->
+  <div id="yukleniyor">
+    <i class="fa-solid fa-spinner" style="animation:spin .8s linear infinite;font-size:2rem;color:var(--k)"></i>
+    <p style="margin-top:.8rem">Haber yükleniyor...</p>
+  </div>
+
+  <!-- HABER BULUNAMADI -->
+  <div id="haber-bulunamadi">
+    <i class="fa-solid fa-newspaper" style="font-size:3rem;color:var(--m3)"></i>
+    <h2 style="margin:1rem 0 .5rem;color:var(--m)">Haber Bulunamadı</h2>
+    <p style="color:var(--m3);margin-bottom:1.5rem">Bu haber kaldırılmış veya URL hatalı.</p>
+    <a href="/" style="background:var(--k);color:#fff;padding:.7rem 1.5rem;border-radius:var(--r);font-weight:800;display:inline-block">Ana Sayfaya Dön</a>
+  </div>
+
+  <!-- HABER İÇERİK -->
+  <div id="haber-icerik-wrap">
+    <div class="breadcrumb" id="breadcrumb">
+      <a href="/"><i class="fa-solid fa-house"></i></a>
+      <i class="fa-solid fa-chevron-right"></i>
+      <a href="/" id="bc-kat">Haberler</a>
+      <i class="fa-solid fa-chevron-right"></i>
+      <span id="bc-baslik" style="color:var(--m3)"></span>
+    </div>
+
+    <div class="icerik-grid">
+      <!-- SOL: HABER -->
+      <div>
+        <div class="haber-detay">
+          <span class="haber-kat" id="h-kat">Genel</span>
+          <h1 class="haber-baslik" id="h-baslik"></h1>
+          <div class="haber-ozet" id="h-ozet" style="display:none"></div>
+          <div class="haber-meta">
+            <span><i class="fa-regular fa-clock"></i> <span id="h-tarih"></span></span>
+            <span><i class="fa-regular fa-eye"></i> <span id="h-gorn">0</span> görüntülenme</span>
+            <span class="kaynak" id="h-kaynak-wrap" style="display:none"><i class="fa-solid fa-link"></i> <a id="h-kaynak-link" href="#" target="_blank" rel="noopener"></a></span>
+          </div>
+
+          <!-- MEDYA GALERİ -->
+          <div id="medya-wrap"></div>
+
+          <!-- HABER İÇERİK -->
+          <div class="haber-icerik" id="h-icerik"></div>
+
+          <!-- KAYNAK -->
+          <div class="haber-kaynak" id="h-kaynak-alan" style="display:none">
+            <i class="fa-solid fa-external-link-alt" style="color:var(--k)"></i>
+            Kaynak: <a id="h-kaynak-tam" href="#" target="_blank" rel="noopener"></a>
+          </div>
+
+          <!-- ETİKETLER -->
+          <div class="haber-etiketler" id="h-etiketler"></div>
+
+          <!-- BEĞENİ -->
+          <div class="begeni-bar">
+            <span><i class="fa-regular fa-thumbs-up" style="color:var(--k)"></i> Bu haberi faydalı buldunuz mu?</span>
+            <button class="beg-btn" id="beg-evet" onclick="begeni('evet')">
+              <i class="fa-solid fa-thumbs-up"></i> <span class="beg-sayac" id="beg-evet-say">0</span>
+            </button>
+            <button class="beg-btn" id="beg-hayir" onclick="begeni('hayir')">
+              <i class="fa-solid fa-thumbs-down"></i> <span class="beg-sayac" id="beg-hayir-say">0</span>
+            </button>
+          </div>
+
+          <!-- PAYLAŞIM -->
+          <div class="paylasim-bar">
+            <span>Paylaş:</span>
+            <a class="sh sh-wa" id="sh-wa" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a class="sh sh-tw" id="sh-tw" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i> X</a>
+            <a class="sh sh-fb" id="sh-fb" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i> Facebook</a>
+            <a class="sh sh-tg" id="sh-tg" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Telegram</a>
+            <button class="sh sh-cp" onclick="linkKopyala()"><i class="fa-solid fa-link"></i> Kopyala</button>
+          </div>
+
+          <!-- İLGİLİ HABERLER -->
+          <div class="b-baslik"><span>İlgili Haberler</span></div>
+          <div class="ilgili-grid" id="ilgili-grid"></div>
+
+          <!-- YORUMLAR -->
+          <div class="yorumlar-bolum" style="margin-top:1.5rem">
+            <div class="b-baslik"><span>Yorumlar (<span id="yorum-sayac">0</span>)</span></div>
+
+            <!-- Yorum formu -->
+            <div class="yorum-form" id="yorum-form">
+              <div class="yorum-form-grid">
+                <input type="text" class="yf-input" id="yorum-ad" placeholder="Adınız *" maxlength="50">
+                <input type="email" class="yf-input" id="yorum-email" placeholder="E-posta (gizli tutulur)">
+              </div>
+              <textarea class="yf-textarea" id="yorum-metin" placeholder="Yorumunuzu yazın..." maxlength="500"></textarea>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:.6rem;flex-wrap:wrap;gap:.5rem">
+                <div style="font-size:.72rem;color:var(--m3)"><i class="fa-solid fa-shield-halved" style="color:var(--k)"></i> Yorumlar onay sonrası yayınlanır</div>
+                <button class="yf-submit" onclick="yorumGonder()"><i class="fa-solid fa-paper-plane"></i> Yorum Gönder</button>
+              </div>
+            </div>
+
+            <!-- Yorum listesi -->
+            <div class="yorum-liste" id="yorum-liste">
+              <div class="yorum-yok" id="yorum-yok"><i class="fa-regular fa-comment"></i> Henüz yorum yapılmamış. İlk yorumu sen yap!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SAĞ: SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sw">
+          <div class="sw-t"><i class="fa-solid fa-fire-flame-curved"></i> En Çok Okunan</div>
+          <div class="sw-b"><ul class="popluer-liste" id="popluer-liste"></ul></div>
+        </div>
+        <div class="reklam-alan" id="sidebar-reklam"><span>Reklam Alanı<br>300×250</span></div>
+        <div class="sw">
+          <div class="sw-t"><i class="fa-solid fa-clock"></i> Son Haberler</div>
+          <div class="sw-b" id="son-haberler-sb"></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div>© 2024 GelHup. Tüm hakları saklıdır.</div>
+  <div class="footer-links">
+    <a href="/">Ana Sayfa</a>
+    <a href="/hakkimizda.html">Hakkımızda</a>
+    <a href="/kunye.html">Künye</a>
+    <a href="/iletisim.html">İletişim</a>
+    <a href="/gizlilik.html">Gizlilik</a>
+  </div>
+</footer>
+
+<div id="toast-w"></div>
+<style>@keyframes spin{to{transform:rotate(360deg)}}</style>
+
+<script>
+// ═══════════════════════════════════════
+// GELHUP HABER DETAY JS
+// ═══════════════════════════════════════
+const RAW = 'https://raw.githubusercontent.com/GelHup/GelHup.github.io/main';
+const SITE_URL = 'https://gelhup.github.io';
+
+let _haber = null;
+let _tumHaberler = [];
+let galeriMevcut = 0;
+let galeriMedya = [];
+
+// ── TOAST ──
+function toast(t, m, sure=3500){
+  const wrap=document.getElementById('toast-w');
+  const id='t'+Date.now();
+  const ikon={ok:'fa-circle-check',err:'fa-circle-xmark',info:'fa-circle-info'};
+  const cls={ok:'toast-ok',err:'toast-err',info:'toast-info'};
+  const el=document.createElement('div');
+  el.className=`toast ${cls[t]||'toast-info'}`;
+  el.id=id;
+  el.innerHTML=`<i class="fa-solid ${ikon[t]||'fa-info-circle'}"></i> ${m}`;
+  wrap.appendChild(el);
+  setTimeout(()=>{el.classList.add('out');setTimeout(()=>el.remove(),250);},sure);
+}
+
+// ── ZAMAN ──
+function zf(t){
+  if(!t) return '';
+  const d=new Date(t),now=new Date(),f=Math.floor((now-d)/1000);
+  if(f<60) return 'az önce';
+  if(f<3600) return Math.floor(f/60)+' dk önce';
+  if(f<86400) return Math.floor(f/3600)+' saat önce';
+  if(f<604800) return Math.floor(f/86400)+' gün önce';
+  return d.toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});
+}
+
+// ── TEMA ──
+function temaToggle(){
+  const cur=document.documentElement.getAttribute('data-tema');
+  const next=cur==='koyu'?'acik':'koyu';
+  document.documentElement.setAttribute('data-tema',next);
+  localStorage.setItem('gelhup-tema',next);
+  document.getElementById('tema-ikon').className=next==='koyu'?'fa-solid fa-moon':'fa-solid fa-sun';
+}
+(function(){
+  const t=localStorage.getItem('gelhup-tema')||'koyu';
+  document.getElementById('tema-ikon').className=t==='koyu'?'fa-solid fa-moon':'fa-solid fa-sun';
+})();
+
+// ── SLUG URL'DEN AL ──
+function slugAl(){
+  // URL: /haber/slug-adı.html veya /haber/?slug=slug-adı
+  const path = window.location.pathname;
+  const search = window.location.search;
+
+  // ?slug= parametresi
+  const params = new URLSearchParams(search);
+  if(params.get('slug')) return params.get('slug');
+
+  // /haber/slug.html
+  const match = path.match(/\/haber\/([^\/]+?)(?:\.html)?(?:\?.*)?$/);
+  if(match) return match[1];
+
+  // hash
+  if(window.location.hash.startsWith('#/')) return window.location.hash.slice(2);
+
+  return null;
+}
+
+// ── VERİ ÇEKME ──
+async function rawCek(dosya){
+  try{
+    const r=await fetch(`${RAW}/data/${dosya}?t=${Date.now()}`);
+    return r.ok?await r.json():null;
+  }catch{return null;}
+}
+
+// ── MEDYA GALERİSİ ──
+function medyaRender(){
+  const wrap=document.getElementById('medya-wrap');
+  if(!galeriMedya.length){wrap.innerHTML='';return;}
+
+  const item=galeriMedya[galeriMevcut];
+  let icerik='';
+
+  if(item.tip==='video'){
+    // YouTube embed
+    const ytId=item.url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([^&\s]+)/)?.[1];
+    if(ytId){
+      icerik=`<iframe src="https://www.youtube.com/embed/${ytId}?autoplay=0" allowfullscreen></iframe>`;
+    } else {
+      icerik=`<video controls><source src="${item.url}"></video>`;
+    }
+  } else {
+    icerik=`<img src="${item.url}" alt="${_haber.baslik||''}" loading="eager" onerror="this.src='https://picsum.photos/seed/err/800/450'">`;
+  }
+
+  const cokMedya=galeriMedya.length>1;
+  wrap.innerHTML=`
+    <div class="medya-ana">
+      ${icerik}
+      ${cokMedya?`<div class="medya-sayac">${galeriMevcut+1}/${galeriMedya.length}</div>
+      <div class="galeri-nav">
+        <button class="galeri-ok" onclick="galeriGit(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="galeri-ok" onclick="galeriGit(1)"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>`:''}
+    </div>
+    ${cokMedya?`<div class="galeri-thumbler">${galeriMedya.map((m,i)=>`
+      <div class="galeri-thumb ${i===galeriMevcut?'aktif':''}" onclick="galeriGitDirect(${i})">
+        <img src="${m.tip==='video'?'https://img.youtube.com/vi/'+(m.url.match(/(?:v=|youtu\.be\/)([^&\s]+)/)?.[1]||'')+'/mqdefault.jpg':m.url}" onerror="this.src='https://picsum.photos/70/50'">
+      </div>`).join('')}</div>`:''}
+  `;
+}
+
+function galeriGit(yon){
+  galeriMevcut=(galeriMevcut+yon+galeriMedya.length)%galeriMedya.length;
+  medyaRender();
+}
+function galeriGitDirect(i){galeriMevcut=i;medyaRender();}
+
+// ── MEDYA TOPLA ──
+function medyaTopla(haber){
+  const medya=[];
+  // Ana görsel
+  if(haber.gorsel) medya.push({tip:'gorsel',url:haber.gorsel});
+  // Ek görseller
+  if(haber.gorseller && Array.isArray(haber.gorseller)){
+    haber.gorseller.forEach(g=>{if(g&&g!==haber.gorsel) medya.push({tip:'gorsel',url:g});});
+  }
+  // Video URL
+  if(haber.video_url) medya.push({tip:'video',url:haber.video_url});
+  // İçerikten YouTube linkleri çıkar
+  if(haber.icerik){
+    const ytMatches=haber.icerik.matchAll(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([^"'\s&<]+)/g);
+    for(const m of ytMatches){
+      const url=`https://www.youtube.com/watch?v=${m[1]}`;
+      if(!medya.find(x=>x.url===url)) medya.push({tip:'video',url});
+    }
+  }
+  return medya;
+}
+
+// ── PAYLAŞIM ──
+function paylasimAyarla(haber){
+  const url=encodeURIComponent(`${SITE_URL}/haber/${haber.slug}.html`);
+  const baslik=encodeURIComponent(haber.baslik||'');
+  document.getElementById('sh-wa').href=`https://wa.me/?text=${baslik}%20${url}`;
+  document.getElementById('sh-tw').href=`https://twitter.com/intent/tweet?text=${baslik}&url=${url}`;
+  document.getElementById('sh-fb').href=`https://www.facebook.com/sharer/sharer.php?u=${url}`;
+  document.getElementById('sh-tg').href=`https://t.me/share/url?url=${url}&text=${baslik}`;
+}
+
+function linkKopyala(){
+  navigator.clipboard.writeText(window.location.href).then(()=>{
+    const btn=document.querySelector('.sh-cp');
+    btn.classList.add('copied');
+    btn.innerHTML='<i class="fa-solid fa-check"></i> Kopyalandı';
+    setTimeout(()=>{btn.classList.remove('copied');btn.innerHTML='<i class="fa-solid fa-link"></i> Kopyala';},2000);
+  });
+}
+
+// ── BEĞENİ ──
+async function begeni(tip){
+  const slug=_haber?.slug;
+  if(!slug) return;
+  const key=`gelhup-beg-${slug}`;
+  const mevcut=localStorage.getItem(key);
+  if(mevcut){toast('info','Bu haberi zaten oyladınız.');return;}
+
+  localStorage.setItem(key,tip);
+
+  // UI güncelle
+  const evetBtn=document.getElementById('beg-evet');
+  const hayirBtn=document.getElementById('beg-hayir');
+  if(tip==='evet'){
+    evetBtn.classList.add('aktif-beg');
+    document.getElementById('beg-evet-say').textContent=parseInt(document.getElementById('beg-evet-say').textContent||0)+1;
+    toast('ok','Oyunuz kaydedildi! 👍');
+  } else {
+    hayirBtn.classList.add('aktif-beg-no');
+    document.getElementById('beg-hayir-say').textContent=parseInt(document.getElementById('beg-hayir-say').textContent||0)+1;
+    toast('info','Geri bildiriminiz için teşekkürler.');
+  }
+
+  // GitHub'a kaydet — görüntülenme güncellemesiyle birlikte
+  // (Token yoksa sadece local'de tutar)
+  guncelle_local_begeni(slug, tip);
+}
+
+function guncelle_local_begeni(slug, tip){
+  // Local storage'da beğeni sayısını tut
+  // Admin panel düzenleyebilir
+}
+
+// ── YORUM ──
+async function yorumGonder(){
+  const ad=document.getElementById('yorum-ad').value.trim();
+  const metin=document.getElementById('yorum-metin').value.trim();
+  if(!ad){toast('err','Adınızı giriniz.');return;}
+  if(!metin||metin.length<3){toast('err','Yorum çok kısa.');return;}
+  if(metin.length>500){toast('err','Yorum en fazla 500 karakter.');return;}
+
+  // Küfür kontrolü
+  const yasak=['sik','amk','oç','bok','göt','pic','piç'];
+  if(yasak.some(k=>metin.toLowerCase().includes(k))){
+    toast('err','Uygunsuz kelime tespit edildi.');return;
+  }
+
+  const yorum={
+    id: Date.now().toString(),
+    haber_slug: _haber?.slug||'',
+    haber_baslik: _haber?.baslik||'',
+    ad: ad,
+    metin: metin,
+    tarih: new Date().toISOString(),
+    durum: 'bekliyor',
+    begeni: 0
+  };
+
+  // Local'e ekle (görüntüleme için)
+  const localYorumlar=JSON.parse(localStorage.getItem('gelhup-yorumlar')||'[]');
+  localYorumlar.push(yorum);
+  localStorage.setItem('gelhup-yorumlar',JSON.stringify(localYorumlar));
+
+  // GitHub'a gönder (token varsa)
+  const tok=localStorage.getItem('gh-tok');
+  if(tok){
+    try{
+      // yorumlar.json'a ekle
+      const API='https://api.github.com/repos/GelHup/GelHup.github.io/contents/data/yorumlar.json';
+      const mRes=await fetch(API,{headers:{'Authorization':'token '+atob(tok),'Accept':'application/vnd.github+json'}});
+      const mData=await mRes.json();
+      const yor=JSON.parse(atob(mData.content.replace(/\n/g,'')));
+      yor.yorumlar.push(yorum);
+      const enc=btoa(unescape(encodeURIComponent(JSON.stringify(yor,null,2))));
+      await fetch(API,{method:'PUT',headers:{'Authorization':'token '+atob(tok),'Accept':'application/vnd.github+json','Content-Type':'application/json'},
+        body:JSON.stringify({message:`yorum: ${_haber?.slug}`,content:enc,sha:mData.sha})});
+    }catch(e){console.log('Yorum kayıt hatası:',e);}
+  }
+
+  // Formu temizle ve göster
+  document.getElementById('yorum-ad').value='';
+  document.getElementById('yorum-metin').value='';
+  toast('ok','Yorumunuz onay için gönderildi!');
+
+  // Listeye ekle (bekliyor görünümüyle)
+  yorumListeGuncelle([...yorumlarAl(), yorum]);
+}
+
+function yorumlarAl(){
+  const slug=_haber?.slug||'';
+  const local=JSON.parse(localStorage.getItem('gelhup-yorumlar')||'[]');
+  return local.filter(y=>y.haber_slug===slug);
+}
+
+function yorumListeGuncelle(yorumlar){
+  const liste=document.getElementById('yorum-liste');
+  const yok=document.getElementById('yorum-yok');
+  const sayac=document.getElementById('yorum-sayac');
+
+  const gorunur=yorumlar.filter(y=>y.durum==='onaylandi'||y.haber_slug===(_haber?.slug||''));
+  sayac.textContent=gorunur.length;
+
+  if(!gorunur.length){yok.style.display='block';liste.innerHTML='<div class="yorum-yok" id="yorum-yok"><i class="fa-regular fa-comment"></i> Henüz yorum yapılmamış. İlk yorumu sen yap!</div>';return;}
+  yok.style.display='none';
+
+  liste.innerHTML=gorunur.map(y=>`
+    <div class="yorum-kart">
+      <div class="yorum-ust">
+        <div class="yorum-avatar">${(y.ad||'?')[0].toUpperCase()}</div>
+        <div>
+          <div class="yorum-ad">${y.ad||'Anonim'}${y.durum==='bekliyor'?'<span class="bekliyor-badge">Onay bekliyor</span>':''}</div>
+        </div>
+        <div class="yorum-tarih">${zf(y.tarih)}</div>
+      </div>
+      <div class="yorum-metin">${y.metin||''}</div>
+    </div>`).join('');
+}
+
+// ── HABER YÜKLE ──
+async function haberYukle(){
+  const slug=slugAl();
+
+  if(!slug){
+    document.getElementById('yukleniyor').style.display='none';
+    document.getElementById('haber-bulunamadi').style.display='block';
+    return;
+  }
+
+  const data=await rawCek('haberler.json');
+  if(!data||!data.haberler){
+    document.getElementById('yukleniyor').style.display='none';
+    document.getElementById('haber-bulunamadi').style.display='block';
+    return;
+  }
+
+  _tumHaberler=data.haberler||[];
+  const haber=_tumHaberler.find(h=>h.slug===slug||h.id===slug);
+
+  if(!haber){
+    document.getElementById('yukleniyor').style.display='none';
+    document.getElementById('haber-bulunamadi').style.display='block';
+    return;
+  }
+
+  _haber=haber;
+
+  // Meta güncelle
+  const url=`${SITE_URL}/haber/${haber.slug||slug}.html`;
+  document.getElementById('meta-title').textContent=`${haber.baslik||'Haber'} - GelHup`;
+  const desc=haber.ozet||(haber.baslik+' - GelHup haberleri');
+  document.getElementById('meta-desc').setAttribute('content',desc);
+  document.getElementById('og-title').setAttribute('content',haber.baslik||'GelHup');
+  document.getElementById('og-desc').setAttribute('content',desc);
+  document.getElementById('og-img').setAttribute('content',haber.gorsel||'');
+  document.getElementById('og-url').setAttribute('content',url);
+  document.getElementById('canonical').setAttribute('href',url);
+
+  // Schema.org
+  const schema={
+    "@context":"https://schema.org","@type":"NewsArticle",
+    "headline":haber.baslik,"description":desc,
+    "image":haber.gorsel?[haber.gorsel]:[],
+    "datePublished":haber.tarih,"dateModified":haber.guncelleme||haber.tarih,
+    "author":{"@type":"Organization","name":haber.kaynak||"GelHup"},
+    "publisher":{"@type":"Organization","name":"GelHup","logo":{"@type":"ImageObject","url":`${SITE_URL}/assets/logo.png`}},
+    "mainEntityOfPage":{"@type":"WebPage","@id":url}
+  };
+  document.getElementById('schema-ld').textContent=JSON.stringify(schema);
+
+  // Breadcrumb
+  document.getElementById('bc-kat').textContent=haber.kategori||'Haberler';
+  document.getElementById('bc-kat').href=haber.kategori?`/kategori/${haber.kategori.toLowerCase().replace(/\s/g,'-')}.html`:'/';
+  document.getElementById('bc-baslik').textContent=(haber.baslik||'').slice(0,40)+'...';
+
+  // İçerik doldur
+  document.getElementById('h-kat').textContent=haber.kategori||'Genel';
+  document.getElementById('h-baslik').textContent=haber.baslik||'';
+
+  if(haber.ozet){
+    document.getElementById('h-ozet').textContent=haber.ozet;
+    document.getElementById('h-ozet').style.display='block';
+  }
+
+  document.getElementById('h-tarih').textContent=zf(haber.tarih);
+  document.getElementById('h-gorn').textContent=(haber.goruntulenme||0).toLocaleString();
+
+  if(haber.kaynak){
+    document.getElementById('h-kaynak-wrap').style.display='flex';
+    document.getElementById('h-kaynak-link').textContent=haber.kaynak;
+    if(haber.kaynak_url) document.getElementById('h-kaynak-link').href=haber.kaynak_url;
+  }
+
+  // Medya
+  galeriMedya=medyaTopla(haber);
+  galeriMevcut=0;
+  medyaRender();
+
+  // İçerik
+  document.getElementById('h-icerik').innerHTML=haber.icerik||'';
+
+  // Kaynak
+  if(haber.kaynak_url){
+    document.getElementById('h-kaynak-alan').style.display='flex';
+    document.getElementById('h-kaynak-tam').textContent=haber.kaynak||haber.kaynak_url;
+    document.getElementById('h-kaynak-tam').href=haber.kaynak_url;
+  }
+
+  // Etiketler
+  if(haber.etiketler&&haber.etiketler.length){
+    document.getElementById('h-etiketler').innerHTML=haber.etiketler.map(e=>`<a href="/ara.html?q=${encodeURIComponent(e)}" class="etiket">#${e}</a>`).join('');
+  }
+
+  // Beğeni
+  document.getElementById('beg-evet-say').textContent=haber.begeni||0;
+  document.getElementById('beg-hayir-say').textContent=haber.begenmeme||0;
+  const kisiselBeg=localStorage.getItem(`gelhup-beg-${haber.slug}`);
+  if(kisiselBeg==='evet') document.getElementById('beg-evet').classList.add('aktif-beg');
+  if(kisiselBeg==='hayir') document.getElementById('beg-hayir').classList.add('aktif-beg-no');
+
+  // Paylaşım
+  paylasimAyarla(haber);
+
+  // İlgili haberler
+  const ilgili=_tumHaberler
+    .filter(h=>h.slug!==haber.slug&&h.kategori===haber.kategori&&h.durum==='yayinda')
+    .slice(0,4);
+  const ilgiliEl=document.getElementById('ilgili-grid');
+  if(ilgili.length){
+    ilgiliEl.innerHTML=ilgili.map(h=>`
+      <div class="ilgili-kart" onclick="window.location='/haber/${h.slug}.html'">
+        <div class="ilgili-gorsel"><img src="${h.gorsel||'https://picsum.photos/seed/'+h.slug+'/72/52'}" loading="lazy" onerror="this.src='https://picsum.photos/72/52'"></div>
+        <div>
+          <div class="ilgili-baslik">${h.baslik||''}</div>
+          <div class="ilgili-meta">${zf(h.tarih)}</div>
+        </div>
+      </div>`).join('');
+  } else {
+    ilgiliEl.innerHTML='<div style="color:var(--m3);font-size:.82rem;grid-column:1/-1">İlgili haber bulunamadı.</div>';
+  }
+
+  // Sidebar - popüler
+  const populer=[..._tumHaberler].sort((a,b)=>(b.goruntulenme||0)-(a.goruntulenme||0)).slice(0,7);
+  document.getElementById('popluer-liste').innerHTML=populer.map((h,i)=>`
+    <li class="popluer-item" onclick="window.location='/haber/${h.slug}.html'">
+      <span class="popluer-num">${i+1}</span>
+      <div><div class="popluer-baslik">${h.baslik||''}</div><div style="font-size:.68rem;color:var(--m3)">${zf(h.tarih)}</div></div>
+    </li>`).join('');
+
+  // Sidebar - son haberler
+  const son=_tumHaberler.filter(h=>h.slug!==haber.slug&&h.durum==='yayinda').slice(0,5);
+  document.getElementById('son-haberler-sb').innerHTML=son.map(h=>`
+    <div style="display:flex;gap:.6rem;margin-bottom:.6rem;cursor:pointer" onclick="window.location='/haber/${h.slug}.html'">
+      <img src="${h.gorsel||'https://picsum.photos/60/45'}" style="width:60px;height:45px;object-fit:cover;border-radius:4px;flex-shrink:0" loading="lazy" onerror="this.src='https://picsum.photos/60/45'">
+      <div>
+        <div style="font-size:.76rem;font-weight:600;color:var(--m);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${h.baslik||''}</div>
+        <div style="font-size:.68rem;color:var(--m3);margin-top:.2rem">${zf(h.tarih)}</div>
+      </div>
+    </div>`).join('');
+
+  // Yorumlar
+  const yorumlar=JSON.parse(localStorage.getItem('gelhup-yorumlar')||'[]').filter(y=>y.haber_slug===haber.slug);
+  yorumListeGuncelle(yorumlar);
+
+  // Reklam
+  try{
+    const ayr=await rawCek('ayarlar.json');
+    if(ayr?.reklamlar?.['reklam-sidebar']){
+      const el=document.getElementById('sidebar-reklam');
+      el.innerHTML=ayr.reklamlar['reklam-sidebar'];
+      el.style.minHeight='auto';
+    }
+  }catch{}
+
+  // Görüntülenmeyi artır (local)
+  const gKey=`gelhup-grn-${haber.slug}`;
+  if(!sessionStorage.getItem(gKey)){
+    sessionStorage.setItem(gKey,'1');
+    // Sadece görsel güncelleme — API çağrısı yapmıyoruz (rate limit)
+  }
+
+  // Göster
+  document.getElementById('yukleniyor').style.display='none';
+  document.getElementById('haber-icerik-wrap').style.display='block';
+}
+
+document.addEventListener('DOMContentLoaded', haberYukle);
+</script>
+</body>
+</html>
