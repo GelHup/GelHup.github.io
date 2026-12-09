@@ -263,14 +263,20 @@
       "ozet": "Çetin kış şartlarının hüküm sürdüğü Erzurum'da Sibirya soğukları ekili oluyor. Türkiye genelinde etkisini sürdüren dondurucu soğuklarda, geride bıraktığımız gece en düşük hava sıcaklığı sıfırın altınd",
       "icerik": "<p>Çetin kış şartlarının hüküm sürdüğü Erzurum'da Sibirya soğukları ekili oluyor. Türkiye genelinde etkisini sürdüren dondurucu soğuklarda, geride bıraktığımız gece en düşük hava sıcaklığı sıfırın altınd</p><p><a href=\"https://www.hurriyet.com.tr/gundem/en-dusuk-sicaklik-bu-kentte-olculdu-eksi-27-5-derece-43407324\" target=\"_blank\" rel=\"noopener\">Devamı için: Hürriyet</a></p>",
       "gorsel": "https://image.hurimg.com/i/hurriyet/90/620x350/6b18fca12e3f29d06ac1649a.jpg",
-      "kategori": "Gündem",
+      "kategori": "",
       "kaynak": "Hürriyet",
       "kaynak_url": "https://www.hurriyet.com.tr/gundem/en-dusuk-sicaklik-bu-kentte-olculdu-eksi-27-5-derece-43407324",
       "tarih": "2026-12-09 07:00:00",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": false,
+      "slider": false,
+      "son_dakika": false,
+      "manset": false,
+      "guncelleme": "2026-12-09T12:55:47.853Z"
     },
     {
       "id": "179681974344938",
