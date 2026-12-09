@@ -120,6 +120,23 @@ textarea.fc{resize:vertical;min-height:100px}
 .tw2{display:flex;align-items:center;gap:.7rem}
 
 /* ALERT */
+/* TOAST BİLDİRİM */
+#toast-wrap{position:fixed;top:1rem;right:1rem;z-index:99999;display:flex;flex-direction:column;gap:.5rem;pointer-events:none;max-width:340px}
+.toast{display:flex;align-items:flex-start;gap:.7rem;padding:.75rem 1rem;border-radius:10px;font-size:.8rem;font-weight:600;pointer-events:all;animation:tIn .25s ease;box-shadow:0 8px 30px rgba(0,0,0,.5);border:1px solid;min-width:260px;line-height:1.4}
+.toast.out{animation:tOut .3s ease forwards}
+@keyframes tIn{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
+@keyframes tOut{to{opacity:0;transform:translateX(30px)}}
+.toast-ok{background:#0d2818;border-color:#27ae60;color:#6ee7b7}
+.toast-warn{background:#2a1f00;border-color:#f39c12;color:#fcd34d}
+.toast-err{background:#2a0d0d;border-color:#e74c3c;color:#fca5a5}
+.toast-info{background:#0d1a2a;border-color:#3498db;color:#93c5fd}
+.toast i{font-size:.9rem;margin-top:.05rem;flex-shrink:0}
+.toast-close{margin-left:auto;cursor:pointer;opacity:.6;font-size:.8rem;flex-shrink:0;background:none;border:none;color:inherit;padding:0}
+.toast-close:hover{opacity:1}
+/* yükleniyor overlay */
+.loading-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9998;display:none;align-items:center;justify-content:center}
+.loading-overlay.show{display:flex}
+.loading-box{background:var(--bg2);border:1px solid var(--s);border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;gap:1rem;font-size:.88rem;color:var(--m)}
 .al{padding:.6rem 1rem;border-radius:var(--r);font-size:.78rem;font-weight:600;display:none;margin:0 1.4rem .5rem}
 .al.show{display:block}
 .al-ok{background:rgba(39,174,96,.12);border:1px solid rgba(39,174,96,.3);color:#27ae60}
@@ -155,6 +172,11 @@ textarea.fc{resize:vertical;min-height:100px}
 </head>
 <body>
 
+<!-- TOAST -->
+<div id="toast-wrap"></div>
+<!-- LOADING -->
+<div class="loading-overlay" id="loading"><div class="loading-box"><i class="fa-solid fa-spinner spin"></i> <span id="loading-msg">İşlem yapılıyor...</span></div></div>
+
 <!-- GİRİŞ -->
 <div id="giris">
   <div class="g-kutu">
@@ -183,6 +205,8 @@ textarea.fc{resize:vertical;min-height:100px}
       <div class="mi" onclick="git('uyeler')"><i class="fa-solid fa-users"></i> Üyeler</div>
       <div class="mi" onclick="git('begeni')"><i class="fa-solid fa-thumbs-up"></i> Beğeni/Görüntülenme</div>
       <div class="mg">Yönetim</div>
+      <div class="mi" onclick="git('oto')"><i class="fa-solid fa-robot"></i> Otomatik Haber</div>
+      <div class="mi" onclick="git('groq')"><i class="fa-solid fa-brain"></i> Groq AI Havuzu</div>
       <div class="mi" onclick="git('reklamlar')"><i class="fa-solid fa-rectangle-ad"></i> Reklam Alanları</div>
       <div class="mi" onclick="git('seo')"><i class="fa-solid fa-chart-bar"></i> SEO Ayarları</div>
       <div class="mi" onclick="git('gorsel')"><i class="fa-solid fa-palette"></i> Görsel/Renk</div>
@@ -383,7 +407,129 @@ textarea.fc{resize:vertical;min-height:100px}
       </div>
     </div>
 
-    <!-- REKLAMLAR -->
+    <!-- OTO HABER -->
+    <div class="pg" id="pg-oto">
+      <div class="fb">
+        <div class="fb-t"><i class="fa-solid fa-robot"></i> Otomatik Haber Ayarları</div>
+        <p style="font-size:.78rem;color:var(--m3);margin-bottom:1rem">
+          GitHub Actions her saat çalışır. Buradaki ayarlara göre kaç saatte bir haber çekeceğini belirle.
+        </p>
+
+        <!-- Durum kartı -->
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.8rem;margin-bottom:1.2rem" id="oto-durum-grid">
+          <div class="sk" style="background:var(--bg3);border:1px solid var(--s2);border-radius:var(--r);padding:.9rem">
+            <div style="font-size:.68rem;color:var(--m3);text-transform:uppercase;letter-spacing:.06em">Son Çekme</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--m);margin-top:.3rem" id="oto-son-cekme">—</div>
+          </div>
+          <div class="sk" style="background:var(--bg3);border:1px solid var(--s2);border-radius:var(--r);padding:.9rem">
+            <div style="font-size:.68rem;color:var(--m3);text-transform:uppercase;letter-spacing:.06em">Son Eklenen</div>
+            <div style="font-size:.88rem;font-weight:700;color:#27ae60;margin-top:.3rem" id="oto-son-eklenen">0</div>
+          </div>
+          <div class="sk" style="background:var(--bg3);border:1px solid var(--s2);border-radius:var(--r);padding:.9rem">
+            <div style="font-size:.68rem;color:var(--m3);text-transform:uppercase;letter-spacing:.06em">Toplam Haber</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--k);margin-top:.3rem" id="oto-toplam">0</div>
+          </div>
+        </div>
+
+        <div class="fg2">
+          <div class="fg">
+            <label class="fl">Aktif / Pasif</label>
+            <label class="tw2" style="margin-top:.3rem">
+              <span style="font-size:.8rem;color:var(--m2)">Otomatik haber çekimi</span>
+              <label class="tg"><input type="checkbox" id="oto-aktif" checked><span class="tgs"></span></label>
+            </label>
+          </div>
+          <div class="fg">
+            <label class="fl">Çekme Aralığı (saat)</label>
+            <select class="fc" id="oto-aralik">
+              <option value="1">Her 1 saat</option>
+              <option value="2">Her 2 saat</option>
+              <option value="3">Her 3 saat</option>
+              <option value="6">Her 6 saat</option>
+              <option value="12">Her 12 saat</option>
+              <option value="24">Günde 1 kez</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label class="fl">Her Seferinde Kaç Haber</label>
+            <select class="fc" id="oto-maks">
+              <option value="3">3 haber</option>
+              <option value="5" selected>5 haber</option>
+              <option value="10">10 haber</option>
+              <option value="20">20 haber</option>
+              <option value="50">50 haber</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label class="fl">Maksimum Toplam Haber</label>
+            <input type="number" class="fc" id="oto-maks-toplam" value="500" min="100" max="10000">
+            <div class="fh">Bu sayıyı geçince en eski haberler silinir.</div>
+          </div>
+        </div>
+
+        <!-- RSS Kaynakları -->
+        <div class="fb-t" style="margin-top:1rem"><i class="fa-solid fa-rss"></i> Aktif RSS Kaynakları</div>
+        <div id="oto-rss-liste" style="display:flex;flex-direction:column;gap:.4rem;margin-bottom:.8rem"></div>
+        <div style="display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.8rem">
+          <input type="text" class="fc" id="oto-rss-ad" placeholder="Kaynak adı" style="flex:1;min-width:120px">
+          <input type="text" class="fc" id="oto-rss-url" placeholder="RSS URL (https://...)" style="flex:2;min-width:200px">
+          <select class="fc" id="oto-rss-kat" style="width:130px">
+            <option>Son Dakika</option><option>Siyaset</option><option>Ekonomi</option>
+            <option>Spor</option><option>Magazin</option><option>Teknoloji</option>
+            <option>Sağlık</option><option>Dünya</option><option>Yerel</option><option>Gündem</option>
+          </select>
+          <button class="btn btn-s btn-sm" onclick="otoRssEkle()"><i class="fa-solid fa-plus"></i> Ekle</button>
+        </div>
+
+        <button class="btn btn-p" onclick="otoKaydet()"><i class="fa-solid fa-floppy-disk"></i> Ayarları Kaydet</button>
+      </div>
+    </div>
+
+    <!-- GROQ AI HAVUZU -->
+    <div class="pg" id="pg-groq">
+      <div class="fb">
+        <div class="fb-t"><i class="fa-solid fa-brain"></i> Groq AI API Havuzu</div>
+        <p style="font-size:.78rem;color:var(--m3);margin-bottom:1rem">
+          Groq API anahtarlarını gir. Her anahtar günde ~14.000 token hakkı verir. Birden fazla girersen sistem sırayla kullanır. 
+          <a href="https://console.groq.com" target="_blank" style="color:var(--k)">console.groq.com</a>'dan ücretsiz alabilirsin.
+        </p>
+
+        <!-- Kullanım durumu -->
+        <div style="background:var(--bg3);border:1px solid var(--s2);border-radius:var(--r);padding:.9rem;margin-bottom:1rem" id="groq-durum">
+          <div style="font-size:.8rem;font-weight:700;color:var(--m);margin-bottom:.5rem"><i class="fa-solid fa-chart-bar" style="color:var(--k)"></i> Günlük Kullanım</div>
+          <div id="groq-kullanim-liste" style="font-size:.78rem;color:var(--m3)">Yükleniyor...</div>
+        </div>
+
+        <!-- GitHub Secret uyarısı -->
+        <div style="background:rgba(52,152,219,.08);border:1px solid rgba(52,152,219,.2);border-radius:var(--r);padding:.8rem;margin-bottom:1rem;font-size:.78rem;color:#93c5fd">
+          <i class="fa-solid fa-shield-halved"></i>
+          <strong>Güvenlik:</strong> API keylerini buraya girersen ayarlar.json'a kaydedilir (repo'da görünür).
+          Daha güvenli yöntem: GitHub repo'nun <strong>Settings → Secrets → Actions</strong> bölümüne
+          <code>GROQ_API_KEY</code>, <code>GROQ_API_KEY_1</code> ... olarak ekle.
+        </div>
+
+        <!-- Key listesi -->
+        <div id="groq-key-liste" style="display:flex;flex-direction:column;gap:.5rem;margin-bottom:.8rem"></div>
+
+        <div style="display:flex;gap:.4rem;margin-bottom:1rem">
+          <input type="password" class="fc" id="groq-yeni-key" placeholder="gsk_... (Groq API Key)" style="flex:1">
+          <input type="text" class="fc" id="groq-key-ad" placeholder="İsim (opsiyonel)" style="width:160px">
+          <button class="btn btn-s btn-sm" onclick="groqKeyEkle()"><i class="fa-solid fa-plus"></i> Ekle</button>
+        </div>
+
+        <!-- GitHub Secret'a nasıl eklenir -->
+        <div class="fb-t"><i class="fa-brands fa-github"></i> GitHub Secret Ekleme (Önerilen)</div>
+        <ol style="font-size:.78rem;color:var(--m2);padding-left:1.2rem;line-height:2">
+          <li><a href="https://github.com/GelHup/GelHup.github.io/settings/secrets/actions" target="_blank" style="color:var(--k)">GitHub Secrets sayfasını aç</a></li>
+          <li><strong>New repository secret</strong> tıkla</li>
+          <li>Name: <code style="background:var(--bg3);padding:.1rem .4rem;border-radius:3px">GROQ_API_KEY</code> → Value: API key'ini yapıştır</li>
+          <li>İkinci key için: <code style="background:var(--bg3);padding:.1rem .4rem;border-radius:3px">GROQ_API_KEY_1</code></li>
+          <li>Üçüncü key: <code style="background:var(--bg3);padding:.1rem .4rem;border-radius:3px">GROQ_API_KEY_2</code> ... devam eder</li>
+        </ol>
+
+        <button class="btn btn-p" style="margin-top:1rem" onclick="groqKaydet()"><i class="fa-solid fa-floppy-disk"></i> Groq Ayarlarını Kaydet</button>
+      </div>
+    </div>
     <div class="pg" id="pg-reklamlar">
       <div class="fb">
         <div class="fb-t"><i class="fa-solid fa-rectangle-ad"></i> Reklam Alanları</div>
@@ -542,7 +688,7 @@ function sifreDeg(){
 }
 
 // ── SAYFA ──
-const TITLES = {ozet:'Özet',haberler:'Haberler',yeni:'Yeni Haber',rss:'RSS Çekici',yorumlar:'Yorumlar',uyeler:'Üyeler',begeni:'Beğeni Yönetimi',reklamlar:'Reklam Alanları',seo:'SEO Ayarları',gorsel:'Görsel Ayarlar',kunye:'Künye',ayarlar:'Genel Ayarlar'};
+const TITLES = {ozet:'Özet',haberler:'Haberler',yeni:'Yeni Haber',rss:'RSS Çekici',yorumlar:'Yorumlar',uyeler:'Üyeler',begeni:'Beğeni Yönetimi',oto:'Otomatik Haber',groq:'Groq AI Havuzu',reklamlar:'Reklam Alanları',seo:'SEO Ayarları',gorsel:'Görsel Ayarlar',kunye:'Künye',ayarlar:'Genel Ayarlar'};
 
 function git(id){
   document.querySelectorAll('.pg').forEach(p=>p.classList.remove('on'));
@@ -554,6 +700,8 @@ function git(id){
   if(id==='yorumlar') yorumYukle();
   if(id==='uyeler')   uyeYukle();
   if(id==='begeni')   bYukle();
+  if(id==='oto')      otoYukle();
+  if(id==='groq')     groqYukle();
   if(id==='reklamlar') rYukle();
   if(id==='seo')      seoYukle();
   if(id==='gorsel')   gorselYukle();
@@ -563,6 +711,23 @@ function git(id){
 }
 
 function al(t,m){ const e=document.getElementById('al-'+t); e.textContent=m; e.classList.add('show'); setTimeout(()=>e.classList.remove('show'),4000); }
+
+// ── TOAST BİLDİRİM SİSTEMİ ──
+function toast(tip, baslik, mesaj, sure=4000){
+  const wrap = document.getElementById('toast-wrap');
+  const ikonlar = {ok:'fa-circle-check', warn:'fa-triangle-exclamation', err:'fa-circle-xmark', info:'fa-circle-info'};
+  const renkler = {ok:'toast-ok', warn:'toast-warn', err:'toast-err', info:'toast-info'};
+  const id = 'toast-' + Date.now();
+  const el = document.createElement('div');
+  el.className = `toast ${renkler[tip]||'toast-info'}`;
+  el.id = id;
+  el.innerHTML = `<i class="fa-solid ${ikonlar[tip]||'fa-info-circle'}"></i><div><div style="font-weight:800;margin-bottom:.1rem">${baslik}</div>${mesaj?`<div style="font-weight:500;opacity:.85">${mesaj}</div>`:''}</div><button class="toast-close" onclick="toastKapat('${id}')"><i class="fa-solid fa-xmark"></i></button>`;
+  wrap.appendChild(el);
+  setTimeout(()=>toastKapat(id), sure);
+}
+function toastKapat(id){ const el=document.getElementById(id); if(!el) return; el.classList.add('out'); setTimeout(()=>el.remove(), 300); }
+function yukl(msg){ const el=document.getElementById('loading'); el.classList.add('show'); document.getElementById('loading-msg').textContent=msg||'İşlem yapılıyor...'; }
+function yukl0(){ document.getElementById('loading').classList.remove('show'); }
 
 // ── VERİ ──
 let _hbr=null, _ayr=null, _yor=null;
@@ -575,7 +740,8 @@ async function yorYukle(){ if(!_yor) _yor=await raw('yorumlar.json')||{yorumlar:
 
 async function yaz(yol, icerik, msg){
   const tok=getTok();
-  if(!tok){ al('err','Token girilmedi! Genel Ayarlar > Token'); return false; }
+  if(!tok){ toast('err','Token Eksik','Genel Ayarlar > Token bölümüne GitHub token\'ını gir.'); return false; }
+  yukl('GitHub\'a kaydediliyor...');
   let sha=null;
   try{
     const mRes=await fetch(API+yol,{headers:{'Authorization':'token '+tok,'Accept':'application/vnd.github+json'}});
@@ -588,15 +754,15 @@ async function yaz(yol, icerik, msg){
   try{
     const r=await fetch(API+yol,{method:'PUT',headers:{'Authorization':'token '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
     const d=await r.json();
-    console.log('API yanıtı:',d);
+    yukl0();
     if(d.commit) return true;
-    // Hata mesajını göster
     const errMsg = d.message || JSON.stringify(d);
-    al('err','GitHub hatası: '+errMsg.slice(0,120));
+    toast('err','GitHub Hatası',errMsg.slice(0,120));
     return false;
   }catch(e){
+    yukl0();
     console.error('Fetch hatası:',e);
-    al('err','Bağlantı hatası: '+e.message);
+    toast('err','Bağlantı Hatası',e.message);
     return false;
   }
 }
@@ -881,7 +1047,151 @@ async function bKaydet(){
   if(ok) al('ok','Beğeni sayıları kaydedildi!'); else al('err','Kayıt başarısız.');
 }
 
-// ── REKLAMLAR ──
+// ── OTO HABER ──
+const OTO_RSS_DEF = [
+  {ad:'TRT Haber',   url:'https://www.trthaber.com/sondakika.rss',              kat:'Son Dakika', aktif:true},
+  {ad:'NTV',         url:'https://www.ntv.com.tr/son-dakika.rss',                kat:'Son Dakika', aktif:true},
+  {ad:'Sözcü',       url:'https://www.sozcu.com.tr/rss/gundem.xml',              kat:'Siyaset',    aktif:true},
+  {ad:'Hürriyet',    url:'https://www.hurriyet.com.tr/rss/gundem',               kat:'Gündem',     aktif:true},
+  {ad:'Milliyet',    url:'https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml', kat:'Gündem',     aktif:true},
+  {ad:'CNN Türk',    url:'https://www.cnnturk.com/feed/rss/all/news',            kat:'Gündem',     aktif:true},
+  {ad:'Sabah',       url:'https://www.sabah.com.tr/rss/anasayfa.xml',            kat:'Gündem',     aktif:true},
+  {ad:'Sporx',       url:'https://www.sporx.com/rss/',                           kat:'Spor',       aktif:true},
+  {ad:'Fanatik',     url:'https://www.fanatik.com.tr/rss/',                      kat:'Spor',       aktif:true},
+];
+
+async function otoYukle(){
+  const a = await ayrYukle();
+  const oto = a.oto_haber || {};
+  document.getElementById('oto-aktif').checked = oto.aktif !== false;
+  document.getElementById('oto-aralik').value  = String(oto.aralik_saat||1);
+  document.getElementById('oto-maks').value    = String(oto.maks_haber_sayisi||5);
+  document.getElementById('oto-maks-toplam').value = String(oto.maks_toplam_haber||500);
+  // Durum
+  if(oto.son_cekme) document.getElementById('oto-son-cekme').textContent = zf(oto.son_cekme);
+  document.getElementById('oto-son-eklenen').textContent = oto.son_eklenen||0;
+  document.getElementById('oto-toplam').textContent      = oto.toplam_haber||0;
+  // RSS listesi
+  const list = oto.rss_kaynaklar || OTO_RSS_DEF;
+  otoRssRender(list);
+}
+
+function otoRssRender(list){
+  const el = document.getElementById('oto-rss-liste');
+  if(!el) return;
+  el.innerHTML = list.map((r,i) => `
+    <div style="display:flex;gap:.5rem;align-items:center;background:var(--bg3);border:1px solid var(--s2);border-radius:var(--r);padding:.5rem .7rem">
+      <label class="tg" style="flex-shrink:0"><input type="checkbox" id="oto-rss-aktif-${i}" ${r.aktif!==false?'checked':''}><span class="tgs"></span></label>
+      <span style="font-size:.8rem;font-weight:700;min-width:90px">${r.ad}</span>
+      <span style="font-size:.7rem;color:var(--m3);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${r.url}</span>
+      <span class="b bb" style="flex-shrink:0">${r.kat}</span>
+      <button class="btn btn-d btn-sm" onclick="otoRssSil(${i})"><i class="fa-solid fa-trash"></i></button>
+    </div>`).join('');
+  el.dataset.list = JSON.stringify(list);
+}
+
+function otoRssEkle(){
+  const ad  = document.getElementById('oto-rss-ad').value.trim();
+  const url = document.getElementById('oto-rss-url').value.trim();
+  const kat = document.getElementById('oto-rss-kat').value;
+  if(!ad||!url){ toast('err','Ad ve URL zorunlu'); return; }
+  const el  = document.getElementById('oto-rss-liste');
+  const list= JSON.parse(el.dataset.list||'[]');
+  list.push({ad,url,kat,aktif:true});
+  otoRssRender(list);
+  document.getElementById('oto-rss-ad').value='';
+  document.getElementById('oto-rss-url').value='';
+  toast('ok','Kaynak eklendi','Kaydetmeyi unutma!');
+}
+
+function otoRssSil(i){
+  const el   = document.getElementById('oto-rss-liste');
+  const list = JSON.parse(el.dataset.list||'[]');
+  list.splice(i,1);
+  otoRssRender(list);
+  toast('warn','Kaynak kaldırıldı','Kaydetmeyi unutma!');
+}
+
+async function otoKaydet(){
+  const a   = await ayrYukle();
+  const el  = document.getElementById('oto-rss-liste');
+  const list= JSON.parse(el.dataset.list||'[]');
+  // checkbox aktif güncelle
+  list.forEach((r,i)=>{ const cb=document.getElementById('oto-rss-aktif-'+i); if(cb) r.aktif=cb.checked; });
+  a.oto_haber = {
+    ...(a.oto_haber||{}),
+    aktif:            document.getElementById('oto-aktif').checked,
+    aralik_saat:      parseFloat(document.getElementById('oto-aralik').value),
+    maks_haber_sayisi:parseInt(document.getElementById('oto-maks').value),
+    maks_toplam_haber:parseInt(document.getElementById('oto-maks-toplam').value),
+    rss_kaynaklar:    list
+  };
+  _ayr = a;
+  const ok = await yaz('data/ayarlar.json', a, 'admin: oto haber ayarları güncellendi');
+  if(ok) toast('ok','Otomatik Haber Ayarları Kaydedildi','GitHub Actions bir sonraki saat başında çalışacak.');
+  else   toast('err','Kayıt Başarısız','Token kontrol et!');
+}
+
+// ── GROQ AI HAVUZU ──
+async function groqYukle(){
+  const a    = await ayrYukle();
+  const oto  = a.oto_haber || {};
+  const keyler = oto.groq_api_keyler || [];
+  groqKeyRender(keyler);
+  // Kullanım
+  const kul  = document.getElementById('groq-kullanim-liste');
+  if(!keyler.length){ kul.textContent = 'Henüz API key girilmedi.'; return; }
+  kul.innerHTML = keyler.map((k,i)=>`
+    <div style="display:flex;align-items:center;gap:.7rem;padding:.4rem 0;border-bottom:1px solid var(--s2)">
+      <span style="font-weight:700;min-width:60px">Key #${i+1}</span>
+      <span style="color:var(--m2)">${k.slice(0,8)}...${k.slice(-4)}</span>
+      <span style="margin-left:auto;font-size:.7rem;color:var(--m3)">Aktif</span>
+    </div>`).join('');
+}
+
+function groqKeyRender(keyler){
+  const el = document.getElementById('groq-key-liste');
+  if(!el) return;
+  el.innerHTML = keyler.map((k,i)=>`
+    <div style="display:flex;gap:.5rem;align-items:center;background:var(--bg3);border:1px solid var(--s2);border-radius:var(--r);padding:.5rem .7rem">
+      <span style="font-size:.8rem;font-weight:700;min-width:60px">Key #${i+1}</span>
+      <span style="font-size:.78rem;color:var(--m2);flex:1">${k.slice(0,12)}••••${k.slice(-4)}</span>
+      <button class="btn btn-d btn-sm" onclick="groqKeySil(${i})"><i class="fa-solid fa-trash"></i></button>
+    </div>`).join('');
+  el.dataset.list = JSON.stringify(keyler);
+}
+
+function groqKeyEkle(){
+  const key = document.getElementById('groq-yeni-key').value.trim();
+  if(!key){ toast('err','API key girin'); return; }
+  if(!key.startsWith('gsk_') && !key.startsWith('sk-')){ toast('warn','Key formatı tanınmadı','Yine de eklendi.'); }
+  const el   = document.getElementById('groq-key-liste');
+  const list = JSON.parse(el.dataset.list||'[]');
+  if(list.includes(key)){ toast('warn','Bu key zaten var'); return; }
+  list.push(key);
+  groqKeyRender(list);
+  document.getElementById('groq-yeni-key').value='';
+  toast('ok',`Key #${list.length} eklendi`,'Kaydetmeyi unutma!');
+}
+
+function groqKeySil(i){
+  const el   = document.getElementById('groq-key-liste');
+  const list = JSON.parse(el.dataset.list||'[]');
+  list.splice(i,1);
+  groqKeyRender(list);
+  toast('warn','Key kaldırıldı','Kaydetmeyi unutma!');
+}
+
+async function groqKaydet(){
+  const a    = await ayrYukle();
+  const el   = document.getElementById('groq-key-liste');
+  const list = JSON.parse(el.dataset.list||'[]');
+  a.oto_haber = { ...(a.oto_haber||{}), groq_api_keyler: list };
+  _ayr = a;
+  const ok = await yaz('data/ayarlar.json', a, 'admin: groq api keyler güncellendi');
+  if(ok) toast('ok',`${list.length} Groq API key kaydedildi`,'Actions bir sonraki saat başında kullanacak.');
+  else   toast('err','Kayıt Başarısız','Token kontrol et!');
+}
 async function rYukle(){
   const a=await ayrYukle(), r=a.reklamlar||{};
   ['ust','sb1','sb2','ort','alt'].forEach(k=>{ const e=document.getElementById('r-'+k); if(e) e.value=r['reklam-'+k]||''; });
