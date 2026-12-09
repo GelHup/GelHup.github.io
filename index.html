@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="koyu">
+<head>
+<script>(function(){var t=localStorage.getItem('gelhup-tema')||'koyu';document.documentElement.setAttribute('data-tema',t);if(t==='acik')document.documentElement.style.setProperty('color-scheme','light');})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#cc0000">
+<meta name="description" content="GelHup - Türkiye'nin güncel haber platformu. Son dakika haberleri, yerel haberler, siyaset, ekonomi, magazin, spor.">
+<meta name="keywords" content="son dakika haberleri,güncel haberler,yerel haberler,siyaset,ekonomi,magazin,spor,türkiye haberleri">
+<meta name="author" content="GelHup">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gelhup.github.io/">
+<meta property="og:title" content="GelHup - Son Dakika Haberleri">
+<meta property="og:description" content="Türkiye'nin güncel haber platformu.">
+<meta property="og:image" content="https://gelhup.github.io/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gelhup.github.io/">
+<link rel="alternate" type="application/rss+xml" title="GelHup RSS" href="https://gelhup.github.io/rss.xml">
+<link rel="manifest" href="/manifest.json">
+<title>GelHup - Son Dakika Haberleri | Güncel Haber</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"GelHup","url":"https://gelhup.github.io/","logo":{"@type":"ImageObject","url":"https://gelhup.github.io/assets/logo.png"},"sameAs":[]}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* ═══════════════════════════════
+   GELHUP - ANA TEMA
+═══════════════════════════════ */
+:root {
+  --kirmizi: #cc0000;
+  --kirmizi2: #e60000;
+  --kirmizi-acik: rgba(204,0,0,.08);
+  --bg: #0f0f0f;
+  --bg2: #1a1a1a;
+  --bg3: #242424;
+  --sinir: rgba(255,255,255,.08);
+  --sinir2: rgba(255,255,255,.05);
+  --metin: #f0f0f0;
+  --metin2: #aaa;
+  --metin3: #666;
+  --radius: 8px;
+  --golge: 0 4px 20px rgba(0,0,0,.4);
+  --font: 'Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif;
+}
+[data-tema="acik"] {
+  --bg: #f4f4f4;
+  --bg2: #ffffff;
+  --bg3: #f0f0f0;
+  --sinir: rgba(0,0,0,.1);
+  --sinir2: rgba(0,0,0,.06);
+  --metin: #111;
+  --metin2: #444;
+  --metin3: #888;
+  --golge: 0 2px 12px rgba(0,0,0,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--metin);font-size:15px;line-height:1.6;min-height:100vh}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--kirmizi)}
+img{max-width:100%;height:auto;display:block}
+button{font:inherit;cursor:pointer;border:none}
+
+/* ── BREAKING NEWS BANDI ── */
+.breaking-band {
+  background:var(--kirmizi);
+  color:#fff;
+  padding:.35rem 0;
+  overflow:hidden;
+  font-size:.8rem;
+  font-weight:700;
+}
+.breaking-inner {
+  display:flex;
+  align-items:center;
+  gap:0;
+  max-width:1400px;
+  margin:0 auto;
+  padding:0 1rem;
+}
+.breaking-label {
+  background:rgba(0,0,0,.25);
+  padding:.1rem .7rem;
+  border-radius:3px;
+  white-space:nowrap;
+  margin-right:1rem;
+  font-size:.72rem;
+  letter-spacing:.08em;
+  flex-shrink:0;
+}
+.breaking-ticker {
+  overflow:hidden;
+  flex:1;
+}
+.breaking-ticker-inner {
+  display:flex;
+  gap:3rem;
+  animation:tickerScroll 40s linear infinite;
+  white-space:nowrap;
+}
+.breaking-ticker-inner:hover { animation-play-state:paused }
+.breaking-ticker a { color:#fff; opacity:.92 }
+.breaking-ticker a:hover { opacity:1 }
+@keyframes tickerScroll {
+  0% { transform:translateX(0) }
+  100% { transform:translateX(-50%) }
+}
+
+/* ── HEADER ── */
+.header {
+  background:var(--bg2);
+  border-bottom:3px solid var(--kirmizi);
+  position:sticky;
+  top:0;
+  z-index:200;
+  box-shadow:var(--golge);
+}
+.header-top {
+  max-width:1400px;
+  margin:0 auto;
+  padding:.6rem 1rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+}
+.logo {
+  display:flex;
+  flex-direction:column;
+  line-height:1;
+}
+.logo-ad {
+  font-size:1.8rem;
+  font-weight:900;
+  color:var(--kirmizi);
+  letter-spacing:-.03em;
+}
+.logo-slogan {
+  font-size:.6rem;
+  color:var(--metin2);
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  margin-top:1px;
+}
+.header-sag {
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+}
+.tema-btn {
+  background:var(--bg3);
+  border:1px solid var(--sinir);
+  color:var(--metin2);
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:.85rem;
+  transition:all .2s;
+}
+.tema-btn:hover { border-color:var(--kirmizi); color:var(--kirmizi); }
+.uyegiris-btn {
+  background:var(--bg3);
+  border:1px solid var(--sinir);
+  color:var(--metin2);
+  padding:.4rem .9rem;
+  border-radius:var(--radius);
+  font-size:.78rem;
+  font-weight:600;
+  display:flex;
+  align-items:center;
+  gap:.4rem;
+  transition:all .2s;
+}
+.uyegiris-btn:hover { border-color:var(--kirmizi); color:var(--kirmizi); }
+.arama-btn {
+  background:var(--bg3);
+  border:1px solid var(--sinir);
+  color:var(--metin2);
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:.85rem;
+  transition:all .2s;
+}
+.arama-btn:hover { border-color:var(--kirmizi); color:var(--kirmizi); }
+
+/* NAV */
+.nav {
+  background:var(--bg2);
+  border-top:1px solid var(--sinir2);
+}
+.nav-inner {
+  max-width:1400px;
+  margin:0 auto;
+  padding:0 1rem;
+  display:flex;
+  align-items:center;
+  gap:0;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+.nav-inner::-webkit-scrollbar { display:none }
+.nav-link {
+  padding:.7rem .95rem;
+  font-size:.82rem;
+  font-weight:700;
+  color:var(--metin2);
+  white-space:nowrap;
+  border-bottom:2px solid transparent;
+  transition:all .15s;
+  letter-spacing:.01em;
+}
+.nav-link:hover, .nav-link.aktif {
+  color:var(--kirmizi);
+  border-bottom-color:var(--kirmizi);
+}
+.nav-link.aktif { color:var(--kirmizi); }
+
+/* ARAMA */
+.arama-katman {
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.85);
+  z-index:999;
+  align-items:flex-start;
+  justify-content:center;
+  padding-top:80px;
+}
+.arama-katman.acik { display:flex; animation:fadeIn .2s }
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+.arama-kutu {
+  background:var(--bg2);
+  border-radius:12px;
+  padding:1.5rem;
+  width:min(600px,90vw);
+  box-shadow:0 20px 60px rgba(0,0,0,.8);
+}
+.arama-input {
+  width:100%;
+  background:var(--bg3);
+  border:2px solid var(--sinir);
+  color:var(--metin);
+  padding:.7rem 1rem;
+  border-radius:var(--radius);
+  font-size:1rem;
+  font-family:inherit;
+}
+.arama-input:focus { outline:none; border-color:var(--kirmizi); }
+
+/* WRAP */
+.wrap { max-width:1400px; margin:0 auto; padding:1.2rem 1rem; }
+
+/* ── SLIDER ── */
+.slider-bolum { margin-bottom:1.5rem; }
+.slider-wrap {
+  position:relative;
+  border-radius:var(--radius);
+  overflow:hidden;
+  background:var(--bg3);
+  aspect-ratio:16/7;
+}
+.slide {
+  position:absolute;
+  inset:0;
+  opacity:0;
+  transition:opacity .6s;
+}
+.slide.aktif { opacity:1; z-index:1; }
+.slide img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.slide-overlay {
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to top, rgba(0,0,0,.85) 0%, rgba(0,0,0,.2) 60%, transparent 100%);
+}
+.slide-icerik {
+  position:absolute;
+  bottom:0;
+  left:0;
+  right:0;
+  padding:1.5rem;
+  z-index:2;
+}
+.slide-kategori {
+  display:inline-block;
+  background:var(--kirmizi);
+  color:#fff;
+  font-size:.7rem;
+  font-weight:800;
+  padding:.2rem .6rem;
+  border-radius:3px;
+  margin-bottom:.5rem;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+}
+.slide-baslik {
+  font-size:clamp(1.1rem,2.5vw,1.8rem);
+  font-weight:800;
+  color:#fff;
+  line-height:1.3;
+  margin-bottom:.5rem;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+.slide-meta {
+  font-size:.75rem;
+  color:rgba(255,255,255,.65);
+  display:flex;
+  gap:.8rem;
+  align-items:center;
+}
+.slider-nav {
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  z-index:3;
+  display:flex;
+  justify-content:space-between;
+  width:100%;
+  padding:0 .5rem;
+  pointer-events:none;
+}
+.slider-ok {
+  background:rgba(0,0,0,.5);
+  border:1px solid rgba(255,255,255,.2);
+  color:#fff;
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  pointer-events:all;
+  transition:all .2s;
+  font-size:.8rem;
+}
+.slider-ok:hover { background:var(--kirmizi); border-color:var(--kirmizi); }
+.slider-dots {
+  position:absolute;
+  bottom:.7rem;
+  right:1rem;
+  display:flex;
+  gap:.4rem;
+  z-index:3;
+}
+.slider-dot {
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:rgba(255,255,255,.4);
+  transition:all .2s;
+  cursor:pointer;
+}
+.slider-dot.aktif { background:#fff; width:18px; border-radius:3px; }
+
+/* ── ANA GRID ── */
+.ana-grid {
+  display:grid;
+  grid-template-columns:1fr 300px;
+  gap:1.5rem;
+}
+@media(max-width:900px) { .ana-grid { grid-template-columns:1fr } }
+
+/* ── HABER GRID ── */
+.haber-bolum { margin-bottom:2rem; }
+.bolum-baslik {
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  margin-bottom:1rem;
+  padding-bottom:.5rem;
+  border-bottom:2px solid var(--sinir);
+}
+.bolum-baslik-metin {
+  font-size:1rem;
+  font-weight:800;
+  color:var(--metin);
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+}
+.bolum-baslik-metin::before {
+  content:'';
+  width:4px;
+  height:18px;
+  background:var(--kirmizi);
+  border-radius:2px;
+  display:block;
+}
+.bolum-baslik-tumunu {
+  margin-left:auto;
+  font-size:.75rem;
+  color:var(--kirmizi);
+  font-weight:600;
+  display:flex;
+  align-items:center;
+  gap:.3rem;
+}
+
+/* Büyük haber kartı */
+.haber-buyuk {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1rem;
+  margin-bottom:1rem;
+}
+@media(max-width:600px) { .haber-buyuk { grid-template-columns:1fr } }
+
+/* Normal haber kartı */
+.haber-kart {
+  background:var(--bg2);
+  border:1px solid var(--sinir2);
+  border-radius:var(--radius);
+  overflow:hidden;
+  transition:all .2s;
+  cursor:pointer;
+}
+.haber-kart:hover {
+  border-color:rgba(204,0,0,.3);
+  transform:translateY(-2px);
+  box-shadow:0 6px 24px rgba(0,0,0,.3);
+}
+.haber-kart-gorsel {
+  position:relative;
+  overflow:hidden;
+}
+.haber-kart-gorsel img {
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  transition:transform .3s;
+}
+.haber-kart:hover .haber-kart-gorsel img { transform:scale(1.04); }
+.haber-kart-kategori {
+  position:absolute;
+  top:.5rem;
+  left:.5rem;
+  background:var(--kirmizi);
+  color:#fff;
+  font-size:.62rem;
+  font-weight:800;
+  padding:.15rem .5rem;
+  border-radius:2px;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+}
+.haber-kart-icerik { padding:.8rem; }
+.haber-kart-baslik {
+  font-size:.88rem;
+  font-weight:700;
+  color:var(--metin);
+  line-height:1.4;
+  margin-bottom:.5rem;
+  display:-webkit-box;
+  -webkit-line-clamp:3;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+.haber-kart-meta {
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  font-size:.7rem;
+  color:var(--metin3);
+}
+.haber-kart-meta .tarih { display:flex; align-items:center; gap:.3rem; }
+.haber-kart-meta .okuma { margin-left:auto; display:flex; align-items:center; gap:.3rem; }
+
+/* Liste haber kartı */
+.haber-liste {
+  display:flex;
+  flex-direction:column;
+  gap:.5rem;
+}
+.haber-liste-kart {
+  display:flex;
+  gap:.8rem;
+  background:var(--bg2);
+  border:1px solid var(--sinir2);
+  border-radius:var(--radius);
+  padding:.7rem;
+  transition:all .2s;
+  cursor:pointer;
+}
+.haber-liste-kart:hover { border-color:rgba(204,0,0,.3); }
+.haber-liste-gorsel {
+  width:90px;
+  height:65px;
+  flex-shrink:0;
+  border-radius:5px;
+  overflow:hidden;
+}
+.haber-liste-gorsel img { width:100%; height:100%; object-fit:cover; }
+.haber-liste-icerik { flex:1; min-width:0; }
+.haber-liste-baslik {
+  font-size:.82rem;
+  font-weight:700;
+  color:var(--metin);
+  line-height:1.35;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+  margin-bottom:.3rem;
+}
+.haber-liste-meta { font-size:.68rem; color:var(--metin3); }
+
+/* Haber grid 3'lü */
+.haber-grid-3 {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:.8rem;
+}
+@media(max-width:768px) { .haber-grid-3 { grid-template-columns:repeat(2,1fr) } }
+@media(max-width:480px) { .haber-grid-3 { grid-template-columns:1fr } }
+
+/* Haber grid 4'lü */
+.haber-grid-4 {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:.8rem;
+}
+@media(max-width:900px) { .haber-grid-4 { grid-template-columns:repeat(2,1fr) } }
+@media(max-width:480px) { .haber-grid-4 { grid-template-columns:1fr } }
+
+/* ── SIDEBAR ── */
+.sidebar { display:flex; flex-direction:column; gap:1.2rem; }
+
+.sidebar-widget {
+  background:var(--bg2);
+  border:1px solid var(--sinir2);
+  border-radius:var(--radius);
+  overflow:hidden;
+}
+.sidebar-widget-baslik {
+  background:var(--kirmizi);
+  color:#fff;
+  padding:.6rem 1rem;
+  font-size:.8rem;
+  font-weight:800;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+}
+.sidebar-widget-icerik { padding:.8rem; }
+
+/* En çok okunan */
+.en-cok-liste { list-style:none; display:flex; flex-direction:column; gap:.6rem; }
+.en-cok-item {
+  display:flex;
+  gap:.7rem;
+  align-items:flex-start;
+  cursor:pointer;
+}
+.en-cok-item:hover .en-cok-baslik { color:var(--kirmizi); }
+.en-cok-numara {
+  font-size:1.4rem;
+  font-weight:900;
+  color:var(--sinir);
+  line-height:1;
+  flex-shrink:0;
+  min-width:24px;
+}
+.en-cok-item:nth-child(1) .en-cok-numara { color:var(--kirmizi); }
+.en-cok-item:nth-child(2) .en-cok-numara { color:#e67e00; }
+.en-cok-item:nth-child(3) .en-cok-numara { color:#888; }
+.en-cok-baslik { font-size:.8rem; font-weight:600; color:var(--metin); line-height:1.4; }
+.en-cok-meta { font-size:.68rem; color:var(--metin3); margin-top:.2rem; }
+
+/* Hava durumu widget */
+.hava-widget { text-align:center; padding:1rem; }
+.hava-sehir { font-size:.75rem; color:var(--metin2); margin-bottom:.3rem; }
+.hava-derece { font-size:2.5rem; font-weight:900; color:var(--kirmizi); line-height:1; }
+.hava-durum { font-size:.8rem; color:var(--metin2); margin-top:.3rem; }
+
+/* Reklam widget */
+.reklam-alani {
+  background:var(--bg3);
+  border:1px dashed var(--sinir);
+  border-radius:var(--radius);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:250px;
+  font-size:.75rem;
+  color:var(--metin3);
+  text-align:center;
+}
+
+/* ── KATEGORI BANDI ── */
+.kategori-band {
+  background:var(--bg2);
+  border-top:1px solid var(--sinir2);
+  border-bottom:1px solid var(--sinir2);
+  padding:.5rem 0;
+  margin-bottom:1.5rem;
+}
+.kategori-band-inner {
+  max-width:1400px;
+  margin:0 auto;
+  padding:0 1rem;
+  display:flex;
+  gap:.5rem;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+.kategori-band-inner::-webkit-scrollbar { display:none }
+.kat-btn {
+  display:flex;
+  align-items:center;
+  gap:.4rem;
+  padding:.35rem .9rem;
+  border-radius:999px;
+  border:1px solid var(--sinir);
+  background:transparent;
+  color:var(--metin2);
+  font-size:.75rem;
+  font-weight:600;
+  white-space:nowrap;
+  transition:all .15s;
+}
+.kat-btn:hover, .kat-btn.aktif {
+  background:var(--kirmizi);
+  border-color:var(--kirmizi);
+  color:#fff;
+}
+
+/* ── FOOTER ── */
+.footer {
+  background:var(--bg2);
+  border-top:3px solid var(--kirmizi);
+  margin-top:2rem;
+  padding:2rem 0 1rem;
+}
+.footer-inner {
+  max-width:1400px;
+  margin:0 auto;
+  padding:0 1rem;
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr 1fr;
+  gap:2rem;
+  margin-bottom:1.5rem;
+}
+@media(max-width:768px) { .footer-inner { grid-template-columns:1fr 1fr } }
+@media(max-width:480px) { .footer-inner { grid-template-columns:1fr } }
+.footer-logo { font-size:1.5rem; font-weight:900; color:var(--kirmizi); margin-bottom:.5rem; }
+.footer-aciklama { font-size:.8rem; color:var(--metin2); line-height:1.7; }
+.footer-baslik { font-size:.8rem; font-weight:800; color:var(--metin); text-transform:uppercase; letter-spacing:.08em; margin-bottom:.8rem; padding-bottom:.4rem; border-bottom:1px solid var(--sinir); }
+.footer-liste { list-style:none; display:flex; flex-direction:column; gap:.4rem; }
+.footer-liste a { font-size:.8rem; color:var(--metin2); transition:color .15s; }
+.footer-liste a:hover { color:var(--kirmizi); }
+.footer-alt {
+  max-width:1400px;
+  margin:0 auto;
+  padding:1rem 1rem 0;
+  border-top:1px solid var(--sinir2);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:.5rem;
+  font-size:.75rem;
+  color:var(--metin3);
+}
+.footer-alt a { color:var(--metin3); }
+.footer-alt a:hover { color:var(--kirmizi); }
+
+/* ── UYE MODAL ── */
+.modal-overlay {
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.8);
+  z-index:9999;
+  align-items:center;
+  justify-content:center;
+  animation:fadeIn .2s;
+}
+.modal-overlay.acik { display:flex; }
+.modal-kutu {
+  background:var(--bg2);
+  border:1px solid var(--sinir);
+  border-radius:12px;
+  padding:2rem;
+  width:min(420px,92vw);
+  box-shadow:0 20px 60px rgba(0,0,0,.8);
+}
+.modal-baslik {
+  font-size:1.1rem;
+  font-weight:800;
+  color:var(--metin);
+  margin-bottom:1.2rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.modal-kapat { background:none; color:var(--metin2); font-size:1.2rem; }
+.modal-kapat:hover { color:var(--kirmizi); }
+.form-grup { display:flex; flex-direction:column; gap:.4rem; margin-bottom:.8rem; }
+.form-label { font-size:.78rem; font-weight:600; color:var(--metin2); }
+.form-input {
+  background:var(--bg3);
+  border:1px solid var(--sinir);
+  color:var(--metin);
+  padding:.65rem .9rem;
+  border-radius:var(--radius);
+  font-size:.88rem;
+  font-family:inherit;
+}
+.form-input:focus { outline:none; border-color:var(--kirmizi); }
+.btn-kirmizi {
+  width:100%;
+  background:var(--kirmizi);
+  color:#fff;
+  padding:.75rem;
+  border-radius:var(--radius);
+  font-weight:800;
+  font-size:.9rem;
+  transition:all .2s;
+  margin-top:.5rem;
+}
+.btn-kirmizi:hover { background:var(--kirmizi2); }
+.modal-alt { text-align:center; margin-top:.8rem; font-size:.78rem; color:var(--metin2); }
+.modal-alt a { color:var(--kirmizi); }
+
+/* ── REKLAM BANDI ── */
+.reklam-band {
+  background:var(--bg3);
+  border:1px dashed var(--sinir);
+  border-radius:var(--radius);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:90px;
+  margin-bottom:1.2rem;
+  font-size:.72rem;
+  color:var(--metin3);
+  overflow:hidden;
+  position:relative;
+}
+.reklam-band.leaderboard { min-height:90px; }
+.reklam-band.rectangle { min-height:250px; }
+
+/* ── YÜKLEME ── */
+.yukleniyor {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:3rem;
+  color:var(--metin3);
+  font-size:.85rem;
+  gap:.6rem;
+}
+.yukleniyor i { animation:spin .8s linear infinite; }
+@keyframes spin { to { transform:rotate(360deg) } }
+
+/* HABER YOK */
+.haber-yok {
+  text-align:center;
+  padding:2rem;
+  color:var(--metin3);
+  font-size:.85rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+  .header-sag .uyegiris-btn span { display:none }
+  .footer-inner { grid-template-columns:1fr }
+  .slider-wrap { aspect-ratio:16/9 }
+}
+@media(prefers-reduced-motion:reduce) {
+  * { animation:none!important; transition:none!important }
+}
+</style>
+</head>
+<body>
+
+<!-- BREAKING NEWS -->
+<div class="breaking-band" id="breaking-band">
+  <div class="breaking-inner">
+    <span class="breaking-label">SON DAKİKA</span>
+    <div class="breaking-ticker">
+      <div class="breaking-ticker-inner" id="breaking-ticker">
+        <span>Haberler yükleniyor...</span>
+        <span>Haberler yükleniyor...</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-top">
+    <a href="/" class="logo">
+      <span class="logo-ad">GelHup</span>
+      <span class="logo-slogan">Türkiye'nin Haber Platformu</span>
+    </a>
+    <div class="header-sag">
+      <div id="tarih-alan" style="font-size:.72rem;color:var(--metin3);display:none" class="d-none d-md-flex"></div>
+      <button class="arama-btn" onclick="aramaAc()" title="Arama"><i class="fa-solid fa-search"></i></button>
+      <button class="tema-btn" onclick="temaToggle()" id="tema-ikon-btn" title="Tema"><i class="fa-solid fa-moon" id="tema-ikon"></i></button>
+      <button class="uyegiris-btn" onclick="uyeModalAc('giris')">
+        <i class="fa-solid fa-user"></i>
+        <span>Giriş Yap</span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav">
+    <div class="nav-inner" id="nav-menu">
+      <a class="nav-link aktif" href="/" data-kat="anasayfa">Ana Sayfa</a>
+      <a class="nav-link" href="/kategori/son-dakika.html" data-kat="son-dakika">Son Dakika</a>
+      <a class="nav-link" href="/kategori/yerel.html" data-kat="yerel">Yerel</a>
+      <a class="nav-link" href="/kategori/siyaset.html" data-kat="siyaset">Siyaset</a>
+      <a class="nav-link" href="/kategori/ekonomi.html" data-kat="ekonomi">Ekonomi</a>
+      <a class="nav-link" href="/kategori/dunya.html" data-kat="dunya">Dünya</a>
+      <a class="nav-link" href="/kategori/spor.html" data-kat="spor">Spor</a>
+      <a class="nav-link" href="/kategori/magazin.html" data-kat="magazin">Magazin</a>
+      <a class="nav-link" href="/kategori/teknoloji.html" data-kat="teknoloji">Teknoloji</a>
+      <a class="nav-link" href="/kategori/saglik.html" data-kat="saglik">Sağlık</a>
+      <a class="nav-link" href="/kategori/kultur-sanat.html" data-kat="kultur">Kültür-Sanat</a>
+      <a class="nav-link" href="/kategori/yasam.html" data-kat="yasam">Yaşam</a>
+    </div>
+  </nav>
+</header>
+
+<!-- ARAMA KATMANI -->
+<div class="arama-katman" id="arama-katman" onclick="this.classList.remove('acik')">
+  <div class="arama-kutu" onclick="event.stopPropagation()">
+    <div style="font-size:.85rem;font-weight:700;color:var(--metin);margin-bottom:.8rem">Haber Ara</div>
+    <input type="text" class="arama-input" id="arama-input" placeholder="Aramak istediğinizi yazın..." oninput="aramaYap(this.value)">
+    <div id="arama-sonuclar" style="margin-top:.8rem;max-height:300px;overflow-y:auto;display:flex;flex-direction:column;gap:.4rem"></div>
+  </div>
+</div>
+
+<!-- ANA İÇERİK -->
+<div class="wrap">
+
+  <!-- Üst reklam -->
+  <div class="reklam-band leaderboard" id="reklam-ust">
+    <span>Reklam Alanı — 728x90</span>
+  </div>
+
+  <!-- SLIDER -->
+  <div class="slider-bolum">
+    <div class="slider-wrap" id="slider">
+      <div class="yukleniyor"><i class="fa-solid fa-spinner"></i> Yükleniyor...</div>
+    </div>
+  </div>
+
+  <!-- KATEGORİ HIZLI ERİŞİM -->
+  <div class="kategori-band">
+    <div class="kategori-band-inner">
+      <button class="kat-btn aktif" data-kat="hepsi" onclick="katFiltrele('hepsi',this)"><i class="fa-solid fa-newspaper"></i> Tümü</button>
+      <button class="kat-btn" data-kat="son-dakika" onclick="katFiltrele('son-dakika',this)"><i class="fa-solid fa-bolt"></i> Son Dakika</button>
+      <button class="kat-btn" data-kat="siyaset" onclick="katFiltrele('siyaset',this)"><i class="fa-solid fa-landmark"></i> Siyaset</button>
+      <button class="kat-btn" data-kat="ekonomi" onclick="katFiltrele('ekonomi',this)"><i class="fa-solid fa-chart-line"></i> Ekonomi</button>
+      <button class="kat-btn" data-kat="spor" onclick="katFiltrele('spor',this)"><i class="fa-solid fa-futbol"></i> Spor</button>
+      <button class="kat-btn" data-kat="magazin" onclick="katFiltrele('magazin',this)"><i class="fa-solid fa-star"></i> Magazin</button>
+      <button class="kat-btn" data-kat="teknoloji" onclick="katFiltrele('teknoloji',this)"><i class="fa-solid fa-microchip"></i> Teknoloji</button>
+      <button class="kat-btn" data-kat="dunya" onclick="katFiltrele('dunya',this)"><i class="fa-solid fa-globe"></i> Dünya</button>
+      <button class="kat-btn" data-kat="yerel" onclick="katFiltrele('yerel',this)"><i class="fa-solid fa-map-marker-alt"></i> Yerel</button>
+      <button class="kat-btn" data-kat="saglik" onclick="katFiltrele('saglik',this)"><i class="fa-solid fa-heart-pulse"></i> Sağlık</button>
+    </div>
+  </div>
+
+  <!-- ANA GRID -->
+  <div class="ana-grid">
+
+    <!-- SOL: HABERLER -->
+    <div>
+
+      <!-- ÖNE ÇIKANLAR -->
+      <div class="haber-bolum">
+        <div class="bolum-baslik">
+          <span class="bolum-baslik-metin"><i class="fa-solid fa-fire" style="color:var(--kirmizi)"></i> Öne Çıkanlar</span>
+          <a href="/kategori/gundem.html" class="bolum-baslik-tumunu">Tümü <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        <div class="haber-buyuk" id="one-cikanlar">
+          <div class="yukleniyor"><i class="fa-solid fa-spinner"></i> Yükleniyor...</div>
+        </div>
+      </div>
+
+      <!-- SON DAKİKA HABERLERİ -->
+      <div class="haber-bolum">
+        <div class="bolum-baslik">
+          <span class="bolum-baslik-metin"><i class="fa-solid fa-bolt" style="color:#f39c12"></i> Son Dakika</span>
+          <a href="/kategori/son-dakika.html" class="bolum-baslik-tumunu">Tümü <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        <div class="haber-liste" id="son-dakika-listesi">
+          <div class="yukleniyor"><i class="fa-solid fa-spinner"></i> Yükleniyor...</div>
+        </div>
+      </div>
+
+      <!-- SİYASET -->
+      <div class="haber-bolum" id="siyaset-bolum">
+        <div class="bolum-baslik">
+          <span class="bolum-baslik-metin"><i class="fa-solid fa-landmark" style="color:#3498db"></i> Siyaset</span>
+          <a href="/kategori/siyaset.html" class="bolum-baslik-tumunu">Tümü <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        <div class="haber-grid-3" id="siyaset-grid">
+          <div class="yukleniyor"><i class="fa-solid fa-spinner"></i> Yükleniyor...</div>
+        </div>
+      </div>
+
+      <!-- Orta reklam -->
+      <div class="reklam-band" id="reklam-orta" style="margin:1rem 0">
+        <span>Reklam Alanı — 728x90</span>
+      </div>
+
+      <!-- EKONOMİ -->
+      <div class="haber-bolum">
+        <div class="bolum-baslik">
+          <span class="bolum-baslik-metin"><i class="fa-solid fa-chart-line" style="color:#27ae60"></i> Ekonomi</span>
+          <a href="/kategori/ekonomi.html" class="bolum-baslik-tumunu">Tümü <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        <div class="haber-grid-3" id="ekonomi-grid">
+          <div class="yukleniyor"><i class="fa-solid fa-spinner"></i> Yükleniyor...</div>
+        </div>
+      </div>
+
+      <!-- SPOR -->
+      <div class="haber-bolum">
+        <div class="bolum-baslik">
+          <span class="bolum-baslik-metin"><i class="fa-solid fa-futbol" style="color:#e74c3c"></i> Spor</span>
+          <a href="/kategori/spor.html" class="bolum-baslik-tumunu">Tümü <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        <div class="haber-grid-4" id="spor-grid">
+          <div class="yukleniyor"><i class="fa-solid fa-spinner"></i> Yükleniyor...</div>
+        </div>
+      </div>
+
+      <!-- MAGAZİN -->
+      <div class="haber-bolum">
+        <div class="bolum-baslik">
+          <span class="bolum-baslik-metin"><i class="fa-solid fa-star" style="color:#f39c12"></i> Magazin</span>
+          <a href="/kategori/magazin.html" class="bolum-baslik-tumunu">Tümü <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        <div class="haber-grid-4" id="magazin-grid">
+          <div class="yukleniyor"><i class="fa-solid fa-spinner"></i> Yükleniyor...</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <!-- En çok okunan -->
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-baslik"><i class="fa-solid fa-fire-flame-curved"></i> En Çok Okunan</div>
+        <div class="sidebar-widget-icerik">
+          <ul class="en-cok-liste" id="en-cok-liste">
+            <li class="yukleniyor" style="padding:.5rem 0"><i class="fa-solid fa-spinner"></i> Yükleniyor...</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Reklam -->
+      <div class="reklam-alani rectangle" id="reklam-sidebar">
+        <span>Reklam Alanı<br>300x250</span>
+      </div>
+
+      <!-- Son haberler -->
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-baslik"><i class="fa-solid fa-clock"></i> Son Haberler</div>
+        <div class="sidebar-widget-icerik" id="son-haberler-sidebar">
+          <div class="yukleniyor"><i class="fa-solid fa-spinner"></i></div>
+        </div>
+      </div>
+
+      <!-- Reklam 2 -->
+      <div class="reklam-alani rectangle" id="reklam-sidebar2" style="display:none">
+        <span>Reklam Alanı<br>300x250</span>
+      </div>
+
+    </aside>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">GelHup</div>
+      <p class="footer-aciklama">Türkiye'nin güncel haber platformu. Son dakika haberleri, yerel haberler, siyaset, ekonomi, magazin ve spor haberleri.</p>
+    </div>
+    <div>
+      <div class="footer-baslik">Kategoriler</div>
+      <ul class="footer-liste">
+        <li><a href="/kategori/son-dakika.html">Son Dakika</a></li>
+        <li><a href="/kategori/siyaset.html">Siyaset</a></li>
+        <li><a href="/kategori/ekonomi.html">Ekonomi</a></li>
+        <li><a href="/kategori/dunya.html">Dünya</a></li>
+        <li><a href="/kategori/spor.html">Spor</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-baslik">Daha Fazla</div>
+      <ul class="footer-liste">
+        <li><a href="/kategori/magazin.html">Magazin</a></li>
+        <li><a href="/kategori/teknoloji.html">Teknoloji</a></li>
+        <li><a href="/kategori/saglik.html">Sağlık</a></li>
+        <li><a href="/kategori/kultur-sanat.html">Kültür-Sanat</a></li>
+        <li><a href="/kategori/yasam.html">Yaşam</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-baslik">Kurumsal</div>
+      <ul class="footer-liste">
+        <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="/kunye.html">Künye</a></li>
+        <li><a href="/iletisim.html">İletişim</a></li>
+        <li><a href="/gizlilik.html">Gizlilik Politikası</a></li>
+        <li><a href="/reklam.html">Reklam Ver</a></li>
+        <li><a href="/haber-gonder.html">Haber Gönder</a></li>
+        <li><a href="/rss.xml">RSS</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-alt">
+    <span>© 2024 GelHup. Tüm hakları saklıdır.</span>
+    <div style="display:flex;gap:1rem">
+      <a href="/gizlilik.html">Gizlilik</a>
+      <a href="/kullanim-kosullari.html">Kullanım Koşulları</a>
+      <a href="/kunye.html">Künye</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ÜYE MODAL -->
+<div class="modal-overlay" id="uye-modal" onclick="this.classList.remove('acik')">
+  <div class="modal-kutu" onclick="event.stopPropagation()">
+    <div class="modal-baslik">
+      <span id="modal-baslik-metin">Giriş Yap</span>
+      <button class="modal-kapat" onclick="document.getElementById('uye-modal').classList.remove('acik')"><i class="fa-solid fa-times"></i></button>
+    </div>
+    <!-- Giriş formu -->
+    <div id="giris-form">
+      <div class="form-grup">
+        <label class="form-label">E-posta veya Kullanıcı Adı</label>
+        <input type="text" class="form-input" id="giris-email" placeholder="ornek@mail.com">
+      </div>
+      <div class="form-grup">
+        <label class="form-label">Şifre</label>
+        <input type="password" class="form-input" id="giris-sifre" placeholder="••••••••">
+      </div>
+      <button class="btn-kirmizi" onclick="uyeGiris()"><i class="fa-solid fa-sign-in-alt"></i> Giriş Yap</button>
+      <div class="modal-alt">Hesabın yok mu? <a href="#" onclick="uyeModalAc('kayit')">Kayıt Ol</a></div>
+    </div>
+    <!-- Kayıt formu -->
+    <div id="kayit-form" style="display:none">
+      <div class="form-grup">
+        <label class="form-label">Ad Soyad</label>
+        <input type="text" class="form-input" id="kayit-ad" placeholder="Ad Soyad">
+      </div>
+      <div class="form-grup">
+        <label class="form-label">E-posta</label>
+        <input type="email" class="form-input" id="kayit-email" placeholder="ornek@mail.com">
+      </div>
+      <div class="form-grup">
+        <label class="form-label">Şifre</label>
+        <input type="password" class="form-input" id="kayit-sifre" placeholder="En az 6 karakter">
+      </div>
+      <button class="btn-kirmizi" onclick="uyeKayit()"><i class="fa-solid fa-user-plus"></i> Kayıt Ol</button>
+      <div class="modal-alt">Zaten hesabın var mı? <a href="#" onclick="uyeModalAc('giris')">Giriş Yap</a></div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ═══════════════════════════════════════
+// GELHUP - ANA JAVASCRIPT
+// ═══════════════════════════════════════
+
+const SITE = {
+  apiBase: 'https://api.github.com/repos/GelHup/GelHup.github.io',
+  rawBase: 'https://raw.githubusercontent.com/GelHup/GelHup.github.io/main',
+  url: 'https://gelhup.github.io'
+};
+
+// ── Veri önbellek ──
+let _haberler = null;
+let _ayarlar = null;
+
+async function veriCek(dosya) {
+  try {
+    const r = await fetch(`${SITE.rawBase}/data/${dosya}?t=${Date.now()}`);
+    if (!r.ok) return null;
+    return await r.json();
+  } catch { return null; }
+}
+
+async function haberleriYukle() {
+  if (_haberler) return _haberler;
+  const d = await veriCek('haberler.json');
+  _haberler = d || { haberler: [] };
+  return _haberler;
+}
+
+async function ayarlariYukle() {
+  if (_ayarlar) return _ayarlar;
+  const d = await veriCek('ayarlar.json');
+  _ayarlar = d || {};
+  return _ayarlar;
+}
+
+// ── Küfür filtresi ──
+const YASAK = ['sik','amk','oç','bok','göt','pic','piç','sürt','bok','mk','oc','amına','götün','sikerim','amcık','orospu'];
+function kufurFiltre(metin) {
+  if (!metin) return '';
+  let s = metin;
+  YASAK.forEach(k => {
+    const re = new RegExp(k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'), 'gi');
+    s = s.replace(re, '*'.repeat(k.length));
+  });
+  return s;
+}
+
+// ── Zaman formatla ──
+function zamanFormatla(tarih) {
+  if (!tarih) return '';
+  const d = new Date(tarih);
+  const now = new Date();
+  const fark = Math.floor((now - d) / 1000);
+  if (fark < 60) return 'az önce';
+  if (fark < 3600) return Math.floor(fark/60) + ' dk önce';
+  if (fark < 86400) return Math.floor(fark/3600) + ' saat önce';
+  return d.toLocaleDateString('tr-TR', {day:'numeric',month:'long',year:'numeric'});
+}
+
+// ── Slug oluştur ──
+function slugOlustur(baslik) {
+  const harfler = {'ı':'i','İ':'i','ç':'c','Ç':'c','ş':'s','Ş':'s','ğ':'g','Ğ':'g','ü':'u','Ü':'u','ö':'o','Ö':'o'};
+  return baslik.toLowerCase().replace(/[ıİçÇşŞğĞüÜöÖ]/g, m => harfler[m]||m).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+}
+
+// ── Haber kartı HTML ──
+function haberKartHTML(h, buyuk = false) {
+  const slug = h.slug || slugOlustur(h.baslik || '');
+  const gorsel = h.gorsel || `https://picsum.photos/seed/${slug}/400/250`;
+  const kat = h.kategori || 'Genel';
+  const tarih = zamanFormatla(h.tarih);
+  return `
+  <div class="haber-kart" onclick="window.location='/haber/${slug}.html'">
+    <div class="haber-kart-gorsel">
+      <img src="${gorsel}" alt="${h.baslik||''}" loading="lazy" onerror="this.src='https://picsum.photos/seed/${Math.random()}/400/250'">
+      <span class="haber-kart-kategori">${kat}</span>
+    </div>
+    <div class="haber-kart-icerik">
+      <div class="haber-kart-baslik">${h.baslik||''}</div>
+      <div class="haber-kart-meta">
+        <span class="tarih"><i class="fa-regular fa-clock"></i>${tarih}</span>
+        <span class="okuma"><i class="fa-regular fa-eye"></i>${(h.goruntulenme||0).toLocaleString()}</span>
+      </div>
+    </div>
+  </div>`;
+}
+
+function haberListeKartHTML(h) {
+  const slug = h.slug || slugOlustur(h.baslik || '');
+  const gorsel = h.gorsel || `https://picsum.photos/seed/${slug}/90/65`;
+  return `
+  <div class="haber-liste-kart" onclick="window.location='/haber/${slug}.html'">
+    <div class="haber-liste-gorsel">
+      <img src="${gorsel}" alt="${h.baslik||''}" loading="lazy" onerror="this.src='https://picsum.photos/90/65'">
+    </div>
+    <div class="haber-liste-icerik">
+      <div class="haber-liste-baslik">${h.baslik||''}</div>
+      <div class="haber-liste-meta"><i class="fa-regular fa-clock"></i> ${zamanFormatla(h.tarih)}</div>
+    </div>
+  </div>`;
+}
+
+// ── Slider yükle ──
+async function sliderYukle() {
+  const data = await haberleriYukle();
+  const haberler = (data.haberler || []).filter(h => h.slider || h.one_cikan).slice(0,6);
+  const sliderEl = document.getElementById('slider');
+
+  if (!haberler.length) {
+    // Demo haberler
+    const demoHaberler = [
+      {baslik:'GelHup Haber - Güncel Haberler İçin Doğru Adres',kategori:'Genel',tarih:new Date().toISOString(),gorsel:'https://picsum.photos/seed/1/1200/500'},
+      {baslik:'Son Dakika: Önemli Gelişmeler Yaşanıyor',kategori:'Son Dakika',tarih:new Date().toISOString(),gorsel:'https://picsum.photos/seed/2/1200/500'},
+      {baslik:'Ekonomide Hareketli Günler',kategori:'Ekonomi',tarih:new Date().toISOString(),gorsel:'https://picsum.photos/seed/3/1200/500'},
+    ];
+    renderSlider(sliderEl, demoHaberler);
+    return;
+  }
+  renderSlider(sliderEl, haberler);
+}
+
+function renderSlider(el, haberler) {
+  el.innerHTML = haberler.map((h, i) => `
+    <div class="slide ${i===0?'aktif':''}" data-index="${i}">
+      <img src="${h.gorsel||'https://picsum.photos/seed/'+i+'/1200/500'}" alt="${h.baslik||''}" loading="${i===0?'eager':'lazy'}">
+      <div class="slide-overlay"></div>
+      <div class="slide-icerik">
+        <span class="slide-kategori">${h.kategori||'Genel'}</span>
+        <div class="slide-baslik"><a href="/haber/${h.slug||slugOlustur(h.baslik||'')}.html" style="color:#fff">${h.baslik||''}</a></div>
+        <div class="slide-meta">
+          <span><i class="fa-regular fa-clock"></i> ${zamanFormatla(h.tarih)}</span>
+          ${h.kaynak ? `<span><i class="fa-solid fa-link"></i> ${h.kaynak}</span>` : ''}
+        </div>
+      </div>
+    </div>
+  `).join('') + `
+    <div class="slider-nav">
+      <button class="slider-ok" onclick="sliderGit(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="slider-ok" onclick="sliderGit(1)"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+    <div class="slider-dots">${haberler.map((_,i)=>`<div class="slider-dot ${i===0?'aktif':''}" onclick="sliderGitDot(${i})"></div>`).join('')}</div>
+  `;
+
+  // Auto slider
+  if (haberler.length > 1) {
+    setInterval(() => sliderGit(1), 5000);
+  }
+}
+
+let sliderMevcut = 0;
+function sliderGit(yon) {
+  const slides = document.querySelectorAll('.slide');
+  const dots = document.querySelectorAll('.slider-dot');
+  if (!slides.length) return;
+  slides[sliderMevcut].classList.remove('aktif');
+  if (dots[sliderMevcut]) dots[sliderMevcut].classList.remove('aktif');
+  sliderMevcut = (sliderMevcut + yon + slides.length) % slides.length;
+  slides[sliderMevcut].classList.add('aktif');
+  if (dots[sliderMevcut]) dots[sliderMevcut].classList.add('aktif');
+}
+function sliderGitDot(i) { sliderGit(i - sliderMevcut); }
+
+// ── Öne çıkanlar ──
+async function oneCikanlarYukle() {
+  const data = await haberleriYukle();
+  const el = document.getElementById('one-cikanlar');
+  let haberler = (data.haberler||[]).filter(h => h.one_cikan || h.manset).slice(0,4);
+
+  if (!haberler.length) {
+    haberler = (data.haberler||[]).slice(0,4);
+  }
+
+  if (!haberler.length) {
+    el.innerHTML = '<div class="haber-yok">Henüz haber eklenmedi.</div>';
+    return;
+  }
+  el.innerHTML = haberler.map(h => haberKartHTML(h)).join('');
+}
+
+// ── Son dakika listesi ──
+async function sonDakikaYukle() {
+  const data = await haberleriYukle();
+  const el = document.getElementById('son-dakika-listesi');
+  const haberler = (data.haberler||[]).filter(h => h.kategori === 'Son Dakika' || h.son_dakika).slice(0,6);
+
+  if (!haberler.length) {
+    el.innerHTML = '<div class="haber-yok">Henüz haber yok.</div>';
+    return;
+  }
+  el.innerHTML = haberler.map(h => haberListeKartHTML(h)).join('');
+}
+
+// ── Kategori grid yükle ──
+async function kategoriGridYukle(kategori, elId, limit = 3) {
+  const data = await haberleriYukle();
+  const el = document.getElementById(elId);
+  if (!el) return;
+  const haberler = (data.haberler||[]).filter(h => h.kategori && h.kategori.toLowerCase() === kategori.toLowerCase()).slice(0, limit);
+
+  if (!haberler.length) {
+    el.innerHTML = '<div class="haber-yok">Haber yükleniyor...</div>';
+    return;
+  }
+  el.innerHTML = haberler.map(h => haberKartHTML(h)).join('');
+}
+
+// ── Sidebar yükle ──
+async function sidebarYukle() {
+  const data = await haberleriYukle();
+  const haberler = data.haberler || [];
+
+  // En çok okunan
+  const enCok = [...haberler].sort((a,b) => (b.goruntulenme||0) - (a.goruntulenme||0)).slice(0,7);
+  const enCokEl = document.getElementById('en-cok-liste');
+  if (enCokEl) {
+    enCokEl.innerHTML = enCok.length ? enCok.map((h,i) => `
+      <li class="en-cok-item" onclick="window.location='/haber/${h.slug||slugOlustur(h.baslik||'')}.html'">
+        <span class="en-cok-numara">${i+1}</span>
+        <div>
+          <div class="en-cok-baslik">${h.baslik||''}</div>
+          <div class="en-cok-meta"><i class="fa-regular fa-eye"></i> ${(h.goruntulenme||0).toLocaleString()} görüntülenme</div>
+        </div>
+      </li>`).join('') : '<li style="color:var(--metin3);font-size:.8rem;padding:.5rem 0">Henüz haber yok.</li>';
+  }
+
+  // Son haberler sidebar
+  const sonEl = document.getElementById('son-haberler-sidebar');
+  if (sonEl) {
+    const son = haberler.slice(0,5);
+    sonEl.innerHTML = son.length ? son.map(h => `
+      <div style="display:flex;gap:.6rem;margin-bottom:.6rem;cursor:pointer" onclick="window.location='/haber/${h.slug||slugOlustur(h.baslik||'')}.html'">
+        <img src="${h.gorsel||'https://picsum.photos/seed/'+Math.random()+'/60/45'}" style="width:60px;height:45px;object-fit:cover;border-radius:4px;flex-shrink:0" loading="lazy">
+        <div>
+          <div style="font-size:.78rem;font-weight:600;color:var(--metin);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${h.baslik||''}</div>
+          <div style="font-size:.68rem;color:var(--metin3);margin-top:.2rem">${zamanFormatla(h.tarih)}</div>
+        </div>
+      </div>`).join('') : '<div style="color:var(--metin3);font-size:.8rem">Henüz haber yok.</div>';
+  }
+}
+
+// ── Breaking news ticker ──
+async function breakingYukle() {
+  const data = await haberleriYukle();
+  const haberler = (data.haberler||[]).filter(h => h.son_dakika || h.kategori === 'Son Dakika').slice(0,10);
+  const ticker = document.getElementById('breaking-ticker');
+  if (!ticker) return;
+  if (!haberler.length) return;
+  const html = haberler.map(h => `<a href="/haber/${h.slug||slugOlustur(h.baslik||'')}.html">${h.baslik||''}</a>`).join('<span style="opacity:.4;padding:0 1rem">|</span>');
+  ticker.innerHTML = html + html; // 2 kez tekrar (sonsuz döngü için)
+}
+
+// ── Reklam alanlarını yükle ──
+async function reklamlariYukle() {
+  const ayarlar = await ayarlariYukle();
+  const reklamlar = ayarlar.reklamlar || {};
+
+  Object.entries(reklamlar).forEach(([id, html]) => {
+    const el = document.getElementById(id);
+    if (el && html) {
+      el.innerHTML = html;
+      el.style.minHeight = 'auto';
+    }
+  });
+}
+
+// ── Kategori filtrele ──
+async function katFiltrele(kat, btn) {
+  document.querySelectorAll('.kat-btn').forEach(b => b.classList.remove('aktif'));
+  btn.classList.add('aktif');
+
+  const data = await haberleriYukle();
+  const haberler = kat === 'hepsi'
+    ? (data.haberler||[])
+    : (data.haberler||[]).filter(h => h.kategori && slugOlustur(h.kategori) === kat);
+
+  const el = document.getElementById('one-cikanlar');
+  if (el) {
+    if (!haberler.length) { el.innerHTML = '<div class="haber-yok">Bu kategoride haber bulunamadı.</div>'; return; }
+    el.innerHTML = haberler.slice(0,4).map(h => haberKartHTML(h)).join('');
+  }
+}
+
+// ── Arama ──
+let aramaTimeout;
+async function aramaYap(q) {
+  clearTimeout(aramaTimeout);
+  aramaTimeout = setTimeout(async () => {
+    const el = document.getElementById('arama-sonuclar');
+    if (!q.trim()) { el.innerHTML = ''; return; }
+    const data = await haberleriYukle();
+    const sonuclar = (data.haberler||[]).filter(h =>
+      h.baslik && h.baslik.toLowerCase().includes(q.toLowerCase())
+    ).slice(0,8);
+    el.innerHTML = sonuclar.length
+      ? sonuclar.map(h => `<div onclick="window.location='/haber/${h.slug||slugOlustur(h.baslik||'')}.html'" style="padding:.5rem;cursor:pointer;border-radius:6px;display:flex;gap:.6rem;align-items:center;background:var(--bg3)"><img src="${h.gorsel||'https://picsum.photos/50/40'}" style="width:50px;height:40px;object-fit:cover;border-radius:4px;flex-shrink:0"><div style="font-size:.8rem;font-weight:600">${h.baslik}</div></div>`).join('')
+      : '<div style="color:var(--metin3);font-size:.82rem;text-align:center;padding:.5rem">Sonuç bulunamadı.</div>';
+  }, 300);
+}
+function aramaAc() { document.getElementById('arama-katman').classList.add('acik'); setTimeout(() => document.getElementById('arama-input').focus(), 100); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.getElementById('arama-katman').classList.remove('acik'); document.getElementById('uye-modal').classList.remove('acik'); }});
+
+// ── Tema ──
+function temaToggle() {
+  const cur = document.documentElement.getAttribute('data-tema');
+  const next = cur === 'koyu' ? 'acik' : 'koyu';
+  document.documentElement.setAttribute('data-tema', next);
+  localStorage.setItem('gelhup-tema', next);
+  const ikon = document.getElementById('tema-ikon');
+  if (ikon) ikon.className = next === 'koyu' ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+}
+// Init tema ikonu
+(function() {
+  const t = localStorage.getItem('gelhup-tema') || 'koyu';
+  const ikon = document.getElementById('tema-ikon');
+  if (ikon) ikon.className = t === 'koyu' ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+})();
+
+// ── Üye sistemi ──
+function uyeModalAc(tip) {
+  document.getElementById('uye-modal').classList.add('acik');
+  const giris = document.getElementById('giris-form');
+  const kayit = document.getElementById('kayit-form');
+  const baslik = document.getElementById('modal-baslik-metin');
+  if (tip === 'giris') { giris.style.display='block'; kayit.style.display='none'; baslik.textContent='Giriş Yap'; }
+  else { giris.style.display='none'; kayit.style.display='block'; baslik.textContent='Kayıt Ol'; }
+}
+
+function uyeGiris() {
+  const email = document.getElementById('giris-email').value;
+  const sifre = document.getElementById('giris-sifre').value;
+  if (!email || !sifre) { alert('Lütfen tüm alanları doldurun.'); return; }
+  // localStorage'a kaydet
+  const uyeler = JSON.parse(localStorage.getItem('gelhup-uyeler') || '[]');
+  const uye = uyeler.find(u => u.email === email && u.sifre === btoa(sifre));
+  if (uye) {
+    localStorage.setItem('gelhup-aktif-uye', JSON.stringify({ad:uye.ad,email:uye.email}));
+    document.getElementById('uye-modal').classList.remove('acik');
+    location.reload();
+  } else {
+    alert('E-posta veya şifre hatalı.');
+  }
+}
+
+function uyeKayit() {
+  const ad = document.getElementById('kayit-ad').value;
+  const email = document.getElementById('kayit-email').value;
+  const sifre = document.getElementById('kayit-sifre').value;
+  if (!ad || !email || !sifre) { alert('Lütfen tüm alanları doldurun.'); return; }
+  if (sifre.length < 6) { alert('Şifre en az 6 karakter olmalı.'); return; }
+  const uyeler = JSON.parse(localStorage.getItem('gelhup-uyeler') || '[]');
+  if (uyeler.find(u => u.email === email)) { alert('Bu e-posta zaten kayıtlı.'); return; }
+  uyeler.push({ad, email, sifre: btoa(sifre), tarih: new Date().toISOString()});
+  localStorage.setItem('gelhup-uyeler', JSON.stringify(uyeler));
+  localStorage.setItem('gelhup-aktif-uye', JSON.stringify({ad, email}));
+  document.getElementById('uye-modal').classList.remove('acik');
+  location.reload();
+}
+
+// Aktif üye kontrolü
+(function() {
+  const uye = JSON.parse(localStorage.getItem('gelhup-aktif-uye') || 'null');
+  const btn = document.querySelector('.uyegiris-btn');
+  if (uye && btn) {
+    btn.innerHTML = `<i class="fa-solid fa-user-check"></i><span>${uye.ad.split(' ')[0]}</span>`;
+    btn.onclick = function() { if (confirm('Çıkış yapmak istiyor musunuz?')) { localStorage.removeItem('gelhup-aktif-uye'); location.reload(); } };
+  }
+})();
+
+// ── Tarih göster ──
+(function() {
+  const el = document.getElementById('tarih-alan');
+  if (el) {
+    const d = new Date();
+    el.textContent = d.toLocaleDateString('tr-TR', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
+    el.style.display = 'block';
+  }
+})();
+
+// ── Tüm verileri yükle ──
+async function init() {
+  await Promise.all([
+    sliderYukle(),
+    oneCikanlarYukle(),
+    sonDakikaYukle(),
+    sidebarYukle(),
+    breakingYukle(),
+    reklamlariYukle(),
+    kategoriGridYukle('Siyaset', 'siyaset-grid', 3),
+    kategoriGridYukle('Ekonomi', 'ekonomi-grid', 3),
+    kategoriGridYukle('Spor', 'spor-grid', 4),
+    kategoriGridYukle('Magazin', 'magazin-grid', 4),
+  ]);
+}
+
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
