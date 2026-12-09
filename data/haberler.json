@@ -139,14 +139,20 @@
       "ozet": "Eltisinin içeceğine ilaç koymuştu: O eltinin cezası belli oldu",
       "icerik": "<p>Eltisinin içeceğine ilaç koymuştu: O eltinin cezası belli oldu</p><p><a href=\"https://www.sozcu.com.tr/eltisinin-icecegine-ilac-koymustu-o-eltinin-cezasi-belli-oldu-p388023\" target=\"_blank\" rel=\"noopener\">Devamı için: Sözcü</a></p>",
       "gorsel": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/eltijpeg-YgUaFRZrv0_pu_IkWgII3w.jpeg",
-      "kategori": "Siyaset",
+      "kategori": "Yaşam",
       "kaynak": "Sözcü",
       "kaynak_url": "https://www.sozcu.com.tr/eltisinin-icecegine-ilac-koymustu-o-eltinin-cezasi-belli-oldu-p388023",
       "tarih": "2026-12-09 06:28:00",
       "durum": "taslak",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": true,
+      "slider": true,
+      "son_dakika": true,
+      "manset": true,
+      "guncelleme": "2026-12-09T16:12:12.030Z"
     },
     {
       "id": "179681974344924",
