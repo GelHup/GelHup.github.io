@@ -303,25 +303,6 @@
       "goruntulenme": 0,
       "begeni": 0,
       "begenmeme": 0
-    },
-    {
-      "id": "1796819973",
-      "baslik": "TEST — Sistem Çalışıyor",
-      "slug": "test-sistem-calisiyor",
-      "ozet": "Bu bir test haberidir.",
-      "icerik": "<p>Test içeriği.</p>",
-      "gorsel": "https://picsum.photos/seed/test/800/400",
-      "kategori": "Genel",
-      "kaynak": "GelHup",
-      "tarih": "2024-12-09T10:00:00.000Z",
-      "durum": "yayinda",
-      "goruntulenme": 100,
-      "begeni": 5,
-      "begenmeme": 0,
-      "one_cikan": true,
-      "slider": true,
-      "son_dakika": false,
-      "manset": false
     }
   ]
 }
