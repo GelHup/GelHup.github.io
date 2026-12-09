@@ -577,15 +577,28 @@ async function yaz(yol, icerik, msg){
   const tok=getTok();
   if(!tok){ al('err','Token girilmedi! Genel Ayarlar > Token'); return false; }
   let sha=null;
-  try{ const m=await (await fetch(API+yol,{headers:{'Authorization':'token '+tok,'Accept':'application/vnd.github+json'}})).json(); if(m.sha) sha=m.sha; }catch{}
+  try{
+    const mRes=await fetch(API+yol,{headers:{'Authorization':'token '+tok,'Accept':'application/vnd.github+json'}});
+    const m=await mRes.json();
+    if(m.sha) sha=m.sha;
+  }catch(e){ console.log('SHA alma hatası:',e); }
   const enc=btoa(unescape(encodeURIComponent(JSON.stringify(icerik,null,2))));
   const body={message:msg||'admin: update '+yol,content:enc};
   if(sha) body.sha=sha;
   try{
     const r=await fetch(API+yol,{method:'PUT',headers:{'Authorization':'token '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
     const d=await r.json();
-    return !!d.commit;
-  }catch{ return false; }
+    console.log('API yanıtı:',d);
+    if(d.commit) return true;
+    // Hata mesajını göster
+    const errMsg = d.message || JSON.stringify(d);
+    al('err','GitHub hatası: '+errMsg.slice(0,120));
+    return false;
+  }catch(e){
+    console.error('Fetch hatası:',e);
+    al('err','Bağlantı hatası: '+e.message);
+    return false;
+  }
 }
 
 // ── ZAMAN ──
