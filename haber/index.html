@@ -31,7 +31,8 @@ button{font:inherit;cursor:pointer;border:none}
 /* NAV */
 .nav{position:sticky;top:0;z-index:200;background:rgba(15,15,15,.95);backdrop-filter:blur(14px);border-bottom:3px solid var(--k);padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
 [data-tema="acik"] .nav{background:rgba(255,255,255,.95)}
-.nav-logo{font-size:1.4rem;font-weight:900;color:var(--k)}
+.nav-logo{font-size:1.4rem;font-weight:900;color:var(--k);display:flex;align-items:center;gap:.5rem;text-decoration:none}
+[data-tema="koyu"] .nav-logo .logo-ad{color:#fff!important}
 .nav-sag{display:flex;align-items:center;gap:.6rem}
 .tema-btn{background:var(--bg3);border:1px solid var(--s);color:var(--m2);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;transition:all .2s}
 .tema-btn:hover{border-color:var(--k);color:var(--k)}
@@ -189,9 +190,14 @@ button{font:inherit;cursor:pointer;border:none}
 <body>
 
 <nav class="nav">
-  <a href="/" class="nav-logo">
-    <img src="/logo.png" alt="GelHupGitHup" style="height:40px;width:auto;object-fit:contain" onerror="this.style.display='none'">
-    <span style="font-size:1.1rem;font-weight:900"><span style="color:#111">GELHUP</span><span style="color:#cc0000">GITHUP</span></span>
+  <a href="/" class="nav-logo" style="display:flex;align-items:center;gap:.5rem;text-decoration:none">
+    <img src="/logo.png" alt="GelHupGitHup" style="height:44px;width:auto;object-fit:contain" onerror="this.style.display='none'">
+    <div style="display:flex;flex-direction:column;line-height:1.1">
+      <div style="font-size:1rem;font-weight:900;letter-spacing:-.01em">
+        <span style="color:#111">GELHUP</span><span style="color:#cc0000">GITHUP</span>
+      </div>
+      <div style="font-size:.52rem;letter-spacing:.1em;color:#888;text-transform:uppercase">HABER &amp; TEKNOLOJİ</div>
+    </div>
   </a>
   <div class="nav-sag">
     <button class="tema-btn" onclick="temaToggle()" id="tema-ikon-btn"><i class="fa-solid fa-moon" id="tema-ikon"></i></button>
