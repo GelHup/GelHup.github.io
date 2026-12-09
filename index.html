@@ -68,13 +68,15 @@ button{font:inherit;cursor:pointer;border:none;background:none}
 .top-bayrak img{width:100%;height:100%;object-fit:cover}
 
 /* ══ LOGO ══ */
-.logo-wrap{display:flex;align-items:center;gap:.5rem}
-.logo-img{height:50px;width:auto;object-fit:contain}
-.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-wrap{display:flex;align-items:center;gap:.6rem}
+.logo-img{height:52px;width:auto;object-fit:contain;display:block}
+.logo-text{display:none}  /* Metin gizli — sadece PNG göster */
 .logo-text-main{font-size:1.5rem;font-weight:900;letter-spacing:-.02em;line-height:1}
 .logo-text-main span:first-child{color:#111}
 [data-tema="koyu"] .logo-text-main span:first-child{color:#fff}
 .logo-text-main span:last-child{color:var(--k)}
+/* Logo koyu temada beyaz arka plan üzerinde görünsün */
+[data-tema="koyu"] .logo-img{filter:brightness(0) invert(1);}
 .logo-text-sub{font-size:.6rem;letter-spacing:.12em;color:var(--m3);text-transform:uppercase;display:flex;align-items:center;gap:.3rem;margin-top:.1rem}
 .logo-text-sub::before,.logo-text-sub::after{content:'';display:block;width:20px;height:1px;background:var(--m3)}
 
@@ -98,17 +100,17 @@ button{font:inherit;cursor:pointer;border:none;background:none}
 .wrap{max-width:var(--max);margin:0 auto;padding:.8rem 1rem 2rem}
 
 /* ══ SLIDER ALANI ══ */
-.slider-alan{display:grid;grid-template-columns:380px 1fr 380px;gap:3px;margin-bottom:3px;background:#111}
-@media(max-width:1000px){.slider-alan{grid-template-columns:1fr;gap:2px}}
+.slider-alan{display:grid;grid-template-columns:1fr 380px;gap:3px;margin-bottom:3px;background:#111}
+@media(max-width:900px){.slider-alan{grid-template-columns:1fr}}
 
 /* SOL - Büyük manşet slider */
 .sol-slider{position:relative;overflow:hidden}
 .sol-slide{position:absolute;inset:0;opacity:0;transition:opacity .5s}
 .sol-slide.on{opacity:1;position:relative}
-.sol-slide-bg{width:100%;height:380px;object-fit:cover;display:block}
+.sol-slide-bg{width:100%;height:420px;object-fit:cover;display:block}
 .sol-slide-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85) 0%,rgba(0,0,0,.2) 60%,transparent 100%)}
 .sol-slide.kirmizi-bg .sol-slide-bg{display:none}
-.sol-slide.kirmizi-bg .sol-slide-overlay{background:linear-gradient(135deg,#cc0000,#880000);position:relative;height:380px}
+.sol-slide.kirmizi-bg .sol-slide-overlay{background:linear-gradient(135deg,#cc0000,#880000);position:relative;height:420px}
 .sol-icerik{position:absolute;bottom:0;left:0;right:0;padding:1rem}
 .sol-kat{display:inline-block;background:var(--k);color:#fff;font-size:.62rem;font-weight:900;padding:.15rem .5rem;border-radius:2px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.4rem}
 .sol-baslik{font-size:1.4rem;font-weight:900;color:#fff;line-height:1.2;margin-bottom:.3rem}
@@ -133,7 +135,7 @@ button{font:inherit;cursor:pointer;border:none;background:none}
 .sag-slider{position:relative;overflow:hidden}
 .sag-slide{position:absolute;inset:0;opacity:0;transition:opacity .5s}
 .sag-slide.on{opacity:1;position:relative}
-.sag-slide img{width:100%;height:380px;object-fit:cover;display:block}
+.sag-slide img{width:100%;height:420px;object-fit:cover;display:block}
 .sag-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.8) 0%,rgba(0,0,0,.1) 50%,transparent 100%)}
 .sag-icerik{position:absolute;bottom:0;left:0;right:0;padding:1rem}
 .sag-kat{display:inline-block;background:var(--k);color:#fff;font-size:.62rem;font-weight:900;padding:.15rem .5rem;border-radius:2px;text-transform:uppercase;margin-bottom:.4rem}
@@ -304,8 +306,8 @@ button{font:inherit;cursor:pointer;border:none;background:none}
   <div class="top-bar">
     <div class="top-bar-in">
       <a href="/" class="logo-wrap">
-        <img src="logo.png" alt="GelHupGitHup" class="logo-img" onerror="this.style.display='none'">
-        <div class="logo-text">
+        <img src="/logo.png" alt="GelHupGitHup" class="logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="logo-text" style="flex-direction:column;line-height:1">
           <div class="logo-text-main"><span>GELHUP</span><span>GITHUP</span></div>
           <div class="logo-text-sub">HABER &amp; TEKNOLOJİ</div>
         </div>
@@ -346,11 +348,8 @@ button{font:inherit;cursor:pointer;border:none;background:none}
   <div class="sol-slider" id="sol-slider">
     <div class="ld"><i class="fa-solid fa-spinner spin"></i></div>
   </div>
-  <!-- ORTA -->
-  <div class="orta-slider" id="orta-slider">
-    <div class="orta-slide" style="background:#111;height:188px"></div>
-    <div class="orta-slide" style="background:#111;height:188px"></div>
-  </div>
+  <!-- ORTA - gizlendi -->
+  <div class="orta-slider" id="orta-slider" style="display:none"></div>
   <!-- SAĞ -->
   <div class="sag-slider" id="sag-slider">
     <div class="ld"><i class="fa-solid fa-spinner spin"></i></div>
