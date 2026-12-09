@@ -1,5 +1,5 @@
 {
-  "site_adi": "Gelhup Githup",
+  "site_adi": "GelHup",
   "site_url": "https://gelhup.github.io",
   "site_aciklama": "Türkiye'nin güncel haber platformu. Son dakika haberleri, yerel haberler, siyaset, ekonomi, magazin, spor.",
   "site_keywords": "son dakika haberleri, güncel haberler, yerel haberler, siyaset, ekonomi, magazin, spor, türkiye haberleri",
@@ -41,12 +41,12 @@
     "gsc": ""
   },
   "kunye": {
-    "yayin_adi": "GelHup GitHup",
+    "yayin_adi": "GelHup",
     "gyy": "",
-    "syim": "Gelip Gitmez",
+    "syim": "",
     "email": "kodmatik25@gmail.com",
     "tel": "",
     "adres": "Türkiye",
-    "hakkinda": "GelHupGithup , Türkiye'nin güncel haber platformudur."
+    "hakkinda": "GelHup, Türkiye'nin güncel haber platformudur."
   }
 }
