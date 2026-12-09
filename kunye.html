@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="acik">
+<head>
+<script>(function(){var t=localStorage.getItem('gelhup-tema')||'acik';document.documentElement.setAttribute('data-tema',t);})()</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Künye - GelHupGitHup</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--k:#cc0000;--bg:#f4f4f4;--bg2:#fff;--bg3:#f0f0f0;--s:rgba(0,0,0,.1);--s2:rgba(0,0,0,.06);--m:#111;--m2:#444;--m3:#888;--r:8px;--max:800px}
+[data-tema="koyu"]{--bg:#0f0f0f;--bg2:#1a1a1a;--bg3:#242424;--s:rgba(255,255,255,.08);--m:#f0f0f0;--m2:#aaa;--m3:#666}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--m);font-size:15px;line-height:1.7;min-height:100vh}
+a{color:var(--k)}button{font:inherit;cursor:pointer;border:none}
+.hdr{background:var(--bg2);border-bottom:3px solid var(--k);padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.logo{display:flex;align-items:center;gap:.5rem}.logo img{height:40px}
+.logo-t .ad{font-size:.95rem;font-weight:900}.logo-t .ad span:first-child{color:#111}[data-tema="koyu"] .logo-t .ad span:first-child{color:#fff}.logo-t .ad span:last-child{color:var(--k)}.logo-t .sub{font-size:.5rem;letter-spacing:.1em;color:var(--m3);text-transform:uppercase}
+.sag{display:flex;gap:.5rem}.btn{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .7rem;border-radius:var(--r);font-size:.75rem;font-weight:600;color:var(--m2);background:var(--bg3)}
+.wrap{max-width:var(--max);margin:2rem auto;padding:0 1rem 3rem}
+.h1{font-size:1.6rem;font-weight:900;margin-bottom:.3rem;display:flex;align-items:center;gap:.6rem}.h1 i{color:var(--k)}
+.alt{font-size:.88rem;color:var(--m3);margin-bottom:2rem;padding-bottom:1rem;border-bottom:1px solid var(--s)}
+.kart{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:1.5rem;margin-bottom:1rem}
+.tablo{width:100%;border-collapse:collapse;font-size:.88rem}
+.tablo tr{border-bottom:1px solid var(--s2)}.tablo tr:last-child{border-bottom:none}
+.tablo td{padding:.7rem .5rem;vertical-align:top}.tablo td:first-child{font-weight:700;color:var(--m2);width:220px;white-space:nowrap}
+.foot{background:#1a1a1a;color:#64748b;padding:1rem;text-align:center;font-size:.75rem;border-top:3px solid var(--k)}
+.foot a{color:#64748b}.foot a:hover{color:var(--k)}.fl{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.4rem}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <a href="/" class="logo"><img src="/logo.png" onerror="this.style.display='none'"><div class="logo-t"><div class="ad"><span>GELHUP</span><span>GITHUP</span></div><div class="sub">HABER & TEKNOLOJİ</div></div></a>
+  <div class="sag">
+    <button class="btn" onclick="document.documentElement.setAttribute('data-tema',document.documentElement.getAttribute('data-tema')==='acik'?'koyu':'acik');localStorage.setItem('gelhup-tema',document.documentElement.getAttribute('data-tema'))"><i class="fa-solid fa-circle-half-stroke"></i></button>
+    <a href="/" class="btn"><i class="fa-solid fa-house"></i> Ana Sayfa</a>
+  </div>
+</header>
+<div class="wrap">
+  <div class="h1"><i class="fa-solid fa-id-card"></i> Künye</div>
+  <p class="alt">GelHupGitHup yayın organına ait künye bilgileri.</p>
+  <div class="kart" id="kunye-icerik">
+    <table class="tablo">
+      <tr><td>Yayın Adı</td><td id="k-ad">GelHupGitHup</td></tr>
+      <tr><td>Yayın Türü</td><td>İnternet Haber Sitesi</td></tr>
+      <tr><td>Yayın Dili</td><td>Türkçe</td></tr>
+      <tr><td>Genel Yayın Yönetmeni</td><td id="k-gyy">—</td></tr>
+      <tr><td>Sorumlu Yazı İşleri Müdürü</td><td id="k-syim">—</td></tr>
+      <tr><td>İletişim E-posta</td><td id="k-email"><a href="mailto:iletisim@gelhup.github.io">iletisim@gelhup.github.io</a></td></tr>
+      <tr><td>Telefon</td><td id="k-tel">—</td></tr>
+      <tr><td>Adres</td><td id="k-adres">Türkiye</td></tr>
+      <tr><td>Web Adresi</td><td><a href="https://gelhup.github.io">gelhup.github.io</a></td></tr>
+      <tr><td>Yayın Tarihi</td><td>2024</td></tr>
+    </table>
+  </div>
+  <div class="kart">
+    <p id="k-hakkinda" style="font-size:.9rem;color:var(--m2)">GelHupGitHup, Türkiye'nin güncel haber ve teknoloji platformudur. Yerel haberlerden dünya gündemine geniş bir yelpazede haber sunmaktadır.</p>
+  </div>
+</div>
+<footer class="foot"><div>© 2024 GelHupGitHup</div><div class="fl"><a href="/">Ana Sayfa</a><a href="/hakkimizda.html">Hakkımızda</a><a href="/iletisim.html">İletişim</a><a href="/gizlilik.html">Gizlilik</a></div></footer>
+<script>
+fetch('https://raw.githubusercontent.com/GelHup/GelHup.github.io/main/data/ayarlar.json?t='+Date.now())
+  .then(r=>r.json()).then(a=>{
+    const k=a.kunye||{};
+    if(k.yayin_adi) document.getElementById('k-ad').textContent=k.yayin_adi;
+    if(k.gyy) document.getElementById('k-gyy').textContent=k.gyy;
+    if(k.syim) document.getElementById('k-syim').textContent=k.syim;
+    if(k.email) document.getElementById('k-email').innerHTML=`<a href="mailto:${k.email}">${k.email}</a>`;
+    if(k.tel) document.getElementById('k-tel').textContent=k.tel;
+    if(k.adres) document.getElementById('k-adres').textContent=k.adres;
+    if(k.hakkinda) document.getElementById('k-hakkinda').textContent=k.hakkinda;
+  }).catch(()=>{});
+</script>
+</body>
+</html>
