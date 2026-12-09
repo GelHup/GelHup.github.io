@@ -35,10 +35,13 @@
   },
   "seo": {
     "baslik": "GelHup - Son Dakika Haberleri | Güncel Haber",
-    "aciklama": "Türkiye'nin güncel haber platformu. Son dakika haberleri, yerel haberler, siyaset, ekonomi, magazin, spor.",
+    "aciklama": "Türkiye'nin güncel haber platformu. Son dakika, siyaset, ekonomi, spor, magazin.",
     "og_image": "https://gelhup.github.io/assets/og.jpg",
     "ga_id": "",
-    "gsc": ""
+    "gsc": "",
+    "sitemap_url": "https://gelhup.github.io/sitemap.xml",
+    "ping_google": true,
+    "ping_bing": true
   },
   "kunye": {
     "yayin_adi": "GelHup",
@@ -118,6 +121,9 @@
         "kat": "Gündem",
         "aktif": true
       }
-    ]
+    ],
+    "sahte_yorum_aktif": true,
+    "sahte_yorum_haber_basi": 3,
+    "groq_api_keyler": []
   }
 }
