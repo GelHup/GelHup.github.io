@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>GelHup Admin</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--k:#cc0000;--k2:#e60000;--bg:#0f0f0f;--bg2:#1a1a1a;--bg3:#242424;--s:rgba(255,255,255,.08);--s2:rgba(255,255,255,.05);--m:#f0f0f0;--m2:#aaa;--m3:#666;--r:8px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--m);font-size:14px;line-height:1.6;min-height:100vh}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;cursor:pointer}
+
+/* GİRİŞ */
+#giris{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:9999}
+.g-kutu{background:var(--bg2);border:1px solid var(--s);border-radius:14px;padding:2.5rem;width:min(380px,92vw);text-align:center}
+.g-logo{font-size:2rem;font-weight:900;color:var(--k);margin-bottom:.2rem}
+.g-alt{font-size:.78rem;color:var(--m3);margin-bottom:2rem;letter-spacing:.05em}
+.g-inp{width:100%;background:var(--bg3);border:1px solid var(--s);color:var(--m);padding:.7rem 1rem;border-radius:var(--r);font-size:.88rem;margin-bottom:.7rem;outline:none}
+.g-inp:focus{border-color:var(--k)}
+.g-btn{width:100%;background:var(--k);color:#fff;padding:.8rem;border-radius:var(--r);font-weight:800;font-size:.9rem;border:none;transition:all .2s}
+.g-btn:hover{background:var(--k2)}
+.g-err{color:#ff6b6b;font-size:.76rem;margin-top:.5rem;display:none}
+
+/* LAYOUT */
+#panel{display:none;min-height:100vh}
+.layout{display:flex}
+.sb{width:220px;background:var(--bg2);border-right:1px solid var(--s);flex-shrink:0;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column}
+.sb-logo{padding:1.1rem 1rem;border-bottom:1px solid var(--s);font-size:1rem;font-weight:900;color:var(--k);display:flex;align-items:center;gap:.5rem}
+.sb-menu{flex:1;padding:.4rem 0}
+.mg{font-size:.6rem;font-weight:800;color:var(--m3);text-transform:uppercase;letter-spacing:.1em;padding:.6rem 1rem .2rem}
+.mi{display:flex;align-items:center;gap:.7rem;padding:.55rem 1rem;color:var(--m2);cursor:pointer;border-left:3px solid transparent;font-size:.8rem;font-weight:500;transition:all .12s}
+.mi:hover{background:var(--bg3);color:var(--m)}
+.mi.on{background:rgba(204,0,0,.08);color:var(--k);border-left-color:var(--k);font-weight:700}
+.mi i{width:15px;text-align:center;font-size:.78rem}
+.sb-alt{padding:.7rem 1rem;border-top:1px solid var(--s);font-size:.7rem;color:var(--m3)}
+.main{flex:1;overflow-y:auto;min-width:0}
+.topbar{background:var(--bg2);border-bottom:1px solid var(--s);padding:.6rem 1.5rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}
+.tb-title{font-size:.9rem;font-weight:700}
+.tb-right{display:flex;align-items:center;gap:.5rem}
+.ib{background:var(--bg3);border:1px solid var(--s);color:var(--m2);width:30px;height:30px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:.75rem;transition:all .15s;border:none}
+.ib:hover{color:var(--k)}
+
+/* SAYFALAR */
+.pg{display:none;padding:1.4rem}
+.pg.on{display:block}
+
+/* STAT */
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:1.5rem}
+@media(max-width:900px){.sg{grid-template-columns:1fr 1fr}}
+.sk{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:1.1rem;position:relative;overflow:hidden}
+.sk::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--k)}
+.sk:nth-child(2)::before{background:#f39c12}
+.sk:nth-child(3)::before{background:#27ae60}
+.sk:nth-child(4)::before{background:#3498db}
+.sn{font-size:1.8rem;font-weight:900;line-height:1}
+.sl{font-size:.72rem;color:var(--m2);margin-top:.2rem}
+.sic{position:absolute;top:.8rem;right:.8rem;width:34px;height:34px;background:rgba(204,0,0,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--k);font-size:.8rem}
+.sk:nth-child(2) .sic{background:rgba(243,156,18,.1);color:#f39c12}
+.sk:nth-child(3) .sic{background:rgba(39,174,96,.1);color:#27ae60}
+.sk:nth-child(4) .sic{background:rgba(52,152,219,.1);color:#3498db}
+
+/* TABLO */
+.tw{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);overflow:hidden;margin-bottom:1rem}
+.th{padding:.75rem 1rem;border-bottom:1px solid var(--s);display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.th h3{font-size:.85rem;font-weight:700;display:flex;align-items:center;gap:.5rem}
+table{width:100%;border-collapse:collapse}
+th{padding:.5rem .8rem;text-align:left;font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:var(--m3);border-bottom:1px solid var(--s);font-weight:600;white-space:nowrap}
+td{padding:.55rem .8rem;border-bottom:1px solid var(--s2);font-size:.8rem;color:var(--m2);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(255,255,255,.02)}
+
+/* BADGE */
+.b{display:inline-flex;align-items:center;padding:.12rem .45rem;border-radius:3px;font-size:.62rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.by{background:rgba(39,174,96,.12);color:#27ae60;border:1px solid rgba(39,174,96,.2)}
+.bt{background:rgba(243,156,18,.12);color:#f39c12;border:1px solid rgba(243,156,18,.2)}
+.bb{background:rgba(52,152,219,.12);color:#3498db;border:1px solid rgba(52,152,219,.2)}
+.ba{background:rgba(255,255,255,.05);color:var(--m3);border:1px solid var(--s)}
+
+/* BUTON */
+.btn{display:inline-flex;align-items:center;gap:.35rem;padding:.45rem .9rem;border-radius:var(--r);font-size:.76rem;font-weight:700;cursor:pointer;border:none;transition:all .15s}
+.btn-p{background:var(--k);color:#fff}.btn-p:hover{background:var(--k2)}
+.btn-s{background:var(--bg3);color:var(--m2);border:1px solid var(--s)}.btn-s:hover{border-color:var(--k);color:var(--k)}
+.btn-d{background:rgba(231,76,60,.1);color:#e74c3c;border:1px solid rgba(231,76,60,.2)}.btn-d:hover{background:rgba(231,76,60,.18)}
+.btn-g{background:rgba(39,174,96,.1);color:#27ae60;border:1px solid rgba(39,174,96,.2)}.btn-g:hover{background:rgba(39,174,96,.18)}
+.btn-sm{padding:.28rem .55rem;font-size:.68rem}
+
+/* FORM */
+.fg{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.75rem}
+.fl{font-size:.72rem;font-weight:700;color:var(--m2)}
+.fc{background:var(--bg3);border:1px solid var(--s);color:var(--m);padding:.55rem .85rem;border-radius:var(--r);font-size:.8rem;width:100%;outline:none}
+.fc:focus{border-color:var(--k)}
+.fc::placeholder{color:var(--m3)}
+select.fc option{background:var(--bg2)}
+textarea.fc{resize:vertical;min-height:100px}
+.fb{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);padding:1.1rem;margin-bottom:1rem}
+.fb-t{font-size:.8rem;font-weight:700;padding-bottom:.6rem;border-bottom:1px solid var(--s);margin-bottom:.9rem;display:flex;align-items:center;gap:.4rem}
+.fb-t i{color:var(--k)}
+.fg2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+@media(max-width:768px){.fg2{grid-template-columns:1fr}}
+.fg2-full{grid-column:1/-1}
+.fh{font-size:.68rem;color:var(--m3)}
+
+/* EDITOR */
+.etb{background:var(--bg3);border:1px solid var(--s);border-bottom:none;border-radius:var(--r) var(--r) 0 0;padding:.35rem .5rem;display:flex;flex-wrap:wrap;gap:.25rem}
+.eb{background:none;border:1px solid transparent;color:var(--m2);padding:.25rem .45rem;border-radius:4px;font-size:.72rem}
+.eb:hover{background:var(--bg2);border-color:var(--s);color:var(--m)}
+#editor{background:var(--bg3);border:1px solid var(--s);color:var(--m);padding:.75rem;min-height:220px;border-radius:0 0 var(--r) var(--r);font-size:.83rem;line-height:1.75;outline:none}
+#editor:focus{border-color:var(--k)}
+
+/* TOGGLE */
+.tg{position:relative;width:38px;height:21px;flex-shrink:0}
+.tg input{opacity:0;width:0;height:0}
+.tgs{position:absolute;inset:0;background:var(--s);border-radius:21px;cursor:pointer;transition:.2s;border:1px solid var(--s)}
+.tgs::before{content:'';position:absolute;width:15px;height:15px;left:3px;top:2px;background:var(--m3);border-radius:50%;transition:.2s}
+.tg input:checked+.tgs{background:rgba(204,0,0,.3);border-color:rgba(204,0,0,.5)}
+.tg input:checked+.tgs::before{transform:translateX(17px);background:var(--k)}
+.tw2{display:flex;align-items:center;gap:.7rem}
+
+/* ALERT */
+.al{padding:.6rem 1rem;border-radius:var(--r);font-size:.78rem;font-weight:600;display:none;margin:0 1.4rem .5rem}
+.al.show{display:block}
+.al-ok{background:rgba(39,174,96,.12);border:1px solid rgba(39,174,96,.3);color:#27ae60}
+.al-err{background:rgba(231,76,60,.12);border:1px solid rgba(231,76,60,.3);color:#e74c3c}
+
+/* RSS GRID */
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.7rem;margin-top:.8rem}
+.rk{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);overflow:hidden;cursor:pointer;transition:all .12s;position:relative}
+.rk:hover{border-color:rgba(204,0,0,.3)}
+.rk.sel{border-color:var(--k);background:rgba(204,0,0,.05)}
+.rk img{width:100%;height:130px;object-fit:cover;display:block}
+.rk-body{padding:.6rem}
+.rk-kat{font-size:.6rem;font-weight:800;color:var(--k);text-transform:uppercase;margin-bottom:.2rem}
+.rk-title{font-size:.78rem;font-weight:700;color:var(--m);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rk-meta{font-size:.66rem;color:var(--m3);margin-top:.3rem}
+.rk-chk{position:absolute;top:.4rem;right:.4rem;width:20px;height:20px;background:var(--k);border-radius:50%;display:none;align-items:center;justify-content:center;color:#fff;font-size:.6rem}
+.rk.sel .rk-chk{display:flex}
+
+/* BEĞENİ */
+.brow{display:flex;align-items:center;gap:.7rem;padding:.55rem .75rem;border-radius:var(--r);background:var(--bg3);margin-bottom:.45rem}
+.bname{flex:1;font-size:.78rem;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bnum{width:75px;background:var(--bg2);border:1px solid var(--s);color:var(--m);padding:.28rem .5rem;border-radius:4px;font-size:.78rem;text-align:center;outline:none}
+.bnum:focus{border-color:var(--k)}
+
+/* SPIN */
+.spin{animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.ld{display:flex;align-items:center;justify-content:center;padding:2rem;color:var(--m3);gap:.5rem;font-size:.8rem}
+
+/* TOKEN UYARISI */
+.tok-uyari{background:rgba(243,156,18,.08);border:1px solid rgba(243,156,18,.2);border-radius:var(--r);padding:.8rem 1rem;font-size:.78rem;color:#f39c12;margin-bottom:1rem;display:flex;align-items:flex-start;gap:.5rem}
+</style>
+</head>
+<body>
+
+<!-- GİRİŞ -->
+<div id="giris">
+  <div class="g-kutu">
+    <div class="g-logo">GelHup</div>
+    <div class="g-alt">YÖNETİM PANELİ</div>
+    <input type="text" class="g-inp" id="g-k" placeholder="Kullanıcı adı" autocomplete="username">
+    <input type="password" class="g-inp" id="g-s" placeholder="Şifre" autocomplete="current-password" onkeydown="if(event.key==='Enter')giris()">
+    <button class="g-btn" onclick="giris()"><i class="fa-solid fa-lock-open"></i> Giriş Yap</button>
+    <div class="g-err" id="g-err">Kullanıcı adı veya şifre hatalı!</div>
+  </div>
+</div>
+
+<!-- PANEL -->
+<div id="panel" class="layout">
+  <!-- SIDEBAR -->
+  <div class="sb">
+    <div class="sb-logo"><i class="fa-solid fa-newspaper"></i> GelHup</div>
+    <nav class="sb-menu">
+      <div class="mg">Genel</div>
+      <div class="mi on" onclick="git('ozet')"><i class="fa-solid fa-gauge"></i> Özet</div>
+      <div class="mi" onclick="git('haberler')"><i class="fa-solid fa-newspaper"></i> Haberler</div>
+      <div class="mi" onclick="git('yeni')"><i class="fa-solid fa-plus"></i> Yeni Haber</div>
+      <div class="mi" onclick="git('rss')"><i class="fa-solid fa-rss"></i> RSS Çekici</div>
+      <div class="mg">İçerik</div>
+      <div class="mi" onclick="git('yorumlar')"><i class="fa-solid fa-comments"></i> Yorumlar</div>
+      <div class="mi" onclick="git('uyeler')"><i class="fa-solid fa-users"></i> Üyeler</div>
+      <div class="mi" onclick="git('begeni')"><i class="fa-solid fa-thumbs-up"></i> Beğeni/Görüntülenme</div>
+      <div class="mg">Yönetim</div>
+      <div class="mi" onclick="git('reklamlar')"><i class="fa-solid fa-rectangle-ad"></i> Reklam Alanları</div>
+      <div class="mi" onclick="git('seo')"><i class="fa-solid fa-chart-bar"></i> SEO Ayarları</div>
+      <div class="mi" onclick="git('gorsel')"><i class="fa-solid fa-palette"></i> Görsel/Renk</div>
+      <div class="mi" onclick="git('kunye')"><i class="fa-solid fa-id-card"></i> Künye</div>
+      <div class="mi" onclick="git('ayarlar')"><i class="fa-solid fa-gear"></i> Genel Ayarlar</div>
+    </nav>
+    <div class="sb-alt">
+      <div>GelHup Admin v1.0</div>
+      <a href="/" target="_blank" style="color:var(--k)">Siteyi Aç ↗</a>
+    </div>
+  </div>
+
+  <!-- ANA -->
+  <div class="main">
+    <div class="topbar">
+      <div class="tb-title" id="tb-t">Özet</div>
+      <div class="tb-right">
+        <button class="ib" onclick="sitefreshle()" title="Siteyi güncelle"><i class="fa-solid fa-rotate"></i></button>
+        <button class="ib" onclick="cikis()" title="Çıkış" style="color:#e74c3c"><i class="fa-solid fa-right-from-bracket"></i></button>
+      </div>
+    </div>
+
+    <div class="al al-ok" id="al-ok"></div>
+    <div class="al al-err" id="al-err"></div>
+
+    <!-- TOKEN UYARISI -->
+    <div class="tok-uyari" id="tok-uyari" style="margin:1rem 1.4rem 0;display:none">
+      <i class="fa-solid fa-triangle-exclamation"></i>
+      <div>GitHub Token girilmedi! <strong>Genel Ayarlar</strong> sayfasından token'ı girin. Token olmadan kayıt işlemleri yapılamaz.</div>
+    </div>
+
+    <!-- ÖZET -->
+    <div class="pg on" id="pg-ozet">
+      <div class="sg">
+        <div class="sk"><div class="sic"><i class="fa-solid fa-newspaper"></i></div><div class="sn" id="s-haber">0</div><div class="sl">Toplam Haber</div></div>
+        <div class="sk"><div class="sic"><i class="fa-solid fa-eye"></i></div><div class="sn" id="s-gorn">0</div><div class="sl">Toplam Görüntülenme</div></div>
+        <div class="sk"><div class="sic"><i class="fa-solid fa-comments"></i></div><div class="sn" id="s-yorum">0</div><div class="sl">Toplam Yorum</div></div>
+        <div class="sk"><div class="sic"><i class="fa-solid fa-users"></i></div><div class="sn" id="s-uye">0</div><div class="sl">Kayıtlı Üye</div></div>
+      </div>
+      <div class="tw">
+        <div class="th"><h3><i class="fa-solid fa-clock" style="color:var(--k)"></i> Son Haberler</h3><button class="btn btn-p btn-sm" onclick="git('yeni')"><i class="fa-solid fa-plus"></i> Yeni</button></div>
+        <table id="ozet-t"><tr><td class="ld" colspan="5"><i class="fa-solid fa-spinner spin"></i></td></tr></table>
+      </div>
+    </div>
+
+    <!-- HABERLER -->
+    <div class="pg" id="pg-haberler">
+      <div class="tw">
+        <div class="th">
+          <h3><i class="fa-solid fa-newspaper" style="color:var(--k)"></i> Tüm Haberler</h3>
+          <div style="display:flex;gap:.4rem;align-items:center;flex-wrap:wrap">
+            <input type="text" class="fc" id="h-ara" placeholder="Ara..." style="width:160px" oninput="hAra(this.value)">
+            <select class="fc" id="h-kat-f" style="width:120px" onchange="hAra()">
+              <option value="">Tümü</option>
+              <option>Son Dakika</option><option>Yerel</option><option>Siyaset</option>
+              <option>Ekonomi</option><option>Dünya</option><option>Spor</option>
+              <option>Magazin</option><option>Teknoloji</option><option>Sağlık</option>
+            </select>
+            <button class="btn btn-p btn-sm" onclick="git('yeni')"><i class="fa-solid fa-plus"></i> Yeni</button>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th>#</th><th>Başlık</th><th>Kategori</th><th>Tarih</th><th>Durum</th><th>İşlem</th></tr></thead>
+          <tbody id="h-tbody"><tr><td class="ld" colspan="6"><i class="fa-solid fa-spinner spin"></i></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- YENİ HABER -->
+    <div class="pg" id="pg-yeni">
+      <input type="hidden" id="edit-idx" value="-1">
+      <div style="display:grid;grid-template-columns:1fr 280px;gap:1rem">
+        <div>
+          <div class="fb">
+            <div class="fb-t"><i class="fa-solid fa-heading"></i> Haber Bilgileri</div>
+            <div class="fg"><label class="fl">Başlık *</label><input type="text" class="fc" id="hb" placeholder="Haber başlığını girin..." oninput="autoSlug(this.value)"></div>
+            <div class="fg"><label class="fl">URL Slug</label><input type="text" class="fc" id="hs" placeholder="haber-url"><div class="fh">gelhup.github.io/haber/<span id="slug-prv" style="color:var(--k)"></span>.html</div></div>
+            <div class="fg"><label class="fl">Özet / Spot</label><textarea class="fc" id="ho" rows="2" placeholder="Haberin kısa özeti (SEO için önemli)..."></textarea></div>
+          </div>
+          <div class="fb">
+            <div class="fb-t"><i class="fa-solid fa-align-left"></i> İçerik</div>
+            <div class="etb">
+              <button class="eb" onclick="ec('bold')"><i class="fa-solid fa-bold"></i></button>
+              <button class="eb" onclick="ec('italic')"><i class="fa-solid fa-italic"></i></button>
+              <button class="eb" onclick="ec('underline')"><i class="fa-solid fa-underline"></i></button>
+              <span style="border-left:1px solid var(--s);margin:0 .2rem"></span>
+              <button class="eb" onclick="document.execCommand('formatBlock',false,'h2')"><i class="fa-solid fa-heading"></i></button>
+              <button class="eb" onclick="document.execCommand('formatBlock',false,'h3')">H3</button>
+              <button class="eb" onclick="ec('insertUnorderedList')"><i class="fa-solid fa-list-ul"></i></button>
+              <button class="eb" onclick="ec('insertOrderedList')"><i class="fa-solid fa-list-ol"></i></button>
+              <button class="eb" onclick="eLink()"><i class="fa-solid fa-link"></i></button>
+              <button class="eb" onclick="document.getElementById('editor').innerHTML=''"><i class="fa-solid fa-trash"></i></button>
+            </div>
+            <div id="editor" contenteditable="true"></div>
+          </div>
+        </div>
+        <div>
+          <div class="fb">
+            <div class="fb-t"><i class="fa-solid fa-cog"></i> Ayarlar</div>
+            <div class="fg"><label class="fl">Kategori *</label>
+              <select class="fc" id="hk">
+                <option value="">Seçin...</option>
+                <option>Son Dakika</option><option>Yerel</option><option>Siyaset</option>
+                <option>Ekonomi</option><option>Dünya</option><option>Spor</option>
+                <option>Magazin</option><option>Teknoloji</option><option>Sağlık</option>
+                <option>Kültür-Sanat</option><option>Yaşam</option><option>Genel</option>
+              </select>
+            </div>
+            <div class="fg"><label class="fl">Durum</label>
+              <select class="fc" id="hd"><option value="yayinda">Yayında</option><option value="taslak">Taslak</option><option value="arsiv">Arşiv</option></select>
+            </div>
+            <div class="fg"><label class="fl">Görsel URL</label><input type="text" class="fc" id="hg" placeholder="https://..." oninput="gOnizle(this.value)"></div>
+            <div id="g-prv" style="display:none;margin-bottom:.5rem"><img id="g-prv-img" style="width:100%;border-radius:4px;max-height:110px;object-fit:cover"></div>
+            <div class="fg"><label class="fl">Kaynak / Yazar</label><input type="text" class="fc" id="hky" placeholder="Kaynak adı"></div>
+            <div class="fg"><label class="fl">Kaynak URL</label><input type="text" class="fc" id="hku" placeholder="https://kaynak.com"></div>
+            <div class="fg"><label class="fl">Etiketler</label><input type="text" class="fc" id="het" placeholder="etiket1, etiket2"></div>
+            <div class="fg"><label class="fl">Görüntülenme</label><input type="number" class="fc" id="hgr" value="0" min="0"><div class="fh">İstediğin değeri gir</div></div>
+            <div style="display:flex;flex-direction:column;gap:.5rem;margin:.7rem 0">
+              <label class="tw2"><span class="fl" style="margin:0;flex:1">Öne Çıkan</span><label class="tg"><input type="checkbox" id="hoc"><span class="tgs"></span></label></label>
+              <label class="tw2"><span class="fl" style="margin:0;flex:1">Slider'da Göster</span><label class="tg"><input type="checkbox" id="hsl"><span class="tgs"></span></label></label>
+              <label class="tw2"><span class="fl" style="margin:0;flex:1">Son Dakika</span><label class="tg"><input type="checkbox" id="hsd"><span class="tgs"></span></label></label>
+              <label class="tw2"><span class="fl" style="margin:0;flex:1">Manşet</span><label class="tg"><input type="checkbox" id="hms"><span class="tgs"></span></label></label>
+            </div>
+            <div style="display:flex;gap:.4rem">
+              <button class="btn btn-p" style="flex:1" onclick="hKaydet()"><i class="fa-solid fa-floppy-disk"></i> Kaydet</button>
+              <button class="btn btn-s btn-sm" onclick="hTemizle()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RSS -->
+    <div class="pg" id="pg-rss">
+      <div class="fb">
+        <div class="fb-t"><i class="fa-solid fa-rss"></i> RSS Kaynakları</div>
+        <div id="rss-list"></div>
+        <div style="display:flex;gap:.4rem;margin-bottom:.7rem;flex-wrap:wrap">
+          <input type="text" class="fc" id="rss-ad" placeholder="Kaynak adı" style="flex:1;min-width:120px">
+          <input type="text" class="fc" id="rss-url" placeholder="RSS URL" style="flex:2;min-width:200px">
+          <select class="fc" id="rss-kat" style="width:120px">
+            <option>Son Dakika</option><option>Siyaset</option><option>Ekonomi</option>
+            <option>Spor</option><option>Magazin</option><option>Teknoloji</option><option>Genel</option>
+          </select>
+          <button class="btn btn-s" onclick="rssEkle()"><i class="fa-solid fa-plus"></i> Ekle</button>
+        </div>
+        <button class="btn btn-p" onclick="rssCek()" id="rss-cek"><i class="fa-solid fa-download"></i> Haberleri Çek</button>
+      </div>
+      <div id="rss-sonuc" style="display:none">
+        <div class="fb">
+          <div class="fb-t"><i class="fa-solid fa-list"></i> Çekilen Haberler</div>
+          <div style="display:flex;gap:.4rem;align-items:center;flex-wrap:wrap;margin-bottom:.6rem">
+            <span id="rss-sec-say" style="font-size:.78rem;color:var(--m2)">0 seçili</span>
+            <button class="btn btn-g btn-sm" onclick="rssAktar()"><i class="fa-solid fa-check-double"></i> Seçilenleri Aktar</button>
+            <button class="btn btn-s btn-sm" onclick="rssTumSec()"><i class="fa-solid fa-check-square"></i> Tümünü Seç</button>
+          </div>
+          <div class="rg" id="rss-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- YORUMLAR -->
+    <div class="pg" id="pg-yorumlar">
+      <div class="tw">
+        <div class="th"><h3><i class="fa-solid fa-comments" style="color:var(--k)"></i> Yorumlar</h3>
+          <select class="fc" id="y-filtre" style="width:130px" onchange="yorumYukle()">
+            <option value="bekliyor">Bekleyenler</option>
+            <option value="onaylandi">Onaylananlar</option>
+            <option value="reddedildi">Reddedilenler</option>
+            <option value="hepsi">Tümü</option>
+          </select>
+        </div>
+        <table>
+          <thead><tr><th>Kullanıcı</th><th>Yorum</th><th>Haber</th><th>Tarih</th><th>Durum</th><th>İşlem</th></tr></thead>
+          <tbody id="y-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ÜYELER -->
+    <div class="pg" id="pg-uyeler">
+      <div class="tw">
+        <div class="th"><h3><i class="fa-solid fa-users" style="color:var(--k)"></i> Kayıtlı Üyeler</h3></div>
+        <table>
+          <thead><tr><th>#</th><th>Ad</th><th>E-posta</th><th>Kayıt</th><th>İşlem</th></tr></thead>
+          <tbody id="u-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- BEĞENİ -->
+    <div class="pg" id="pg-begeni">
+      <div class="fb">
+        <div class="fb-t"><i class="fa-solid fa-thumbs-up"></i> Beğeni / Görüntülenme Yönetimi</div>
+        <p style="font-size:.78rem;color:var(--m3);margin-bottom:.8rem">Her haberin sayaçlarını istediğin gibi ayarla.</p>
+        <div id="b-liste"><div class="ld"><i class="fa-solid fa-spinner spin"></i></div></div>
+        <button class="btn btn-p" style="margin-top:.8rem" onclick="bKaydet()"><i class="fa-solid fa-floppy-disk"></i> Kaydet</button>
+      </div>
+    </div>
+
+    <!-- REKLAMLAR -->
+    <div class="pg" id="pg-reklamlar">
+      <div class="fb">
+        <div class="fb-t"><i class="fa-solid fa-rectangle-ad"></i> Reklam Alanları</div>
+        <p style="font-size:.78rem;color:var(--m3);margin-bottom:.8rem">Her alana HTML/JS kodu yapıştırın (Google AdSense, banner vb.)</p>
+        <div class="fg"><label class="fl"><i class="fa-solid fa-rectangle-wide"></i> Üst Banner (728×90)</label><textarea class="fc" id="r-ust" rows="3" placeholder="<!-- AdSense veya banner kodu -->"></textarea></div>
+        <div class="fg"><label class="fl"><i class="fa-solid fa-square"></i> Sidebar 1 (300×250)</label><textarea class="fc" id="r-sb1" rows="3"></textarea></div>
+        <div class="fg"><label class="fl"><i class="fa-solid fa-square"></i> Sidebar 2 (300×250)</label><textarea class="fc" id="r-sb2" rows="3"></textarea></div>
+        <div class="fg"><label class="fl"><i class="fa-solid fa-rectangle-wide"></i> Orta Banner (728×90)</label><textarea class="fc" id="r-ort" rows="3"></textarea></div>
+        <div class="fg"><label class="fl"><i class="fa-solid fa-rectangle-wide"></i> Alt Banner (728×90)</label><textarea class="fc" id="r-alt" rows="3"></textarea></div>
+        <button class="btn btn-p" onclick="rKaydet()"><i class="fa-solid fa-floppy-disk"></i> Reklamları Kaydet</button>
+      </div>
+    </div>
+
+    <!-- SEO -->
+    <div class="pg" id="pg-seo">
+      <div class="fb">
+        <div class="fb-t"><i class="fa-solid fa-chart-bar"></i> SEO Ayarları</div>
+        <div class="fg2">
+          <div class="fg"><label class="fl">Site Başlığı</label><input type="text" class="fc" id="seo-bas" placeholder="GelHup - Son Dakika Haberleri"></div>
+          <div class="fg"><label class="fl">Kısa Başlık</label><input type="text" class="fc" id="seo-kisa" placeholder="GelHup"></div>
+          <div class="fg fg2-full"><label class="fl">Meta Description</label><textarea class="fc" id="seo-acik" rows="2" placeholder="Site açıklaması (160 karakter)"></textarea></div>
+          <div class="fg fg2-full"><label class="fl">Anahtar Kelimeler</label><input type="text" class="fc" id="seo-kw" placeholder="son dakika haberleri, güncel haberler, ..."></div>
+          <div class="fg"><label class="fl">Google Analytics ID</label><input type="text" class="fc" id="seo-ga" placeholder="G-XXXXXXXXXX"></div>
+          <div class="fg"><label class="fl">Search Console Kodu</label><input type="text" class="fc" id="seo-gsc" placeholder="Doğrulama kodu"></div>
+          <div class="fg fg2-full"><label class="fl">OG Image URL</label><input type="text" class="fc" id="seo-og" placeholder="https://gelhup.github.io/assets/og.jpg"></div>
+        </div>
+        <button class="btn btn-p" onclick="seoKaydet()"><i class="fa-solid fa-floppy-disk"></i> SEO Ayarlarını Kaydet</button>
+      </div>
+    </div>
+
+    <!-- GÖRSEL -->
+    <div class="pg" id="pg-gorsel">
+      <div class="fb">
+        <div class="fb-t"><i class="fa-solid fa-palette"></i> Renk ve Görsel Ayarları</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.7rem;margin-bottom:1rem">
+          <div class="fg"><label class="fl">Ana Renk</label><input type="color" class="fc" id="c-ana" value="#cc0000" style="height:40px;padding:.2rem" oninput="cOnizle('--k',this.value)"></div>
+          <div class="fg"><label class="fl">Arka Plan</label><input type="color" class="fc" id="c-bg" value="#0f0f0f" style="height:40px;padding:.2rem" oninput="cOnizle('--bg',this.value)"></div>
+          <div class="fg"><label class="fl">Kart Rengi</label><input type="color" class="fc" id="c-bg2" value="#1a1a1a" style="height:40px;padding:.2rem" oninput="cOnizle('--bg2',this.value)"></div>
+          <div class="fg"><label class="fl">Metin Rengi</label><input type="color" class="fc" id="c-m" value="#f0f0f0" style="height:40px;padding:.2rem" oninput="cOnizle('--m',this.value)"></div>
+        </div>
+        <div class="fg"><label class="fl">Logo URL</label><input type="text" class="fc" id="g-logo" placeholder="https://..."></div>
+        <div class="fg"><label class="fl">Favicon URL</label><input type="text" class="fc" id="g-fav" placeholder="https://..."></div>
+        <button class="btn btn-p" onclick="gorselKaydet()"><i class="fa-solid fa-floppy-disk"></i> Görsel Ayarları Kaydet</button>
+      </div>
+    </div>
+
+    <!-- KÜNYE -->
+    <div class="pg" id="pg-kunye">
+      <div class="fb">
+        <div class="fb-t"><i class="fa-solid fa-id-card"></i> Künye Bilgileri</div>
+        <div class="fg2">
+          <div class="fg"><label class="fl">Yayın Adı</label><input type="text" class="fc" id="kn-ad" placeholder="GelHup"></div>
+          <div class="fg"><label class="fl">Genel Yayın Yönetmeni</label><input type="text" class="fc" id="kn-gyy" placeholder="Ad Soyad"></div>
+          <div class="fg"><label class="fl">Sorumlu Yazı İşleri Müdürü</label><input type="text" class="fc" id="kn-syim" placeholder="Ad Soyad"></div>
+          <div class="fg"><label class="fl">İletişim E-posta</label><input type="text" class="fc" id="kn-email" placeholder="info@gelhup.com"></div>
+          <div class="fg"><label class="fl">Telefon</label><input type="text" class="fc" id="kn-tel" placeholder="+90 212 ..."></div>
+          <div class="fg"><label class="fl">Adres</label><input type="text" class="fc" id="kn-adr" placeholder="İstanbul, Türkiye"></div>
+          <div class="fg fg2-full"><label class="fl">Hakkımızda</label><textarea class="fc" id="kn-hak" rows="4"></textarea></div>
+        </div>
+        <button class="btn btn-p" onclick="kunyeKaydet()"><i class="fa-solid fa-floppy-disk"></i> Künyeyi Kaydet</button>
+      </div>
+    </div>
+
+    <!-- GENEL AYARLAR -->
+    <div class="pg" id="pg-ayarlar">
+      <div class="fb">
+        <div class="fb-t"><i class="fa-solid fa-gear"></i> Genel Ayarlar</div>
+        <div class="fg2">
+          <div class="fg"><label class="fl">Site Adı</label><input type="text" class="fc" id="a-ad" placeholder="GelHup"></div>
+          <div class="fg"><label class="fl">Site URL</label><input type="text" class="fc" id="a-url" value="https://gelhup.github.io"></div>
+          <div class="fg"><label class="fl">İletişim E-posta</label><input type="text" class="fc" id="a-email"></div>
+          <div class="fg"><label class="fl">Yorum Limiti (haber başına)</label><input type="number" class="fc" id="a-ylim" value="100"></div>
+          <div class="fg fg2-full"><label class="fl">Küfür Filtresi (virgülle ayır)</label><textarea class="fc" id="a-kufur" rows="2" placeholder="kelime1, kelime2, ..."></textarea></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.6rem;margin:.8rem 0">
+          <label class="tw2"><span class="fl" style="flex:1;margin:0">Yorum moderasyonu</span><label class="tg"><input type="checkbox" id="a-mod" checked><span class="tgs"></span></label></label>
+          <label class="tw2"><span class="fl" style="flex:1;margin:0">Üye kaydı açık</span><label class="tg"><input type="checkbox" id="a-kyt" checked><span class="tgs"></span></label></label>
+          <label class="tw2"><span class="fl" style="flex:1;margin:0">Breaking news bandı</span><label class="tg"><input type="checkbox" id="a-brk" checked><span class="tgs"></span></label></label>
+        </div>
+
+        <!-- GitHub Token -->
+        <div class="fb-t" style="margin-top:1rem"><i class="fa-brands fa-github"></i> GitHub Token (Kayıt için gerekli)</div>
+        <div class="fg"><label class="fl">Personal Access Token</label><input type="password" class="fc" id="a-tok" placeholder="ghp_..."><div class="fh">Token sadece bu tarayıcıda saklanır, hiçbir yere gönderilmez.</div></div>
+        <button class="btn btn-g btn-sm" onclick="tokKaydet()" style="margin-bottom:1rem"><i class="fa-solid fa-key"></i> Token'ı Kaydet</button>
+
+        <!-- Şifre değiştir -->
+        <div class="fb-t"><i class="fa-solid fa-lock"></i> Admin Şifresi Değiştir</div>
+        <div class="fg2">
+          <div class="fg"><label class="fl">Mevcut Şifre</label><input type="password" class="fc" id="a-eski"></div>
+          <div class="fg"><label class="fl">Yeni Şifre</label><input type="password" class="fc" id="a-yeni"></div>
+        </div>
+        <div style="display:flex;gap:.4rem">
+          <button class="btn btn-p" onclick="ayarKaydet()"><i class="fa-solid fa-floppy-disk"></i> Ayarları Kaydet</button>
+          <button class="btn btn-s" onclick="sifreDeg()"><i class="fa-solid fa-key"></i> Şifreyi Güncelle</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+// ════════════════════════════════════════
+// GELHUP ADMIN JS
+// ════════════════════════════════════════
+const REPO = 'GelHup/GelHup.github.io';
+const API  = 'https://api.github.com/repos/' + REPO + '/contents/';
+const RAW  = 'https://raw.githubusercontent.com/' + REPO + '/main/';
+
+// ── AUTH ──
+function hsh(s){ let h=0; for(let i=0;i<s.length;i++){h=((h<<5)-h)+s.charCodeAt(i);h|=0;} return Math.abs(h).toString(36); }
+const DEF_HASH = hsh('adminCapraz903Ates');
+
+function giris(){
+  const k=document.getElementById('g-k').value.trim();
+  const s=document.getElementById('g-s').value;
+  let ok = k==='admin' && s==='Capraz903Ates';
+  const ks = localStorage.getItem('gh-adm-sifre');
+  if(ks) ok = ok || (k==='admin' && hsh(s)===ks);
+  if(ok){
+    localStorage.setItem('gh-adm-ses',JSON.stringify({exp:Date.now()+8*3600000}));
+    document.getElementById('giris').style.display='none';
+    document.getElementById('panel').style.display='flex';
+    init();
+  } else {
+    const e=document.getElementById('g-err'); e.style.display='block';
+    document.getElementById('g-s').value='';
+    setTimeout(()=>e.style.display='none',3000);
+  }
+}
+
+function cikis(){ localStorage.removeItem('gh-adm-ses'); location.reload(); }
+
+function tokKaydet(){
+  const t=document.getElementById('a-tok').value.trim();
+  if(!t){ alert('Token girin!'); return; }
+  localStorage.setItem('gh-tok', btoa(t));
+  document.getElementById('tok-uyari').style.display='none';
+  al('ok','Token kaydedildi!');
+}
+
+function getTok(){ const t=localStorage.getItem('gh-tok'); return t?atob(t):null; }
+
+function sifreDeg(){
+  const eski=document.getElementById('a-eski').value;
+  const yeni=document.getElementById('a-yeni').value;
+  if(!eski||!yeni){ al('err','Her iki alanı da doldurun'); return; }
+  let ok = eski==='Capraz903Ates';
+  const ks=localStorage.getItem('gh-adm-sifre');
+  if(ks) ok=ok||(hsh(eski)===ks);
+  if(!ok){ al('err','Mevcut şifre hatalı'); return; }
+  localStorage.setItem('gh-adm-sifre',hsh(yeni));
+  al('ok','Şifre güncellendi!');
+  document.getElementById('a-eski').value='';
+  document.getElementById('a-yeni').value='';
+}
+
+// ── SAYFA ──
+const TITLES = {ozet:'Özet',haberler:'Haberler',yeni:'Yeni Haber',rss:'RSS Çekici',yorumlar:'Yorumlar',uyeler:'Üyeler',begeni:'Beğeni Yönetimi',reklamlar:'Reklam Alanları',seo:'SEO Ayarları',gorsel:'Görsel Ayarlar',kunye:'Künye',ayarlar:'Genel Ayarlar'};
+
+function git(id){
+  document.querySelectorAll('.pg').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('.mi').forEach(m=>m.classList.remove('on'));
+  const pg=document.getElementById('pg-'+id); if(pg) pg.classList.add('on');
+  const mi=document.querySelector(`.mi[onclick*="${id}"]`); if(mi) mi.classList.add('on');
+  document.getElementById('tb-t').textContent=TITLES[id]||id;
+  if(id==='haberler') hTabloYukle();
+  if(id==='yorumlar') yorumYukle();
+  if(id==='uyeler')   uyeYukle();
+  if(id==='begeni')   bYukle();
+  if(id==='reklamlar') rYukle();
+  if(id==='seo')      seoYukle();
+  if(id==='gorsel')   gorselYukle();
+  if(id==='kunye')    kunyeYukle();
+  if(id==='ayarlar')  ayarYukle();
+  if(id==='rss')      rssListeYukle();
+}
+
+function al(t,m){ const e=document.getElementById('al-'+t); e.textContent=m; e.classList.add('show'); setTimeout(()=>e.classList.remove('show'),4000); }
+
+// ── VERİ ──
+let _hbr=null, _ayr=null, _yor=null;
+
+async function raw(f){ try{ const r=await fetch(RAW+'data/'+f+'?t='+Date.now()); return r.ok?await r.json():null; }catch{return null;} }
+
+async function hbrYukle(){ if(!_hbr) _hbr=await raw('haberler.json')||{haberler:[]}; return _hbr; }
+async function ayrYukle(){ if(!_ayr) _ayr=await raw('ayarlar.json')||{}; return _ayr; }
+async function yorYukle(){ if(!_yor) _yor=await raw('yorumlar.json')||{yorumlar:[]}; return _yor; }
+
+async function yaz(yol, icerik, msg){
+  const tok=getTok();
+  if(!tok){ al('err','Token girilmedi! Genel Ayarlar > Token'); return false; }
+  let sha=null;
+  try{ const m=await (await fetch(API+yol,{headers:{'Authorization':'token '+tok,'Accept':'application/vnd.github+json'}})).json(); if(m.sha) sha=m.sha; }catch{}
+  const enc=btoa(unescape(encodeURIComponent(JSON.stringify(icerik,null,2))));
+  const body={message:msg||'admin: update '+yol,content:enc};
+  if(sha) body.sha=sha;
+  try{
+    const r=await fetch(API+yol,{method:'PUT',headers:{'Authorization':'token '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
+    const d=await r.json();
+    return !!d.commit;
+  }catch{ return false; }
+}
+
+// ── ZAMAN ──
+function zf(t){ if(!t) return ''; const d=new Date(t),now=new Date(),f=Math.floor((now-d)/1000); if(f<60) return 'az önce'; if(f<3600) return Math.floor(f/60)+' dk önce'; if(f<86400) return Math.floor(f/3600)+' sa önce'; return d.toLocaleDateString('tr-TR',{day:'numeric',month:'short',year:'numeric'}); }
+
+// ── ÖZET ──
+async function ozetYukle(){
+  const d=await hbrYukle(), h=d.haberler||[];
+  document.getElementById('s-haber').textContent=h.length;
+  document.getElementById('s-gorn').textContent=h.reduce((a,x)=>a+(x.goruntulenme||0),0).toLocaleString();
+  const y=await yorYukle(); document.getElementById('s-yorum').textContent=(y.yorumlar||[]).length;
+  const u=JSON.parse(localStorage.getItem('gelhup-uyeler')||'[]'); document.getElementById('s-uye').textContent=u.length;
+  const tbody=document.getElementById('ozet-t');
+  const son=[...h].reverse().slice(0,10);
+  tbody.innerHTML='<thead><tr><th>Görsel</th><th>Başlık</th><th>Kategori</th><th>Tarih</th><th>Durum</th></tr></thead><tbody>'+son.map(x=>`<tr><td><img src="${x.gorsel||''}" style="width:48px;height:34px;object-fit:cover;border-radius:4px" onerror="this.style.display='none'"></td><td style="max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.78rem;font-weight:600">${x.baslik||''}</td><td><span class="b bb">${x.kategori||''}</span></td><td style="font-size:.7rem;color:var(--m3)">${zf(x.tarih)}</td><td><span class="b ${x.durum==='yayinda'?'by':'bt'}">${x.durum||'yayında'}</span></td></tr>`).join('')+'</tbody>';
+}
+
+// ── HABERLER TABLO ──
+async function hTabloYukle(){
+  const d=await hbrYukle(), h=[...d.haberler||[]].reverse();
+  const tbody=document.getElementById('h-tbody');
+  if(!h.length){ tbody.innerHTML='<tr><td colspan="6" class="ld">Henüz haber yok.</td></tr>'; return; }
+  tbody.innerHTML=h.map((x,i)=>{
+    const ri=d.haberler.length-1-i;
+    return `<tr><td style="color:var(--m3);font-size:.7rem">${ri+1}</td><td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.8rem;font-weight:600">${x.baslik||''}</td><td><span class="b bb">${x.kategori||''}</span></td><td style="font-size:.7rem;color:var(--m3)">${zf(x.tarih)}</td><td><span class="b ${x.durum==='yayinda'?'by':x.durum==='taslak'?'bt':'ba'}">${x.durum||'yayında'}</span></td><td><div style="display:flex;gap:.25rem"><button class="btn btn-s btn-sm" onclick="hDuz(${ri})"><i class="fa-solid fa-pen"></i></button><button class="btn btn-d btn-sm" onclick="hSil(${ri})"><i class="fa-solid fa-trash"></i></button></div></td></tr>`;
+  }).join('');
+}
+
+function hAra(q){
+  document.querySelectorAll('#h-tbody tr').forEach(r=>{
+    r.style.display=(!q||r.textContent.toLowerCase().includes(q.toLowerCase()))?'':'none';
+  });
+}
+
+// ── SLUG ──
+function autoSlug(v){
+  const m={'ı':'i','İ':'i','ç':'c','Ç':'c','ş':'s','Ş':'s','ğ':'g','Ğ':'g','ü':'u','Ü':'u','ö':'o','Ö':'o'};
+  const s=v.toLowerCase().replace(/[ıİçÇşŞğĞüÜöÖ]/g,c=>m[c]||c).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  document.getElementById('hs').value=s;
+  document.getElementById('slug-prv').textContent=s;
+}
+function gOnizle(u){ if(u){ document.getElementById('g-prv').style.display='block'; document.getElementById('g-prv-img').src=u; } else document.getElementById('g-prv').style.display='none'; }
+
+// ── HABER KAYDET ──
+async function hKaydet(){
+  const bas=document.getElementById('hb').value.trim();
+  if(!bas){ al('err','Başlık zorunlu!'); return; }
+  const d=await hbrYukle();
+  const idx=parseInt(document.getElementById('edit-idx').value);
+  const hbr={
+    baslik:bas, slug:document.getElementById('hs').value||bas.toLowerCase().replace(/\s+/g,'-'),
+    ozet:document.getElementById('ho').value, icerik:document.getElementById('editor').innerHTML,
+    kategori:document.getElementById('hk').value, durum:document.getElementById('hd').value,
+    gorsel:document.getElementById('hg').value, kaynak:document.getElementById('hky').value,
+    kaynak_url:document.getElementById('hku').value,
+    etiketler:document.getElementById('het').value.split(',').map(e=>e.trim()).filter(Boolean),
+    goruntulenme:parseInt(document.getElementById('hgr').value)||0,
+    begeni:0, begenmeme:0,
+    one_cikan:document.getElementById('hoc').checked, slider:document.getElementById('hsl').checked,
+    son_dakika:document.getElementById('hsd').checked, manset:document.getElementById('hms').checked,
+    tarih:idx>=0?(d.haberler[idx].tarih||new Date().toISOString()):new Date().toISOString(),
+    guncelleme:new Date().toISOString()
+  };
+  if(idx>=0){ d.haberler[idx]={...d.haberler[idx],...hbr}; }
+  else{ hbr.id=Date.now().toString(); d.haberler.push(hbr); }
+  _hbr=d;
+  const ok=await yaz('data/haberler.json',d,`haber: ${idx>=0?'güncelle':'ekle'} - ${bas}`);
+  if(ok){ al('ok',idx>=0?'Haber güncellendi!':'Haber eklendi!'); hTemizle(); git('haberler'); }
+  else al('err','Kayıt başarısız. Token kontrol et!');
+}
+
+function hTemizle(){
+  ['hb','hs','ho','hg','hky','hku','het'].forEach(id=>{const e=document.getElementById(id);if(e)e.value='';});
+  document.getElementById('hgr').value='0';
+  document.getElementById('editor').innerHTML='';
+  document.getElementById('hk').value='';
+  document.getElementById('hd').value='yayinda';
+  ['hoc','hsl','hsd','hms'].forEach(id=>{const e=document.getElementById(id);if(e)e.checked=false;});
+  document.getElementById('edit-idx').value='-1';
+  document.getElementById('slug-prv').textContent='';
+  document.getElementById('g-prv').style.display='none';
+}
+
+async function hDuz(idx){
+  const d=await hbrYukle(), h=d.haberler[idx]; if(!h) return;
+  document.getElementById('hb').value=h.baslik||'';
+  document.getElementById('hs').value=h.slug||'';
+  document.getElementById('ho').value=h.ozet||'';
+  document.getElementById('editor').innerHTML=h.icerik||'';
+  document.getElementById('hk').value=h.kategori||'';
+  document.getElementById('hd').value=h.durum||'yayinda';
+  document.getElementById('hg').value=h.gorsel||'';
+  document.getElementById('hky').value=h.kaynak||'';
+  document.getElementById('hku').value=h.kaynak_url||'';
+  document.getElementById('het').value=(h.etiketler||[]).join(', ');
+  document.getElementById('hgr').value=h.goruntulenme||0;
+  ['hoc','hsl','hsd','hms'].forEach((id,i)=>{const e=document.getElementById(id);if(e)e.checked=!![h.one_cikan,h.slider,h.son_dakika,h.manset][i];});
+  document.getElementById('edit-idx').value=idx;
+  document.getElementById('slug-prv').textContent=h.slug||'';
+  if(h.gorsel){ document.getElementById('g-prv').style.display='block'; document.getElementById('g-prv-img').src=h.gorsel; }
+  git('yeni');
+}
+
+async function hSil(idx){
+  if(!confirm('Bu haberi silmek istiyor musunuz?')) return;
+  const d=await hbrYukle();
+  d.haberler.splice(idx,1); _hbr=d;
+  const ok=await yaz('data/haberler.json',d,'haber: sil');
+  if(ok){ al('ok','Haber silindi.'); hTabloYukle(); }
+  else al('err','Silme başarısız.');
+}
+
+// ── EDITOR ──
+function ec(c){ document.getElementById('editor').focus(); document.execCommand(c,false,null); }
+function eLink(){ const u=prompt('URL:'); if(u){ document.getElementById('editor').focus(); document.execCommand('createLink',false,u); } }
+
+// ── RSS ──
+const RSS_DEF=[
+  {ad:'TRT Haber',url:'https://www.trthaber.com/sondakika.rss',kat:'Son Dakika'},
+  {ad:'NTV',url:'https://www.ntv.com.tr/son-dakika.rss',kat:'Son Dakika'},
+  {ad:'Sözcü',url:'https://www.sozcu.com.tr/rss/gundem.xml',kat:'Siyaset'},
+  {ad:'Hürriyet',url:'https://www.hurriyet.com.tr/rss/gundem',kat:'Gündem'},
+  {ad:'Milliyet',url:'https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml',kat:'Gündem'},
+];
+
+function rssListeYukle(){
+  const list=JSON.parse(localStorage.getItem('gh-rss-list')||'null')||RSS_DEF;
+  document.getElementById('rss-list').innerHTML=list.map((r,i)=>`
+    <div style="display:flex;gap:.5rem;align-items:center;background:var(--bg3);border:1px solid var(--s2);border-radius:var(--r);padding:.5rem .7rem;margin-bottom:.4rem">
+      <span style="flex:1;font-size:.8rem;font-weight:700"><i class="fa-solid fa-rss" style="color:var(--k)"></i> ${r.ad}</span>
+      <span style="flex:2;font-size:.7rem;color:var(--m3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${r.url}</span>
+      <span class="b bb">${r.kat}</span>
+      <button class="btn btn-d btn-sm" onclick="rssSil(${i})"><i class="fa-solid fa-trash"></i></button>
+    </div>`).join('');
+}
+
+function rssEkle(){
+  const ad=document.getElementById('rss-ad').value.trim();
+  const url=document.getElementById('rss-url').value.trim();
+  const kat=document.getElementById('rss-kat').value;
+  if(!ad||!url) return;
+  const list=JSON.parse(localStorage.getItem('gh-rss-list')||'null')||RSS_DEF;
+  list.push({ad,url,kat});
+  localStorage.setItem('gh-rss-list',JSON.stringify(list));
+  document.getElementById('rss-ad').value='';
+  document.getElementById('rss-url').value='';
+  rssListeYukle();
+}
+
+function rssSil(i){
+  const list=JSON.parse(localStorage.getItem('gh-rss-list')||'null')||RSS_DEF;
+  list.splice(i,1);
+  localStorage.setItem('gh-rss-list',JSON.stringify(list));
+  rssListeYukle();
+}
+
+async function rssCek(){
+  const btn=document.getElementById('rss-cek');
+  btn.disabled=true; btn.innerHTML='<i class="fa-solid fa-spinner spin"></i> Çekiliyor...';
+  const list=JSON.parse(localStorage.getItem('gh-rss-list')||'null')||RSS_DEF;
+  const grid=document.getElementById('rss-grid');
+  document.getElementById('rss-sonuc').style.display='block';
+  grid.innerHTML='<div class="ld"><i class="fa-solid fa-spinner spin"></i> Haberler çekiliyor...</div>';
+  const all=[];
+  for(const r of list){
+    try{
+      const res=await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(r.url)}&count=10`);
+      const data=await res.json();
+      if(data.items) data.items.forEach(it=>all.push({
+        baslik:it.title, ozet:(it.description||'').replace(/<[^>]*>/g,'').slice(0,200),
+        gorsel:it.thumbnail||it.enclosure?.link||'', kaynak:r.ad, kaynak_url:it.link,
+        kategori:r.kat, tarih:it.pubDate, _rss:true
+      }));
+    }catch(e){ console.log('RSS:',r.ad,e); }
+  }
+  btn.disabled=false; btn.innerHTML='<i class="fa-solid fa-download"></i> Haberleri Çek';
+  if(!all.length){ grid.innerHTML='<div class="ld">Haber çekilemedi.</div>'; return; }
+  window._rssAll=all; _rssSecilen.clear();
+  grid.innerHTML=all.map((h,i)=>`
+    <div class="rk" id="rk-${i}" onclick="rkSec(${i})">
+      <div class="rk-chk"><i class="fa-solid fa-check"></i></div>
+      ${h.gorsel?`<img src="${h.gorsel}" loading="lazy" onerror="this.style.display='none'">`:'<div style="height:130px;background:var(--bg3);display:flex;align-items:center;justify-content:center;color:var(--m3)"><i class="fa-solid fa-image" style="font-size:1.5rem"></i></div>'}
+      <div class="rk-body">
+        <div class="rk-kat">${h.kategori}</div>
+        <div class="rk-title">${h.baslik||''}</div>
+        <div class="rk-meta"><i class="fa-solid fa-rss"></i> ${h.kaynak} · ${zf(h.tarih)}</div>
+      </div>
+    </div>`).join('');
+  document.getElementById('rss-sec-say').textContent='0 seçili';
+}
+
+const _rssSecilen=new Set();
+function rkSec(i){ const e=document.getElementById('rk-'+i); if(_rssSecilen.has(i)){_rssSecilen.delete(i);e.classList.remove('sel');}else{_rssSecilen.add(i);e.classList.add('sel');} document.getElementById('rss-sec-say').textContent=_rssSecilen.size+' seçili'; }
+function rssTumSec(){ document.querySelectorAll('.rk').forEach((k,i)=>{k.classList.add('sel');_rssSecilen.add(i);}); document.getElementById('rss-sec-say').textContent=_rssSecilen.size+' seçili'; }
+
+async function rssAktar(){
+  if(!_rssSecilen.size){ alert('Haber seçin!'); return; }
+  const d=await hbrYukle();
+  const m={'ı':'i','İ':'i','ç':'c','Ç':'c','ş':'s','Ş':'s','ğ':'g','Ğ':'g','ü':'u','Ü':'u','ö':'o','Ö':'o'};
+  const ekl=[..._rssSecilen].map(i=>{
+    const h=window._rssAll[i];
+    const slug=(h.baslik||'').toLowerCase().replace(/[ıİçÇşŞğĞüÜöÖ]/g,c=>m[c]||c).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+    return{id:Date.now().toString()+i,baslik:h.baslik,slug,ozet:h.ozet,
+      icerik:`<p>${h.ozet}</p><p><a href="${h.kaynak_url}" target="_blank" rel="noopener">Devamı için: ${h.kaynak}</a></p>`,
+      gorsel:h.gorsel,kategori:h.kategori,kaynak:h.kaynak,kaynak_url:h.kaynak_url,
+      tarih:h.tarih||new Date().toISOString(),durum:'taslak',goruntulenme:0,begeni:0,begenmeme:0};
+  });
+  d.haberler.push(...ekl); _hbr=d;
+  const ok=await yaz('data/haberler.json',d,`rss: ${ekl.length} haber aktarıldı`);
+  if(ok){ al('ok',`${ekl.length} haber "Taslak" olarak eklendi!`); _rssSecilen.clear(); document.querySelectorAll('.rk').forEach(k=>k.classList.remove('sel')); document.getElementById('rss-sec-say').textContent='0 seçili'; }
+  else al('err','Aktarım başarısız. Token kontrol et!');
+}
+
+// ── YORUMLAR ──
+async function yorumYukle(){
+  const d=await yorYukle(), filtre=document.getElementById('y-filtre').value;
+  const tbody=document.getElementById('y-tbody');
+  let yor=d.yorumlar||[];
+  if(filtre!=='hepsi') yor=yor.filter(y=>y.durum===filtre);
+  if(!yor.length){ tbody.innerHTML='<tr><td colspan="6" class="ld">Yorum yok.</td></tr>'; return; }
+  tbody.innerHTML=yor.map((y,i)=>`<tr>
+    <td style="font-size:.76rem">${y.ad||'Anonim'}</td>
+    <td style="font-size:.76rem;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${y.yorum||''}</td>
+    <td style="font-size:.7rem;color:var(--m3)">${y.haber_baslik||''}</td>
+    <td style="font-size:.7rem;color:var(--m3)">${zf(y.tarih)}</td>
+    <td><span class="b ${y.durum==='onaylandi'?'by':y.durum==='reddedildi'?'ba':'bb'}">${y.durum||'bekliyor'}</span></td>
+    <td><div style="display:flex;gap:.25rem">
+      <button class="btn btn-g btn-sm" onclick="yOnay(${i})"><i class="fa-solid fa-check"></i></button>
+      <button class="btn btn-d btn-sm" onclick="yRed(${i})"><i class="fa-solid fa-xmark"></i></button>
+      <button class="btn btn-d btn-sm" onclick="ySil(${i})"><i class="fa-solid fa-trash"></i></button>
+    </div></td>
+  </tr>`).join('');
+}
+
+async function yOnay(i){ const d=await yorYukle(); d.yorumlar[i].durum='onaylandi'; _yor=d; await yaz('data/yorumlar.json',d,'yorum: onayla'); yorumYukle(); }
+async function yRed(i){ const d=await yorYukle(); d.yorumlar[i].durum='reddedildi'; _yor=d; await yaz('data/yorumlar.json',d,'yorum: reddet'); yorumYukle(); }
+async function ySil(i){ if(!confirm('Yorum silinsin mi?')) return; const d=await yorYukle(); d.yorumlar.splice(i,1); _yor=d; await yaz('data/yorumlar.json',d,'yorum: sil'); yorumYukle(); }
+
+// ── ÜYELER ──
+async function uyeYukle(){
+  const u=JSON.parse(localStorage.getItem('gelhup-uyeler')||'[]');
+  const tbody=document.getElementById('u-tbody');
+  if(!u.length){ tbody.innerHTML='<tr><td colspan="5" class="ld">Kayıtlı üye yok.</td></tr>'; return; }
+  tbody.innerHTML=u.map((x,i)=>`<tr>
+    <td style="color:var(--m3)">${i+1}</td>
+    <td style="font-size:.8rem;font-weight:600">${x.ad||''}</td>
+    <td style="font-size:.78rem;color:var(--m2)">${x.email||''}</td>
+    <td style="font-size:.7rem;color:var(--m3)">${zf(x.tarih)}</td>
+    <td><button class="btn btn-d btn-sm" onclick="uSil(${i})"><i class="fa-solid fa-trash"></i></button></td>
+  </tr>`).join('');
+}
+function uSil(i){ const u=JSON.parse(localStorage.getItem('gelhup-uyeler')||'[]'); u.splice(i,1); localStorage.setItem('gelhup-uyeler',JSON.stringify(u)); uyeYukle(); }
+
+// ── BEĞENİ ──
+async function bYukle(){
+  const d=await hbrYukle(), h=d.haberler||[];
+  const el=document.getElementById('b-liste');
+  if(!h.length){ el.innerHTML='<div class="ld">Haber yok.</div>'; return; }
+  el.innerHTML=h.map((x,i)=>`
+    <div class="brow">
+      <span class="bname">${x.baslik||'Başlıksız'}</span>
+      <label style="font-size:.68rem;color:var(--m3)"><i class="fa-regular fa-eye"></i></label>
+      <input type="number" class="bnum" id="bg-${i}" value="${x.goruntulenme||0}" min="0">
+      <label style="font-size:.68rem;color:#27ae60"><i class="fa-solid fa-thumbs-up"></i></label>
+      <input type="number" class="bnum" id="bb-${i}" value="${x.begeni||0}" min="0">
+      <label style="font-size:.68rem;color:#e74c3c"><i class="fa-solid fa-thumbs-down"></i></label>
+      <input type="number" class="bnum" id="bn-${i}" value="${x.begenmeme||0}" min="0">
+    </div>`).join('');
+}
+
+async function bKaydet(){
+  const d=await hbrYukle();
+  d.haberler.forEach((x,i)=>{
+    x.goruntulenme=parseInt(document.getElementById('bg-'+i)?.value||0);
+    x.begeni=parseInt(document.getElementById('bb-'+i)?.value||0);
+    x.begenmeme=parseInt(document.getElementById('bn-'+i)?.value||0);
+  });
+  _hbr=d;
+  const ok=await yaz('data/haberler.json',d,'admin: beğeni güncelle');
+  if(ok) al('ok','Beğeni sayıları kaydedildi!'); else al('err','Kayıt başarısız.');
+}
+
+// ── REKLAMLAR ──
+async function rYukle(){
+  const a=await ayrYukle(), r=a.reklamlar||{};
+  ['ust','sb1','sb2','ort','alt'].forEach(k=>{ const e=document.getElementById('r-'+k); if(e) e.value=r['reklam-'+k]||''; });
+}
+
+async function rKaydet(){
+  const a=await ayrYukle();
+  if(!a.reklamlar) a.reklamlar={};
+  ['ust','sb1','sb2','ort','alt'].forEach(k=>{ const e=document.getElementById('r-'+k); if(e) a.reklamlar['reklam-'+k]=e.value; });
+  _ayr=a;
+  const ok=await yaz('data/ayarlar.json',a,'admin: reklamlar güncelle');
+  if(ok) al('ok','Reklamlar kaydedildi!'); else al('err','Kayıt başarısız.');
+}
+
+// ── SEO ──
+async function seoYukle(){
+  const a=await ayrYukle(), s=a.seo||{};
+  document.getElementById('seo-bas').value=s.baslik||'GelHup - Son Dakika Haberleri';
+  document.getElementById('seo-kisa').value=s.kisa_baslik||'GelHup';
+  document.getElementById('seo-acik').value=a.site_aciklama||'';
+  document.getElementById('seo-kw').value=a.site_keywords||'';
+  document.getElementById('seo-ga').value=s.ga_id||'';
+  document.getElementById('seo-gsc').value=s.gsc||'';
+  document.getElementById('seo-og').value=s.og_image||'';
+}
+
+async function seoKaydet(){
+  const a=await ayrYukle();
+  if(!a.seo) a.seo={};
+  a.seo.baslik=document.getElementById('seo-bas').value;
+  a.seo.kisa_baslik=document.getElementById('seo-kisa').value;
+  a.site_aciklama=document.getElementById('seo-acik').value;
+  a.site_keywords=document.getElementById('seo-kw').value;
+  a.seo.ga_id=document.getElementById('seo-ga').value;
+  a.seo.gsc=document.getElementById('seo-gsc').value;
+  a.seo.og_image=document.getElementById('seo-og').value;
+  _ayr=a;
+  const ok=await yaz('data/ayarlar.json',a,'admin: seo güncelle');
+  if(ok) al('ok','SEO ayarları kaydedildi!'); else al('err','Kayıt başarısız.');
+}
+
+// ── GÖRSEL ──
+async function gorselYukle(){
+  const a=await ayrYukle(), r=a.renkler||{};
+  document.getElementById('c-ana').value=r.ana||'#cc0000';
+  document.getElementById('c-bg').value=r.bg||'#0f0f0f';
+  document.getElementById('c-bg2').value=r.bg2||'#1a1a1a';
+  document.getElementById('c-m').value=r.metin||'#f0f0f0';
+  document.getElementById('g-logo').value=a.logo_url||'';
+  document.getElementById('g-fav').value=a.favicon_url||'';
+}
+
+function cOnizle(v,c){ document.documentElement.style.setProperty(v,c); }
+
+async function gorselKaydet(){
+  const a=await ayrYukle();
+  a.renkler={ana:document.getElementById('c-ana').value,bg:document.getElementById('c-bg').value,bg2:document.getElementById('c-bg2').value,metin:document.getElementById('c-m').value};
+  a.logo_url=document.getElementById('g-logo').value;
+  a.favicon_url=document.getElementById('g-fav').value;
+  _ayr=a;
+  const ok=await yaz('data/ayarlar.json',a,'admin: görsel güncelle');
+  if(ok) al('ok','Görsel ayarlar kaydedildi!'); else al('err','Kayıt başarısız.');
+}
+
+// ── KÜNYE ──
+async function kunyeYukle(){
+  const a=await ayrYukle(), k=a.kunye||{};
+  document.getElementById('kn-ad').value=k.yayin_adi||'GelHup';
+  document.getElementById('kn-gyy').value=k.gyy||'';
+  document.getElementById('kn-syim').value=k.syim||'';
+  document.getElementById('kn-email').value=k.email||'';
+  document.getElementById('kn-tel').value=k.tel||'';
+  document.getElementById('kn-adr').value=k.adres||'';
+  document.getElementById('kn-hak').value=k.hakkinda||'';
+}
+
+async function kunyeKaydet(){
+  const a=await ayrYukle();
+  a.kunye={yayin_adi:document.getElementById('kn-ad').value,gyy:document.getElementById('kn-gyy').value,syim:document.getElementById('kn-syim').value,email:document.getElementById('kn-email').value,tel:document.getElementById('kn-tel').value,adres:document.getElementById('kn-adr').value,hakkinda:document.getElementById('kn-hak').value};
+  _ayr=a;
+  const ok=await yaz('data/ayarlar.json',a,'admin: künye güncelle');
+  if(ok) al('ok','Künye kaydedildi!'); else al('err','Kayıt başarısız.');
+}
+
+// ── GENEL AYARLAR ──
+async function ayarYukle(){
+  const a=await ayrYukle();
+  document.getElementById('a-ad').value=a.site_adi||'GelHup';
+  document.getElementById('a-url').value=a.site_url||'https://gelhup.github.io';
+  document.getElementById('a-email').value=a.iletisim_email||'';
+  document.getElementById('a-ylim').value=a.yorum_limit||100;
+  document.getElementById('a-kufur').value=(a.kufur_listesi||[]).join(', ');
+  document.getElementById('a-mod').checked=a.moderasyon!==false;
+  document.getElementById('a-kyt').checked=a.kayit_acik!==false;
+  document.getElementById('a-brk').checked=a.breaking_aktif!==false;
+  // Token göster
+  const tok=getTok();
+  if(tok) document.getElementById('a-tok').placeholder='Token kayıtlı (gizli)';
+  if(!tok) document.getElementById('tok-uyari').style.display='flex';
+}
+
+async function ayarKaydet(){
+  const a=await ayrYukle();
+  a.site_adi=document.getElementById('a-ad').value;
+  a.site_url=document.getElementById('a-url').value;
+  a.iletisim_email=document.getElementById('a-email').value;
+  a.yorum_limit=parseInt(document.getElementById('a-ylim').value)||100;
+  a.kufur_listesi=document.getElementById('a-kufur').value.split(',').map(k=>k.trim()).filter(Boolean);
+  a.moderasyon=document.getElementById('a-mod').checked;
+  a.kayit_acik=document.getElementById('a-kyt').checked;
+  a.breaking_aktif=document.getElementById('a-brk').checked;
+  _ayr=a;
+  const ok=await yaz('data/ayarlar.json',a,'admin: genel ayarlar');
+  if(ok) al('ok','Ayarlar kaydedildi!'); else al('err','Kayıt başarısız.');
+}
+
+function sitefreshle(){ al('ok','Site yenileniyor... (GitHub Pages 1-2 dk güncellenir)'); }
+
+// ── INIT ──
+function init(){
+  // Token kontrolü
+  if(!getTok()) document.getElementById('tok-uyari').style.display='flex';
+  ozetYukle();
+}
+
+// Auto login kontrolü
+document.addEventListener('DOMContentLoaded',()=>{
+  const ses=JSON.parse(localStorage.getItem('gh-adm-ses')||'null');
+  if(ses && ses.exp>Date.now()){
+    document.getElementById('giris').style.display='none';
+    document.getElementById('panel').style.display='flex';
+    init();
+  }
+  // Enter
+  document.getElementById('g-s').addEventListener('keydown',e=>{ if(e.key==='Enter') giris(); });
+});
+</script>
+</body>
+</html>
