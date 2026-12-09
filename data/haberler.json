@@ -165,10 +165,16 @@
       "kaynak": "Sözcü",
       "kaynak_url": "https://www.sozcu.com.tr/sabah-mesaiye-gelen-isciler-kapida-yazan-notu-gorunce-donup-kaldi-p388024",
       "tarih": "2026-12-09 06:22:21",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": true,
+      "slider": true,
+      "son_dakika": true,
+      "manset": true,
+      "guncelleme": "2026-12-09T16:12:23.590Z"
     },
     {
       "id": "179681974344929",
