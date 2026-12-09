@@ -43,10 +43,16 @@
       "kaynak": "Sözcü",
       "kaynak_url": "https://www.sozcu.com.tr/turk-is-genel-baskani-ergun-atalay-aciklama-yapiyor-p388027",
       "tarih": "2026-12-09 06:42:27",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": false,
+      "slider": false,
+      "son_dakika": false,
+      "manset": false,
+      "guncelleme": "2026-12-09T13:01:51.588Z"
     },
     {
       "id": "179681974344923",
