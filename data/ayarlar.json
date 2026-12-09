@@ -1,0 +1,41 @@
+{
+  "site_adi": "GelHup",
+  "site_url": "https://gelhup.github.io",
+  "site_aciklama": "Türkiye'nin güncel haber platformu. Son dakika haberleri, yerel haberler, siyaset, ekonomi, magazin, spor.",
+  "site_keywords": "son dakika haberleri, güncel haberler, yerel haberler, siyaset, ekonomi, magazin, spor, türkiye haberleri",
+  "iletisim_email": "kodmatik25@gmail.com",
+  "moderasyon": true,
+  "kayit_acik": true,
+  "breaking_aktif": true,
+  "yorum_limit": 100,
+  "kufur_listesi": ["sik","amk","oç","bok","göt","pic","piç","sürt","mk","oc"],
+  "reklamlar": {
+    "reklam-ust": "",
+    "reklam-sidebar": "",
+    "reklam-sidebar2": "",
+    "reklam-orta": "",
+    "reklam-alt": ""
+  },
+  "renkler": {
+    "ana": "#cc0000",
+    "bg": "#0f0f0f",
+    "bg2": "#1a1a1a",
+    "metin": "#f0f0f0"
+  },
+  "seo": {
+    "baslik": "GelHup - Son Dakika Haberleri | Güncel Haber",
+    "aciklama": "Türkiye'nin güncel haber platformu. Son dakika haberleri, yerel haberler, siyaset, ekonomi, magazin, spor.",
+    "og_image": "https://gelhup.github.io/assets/og.jpg",
+    "ga_id": "",
+    "gsc": ""
+  },
+  "kunye": {
+    "yayin_adi": "GelHup",
+    "gyy": "",
+    "syim": "",
+    "email": "kodmatik25@gmail.com",
+    "tel": "",
+    "adres": "Türkiye",
+    "hakkinda": "GelHup, Türkiye'nin güncel haber platformudur."
+  }
+}
