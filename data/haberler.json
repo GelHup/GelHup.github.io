@@ -145,7 +145,7 @@
       "baslik": "Bir telefonla kararan umut... Kızının 3 kilo altınını sahtekarlara kaptırdı",
       "slug": "bir-telefonla-kararan-umut-kizinin-3-kilo-altinini-sahtekarlara-kaptirdi",
       "ozet": "Bir telefonla kararan umut... Kızının 3 kilo altınını sahtekarlara kaptırdı",
-      "icerik": "<p>Bir telefonla kararan umut... Kızının 3 kilo altınını sahtekarlara kaptırdı</p><p><a href=\"https://www.sozcu.com.tr/bir-telefonla-kararan-umut-kizinin-3-kilo-altinini-sahtekarlara-kaptirdi-p388017\" target=\"_blank\" rel=\"noopener\">Devamı için: Sözcü</a></p>",
+      "icerik": "<p>İstanbul'da kendilerini polis olarak tanıtan dolandırıcılar, 82 yaşındaki Sevgi Üstünoğlu'nu korkutarak kızı Op. Dr. Bahar Aksünger'in biriktirdiği, yaklaşık 20 milyon lira değerindeki 3 kilo altını aldı</p>",
       "gorsel": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yeni-proje-20261209t090332927png-DvucdMOhg0KsNbNNtUdSaw.png",
       "kategori": "Siyaset",
       "kaynak": "Sözcü",
@@ -154,7 +154,13 @@
       "durum": "taslak",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": true,
+      "slider": true,
+      "son_dakika": true,
+      "manset": true,
+      "guncelleme": "2026-12-09T16:06:39.110Z"
     },
     {
       "id": "179681974344930",
