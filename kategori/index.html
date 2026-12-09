@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="acik">
+<head>
+<script>(function(){var t=localStorage.getItem('gelhup-tema')||'acik';document.documentElement.setAttribute('data-tema',t);})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title id="meta-title">Kategori - GelHupGitHup</title>
+<meta id="meta-desc" name="description" content="GelHupGitHup kategorili haberler">
+<link rel="canonical" id="canonical" href="https://gelhup.github.io/">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--k:#cc0000;--k2:#e60000;--bg:#f4f4f4;--bg2:#fff;--bg3:#f0f0f0;--s:rgba(0,0,0,.1);--s2:rgba(0,0,0,.06);--m:#111;--m2:#444;--m3:#888;--nav-bg:#222;--r:6px;--max:1280px}
+[data-tema="koyu"]{--bg:#0f0f0f;--bg2:#1a1a1a;--bg3:#242424;--s:rgba(255,255,255,.08);--s2:rgba(255,255,255,.05);--m:#f0f0f0;--m2:#aaa;--m3:#666;--nav-bg:#111}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--m);font-size:15px;line-height:1.5;min-height:100vh}
+a{color:inherit;text-decoration:none}a:hover{color:var(--k)}
+img{max-width:100%;display:block}button{font:inherit;cursor:pointer;border:none;background:none}
+
+.header{background:var(--bg2);position:sticky;top:0;z-index:300;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.top-bar{border-bottom:1px solid var(--s);padding:.4rem 0}
+.top-in{max-width:var(--max);margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between}
+.logo-wrap{display:flex;align-items:center;gap:.5rem}
+.logo-img{height:44px;width:auto}
+.logo-txt{display:flex;flex-direction:column;line-height:1.1}
+.logo-ad{font-size:1rem;font-weight:900}
+.logo-ad span:first-child{color:#111}[data-tema="koyu"] .logo-ad span:first-child{color:#fff}
+.logo-ad span:last-child{color:var(--k)}
+.logo-sub{font-size:.5rem;letter-spacing:.1em;color:var(--m3);text-transform:uppercase}
+.top-sag{display:flex;align-items:center;gap:.4rem}
+.top-btn{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .6rem;border-radius:var(--r);font-size:.75rem;font-weight:600;color:var(--m2);transition:all .15s}
+.top-btn:hover{background:var(--bg3);color:var(--m)}
+.nav{background:var(--nav-bg)}
+.nav-in{max-width:var(--max);margin:0 auto;padding:0 1rem;display:flex;align-items:center;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav-link{display:block;padding:.65rem .8rem;font-size:.76rem;font-weight:800;color:rgba(255,255,255,.7);white-space:nowrap;text-transform:uppercase;transition:all .15s;border-bottom:2px solid transparent}
+.nav-link:hover,.nav-link.aktif{color:#fff;border-bottom-color:var(--k)}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:1rem 1rem 2rem}
+.icerik-grid{display:grid;grid-template-columns:1fr 280px;gap:1rem}
+@media(max-width:900px){.icerik-grid{grid-template-columns:1fr}}
+
+/* Sayfa başlık */
+.kat-hero{background:var(--k);color:#fff;padding:.8rem 0;margin-bottom:1rem}
+.kat-hero-in{max-width:var(--max);margin:0 auto;padding:0 1rem;display:flex;align-items:center;gap:.7rem}
+.kat-hero-ikon{width:36px;height:36px;background:rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.kat-hero-baslik{font-size:1.1rem;font-weight:900;letter-spacing:.02em}
+.kat-hero-sayac{font-size:.78rem;opacity:.8;margin-left:auto}
+
+/* Haber kartları */
+.haber-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+@media(max-width:768px){.haber-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.haber-grid{grid-template-columns:1fr}}
+.h-kart{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);overflow:hidden;cursor:pointer;transition:all .15s}
+.h-kart:hover{border-color:rgba(204,0,0,.2);transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,.1)}
+.h-kart-g{position:relative;overflow:hidden}
+.h-kart-g img{width:100%;height:170px;object-fit:cover;transition:transform .3s;display:block}
+.h-kart:hover .h-kart-g img{transform:scale(1.04)}
+.h-kart-kat{position:absolute;top:.4rem;left:.4rem;background:var(--k);color:#fff;font-size:.6rem;font-weight:900;padding:.12rem .45rem;border-radius:2px;text-transform:uppercase}
+.h-kart-ic{padding:.65rem}
+.h-kart-b{font-size:.85rem;font-weight:700;color:var(--m);line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:.35rem}
+.h-kart-ozet{font-size:.76rem;color:var(--m2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:.35rem}
+.h-kart-meta{font-size:.68rem;color:var(--m3);display:flex;gap:.5rem}
+
+/* Daha fazla */
+.daha-fazla-wrap{text-align:center;padding:1.5rem 0}
+.daha-fazla-btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--k);color:#fff;padding:.6rem 2rem;border-radius:var(--r);font-weight:700;font-size:.85rem;cursor:pointer;border:none;transition:all .2s}
+.daha-fazla-btn:hover{background:var(--k2)}
+.daha-fazla-btn:disabled{background:#888;cursor:default}
+
+/* Sidebar */
+.sidebar{display:flex;flex-direction:column;gap:.8rem}
+.sw{background:var(--bg2);border:1px solid var(--s2);border-radius:var(--r);overflow:hidden}
+.sw-t{background:var(--k);color:#fff;padding:.5rem .8rem;font-size:.72rem;font-weight:900;text-transform:uppercase;letter-spacing:.06em}
+.sw-b{padding:.7rem}
+.pop-item{display:flex;gap:.6rem;cursor:pointer;align-items:flex-start;padding:.4rem 0;border-bottom:1px solid var(--s2)}
+.pop-item:last-child{border-bottom:none}
+.pop-item:hover .pop-baslik{color:var(--k)}
+.pop-num{font-size:1.1rem;font-weight:900;color:var(--s);line-height:1;min-width:18px;flex-shrink:0}
+.pop-item:nth-child(1) .pop-num{color:var(--k)}
+.pop-item:nth-child(2) .pop-num{color:#e67e00}
+.pop-baslik{font-size:.78rem;font-weight:600;color:var(--m);line-height:1.3}
+.pop-meta{font-size:.65rem;color:var(--m3);margin-top:.12rem}
+
+/* Kategori listesi sidebar */
+.kat-list{list-style:none;display:flex;flex-direction:column;gap:.2rem}
+.kat-list a{display:flex;align-items:center;justify-content:space-between;padding:.45rem .6rem;border-radius:var(--r);font-size:.8rem;color:var(--m2);transition:all .15s}
+.kat-list a:hover,.kat-list a.aktif{background:var(--bg3);color:var(--k)}
+.kat-list .cnt{background:var(--bg3);color:var(--m3);font-size:.65rem;padding:.1rem .4rem;border-radius:999px}
+
+.ld{display:flex;align-items:center;justify-content:center;padding:3rem;color:var(--m3);gap:.5rem}
+.spin{animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+/* Footer */
+.footer{background:#1a1a1a;color:#64748b;margin-top:2rem;padding:1.2rem 0;text-align:center;font-size:.75rem;border-top:3px solid var(--k)}
+.footer a{color:#64748b}.footer a:hover{color:var(--k)}
+.footer-links{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.4rem}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="top-bar">
+    <div class="top-in">
+      <a href="/" class="logo-wrap">
+        <img src="/logo.png" alt="GelHupGitHup" class="logo-img" onerror="this.style.display='none'">
+        <div class="logo-txt">
+          <div class="logo-ad"><span>GELHUP</span><span>GITHUP</span></div>
+          <div class="logo-sub">HABER &amp; TEKNOLOJİ</div>
+        </div>
+      </a>
+      <div class="top-sag">
+        <button class="top-btn" onclick="temaToggle()"><i class="fa-solid fa-circle-half-stroke"></i><span>Tema</span></button>
+        <a href="/" class="top-btn"><i class="fa-solid fa-house"></i><span>Ana Sayfa</span></a>
+      </div>
+    </div>
+  </div>
+  <nav class="nav">
+    <div class="nav-in">
+      <a class="nav-link" href="/">Ana Sayfa</a>
+      <a class="nav-link" href="/kategori/index.html?kat=Son Dakika">SON DAKİKA</a>
+      <a class="nav-link" href="/kategori/index.html?kat=Gündem">GÜNDEM</a>
+      <a class="nav-link" href="/kategori/index.html?kat=Siyaset">SİYASET</a>
+      <a class="nav-link" href="/kategori/index.html?kat=Ekonomi">EKONOMİ</a>
+      <a class="nav-link" href="/kategori/index.html?kat=Spor">SPOR</a>
+      <a class="nav-link" href="/kategori/index.html?kat=Dünya">DÜNYA</a>
+      <a class="nav-link" href="/kategori/index.html?kat=Magazin">MAGAZİN</a>
+      <a class="nav-link" href="/kategori/index.html?kat=Teknoloji">TEKNOLOJİ</a>
+      <a class="nav-link" href="/kategori/index.html?kat=Sağlık">SAĞLIK</a>
+      <a class="nav-link" href="/kategori/index.html?kat=Yerel">YEREL</a>
+    </div>
+  </nav>
+</header>
+
+<div class="kat-hero">
+  <div class="kat-hero-in">
+    <div class="kat-hero-ikon" id="kat-ikon"><i class="fa-solid fa-newspaper"></i></div>
+    <div class="kat-hero-baslik" id="kat-baslik">Haberler</div>
+    <div class="kat-hero-sayac" id="kat-sayac"></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="icerik-grid">
+    <div>
+      <div class="haber-grid" id="haber-grid">
+        <div class="ld" style="grid-column:1/-1"><i class="fa-solid fa-spinner spin"></i> Yükleniyor...</div>
+      </div>
+      <div class="daha-fazla-wrap" id="daha-fazla-wrap" style="display:none">
+        <button class="daha-fazla-btn" id="daha-fazla-btn" onclick="dahaCek()">
+          <i class="fa-solid fa-arrow-down"></i> Daha Fazla Haber
+        </button>
+      </div>
+    </div>
+    <aside class="sidebar">
+      <div class="sw">
+        <div class="sw-t"><i class="fa-solid fa-list"></i> Kategoriler</div>
+        <div class="sw-b">
+          <ul class="kat-list" id="kat-list"></ul>
+        </div>
+      </div>
+      <div class="sw">
+        <div class="sw-t"><i class="fa-solid fa-fire-flame-curved"></i> En Çok Okunan</div>
+        <div class="sw-b" id="pop-liste"></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="footer">
+  <div>© 2024 GelHupGitHup. Tüm hakları saklıdır.</div>
+  <div class="footer-links">
+    <a href="/">Ana Sayfa</a>
+    <a href="/hakkimizda.html">Hakkımızda</a>
+    <a href="/kunye.html">Künye</a>
+    <a href="/iletisim.html">İletişim</a>
+    <a href="/gizlilik.html">Gizlilik</a>
+  </div>
+</footer>
+
+<script>
+const RAW = 'https://raw.githubusercontent.com/GelHup/GelHup.github.io/main';
+let _hbr = null;
+let sayfa = 0;
+const SAYFA_BOYUT = 24;
+let aktifKat = '';
+let filtreliHbr = [];
+
+const KAT_IKONLAR = {
+  'Son Dakika':'fa-bolt','Gündem':'fa-newspaper','Siyaset':'fa-landmark',
+  'Ekonomi':'fa-chart-line','Spor':'fa-futbol','Dünya':'fa-globe',
+  'Magazin':'fa-star','Teknoloji':'fa-microchip','Sağlık':'fa-heart-pulse',
+  'Yerel':'fa-location-dot','Kültür-Sanat':'fa-palette','Yaşam':'fa-leaf','default':'fa-newspaper'
+};
+
+function hURL(h){ return `/haber/index.html?slug=${encodeURIComponent(h.slug||h.id)}`; }
+
+async function rawCek(f){
+  try{ const r=await fetch(`${RAW}/data/${f}?t=${Date.now()}`); return r.ok?await r.json():null; }catch{return null;}
+}
+
+function zf(t){
+  if(!t) return '';
+  const d=new Date(t),now=new Date(),f=Math.floor((now-d)/1000);
+  if(f<60) return 'az önce';
+  if(f<3600) return Math.floor(f/60)+' dk önce';
+  if(f<86400) return Math.floor(f/3600)+' saat önce';
+  return d.toLocaleDateString('tr-TR',{day:'numeric',month:'long'});
+}
+
+function temaToggle(){
+  const cur=document.documentElement.getAttribute('data-tema');
+  const next=cur==='acik'?'koyu':'acik';
+  document.documentElement.setAttribute('data-tema',next);
+  localStorage.setItem('gelhup-tema',next);
+}
+
+function katBul(){
+  // URL'den kategori al: ?kat=Spor veya /kategori/spor.html
+  const params = new URLSearchParams(window.location.search);
+  if(params.get('kat')) return decodeURIComponent(params.get('kat'));
+  // /kategori/spor.html → "Spor"
+  const path = window.location.pathname;
+  const match = path.match(/\/kategori\/([^\/]+?)(?:\.html)?$/);
+  if(match){
+    const slug = match[1];
+    const slugToKat = {
+      'son-dakika':'Son Dakika','gundem':'Gündem','siyaset':'Siyaset',
+      'ekonomi':'Ekonomi','spor':'Spor','dunya':'Dünya','magazin':'Magazin',
+      'teknoloji':'Teknoloji','saglik':'Sağlık','yerel':'Yerel',
+      'kultur-sanat':'Kültür-Sanat','yasam':'Yaşam','yazarlar':'Yazarlar',
+      'resmi-ilanlar':'Resmi İlanlar'
+    };
+    if(slugToKat[slug]) return slugToKat[slug];
+  }
+  return null;
+}
+
+function kKart(h){
+  const g = h.gorsel||`https://picsum.photos/seed/${h.slug||h.id}/400/250`;
+  return `<div class="h-kart" onclick="window.location='${hURL(h)}'">
+    <div class="h-kart-g">
+      <img src="${g}" alt="${(h.baslik||'').replace(/"/g,'')}" loading="lazy" onerror="this.src='https://picsum.photos/400/170'">
+      <span class="h-kart-kat">${h.kategori||'Haber'}</span>
+    </div>
+    <div class="h-kart-ic">
+      <div class="h-kart-b">${h.baslik||''}</div>
+      ${h.ozet?`<div class="h-kart-ozet">${h.ozet.slice(0,120)}...</div>`:''}
+      <div class="h-kart-meta">
+        <span><i class="fa-regular fa-clock"></i> ${zf(h.tarih)}</span>
+        <span><i class="fa-regular fa-eye"></i> ${(h.goruntulenme||0).toLocaleString()}</span>
+      </div>
+    </div>
+  </div>`;
+}
+
+function render(haberler){
+  const grid = document.getElementById('haber-grid');
+  if(!haberler.length){
+    grid.innerHTML = '<div class="ld" style="grid-column:1/-1;flex-direction:column;gap:.5rem"><i class="fa-solid fa-newspaper" style="font-size:2rem;color:var(--m3)"></i><span>Bu kategoride haber bulunamadı.</span><a href="/" style="color:var(--k);font-weight:700">Ana Sayfaya Dön</a></div>';
+    return;
+  }
+  const dilim = haberler.slice(0, (sayfa+1)*SAYFA_BOYUT);
+  grid.innerHTML = dilim.map(kKart).join('');
+  const dfWrap = document.getElementById('daha-fazla-wrap');
+  dfWrap.style.display = haberler.length > dilim.length ? 'block' : 'none';
+}
+
+function dahaCek(){
+  sayfa++;
+  render(filtreliHbr);
+  const btn = document.getElementById('daha-fazla-btn');
+  if(filtreliHbr.length <= (sayfa+1)*SAYFA_BOYUT){ btn.disabled=true; btn.textContent='Hepsi Gösterildi'; }
+}
+
+async function init(){
+  const kat = katBul();
+  aktifKat = kat || '';
+
+  // Meta güncelle
+  const katAd = kat || 'Tüm Haberler';
+  const ikon = KAT_IKONLAR[kat] || KAT_IKONLAR.default;
+  document.getElementById('meta-title').textContent = `${katAd} Haberleri - GelHupGitHup`;
+  document.getElementById('meta-desc').setAttribute('content', `${katAd} haberleri - GelHupGitHup`);
+  document.getElementById('kat-baslik').textContent = katAd + ' Haberleri';
+  document.getElementById('kat-ikon').innerHTML = `<i class="fa-solid ${ikon}"></i>`;
+
+  // Nav aktif
+  document.querySelectorAll('.nav-link').forEach(a=>{
+    const aKat = new URLSearchParams(a.href.split('?')[1]||'').get('kat');
+    if(aKat === kat) a.classList.add('aktif');
+  });
+
+  const data = await rawCek('haberler.json');
+  if(!data){
+    document.getElementById('haber-grid').innerHTML = '<div class="ld" style="grid-column:1/-1">Haberler yüklenemedi.</div>';
+    return;
+  }
+
+  const tumHbr = data.haberler||[];
+
+  // Filtrele
+  filtreliHbr = kat
+    ? tumHbr.filter(h=>h.durum!=='engellendi' && (h.kategori===kat || (kat==='Son Dakika'&&h.son_dakika)))
+    : tumHbr.filter(h=>h.durum!=='engellendi');
+
+  document.getElementById('kat-sayac').textContent = `${filtreliHbr.length} haber`;
+  render(filtreliHbr);
+
+  // Kategori listesi
+  const katler = {};
+  tumHbr.forEach(h=>{ if(h.kategori) katler[h.kategori]=(katler[h.kategori]||0)+1; });
+  const katList = document.getElementById('kat-list');
+  katList.innerHTML = Object.entries(katler).sort((a,b)=>b[1]-a[1]).map(([k,c])=>`
+    <li><a href="/kategori/index.html?kat=${encodeURIComponent(k)}" class="${k===kat?'aktif':''}">
+      <span><i class="fa-solid ${KAT_IKONLAR[k]||'fa-circle'}" style="width:14px;color:var(--k);margin-right:.3rem"></i>${k}</span>
+      <span class="cnt">${c}</span>
+    </a></li>`).join('');
+
+  // Popüler
+  const pop = [...tumHbr].sort((a,b)=>(b.goruntulenme||0)-(a.goruntulenme||0)).slice(0,7);
+  document.getElementById('pop-liste').innerHTML = pop.map((h,i)=>`
+    <div class="pop-item" onclick="window.location='${hURL(h)}'">
+      <span class="pop-num">${i+1}</span>
+      <div><div class="pop-baslik">${h.baslik||''}</div><div class="pop-meta">${zf(h.tarih)}</div></div>
+    </div>`).join('');
+}
+
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
