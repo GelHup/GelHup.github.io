@@ -227,14 +227,20 @@
       "ozet": "Anayasa Mahkemesi Başkanlığı için yapılan seçim tamamlandı. Çıkan sonuca göre AYM başkanlığına Muhterem İnce seçildi",
       "icerik": "<p>Anayasa Mahkemesi Başkanlığı için yapılan seçim tamamlandı. Çıkan sonuca göre AYM başkanlığına Muhterem İnce seçildi</p><p><a href=\"https://www.hurriyet.com.tr/gundem/aym-baskanligina-muhterem-incesecildi-43407370\" target=\"_blank\" rel=\"noopener\">Devamı için: Hürriyet</a></p>",
       "gorsel": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1903802e3f29d06ac164d7.jpg",
-      "kategori": "Gündem",
+      "kategori": "Yaşam",
       "kaynak": "Hürriyet",
       "kaynak_url": "https://www.hurriyet.com.tr/gundem/aym-baskanligina-muhterem-incesecildi-43407370",
       "tarih": "2026-12-09 07:51:00",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": false,
+      "slider": false,
+      "son_dakika": false,
+      "manset": false,
+      "guncelleme": "2026-12-09T16:02:54.607Z"
     },
     {
       "id": "179681974344932",
