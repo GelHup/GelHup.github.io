@@ -48,5 +48,76 @@
     "tel": "",
     "adres": "Türkiye",
     "hakkinda": "GelHup, Türkiye'nin güncel haber platformudur."
+  },
+  "oto_haber": {
+    "aktif": true,
+    "aralik_saat": 1,
+    "maks_haber_sayisi": 5,
+    "maks_toplam_haber": 500,
+    "son_cekme": "",
+    "son_eklenen": 0,
+    "toplam_haber": 0,
+    "rss_kaynaklar": [
+      {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/sondakika.rss",
+        "kat": "Son Dakika",
+        "aktif": true
+      },
+      {
+        "ad": "NTV Son Dakika",
+        "url": "https://www.ntv.com.tr/son-dakika.rss",
+        "kat": "Son Dakika",
+        "aktif": true
+      },
+      {
+        "ad": "Sözcü Gündem",
+        "url": "https://www.sozcu.com.tr/rss/gundem.xml",
+        "kat": "Siyaset",
+        "aktif": true
+      },
+      {
+        "ad": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/rss/gundem",
+        "kat": "Gündem",
+        "aktif": true
+      },
+      {
+        "ad": "Milliyet",
+        "url": "https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml",
+        "kat": "Gündem",
+        "aktif": true
+      },
+      {
+        "ad": "Sabah",
+        "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
+        "kat": "Gündem",
+        "aktif": true
+      },
+      {
+        "ad": "CNN Türk",
+        "url": "https://www.cnnturk.com/feed/rss/all/news",
+        "kat": "Gündem",
+        "aktif": true
+      },
+      {
+        "ad": "Sporx",
+        "url": "https://www.sporx.com/rss/",
+        "kat": "Spor",
+        "aktif": true
+      },
+      {
+        "ad": "Fanatik Spor",
+        "url": "https://www.fanatik.com.tr/rss/",
+        "kat": "Spor",
+        "aktif": true
+      },
+      {
+        "ad": "Haberler.com",
+        "url": "https://www.haberler.com/rss/",
+        "kat": "Gündem",
+        "aktif": true
+      }
+    ]
   }
 }
