@@ -1155,7 +1155,7 @@ function haberKartHTML(h, buyuk = false) {
   const kat = h.kategori || 'Genel';
   const tarih = zamanFormatla(h.tarih);
   return `
-  <div class="haber-kart" onclick="window.location='/haber/${slug}.html'">
+  <div class="haber-kart" onclick="window.location='/haber/index.html?slug=${slug}'">
     <div class="haber-kart-gorsel">
       <img src="${gorsel}" alt="${h.baslik||''}" loading="lazy" onerror="this.src='https://picsum.photos/seed/${Math.random()}/400/250'">
       <span class="haber-kart-kategori">${kat}</span>
@@ -1174,7 +1174,7 @@ function haberListeKartHTML(h) {
   const slug = h.slug || slugOlustur(h.baslik || '');
   const gorsel = h.gorsel || `https://picsum.photos/seed/${slug}/90/65`;
   return `
-  <div class="haber-liste-kart" onclick="window.location='/haber/${slug}.html'">
+  <div class="haber-liste-kart" onclick="window.location='/haber/index.html?slug=${slug}'">
     <div class="haber-liste-gorsel">
       <img src="${gorsel}" alt="${h.baslik||''}" loading="lazy" onerror="this.src='https://picsum.photos/90/65'">
     </div>
@@ -1211,7 +1211,7 @@ function renderSlider(el, haberler) {
       <div class="slide-overlay"></div>
       <div class="slide-icerik">
         <span class="slide-kategori">${h.kategori||'Genel'}</span>
-        <div class="slide-baslik"><a href="/haber/${h.slug||slugOlustur(h.baslik||'')}.html" style="color:#fff">${h.baslik||''}</a></div>
+        <div class="slide-baslik"><a href="/haber/index.html?slug=${h.slug||slugOlustur(h.baslik||'')}" style="color:#fff">${h.baslik||''}</a></div>
         <div class="slide-meta">
           <span><i class="fa-regular fa-clock"></i> ${zamanFormatla(h.tarih)}</span>
           ${h.kaynak ? `<span><i class="fa-solid fa-link"></i> ${h.kaynak}</span>` : ''}
@@ -1299,7 +1299,7 @@ async function sidebarYukle() {
   const enCokEl = document.getElementById('en-cok-liste');
   if (enCokEl) {
     enCokEl.innerHTML = enCok.length ? enCok.map((h,i) => `
-      <li class="en-cok-item" onclick="window.location='/haber/${h.slug||slugOlustur(h.baslik||'')}.html'">
+      <li class="en-cok-item" onclick="window.location='/haber/index.html?slug=${h.slug||slugOlustur(h.baslik||'')}'">
         <span class="en-cok-numara">${i+1}</span>
         <div>
           <div class="en-cok-baslik">${h.baslik||''}</div>
@@ -1313,7 +1313,7 @@ async function sidebarYukle() {
   if (sonEl) {
     const son = haberler.slice(0,5);
     sonEl.innerHTML = son.length ? son.map(h => `
-      <div style="display:flex;gap:.6rem;margin-bottom:.6rem;cursor:pointer" onclick="window.location='/haber/${h.slug||slugOlustur(h.baslik||'')}.html'">
+      <div style="display:flex;gap:.6rem;margin-bottom:.6rem;cursor:pointer" onclick="window.location='/haber/index.html?slug=${h.slug||slugOlustur(h.baslik||'')}'">
         <img src="${h.gorsel||'https://picsum.photos/seed/'+Math.random()+'/60/45'}" style="width:60px;height:45px;object-fit:cover;border-radius:4px;flex-shrink:0" loading="lazy">
         <div>
           <div style="font-size:.78rem;font-weight:600;color:var(--metin);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${h.baslik||''}</div>
@@ -1330,7 +1330,7 @@ async function breakingYukle() {
   const ticker = document.getElementById('breaking-ticker');
   if (!ticker) return;
   if (!haberler.length) return;
-  const html = haberler.map(h => `<a href="/haber/${h.slug||slugOlustur(h.baslik||'')}.html">${h.baslik||''}</a>`).join('<span style="opacity:.4;padding:0 1rem">|</span>');
+  const html = haberler.map(h => `<a href="/haber/index.html?slug=${h.slug||slugOlustur(h.baslik||'')}">${h.baslik||''}</a>`).join('<span style="opacity:.4;padding:0 1rem">|</span>');
   ticker.innerHTML = html + html; // 2 kez tekrar (sonsuz döngü için)
 }
 
@@ -1377,7 +1377,7 @@ async function aramaYap(q) {
       h.baslik && h.baslik.toLowerCase().includes(q.toLowerCase())
     ).slice(0,8);
     el.innerHTML = sonuclar.length
-      ? sonuclar.map(h => `<div onclick="window.location='/haber/${h.slug||slugOlustur(h.baslik||'')}.html'" style="padding:.5rem;cursor:pointer;border-radius:6px;display:flex;gap:.6rem;align-items:center;background:var(--bg3)"><img src="${h.gorsel||'https://picsum.photos/50/40'}" style="width:50px;height:40px;object-fit:cover;border-radius:4px;flex-shrink:0"><div style="font-size:.8rem;font-weight:600">${h.baslik}</div></div>`).join('')
+      ? sonuclar.map(h => `<div onclick="window.location='/haber/index.html?slug=${h.slug||slugOlustur(h.baslik||'')}'" style="padding:.5rem;cursor:pointer;border-radius:6px;display:flex;gap:.6rem;align-items:center;background:var(--bg3)"><img src="${h.gorsel||'https://picsum.photos/50/40'}" style="width:50px;height:40px;object-fit:cover;border-radius:4px;flex-shrink:0"><div style="font-size:.8rem;font-weight:600">${h.baslik}</div></div>`).join('')
       : '<div style="color:var(--metin3);font-size:.82rem;text-align:center;padding:.5rem">Sonuç bulunamadı.</div>';
   }, 300);
 }
