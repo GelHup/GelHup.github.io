@@ -1,0 +1,44 @@
+name: Otomatik Haber Çekici
+
+on:
+  schedule:
+    - cron: '0 * * * *'   # Her saat başı (Python içinde aralık filtresi var)
+  workflow_dispatch:        # Manuel tetikleme
+
+jobs:
+  haber-cek:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Bağımlılıkları kur
+        run: pip install feedparser python-dateutil --quiet
+
+      - name: Haberleri çek
+        env:
+          GROQ_API_KEY:   ${{ secrets.GROQ_API_KEY }}
+          GROQ_API_KEY_1: ${{ secrets.GROQ_API_KEY_1 }}
+          GROQ_API_KEY_2: ${{ secrets.GROQ_API_KEY_2 }}
+          GROQ_API_KEY_3: ${{ secrets.GROQ_API_KEY_3 }}
+          GROQ_API_KEY_4: ${{ secrets.GROQ_API_KEY_4 }}
+          GROQ_API_KEY_5: ${{ secrets.GROQ_API_KEY_5 }}
+        run: python scripts/oto_haber.py
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name  "GelHup Bot"
+          git config user.email "bot@gelhup.github.io"
+          git add data/haberler.json data/ayarlar.json data/sitemap_haberler.json data/_groq_kullanim.json || true
+          git diff --staged --quiet || git commit -m "bot: haber güncelle $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git push
