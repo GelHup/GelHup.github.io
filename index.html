@@ -69,14 +69,15 @@ button{font:inherit;cursor:pointer;border:none;background:none}
 
 
 /* ══ LOGO ══ */
-.site-logo{display:flex;align-items:center;text-decoration:none;cursor:pointer}
-.site-logo img{height:48px;width:auto;object-fit:contain;display:block;transition:filter .2s}
-/* Açık temada normal, koyu temada logo'yu beyaza çevir */
-[data-tema="koyu"] .site-logo img{filter:brightness(0) invert(1)}
-/* PNG yüklenemezse fallback metin */
-.logo-fallback{font-size:1.1rem;font-weight:900;display:none}
-.logo-fallback .g1{color:#111}[data-tema="koyu"] .logo-fallback .g1{color:#fff}
-.logo-fallback .g2{color:#cc0000}
+.gh-logo-svg{height:50px;width:auto;display:block}
+.gh-logo-link{display:flex;align-items:center;text-decoration:none;cursor:pointer}
+/* Açık tema: metin siyah */
+.gh-logo-text1{fill:#111}
+.gh-logo-sub{fill:#666}
+/* Koyu tema: metin beyaz */
+[data-tema="koyu"] .gh-logo-text1{fill:#f0f0f0}
+[data-tema="koyu"] .gh-logo-sub{fill:#888}
+
 
 .logo-text-sub::before,.logo-text-sub::after{content:'';display:block;width:20px;height:1px;background:var(--m3)}
 
@@ -305,9 +306,28 @@ button{font:inherit;cursor:pointer;border:none;background:none}
   <!-- TOP BAR -->
   <div class="top-bar">
     <div class="top-bar-in">
-      <a href="/" class="logo-wrap">
-        <img src="/logo.png" alt="GelHupGitHup" class="logo-img" onerror="this.outerHTML='<div style=\'font-size:1.2rem;font-weight:900\'><span style=\'color:#111\'>GELHUP</span><span style=\'color:#cc0000\'>GITHUP</span></div>'">
-      </a>
+      <a href="/" class="gh-logo-link" aria-label="GelHupGitHup Ana Sayfa">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" class="gh-logo-svg">
+  <!-- İkon: haber kağıdı sembolü -->
+  <rect x="2" y="6" width="36" height="36" rx="6" fill="#cc0000"/>
+  <rect x="8" y="13" width="24" height="3" rx="1.5" fill="white" opacity=".95"/>
+  <rect x="8" y="20" width="18" height="2.5" rx="1.25" fill="white" opacity=".8"/>
+  <rect x="8" y="26" width="20" height="2.5" rx="1.25" fill="white" opacity=".8"/>
+  <rect x="8" y="32" width="14" height="2.5" rx="1.25" fill="white" opacity=".6"/>
+  <!-- Wifi sinyali -->
+  <path d="M28 28 Q32 24 36 28" stroke="white" stroke-width="2" fill="none" opacity=".8" stroke-linecap="round"/>
+  <path d="M26 25 Q32 19 38 25" stroke="white" stroke-width="2" fill="none" opacity=".6" stroke-linecap="round"/>
+  <circle cx="32" cy="31" r="2" fill="white" opacity=".9"/>
+  <!-- GELHUP metin -->
+  <text x="46" y="22" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="17" class="gh-logo-text1" letter-spacing="-0.5">GELHUP</text>
+  <!-- GITHUP metin kırmızı -->
+  <text x="46" y="40" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="17" fill="#cc0000" letter-spacing="-0.5">GITHUP</text>
+  <!-- Alt çizgi -->
+  <line x1="46" y1="42" x2="145" y2="42" stroke="#cc0000" stroke-width="1" opacity=".4"/>
+  <!-- Haber & Teknoloji -->
+  <text x="48" y="47" font-family="Arial,sans-serif" font-weight="400" font-size="6.5" class="gh-logo-sub" letter-spacing="1.5">HABER &amp; TEKNOLOJİ</text>
+</svg>
+</a>
       <div class="top-sag">
         <button class="top-btn" onclick="aramaAc()"><i class="fa-solid fa-magnifying-glass"></i><span>Ara</span></button>
         <button class="top-btn" onclick="temaToggle()" id="tema-btn"><i class="fa-solid fa-circle-half-stroke" id="tema-ikon"></i><span id="tema-txt">Tema</span></button>
