@@ -54,12 +54,12 @@
   },
   "kunye": {
     "yayin_adi": "GelHup",
-    "gyy": "",
-    "syim": "",
-    "email": "kodmatik25@gmail.com",
+    "gyy": "Githup",
+    "syim": "Gelip Gitmez",
+    "email": "",
     "tel": "",
     "adres": "Türkiye",
-    "hakkinda": "GelHup, Türkiye'nin güncel haber platformudur."
+    "hakkinda": "GelHup, Türkiye'nin güncel haber platformudur. Yasal Rss içerik çeker kendi haber eklemez."
   },
   "oto_haber": {
     "aktif": true,
