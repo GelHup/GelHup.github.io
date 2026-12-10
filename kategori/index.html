@@ -95,6 +95,17 @@ img{max-width:100%;display:block}button{font:inherit;cursor:pointer;border:none;
 .footer{background:#1a1a1a;color:#64748b;margin-top:2rem;padding:1.2rem 0;text-align:center;font-size:.75rem;border-top:3px solid var(--k)}
 .footer a{color:#64748b}.footer a:hover{color:var(--k)}
 .footer-links{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.4rem}
+
+/* ══ LOGO ══ */
+.site-logo{display:flex;align-items:center;text-decoration:none;cursor:pointer}
+.site-logo img{height:48px;width:auto;object-fit:contain;display:block;transition:filter .2s}
+/* Açık temada normal, koyu temada logo'yu beyaza çevir */
+[data-tema="koyu"] .site-logo img{filter:brightness(0) invert(1)}
+/* PNG yüklenemezse fallback metin */
+.logo-fallback{font-size:1.1rem;font-weight:900;display:none}
+.logo-fallback .g1{color:#111}[data-tema="koyu"] .logo-fallback .g1{color:#fff}
+.logo-fallback .g2{color:#cc0000}
+
 </style>
 </head>
 <body>
