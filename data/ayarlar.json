@@ -37,7 +37,7 @@
     "reklam-alt": ""
   },
   "renkler": {
-    "ana": "#cc0000",
+    "ana": "#1fd656",
     "bg": "#0f0f0f",
     "bg2": "#1a1a1a",
     "metin": "#f0f0f0"
@@ -195,5 +195,7 @@
     "sahte_yorum_aktif": true,
     "sahte_yorum_haber_basi": 3,
     "groq_api_keyler": []
-  }
+  },
+  "logo_url": "",
+  "favicon_url": ""
 }
