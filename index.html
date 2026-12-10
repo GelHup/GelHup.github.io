@@ -68,15 +68,11 @@ button{font:inherit;cursor:pointer;border:none;background:none}
 .top-bayrak img{width:100%;height:100%;object-fit:cover}
 
 /* ══ LOGO ══ */
-.logo-wrap{display:flex;align-items:center;gap:.6rem}
+.logo-wrap{display:flex;align-items:center}
 .logo-img{height:52px;width:auto;object-fit:contain;display:block}
-.logo-text{display:none}  /* Metin gizli — sadece PNG göster */
-.logo-text-main{font-size:1.5rem;font-weight:900;letter-spacing:-.02em;line-height:1}
-.logo-text-main span:first-child{color:#111}
-[data-tema="koyu"] .logo-text-main span:first-child{color:#fff}
-.logo-text-main span:last-child{color:var(--k)}
-/* Logo koyu temada beyaz arka plan üzerinde görünsün */
-[data-tema="koyu"] .logo-img{filter:brightness(0) invert(1);}
+.logo-text{display:none}
+/* Koyu temada logo — PNG'nin beyaz/açık kısımlarını görünür yap */
+[data-tema="koyu"] .logo-img{filter:drop-shadow(0 0 1px rgba(255,255,255,.1))}
 .logo-text-sub{font-size:.6rem;letter-spacing:.12em;color:var(--m3);text-transform:uppercase;display:flex;align-items:center;gap:.3rem;margin-top:.1rem}
 .logo-text-sub::before,.logo-text-sub::after{content:'';display:block;width:20px;height:1px;background:var(--m3)}
 
@@ -306,11 +302,7 @@ button{font:inherit;cursor:pointer;border:none;background:none}
   <div class="top-bar">
     <div class="top-bar-in">
       <a href="/" class="logo-wrap">
-        <img src="/logo.png" alt="GelHupGitHup" class="logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-        <div class="logo-text" style="flex-direction:column;line-height:1">
-          <div class="logo-text-main"><span>GELHUP</span><span>GITHUP</span></div>
-          <div class="logo-text-sub">HABER &amp; TEKNOLOJİ</div>
-        </div>
+        <img src="/logo.png" alt="GelHupGitHup" class="logo-img" onerror="this.outerHTML='<div style=\'font-size:1.2rem;font-weight:900\'><span style=\'color:#111\'>GELHUP</span><span style=\'color:#cc0000\'>GITHUP</span></div>'">
       </a>
       <div class="top-sag">
         <button class="top-btn" onclick="aramaAc()"><i class="fa-solid fa-magnifying-glass"></i><span>Ara</span></button>
