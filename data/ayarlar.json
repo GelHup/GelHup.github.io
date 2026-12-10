@@ -2,7 +2,7 @@
   "site_adi": "GelHup",
   "site_url": "https://gelhup.github.io",
   "site_aciklama": "Türkiye'nin güncel haber platformu. Son dakika haberleri, yerel haberler, siyaset, ekonomi, magazin, spor.",
-  "site_keywords": "son dakika haberleri, güncel haberler, yerel haberler, siyaset, ekonomi, magazin, spor, türkiye haberleri",
+  "site_keywords": "son dakika haberleri, güncel haberler, yerel haberler, siyaset, ekonomi, magazin, spor, türkiye haberleri,siyaset, yeni parti, akp, mhp, dem, ak parti, anket, seçim anketi, hangi parti kazanır, enflasyon , fon, karapara, hile, skandal, röpertaj, konu, türkide, türkiyede, türkiyenin, ",
   "iletisim_email": "kodmatik25@gmail.com",
   "moderasyon": true,
   "kayit_acik": true,
@@ -50,7 +50,8 @@
     "gsc": "",
     "sitemap_url": "https://gelhup.github.io/sitemap.xml",
     "ping_google": true,
-    "ping_bing": true
+    "ping_bing": true,
+    "kisa_baslik": "GelHup"
   },
   "kunye": {
     "yayin_adi": "GelHup",
