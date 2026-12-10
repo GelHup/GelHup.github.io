@@ -190,14 +190,8 @@ button{font:inherit;cursor:pointer;border:none}
 <body>
 
 <nav class="nav">
-  <a href="/" class="nav-logo" style="display:flex;align-items:center;gap:.5rem;text-decoration:none">
-    <img src="/logo.png" alt="GelHupGitHup" style="height:44px;width:auto;object-fit:contain" onerror="this.style.display='none'">
-    <div style="display:flex;flex-direction:column;line-height:1.1">
-      <div style="font-size:1rem;font-weight:900;letter-spacing:-.01em">
-        <span style="color:#111">GELHUP</span><span style="color:#cc0000">GITHUP</span>
-      </div>
-      <div style="font-size:.52rem;letter-spacing:.1em;color:#888;text-transform:uppercase">HABER &amp; TEKNOLOJİ</div>
-    </div>
+  <a href="/" class="nav-logo" style="display:flex;align-items:center;text-decoration:none">
+    <img src="/logo.png" alt="GelHupGitHup" style="height:46px;width:auto;object-fit:contain;display:block" onerror="this.outerHTML='<div style=\'font-size:1rem;font-weight:900\'><span style=\'color:#111\'>GELHUP</span><span style=\'color:#cc0000\'>GITHUP</span></div>'">
   </a>
   <div class="nav-sag">
     <button class="tema-btn" onclick="temaToggle()" id="tema-ikon-btn"><i class="fa-solid fa-moon" id="tema-ikon"></i></button>
