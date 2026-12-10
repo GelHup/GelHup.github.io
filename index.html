@@ -67,13 +67,17 @@ button{font:inherit;cursor:pointer;border:none;background:none}
 .top-bayrak{width:28px;height:20px;border-radius:2px;overflow:hidden;cursor:pointer}
 .top-bayrak img{width:100%;height:100%;object-fit:cover}
 
+
 /* ══ LOGO ══ */
-.logo-wrap{display:flex;align-items:center}
-.logo-img{height:52px;width:auto;object-fit:contain;display:block}
-.logo-text{display:none}
-/* Koyu temada logo — PNG'nin beyaz/açık kısımlarını görünür yap */
-[data-tema="koyu"] .logo-img{filter:drop-shadow(0 0 1px rgba(255,255,255,.1))}
-.logo-text-sub{font-size:.6rem;letter-spacing:.12em;color:var(--m3);text-transform:uppercase;display:flex;align-items:center;gap:.3rem;margin-top:.1rem}
+.site-logo{display:flex;align-items:center;text-decoration:none;cursor:pointer}
+.site-logo img{height:48px;width:auto;object-fit:contain;display:block;transition:filter .2s}
+/* Açık temada normal, koyu temada logo'yu beyaza çevir */
+[data-tema="koyu"] .site-logo img{filter:brightness(0) invert(1)}
+/* PNG yüklenemezse fallback metin */
+.logo-fallback{font-size:1.1rem;font-weight:900;display:none}
+.logo-fallback .g1{color:#111}[data-tema="koyu"] .logo-fallback .g1{color:#fff}
+.logo-fallback .g2{color:#cc0000}
+
 .logo-text-sub::before,.logo-text-sub::after{content:'';display:block;width:20px;height:1px;background:var(--m3)}
 
 /* ══ HEADER ══ */
