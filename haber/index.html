@@ -185,13 +185,30 @@ button{font:inherit;cursor:pointer;border:none}
 #haber-bulunamadi{display:none;text-align:center;padding:3rem}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ══ LOGO ══ */
+.site-logo{display:flex;align-items:center;text-decoration:none;cursor:pointer}
+.site-logo img{height:48px;width:auto;object-fit:contain;display:block;transition:filter .2s}
+/* Açık temada normal, koyu temada logo'yu beyaza çevir */
+[data-tema="koyu"] .site-logo img{filter:brightness(0) invert(1)}
+/* PNG yüklenemezse fallback metin */
+.logo-fallback{font-size:1.1rem;font-weight:900;display:none}
+.logo-fallback .g1{color:#111}[data-tema="koyu"] .logo-fallback .g1{color:#fff}
+.logo-fallback .g2{color:#cc0000}
+
+.nav-logo{display:flex;align-items:center;text-decoration:none}
 </style>
 </head>
 <body>
 
 <nav class="nav">
-  <a href="/" class="nav-logo" style="display:flex;align-items:center;text-decoration:none">
-    <img src="/logo.png" alt="GelHupGitHup" style="height:46px;width:auto;object-fit:contain;display:block" onerror="this.outerHTML='<div style=\'font-size:1rem;font-weight:900\'><span style=\'color:#111\'>GELHUP</span><span style=\'color:#cc0000\'>GITHUP</span></div>'">
+  <a href="/" class="nav-logo site-logo" id="site-logo">
+    <img src="/logo.png" alt="GelHupGitHup" id="logo-img"
+         onload="document.getElementById('logo-fb').style.display='none'"
+         onerror="this.style.display='none';document.getElementById('logo-fb').style.display='flex'">
+    <span id="logo-fb" class="logo-fallback" style="display:none">
+      <span class="g1">GELHUP</span><span class="g2">GITHUP</span>
+    </span>
   </a>
   <div class="nav-sag">
     <button class="tema-btn" onclick="temaToggle()" id="tema-ikon-btn"><i class="fa-solid fa-moon" id="tema-ikon"></i></button>
