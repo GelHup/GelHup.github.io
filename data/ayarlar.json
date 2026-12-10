@@ -64,7 +64,7 @@
   "oto_haber": {
     "aktif": true,
     "aralik_saat": 1,
-    "maks_haber_sayisi": 8,
+    "maks_haber_sayisi": null,
     "maks_toplam_haber": 500,
     "son_cekme": "",
     "son_eklenen": 0,
