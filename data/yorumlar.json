@@ -1809,6 +1809,206 @@
       "durum": "onaylandi",
       "begeni": 3,
       "sahte": true
+    },
+    {
+      "id": "179702267825610",
+      "haber_slug": "efkan-ala-turkiye-nin-varacagi-hedef-buyuk",
+      "ad": "Merve D.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T20:23:33+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256521",
+      "haber_slug": "efkan-ala-turkiye-nin-varacagi-hedef-buyuk",
+      "ad": "Emine C.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T20:12:33+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256159",
+      "haber_slug": "efkan-ala-turkiye-nin-varacagi-hedef-buyuk",
+      "ad": "Ayşe B.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-11T20:18:33+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256693",
+      "haber_slug": "tbmm-baskani-kurtulmus-suriye-devlet-baskani-es-sara-ile-bir-araya-gel",
+      "ad": "Merve D.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T21:12:17+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256711",
+      "haber_slug": "tbmm-baskani-kurtulmus-suriye-devlet-baskani-es-sara-ile-bir-araya-gel",
+      "ad": "Emre K.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T20:25:17+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256549",
+      "haber_slug": "tbmm-baskani-kurtulmus-suriye-devlet-baskani-es-sara-ile-bir-araya-gel",
+      "ad": "Mehmet D.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T21:18:17+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256771",
+      "haber_slug": "burak-yilmaz-bu-sikintili-surecin-sorumlusu-benim",
+      "ad": "Fatma K.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-11T20:56:38+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256394",
+      "haber_slug": "burak-yilmaz-bu-sikintili-surecin-sorumlusu-benim",
+      "ad": "Cansu M.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-11T22:10:38+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256219",
+      "haber_slug": "besnik-hasi-samuel-ballet-e-cok-sinirlendim",
+      "ad": "Ali R.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-11T21:27:21+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256192",
+      "haber_slug": "besiktas-tan-leandro-trossard-ve-wilfried-ndidi-aciklamasi",
+      "ad": "Ali R.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-11T20:26:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256470",
+      "haber_slug": "slobodan-kovac-a-turkuaz-kart-takdim-edildi",
+      "ad": "Emre K.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-11T21:19:58+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256821",
+      "haber_slug": "slobodan-kovac-a-turkuaz-kart-takdim-edildi",
+      "ad": "Büşra N.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-11T20:31:58+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256485",
+      "haber_slug": "osman-ozkoylu-bu-takim-dagilirsa-ben-de-cok-uzulurum",
+      "ad": "Elif S.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-11T20:22:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256199",
+      "haber_slug": "nestor-el-maestro-galibiyetlerin-gelecegine-inaniyoruz",
+      "ad": "Mehmet D.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-11T21:26:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256141",
+      "haber_slug": "nestor-el-maestro-galibiyetlerin-gelecegine-inaniyoruz",
+      "ad": "Emine C.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-11T20:13:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256362",
+      "haber_slug": "antalyaspor-manisa-fk-karsisinda-geri-dondu",
+      "ad": "Mehmet D.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-11T20:45:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256371",
+      "haber_slug": "antalyaspor-manisa-fk-karsisinda-geri-dondu",
+      "ad": "Fatma K.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-11T19:08:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256948",
+      "haber_slug": "goztepe-de-konyaspor-mesaisi-devam-etti",
+      "ad": "Cansu M.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-11T20:38:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256777",
+      "haber_slug": "goztepe-de-konyaspor-mesaisi-devam-etti",
+      "ad": "Emre K.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-11T19:49:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797022678256802",
+      "haber_slug": "goztepe-de-konyaspor-mesaisi-devam-etti",
+      "ad": "Zeynep A.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-11T21:12:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
     }
   ]
 }
