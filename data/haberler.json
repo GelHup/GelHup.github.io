@@ -1501,10 +1501,16 @@
       "kaynak": "Cumhuriyet Siyaset",
       "kaynak_url": "https://www.cumhuriyet.com.tr/siyaset/eyupsultan-yargi-yoluyla-akp-ye-gecti-cafer-parlak-tan-belediye-meclisi-tepkisi-2563219",
       "tarih": "2026-12-08 19:01:00",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": true,
+      "slider": true,
+      "son_dakika": true,
+      "manset": true,
+      "guncelleme": "2026-12-11T07:53:14.342Z"
     },
     {
       "id": "179689263879224",
