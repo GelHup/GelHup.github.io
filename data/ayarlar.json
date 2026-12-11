@@ -65,51 +65,164 @@
   "oto_haber": {
     "aktif": true,
     "aralik_saat": 1,
-    "maks_haber_sayisi": 8,
+    "maks_haber_sayisi": 10,
     "maks_toplam_haber": 1000,
     "kat_max_haber": 100,
     "sahte_yorum_aktif": true,
-    "sahte_yorum_haber_basi": 3,
-    "son_cekme": "2026-12-11T11:23:29.543922+00:00",
-    "son_eklenen": 8,
-    "toplam_haber": 95,
+    "son_cekme": "",
+    "son_eklenen": 0,
+    "toplam_haber": 0,
     "groq_secrets_eklendi": true,
     "groq_api_keyler": [],
     "rss_kaynaklar": [
       {
-        "ad": "TRT Haber",
-        "url": "https://www.trthaber.com/sondakika.rss",
-        "kat": "Son Dakika",
-        "aktif": true
-      },
-      {
-        "ad": "NTV",
-        "url": "https://www.ntv.com.tr/son-dakika.rss",
-        "kat": "Son Dakika",
-        "aktif": true
-      },
-      {
-        "ad": "AA Güncel",
-        "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+        "ad": "Sabah Gündem",
+        "url": "https://www.sabah.com.tr/rss/gundem.xml",
         "kat": "Gündem",
         "aktif": true
       },
       {
-        "ad": "AA Türkiye",
-        "url": "https://www.aa.com.tr/tr/rss/default?cat=turkiye",
+        "ad": "Sabah Ekonomi",
+        "url": "https://www.sabah.com.tr/rss/ekonomi.xml",
+        "kat": "Ekonomi",
+        "aktif": true
+      },
+      {
+        "ad": "Sabah Spor",
+        "url": "https://www.sabah.com.tr/rss/spor.xml",
+        "kat": "Spor",
+        "aktif": true
+      },
+      {
+        "ad": "Sabah Yaşam",
+        "url": "https://www.sabah.com.tr/rss/yasam.xml",
+        "kat": "Yaşam",
+        "aktif": true
+      },
+      {
+        "ad": "Sabah Sağlık",
+        "url": "https://www.sabah.com.tr/rss/saglik.xml",
+        "kat": "Sağlık",
+        "aktif": true
+      },
+      {
+        "ad": "Sabah Dünya",
+        "url": "https://www.sabah.com.tr/rss/dunya.xml",
+        "kat": "Dünya",
+        "aktif": true
+      },
+      {
+        "ad": "Sabah Kültür",
+        "url": "https://www.sabah.com.tr/rss/kultur-sanat.xml",
+        "kat": "Kültür-Sanat",
+        "aktif": true
+      },
+      {
+        "ad": "Milliyet Gündem",
+        "url": "https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml",
         "kat": "Gündem",
         "aktif": true
       },
       {
-        "ad": "CNN Türk",
-        "url": "https://www.cnnturk.com/feed/rss/all/news",
+        "ad": "Milliyet Spor",
+        "url": "https://www.milliyet.com.tr/rss/rssNew/sporRss.xml",
+        "kat": "Spor",
+        "aktif": true
+      },
+      {
+        "ad": "Milliyet Magazin",
+        "url": "https://www.milliyet.com.tr/rss/rssNew/magazinRss.xml",
+        "kat": "Magazin",
+        "aktif": true
+      },
+      {
+        "ad": "Milliyet Ekonomi",
+        "url": "https://www.milliyet.com.tr/rss/rssNew/ekonomiRss.xml",
+        "kat": "Ekonomi",
+        "aktif": true
+      },
+      {
+        "ad": "Milliyet Teknoloji",
+        "url": "https://www.milliyet.com.tr/rss/rssNew/teknolojiRss.xml",
+        "kat": "Teknoloji",
+        "aktif": true
+      },
+      {
+        "ad": "Milliyet Sağlık",
+        "url": "https://www.milliyet.com.tr/rss/rssNew/saglikRss.xml",
+        "kat": "Sağlık",
+        "aktif": true
+      },
+      {
+        "ad": "Milliyet Dünya",
+        "url": "https://www.milliyet.com.tr/rss/rssNew/dunyaRss.xml",
+        "kat": "Dünya",
+        "aktif": true
+      },
+      {
+        "ad": "Milliyet Siyaset",
+        "url": "https://www.milliyet.com.tr/rss/rssNew/siyasetRss.xml",
+        "kat": "Siyaset",
+        "aktif": true
+      },
+      {
+        "ad": "Ahaber Gündem",
+        "url": "https://www.ahaber.com.tr/rss/gundem.xml",
         "kat": "Gündem",
         "aktif": true
       },
       {
-        "ad": "Sabah",
-        "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
+        "ad": "Ahaber Ekonomi",
+        "url": "https://www.ahaber.com.tr/rss/ekonomi.xml",
+        "kat": "Ekonomi",
+        "aktif": true
+      },
+      {
+        "ad": "Ahaber Spor",
+        "url": "https://www.ahaber.com.tr/rss/spor.xml",
+        "kat": "Spor",
+        "aktif": true
+      },
+      {
+        "ad": "Ahaber Magazin",
+        "url": "https://www.ahaber.com.tr/rss/magazin.xml",
+        "kat": "Magazin",
+        "aktif": true
+      },
+      {
+        "ad": "Ahaber Teknoloji",
+        "url": "https://www.ahaber.com.tr/rss/teknoloji.xml",
+        "kat": "Teknoloji",
+        "aktif": true
+      },
+      {
+        "ad": "Ahaber Sağlık",
+        "url": "https://www.ahaber.com.tr/rss/saglik.xml",
+        "kat": "Sağlık",
+        "aktif": true
+      },
+      {
+        "ad": "Ahaber Dünya",
+        "url": "https://www.ahaber.com.tr/rss/dunya.xml",
+        "kat": "Dünya",
+        "aktif": true
+      },
+      {
+        "ad": "Ensonhaber",
+        "url": "https://www.ensonhaber.com/rss/ensonhaber.xml",
         "kat": "Gündem",
+        "aktif": true
+      },
+      {
+        "ad": "Webtekno",
+        "url": "https://www.webtekno.com/rss.xml",
+        "kat": "Teknoloji",
+        "aktif": true
+      },
+      {
+        "ad": "BBC Türkçe",
+        "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
+        "kat": "Dünya",
         "aktif": true
       },
       {
@@ -125,63 +238,45 @@
         "aktif": true
       },
       {
-        "ad": "AA Ekonomi",
-        "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi",
+        "ad": "NTV Gündem",
+        "url": "https://www.ntv.com.tr/gundem.rss",
+        "kat": "Gündem",
+        "aktif": true
+      },
+      {
+        "ad": "NTV Spor",
+        "url": "https://www.ntv.com.tr/spor.rss",
+        "kat": "Spor",
+        "aktif": true
+      },
+      {
+        "ad": "NTV Ekonomi",
+        "url": "https://www.ntv.com.tr/ekonomi.rss",
         "kat": "Ekonomi",
         "aktif": true
       },
       {
-        "ad": "TRT Spor",
-        "url": "https://www.trtspor.com.tr/rss/haber.rss",
-        "kat": "Spor",
-        "aktif": true
-      },
-      {
-        "ad": "Sporx",
-        "url": "https://www.sporx.com/rss/",
-        "kat": "Spor",
-        "aktif": true
-      },
-      {
-        "ad": "Fanatik",
-        "url": "https://www.fanatik.com.tr/rss/",
-        "kat": "Spor",
-        "aktif": true
-      },
-      {
-        "ad": "Webtekno",
-        "url": "https://www.webtekno.com/rss.xml",
+        "ad": "NTV Teknoloji",
+        "url": "https://www.ntv.com.tr/teknoloji.rss",
         "kat": "Teknoloji",
         "aktif": true
       },
       {
-        "ad": "Donanimhaber",
-        "url": "https://www.donanimhaber.com/rss/",
-        "kat": "Teknoloji",
-        "aktif": true
-      },
-      {
-        "ad": "AA Dünya",
-        "url": "https://www.aa.com.tr/tr/rss/default?cat=dunya",
-        "kat": "Dünya",
-        "aktif": true
-      },
-      {
-        "ad": "AA Yaşam",
-        "url": "https://www.aa.com.tr/tr/rss/default?cat=yasam",
+        "ad": "NTV Yaşam",
+        "url": "https://www.ntv.com.tr/yasam.rss",
         "kat": "Yaşam",
         "aktif": true
       },
       {
-        "ad": "AA Sağlık",
-        "url": "https://www.aa.com.tr/tr/rss/default?cat=saglik",
+        "ad": "NTV Sağlık",
+        "url": "https://www.ntv.com.tr/saglik.rss",
         "kat": "Sağlık",
         "aktif": true
       },
       {
-        "ad": "Sözcü Magazin",
-        "url": "https://www.sozcu.com.tr/rss/magazin.xml",
-        "kat": "Magazin",
+        "ad": "NTV Dünya",
+        "url": "https://www.ntv.com.tr/dunya.rss",
+        "kat": "Dünya",
         "aktif": true
       }
     ]
