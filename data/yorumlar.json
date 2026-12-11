@@ -369,6 +369,156 @@
       "durum": "onaylandi",
       "begeni": 0,
       "sahte": true
+    },
+    {
+      "id": "1796966788641744",
+      "haber_slug": "bolu-da-4-3-buyuklugunde-deprem",
+      "ad": "Merve D.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T05:50:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641868",
+      "haber_slug": "bolu-da-4-3-buyuklugunde-deprem",
+      "ad": "Ali R.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T05:50:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641523",
+      "haber_slug": "bolu-da-4-3-buyuklugunde-deprem",
+      "ad": "Zeynep A.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T05:51:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641909",
+      "haber_slug": "hamas-i-srailde-hukumetin-degismesi-isgalin-niteligini-degistirmez",
+      "ad": "Ömer F.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T04:43:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641112",
+      "haber_slug": "deniz-yavuzyilmaz-yeni-parti-den-istifa-etti",
+      "ad": "Elif S.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T05:13:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641559",
+      "haber_slug": "deniz-yavuzyilmaz-yeni-parti-den-istifa-etti",
+      "ad": "Zeynep A.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T06:22:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641362",
+      "haber_slug": "deniz-yavuzyilmaz-yeni-parti-den-istifa-etti",
+      "ad": "Ayşe B.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-11T06:06:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641670",
+      "haber_slug": "kimligi-belirsiz-kisiler-abd-siber-komutanliginin-iki-agini-hackledi",
+      "ad": "Emine C.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-11T04:59:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641988",
+      "haber_slug": "kimligi-belirsiz-kisiler-abd-siber-komutanliginin-iki-agini-hackledi",
+      "ad": "Hasan T.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T05:58:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641108",
+      "haber_slug": "kimligi-belirsiz-kisiler-abd-siber-komutanliginin-iki-agini-hackledi",
+      "ad": "Ayşe B.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T05:40:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641292",
+      "haber_slug": "ankara-da-kar-etkili-oluyor",
+      "ad": "Emre K.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T04:31:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641306",
+      "haber_slug": "ankara-da-kar-etkili-oluyor",
+      "ad": "Ömer F.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T05:57:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641118",
+      "haber_slug": "i-letisim-baskanligi-ayin-tarihi-nin-kasim-sayisini-yayimladi",
+      "ad": "Mehmet D.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T05:09:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641294",
+      "haber_slug": "napolyon-un-tarihi-savastaki-kilici-3-2-milyon-euroya-satildi",
+      "ad": "Emre K.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T04:08:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1796966788641525",
+      "haber_slug": "mars-tamamen-olu-bir-gezegen-olmayabilir",
+      "ad": "Mustafa Ş.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-11T05:15:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
     }
   ]
 }

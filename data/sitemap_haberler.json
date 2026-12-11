@@ -1,7 +1,55 @@
 {
-  "guncelleme": "2026-12-11T03:27:27.217521+00:00",
-  "toplam": 37,
+  "guncelleme": "2026-12-11T05:26:28.642663+00:00",
+  "toplam": 45,
   "haberler": [
+    {
+      "slug": "bolu-da-4-3-buyuklugunde-deprem",
+      "baslik": "Bolu'da 4,3 büyüklüğünde deprem",
+      "tarih": "2026-12-11T05:10:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "hamas-i-srailde-hukumetin-degismesi-isgalin-niteligini-degistirmez",
+      "baslik": "Hamas: İsrailde hükümetin değişmesi işgalin niteliğini değiştirmez",
+      "tarih": "2026-12-11T04:35:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "deniz-yavuzyilmaz-yeni-parti-den-istifa-etti",
+      "baslik": "Deniz Yavuzyılmaz Yeni Parti'den istifa etti",
+      "tarih": "2026-12-11T04:29:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "kimligi-belirsiz-kisiler-abd-siber-komutanliginin-iki-agini-hackledi",
+      "baslik": "Kimliği belirsiz kişiler ABD Siber Komutanlığının iki ağını hackledi",
+      "tarih": "2026-12-11T04:28:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "ankara-da-kar-etkili-oluyor",
+      "baslik": "Ankara'da kar etkili oluyor",
+      "tarih": "2026-12-11T04:17:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "i-letisim-baskanligi-ayin-tarihi-nin-kasim-sayisini-yayimladi",
+      "baslik": "İletişim Başkanlığı 'Ayın Tarihi'nin kasım sayısını yayımladı",
+      "tarih": "2026-12-11T04:12:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "napolyon-un-tarihi-savastaki-kilici-3-2-milyon-euroya-satildi",
+      "baslik": "Napolyon'un tarihi savaştaki kılıcı 3,2 milyon euroya satıldı",
+      "tarih": "2026-12-11T03:58:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "mars-tamamen-olu-bir-gezegen-olmayabilir",
+      "baslik": "Mars tamamen ölü bir gezegen olmayabilir",
+      "tarih": "2026-12-11T03:56:00+00:00",
+      "kategori": "Son Dakika"
+    },
     {
       "slug": "hanuka-bayrami-dolayisiyla-1962-isgalci-i-srailli-mescidi-aksa-ya-bask",
       "baslik": "Hanuka Bayramı dolayısıyla 1962 işgalci İsrailli Mescidi Aksa'ya baskın düzenledi",
