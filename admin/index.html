@@ -1135,8 +1135,9 @@ async function otoKaydet(){
 // ── GROQ AI HAVUZU ──
 async function groqYukle(){
   const a    = await ayrYukle();
-  const oto  = a.oto_haber || {};
-  const keyler = oto.groq_api_keyler || [];
+  // Key'leri önce localStorage'dan al
+  const localKeys = JSON.parse(localStorage.getItem('gh-groq-keys')||'[]');
+  const keyler = localKeys.length ? localKeys : (a.oto_haber||{}).groq_api_keyler || [];
   groqKeyRender(keyler);
   // Kullanım
   const kul  = document.getElementById('groq-kullanim-liste');
@@ -1183,14 +1184,12 @@ function groqKeySil(i){
 }
 
 async function groqKaydet(){
-  const a    = await ayrYukle();
   const el   = document.getElementById('groq-key-liste');
   const list = JSON.parse(el.dataset.list||'[]');
-  a.oto_haber = { ...(a.oto_haber||{}), groq_api_keyler: list };
-  _ayr = a;
-  const ok = await yaz('data/ayarlar.json', a, 'admin: groq api keyler güncellendi');
-  if(ok) toast('ok',`${list.length} Groq API key kaydedildi`,'Actions bir sonraki saat başında kullanacak.');
-  else   toast('err','Kayıt Başarısız','Token kontrol et!');
+  if(!list.length){ toast('err','Boş','En az 1 key girin'); return; }
+  // Key'leri sadece localStorage'a kaydet — repo'ya YAZMA (GitHub bloklıyor)
+  localStorage.setItem('gh-groq-keys', JSON.stringify(list));
+  toast('ok',`${list.length} Groq API key kaydedildi`,'Keys tarayıcıda saklandı. GitHub Secrets yöntemini kullanın.');
 }
 async function rYukle(){
   const a=await ayrYukle(), r=a.reklamlar||{};
