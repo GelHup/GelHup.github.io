@@ -65,11 +65,15 @@
   "oto_haber": {
     "aktif": true,
     "aralik_saat": 1,
-    "maks_haber_sayisi": null,
+    "maks_haber_sayisi": 8,
     "maks_toplam_haber": 500,
+    "sahte_yorum_aktif": true,
+    "sahte_yorum_haber_basi": 3,
     "son_cekme": "",
     "son_eklenen": 0,
     "toplam_haber": 0,
+    "groq_secrets_eklendi": true,
+    "groq_api_keyler": [],
     "rss_kaynaklar": [
       {
         "ad": "TRT Haber",
@@ -78,7 +82,7 @@
         "aktif": true
       },
       {
-        "ad": "NTV Son Dakika",
+        "ad": "NTV",
         "url": "https://www.ntv.com.tr/son-dakika.rss",
         "kat": "Son Dakika",
         "aktif": true
@@ -126,12 +130,6 @@
         "aktif": true
       },
       {
-        "ad": "Dünya Gazetesi",
-        "url": "https://www.dunya.com/rss/son-dakika.xml",
-        "kat": "Ekonomi",
-        "aktif": true
-      },
-      {
         "ad": "TRT Spor",
         "url": "https://www.trtspor.com.tr/rss/haber.rss",
         "kat": "Spor",
@@ -144,32 +142,8 @@
         "aktif": true
       },
       {
-        "ad": "Fanatik",
-        "url": "https://www.fanatik.com.tr/rss/",
-        "kat": "Spor",
-        "aktif": true
-      },
-      {
-        "ad": "AA Spor",
-        "url": "https://www.aa.com.tr/tr/rss/default?cat=spor",
-        "kat": "Spor",
-        "aktif": true
-      },
-      {
         "ad": "Webtekno",
         "url": "https://www.webtekno.com/rss.xml",
-        "kat": "Teknoloji",
-        "aktif": true
-      },
-      {
-        "ad": "Chip Online",
-        "url": "https://www.chip.com.tr/rss",
-        "kat": "Teknoloji",
-        "aktif": true
-      },
-      {
-        "ad": "Donanimhaber",
-        "url": "https://www.donanimhaber.com/rss/",
         "kat": "Teknoloji",
         "aktif": true
       },
@@ -184,17 +158,8 @@
         "url": "https://www.aa.com.tr/tr/rss/default?cat=yasam",
         "kat": "Magazin",
         "aktif": true
-      },
-      {
-        "ad": "HaberTürk Mag",
-        "url": "https://www.haberturk.com/rss/magazin",
-        "kat": "Magazin",
-        "aktif": true
       }
-    ],
-    "sahte_yorum_aktif": true,
-    "sahte_yorum_haber_basi": 3,
-    "groq_api_keyler": []
+    ]
   },
   "logo_url": "",
   "favicon_url": ""
