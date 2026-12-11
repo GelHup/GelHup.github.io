@@ -1373,10 +1373,16 @@
       "kaynak": "Cumhuriyer",
       "kaynak_url": "https://www.cumhuriyet.com.tr/turkiye/dogu-karadeniz-de-210-koy-ve-mahalle-yolu-kardan-kapandi-2563669",
       "tarih": "2026-12-10 08:10:00",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": true,
+      "slider": true,
+      "son_dakika": true,
+      "manset": true,
+      "guncelleme": "2026-12-11T07:55:53.863Z"
     },
     {
       "id": "179689263879116",
