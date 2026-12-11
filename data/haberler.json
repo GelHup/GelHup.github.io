@@ -1533,10 +1533,16 @@
       "kaynak": "Cumhuriyet Siyaset",
       "kaynak_url": "https://www.cumhuriyet.com.tr/siyaset/tbmm-de-2027-butcesi-gorusuluyor-yeni-partili-ceylan-dan-s-400-tepkisi-niye-satin-aldik-niye-vazgeciyoruz-2563208",
       "tarih": "2026-12-08 18:12:00",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": true,
+      "slider": true,
+      "son_dakika": true,
+      "manset": true,
+      "guncelleme": "2026-12-11T07:52:16.214Z"
     },
     {
       "id": "179689263879226",
