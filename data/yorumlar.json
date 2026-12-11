@@ -1629,6 +1629,186 @@
       "durum": "onaylandi",
       "begeni": 5,
       "sahte": true
+    },
+    {
+      "id": "1797015624834763",
+      "haber_slug": "bakan-ersoy-tbmm-de-2027-hedeflerini-anlatti-basarilarimizi-kalici-ref",
+      "ad": "İbrahim Ö.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T18:51:32+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834853",
+      "haber_slug": "bakan-ersoy-tbmm-de-2027-hedeflerini-anlatti-basarilarimizi-kalici-ref",
+      "ad": "Emine C.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T19:52:32+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834911",
+      "haber_slug": "bakan-ersoy-tbmm-de-2027-hedeflerini-anlatti-basarilarimizi-kalici-ref",
+      "ad": "Fatma K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-11T19:18:32+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834844",
+      "haber_slug": "amedspor-corum-fk-deplasmaninda-farkli-kazandi",
+      "ad": "Murat E.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-11T20:42:18+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834885",
+      "haber_slug": "besiktas-dubai-basketbol-deplasmaninda-maglup",
+      "ad": "Ayşe B.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-11T19:11:44+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834411",
+      "haber_slug": "glint-cayirova-belediyespor-aliaga-petkimspor-a-takilmadi",
+      "ad": "Elif S.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-11T19:14:30+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834133",
+      "haber_slug": "galatasaray-eyupspor-macina-hazir",
+      "ad": "Murat E.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-11T17:51:45+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834688",
+      "haber_slug": "galatasaray-eyupspor-macina-hazir",
+      "ad": "Fatma K.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-11T18:39:45+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834123",
+      "haber_slug": "konyaspor-goztepe-maci-hazirliklarini-surdurdu",
+      "ad": "Ahmet Y.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-11T16:16:27+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834456",
+      "haber_slug": "konyaspor-goztepe-maci-hazirliklarini-surdurdu",
+      "ad": "Ali R.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-11T16:07:27+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834888",
+      "haber_slug": "konyaspor-goztepe-maci-hazirliklarini-surdurdu",
+      "ad": "Ahmet Y.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-11T16:21:27+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834737",
+      "haber_slug": "myenty-abena-besiktas-maci-bizim-icin-onemli",
+      "ad": "Emine C.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-11T13:28:11+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834857",
+      "haber_slug": "myenty-abena-besiktas-maci-bizim-icin-onemli",
+      "ad": "Ali R.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-11T15:04:11+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834258",
+      "haber_slug": "myenty-abena-besiktas-maci-bizim-icin-onemli",
+      "ad": "Emine C.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-11T13:43:11+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834563",
+      "haber_slug": "xabi-alonso-cesaretli-ve-olgun-bir-oyun-ortaya-koymaliyiz",
+      "ad": "Ali R.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-11T15:37:11+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834518",
+      "haber_slug": "sanliurfa-da-iki-otomobilin-carpistigi-kazada-2-kisi-yaralandi",
+      "ad": "Mehmet D.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T19:39:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834771",
+      "haber_slug": "sanliurfa-da-iki-otomobilin-carpistigi-kazada-2-kisi-yaralandi",
+      "ad": "İbrahim Ö.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T19:33:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797015624834532",
+      "haber_slug": "90-larin-efsane-dekorasyonu-geri-dondu-yillar-once-sokulup-atilmisti-s",
+      "ad": "Murat E.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T20:42:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
     }
   ]
 }
