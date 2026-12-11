@@ -1293,10 +1293,16 @@
       "kaynak": "Cumhuriyer",
       "kaynak_url": "https://www.cumhuriyet.com.tr/turkiye/esenyurt-mitingindeki-konusmasi-yargiya-tasinmisti-erdogan-in-tazminat-davasinda-imamoglu-na-30-bin-liralik-ceza-2563681",
       "tarih": "2026-12-10 08:48:00",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": true,
+      "slider": true,
+      "son_dakika": true,
+      "manset": true,
+      "guncelleme": "2026-12-11T07:57:22.255Z"
     },
     {
       "id": "179689263879111",
