@@ -1,7 +1,55 @@
 {
-  "guncelleme": "2026-12-11T07:29:39.412841+00:00",
-  "toplam": 53,
+  "guncelleme": "2026-12-11T09:39:45.079199+00:00",
+  "toplam": 84,
   "haberler": [
+    {
+      "slug": "bakan-bolat-cari-islemler-hesabi-art-arda-dort-ay-fazla-verdi",
+      "baslik": "Bakan Bolat: Cari işlemler hesabı art arda dört ay fazla verdi",
+      "tarih": "2026-12-11T09:27:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "profesyonel-futbolcular-iki-kat-daha-fazla-motor-noron-hastaligi-riski",
+      "baslik": "Profesyonel futbolcular iki kat daha fazla motor nöron hastalığı riskiyle karşı karşıya",
+      "tarih": "2026-12-11T09:26:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "turkiye-nin-turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu",
+      "baslik": "Türkiye'nin Türkçe büyük dil modeli Bilge kullanıma sunuldu",
+      "tarih": "2026-12-11T09:22:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "brent-petrolun-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi",
+      "baslik": "Brent petrolün varili ağustostan bu yana en düşük seviyesine geriledi",
+      "tarih": "2026-12-11T09:22:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "katil-netanyahu-nun-uluslararasi-mahkemelerdeki-davalari-surecek",
+      "baslik": "Katil Netanyahu'nun uluslararası mahkemelerdeki davaları sürecek",
+      "tarih": "2026-12-11T09:20:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "sahte-diploma-sorusturmasinda-i-mamoglu-nun-eski-danismanlarinin-ifade",
+      "baslik": "Sahte diploma soruşturmasında İmamoğlu'nun eski danışmanlarının ifadeleri ortaya çıktı",
+      "tarih": "2026-12-11T09:20:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "bruksel-in-kroniklesen-ucak-gurultusu-sorununa-karsi-yeni-adim",
+      "baslik": "Brüksel'in kronikleşen uçak gürültüsü sorununa karşı yeni adım",
+      "tarih": "2026-12-11T09:16:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "dogu-afrika-toplulugu-ulkelerinde-nufusun-yuzde-60-indan-fazlasi-cok-b",
+      "baslik": "Doğu Afrika Topluluğu ülkelerinde nüfusun yüzde 60'ından fazlası çok boyutlu yoksulluk yaşıyor",
+      "tarih": "2026-12-11T09:07:00+00:00",
+      "kategori": "Son Dakika"
+    },
     {
       "slug": "perakende-satis-hacmi-ekimde-yillik-bazda-artti",
       "baslik": "Perakende satış hacmi ekimde yıllık bazda arttı",
@@ -307,6 +355,144 @@
       "baslik": "10 çocuk yapana sıfır otomobil sözü vermişti: Başkandan ailelere yeni destek",
       "tarih": "2026-12-09 06:37:37",
       "kategori": "Yerel"
+    },
+    {
+      "slug": "faturalar-yuzunden-evlerini-sattilar-3-cocukla-karavana-tasinan-ciftin-itirafi-gundem-oldu",
+      "baslik": "Faturalar yüzünden evlerini sattılar: 3 çocukla karavana taşınan çiftin itirafı gündem oldu",
+      "tarih": "2026-12-10 08:44:15",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "dunyanin-en-iyi-5-elektrikli-otomobili-aciklandi-menzilleri-ve-fiyatlari-belli-oldu",
+      "baslik": "Dünyanın en iyi 5 elektrikli otomobili açıklandı: Menzilleri ve fiyatları belli oldu",
+      "tarih": "2026-12-10 08:39:10",
+      "kategori": "Teknoloji"
+    },
+    {
+      "slug": "yesilcam-in-sultan-i-turkan-soray-in-hayalindeki-meslek-ortaya-cikti",
+      "baslik": "Yeşilçam’ın 'Sultan'ı Türkan Şoray’ın hayalindeki meslek ortaya çıktı",
+      "tarih": "2026-12-10 08:10:16",
+      "kategori": "Magazin"
+    },
+    {
+      "slug": "1-5-yildir-bostaydi-riza-calimbay-geri-donuyor",
+      "baslik": "1.5 yıldır boştaydı: Rıza Çalımbay geri dönüyor",
+      "tarih": "2026-12-10 07:56:49",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "dunyaca-unlu-akademi-tarikata-donustu-ogrencisini-istismar-ederken-latince-siir-okudu",
+      "baslik": "Dünyaca ünlü akademi tarikata dönüştü: Öğrencisini istismar ederken Latince şiir okudu",
+      "tarih": "2026-12-10 08:11:57",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "3-hafta-sonra-elektrik-faturalarinda-yeni-donem-basliyor-6-5-milyon-aboneyi-dogrudan-etkileyecek",
+      "baslik": "3 hafta sonra elektrik faturalarında yeni dönem başlıyor: 6,5 milyon aboneyi doğrudan etkileyecek",
+      "tarih": "2026-12-10 07:53:10",
+      "kategori": "Genel"
+    },
+    {
+      "slug": "esenyurt-mitingindeki-konusmasi-yargiya-tasinmisti-erdogan-in-tazminat-davasinda-i-mamoglu-na-30-bin-liralik-ceza",
+      "baslik": "Esenyurt mitingindeki konuşması yargıya taşınmıştı: Erdoğan’ın tazminat davasında İmamoğlu’na 30 bin liralık ceza",
+      "tarih": "2026-12-10 08:48:00",
+      "kategori": "Siyaset"
+    },
+    {
+      "slug": "sila-dogru-nun-olumunde-celiskili-ifadeler-esi-intihar-ettigini-iddia-etmisti-otopsi-raporu-farkli-cikti",
+      "baslik": "Sıla Doğru'nun ölümünde çelişkili ifadeler... Eşi 'intihar ettiğini' iddia etmişti: Otopsi raporu farklı çıktı!",
+      "tarih": "2026-12-10 08:48:00",
+      "kategori": "Yerel"
+    },
+    {
+      "slug": "mugla-merkezli-3-ilde-yasa-disi-bahis-operasyonu-1-8-milyar-liralik-islem-hacmi",
+      "baslik": "Muğla merkezli 3 ilde yasa dışı bahis operasyonu: 1,8 milyar liralık işlem hacmi!",
+      "tarih": "2026-12-10 08:36:00",
+      "kategori": "Yerel"
+    },
+    {
+      "slug": "sabiha-gokcen-havalimani-ndaki-3-kisinin-oldugu-ucak-kazasi-sorusturma-tamamlandi-pilotlar-dahil-6-kisiye-hapis-istemi",
+      "baslik": "Sabiha Gökçen Havalimanı'ndaki 3 kişinin öldüğü uçak kazası... Soruşturma tamamlandı: Pilotlar dahil 6 kişiye hapis istemi!",
+      "tarih": "2026-12-10 08:25:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-stanbul-da-3-silahli-saldirinin-suphelisi-canli-yayinda-konum-paylasinca-yakalandi",
+      "baslik": "İstanbul'da 3 silahlı saldırının şüphelisi canlı yayında konum paylaşınca yakalandı",
+      "tarih": "2026-12-10 08:13:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "dogu-karadeniz-de-210-koy-ve-mahalle-yolu-kardan-kapandi",
+      "baslik": "Doğu Karadeniz’de 210 köy ve mahalle yolu kardan kapandı",
+      "tarih": "2026-12-10 08:10:00",
+      "kategori": "Yerel"
+    },
+    {
+      "slug": "i-mamoglu-i-nsaat-kimin-i-mamoglu-i-nsaat-in-sahibi-kim-kim-kurdu",
+      "baslik": "İmamoğlu İnşaat kimin? İmamoğlu İnşaat'ın sahibi kim, kim kurdu?",
+      "tarih": "2026-12-10 08:07:00",
+      "kategori": "Genel"
+    },
+    {
+      "slug": "chp-li-akay-26-bin-lira-yatirip-130-milyon-lira-kazanan-burokrat-kim",
+      "baslik": "CHP'li Akay: '26 bin lira yatırıp 130 milyon lira kazanan bürokrat kim?'",
+      "tarih": "2026-12-10 08:05:00",
+      "kategori": "Siyaset"
+    },
+    {
+      "slug": "artvin-de-tunel-girisinde-heyelan-yamactan-kopan-kayalar-yolu-kapatti",
+      "baslik": "Artvin'de tünel girişinde heyelan: Yamaçtan kopan kayalar yolu kapattı",
+      "tarih": "2026-12-10 07:55:00",
+      "kategori": "Yerel"
+    },
+    {
+      "slug": "fatih-te-malzeme-indiren-minibus-soforune-yumruklu-saldiri",
+      "baslik": "Fatih'te malzeme indiren minibüs şoförüne yumruklu saldırı",
+      "tarih": "2026-12-10 07:47:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ozel-bakim-merkezinde-16-yasindaki-cocuk-hayatini-kaybetmisti-rtuk-yayin-yasagi-getirdigini-duyurdu",
+      "baslik": "Özel bakım merkezinde 16 yaşındaki çocuk hayatını kaybetmişti: RTÜK yayın yasağı getirdiğini duyurdu",
+      "tarih": "2026-12-08 20:29:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ankara-cumhuriyet-bassavciligi-nda-yeni-is-bolumu-20-bassavci-vekilinin-gorev-dagilimi-yeniden-belirlendi",
+      "baslik": "Ankara Cumhuriyet Başsavcılığı'nda yeni iş bölümü: 20 başsavcı vekilinin görev dağılımı yeniden belirlendi",
+      "tarih": "2026-12-08 20:06:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "yeni-partili-gunaydin-dan-carpici-iddia-40-tan-fazla-vekil-fon-soygunundan-yararlandi-dedi-aralarinda-yeni-partili-varsa-ilk-once-onu-aciklayin",
+      "baslik": "YENİ Partili Günaydın'dan çarpıcı iddia... '40'tan fazla vekil fon soygunundan yararlandı' dedi: 'Aralarında YENİ Partili varsa ilk önce onu açıklayın'",
+      "tarih": "2026-12-08 19:52:00",
+      "kategori": "Siyaset"
+    },
+    {
+      "slug": "eyupsultan-yargi-yoluyla-akp-ye-gecti-cafer-parlak-tan-belediye-meclisi-tepkisi",
+      "baslik": "Eyüpsultan yargı yoluyla AKP'ye geçti... Cafer Parlak'tan 'belediye meclisi' tepkisi",
+      "tarih": "2026-12-08 19:01:00",
+      "kategori": "Siyaset"
+    },
+    {
+      "slug": "ozgur-ozel-dem-parti-i-mrali-heyeti-gorusecek-tarih-belli-oldu",
+      "baslik": "Özgür Özel, DEM Parti İmralı Heyeti görüşecek: Tarih belli oldu",
+      "tarih": "2026-12-08 18:28:00",
+      "kategori": "Siyaset"
+    },
+    {
+      "slug": "tbmm-de-2027-butcesi-gorusuluyor-yeni-partili-ceylan-dan-s-400-tepkisi-niye-satin-aldik-niye-vazgeciyoruz",
+      "baslik": "TBMM'de 2027 bütçesi görüşülüyor... YENİ Partili Ceylan'dan 'S-400' tepkisi: 'Niye satın aldık, niye vazgeçiyoruz?'",
+      "tarih": "2026-12-08 18:12:00",
+      "kategori": "Siyaset"
+    },
+    {
+      "slug": "ai-hm-ali-i-smail-korkmaz-dosyasiyla-ilgili-kritik-karar-yasam-hakki-ihlal-edildi",
+      "baslik": "AİHM 'Ali İsmail Korkmaz' dosyasıyla ilgili kritik karar: Yaşam hakkı ihlal edildi",
+      "tarih": "2026-12-08 17:25:00",
+      "kategori": "Siyaset"
     },
     {
       "slug": "yeni-partili-solakoglu-ndan-iddialara-yanit-gercegi-yansitmiyor",
