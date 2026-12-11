@@ -2009,6 +2009,216 @@
       "durum": "onaylandi",
       "begeni": 5,
       "sahte": true
+    },
+    {
+      "id": "1797026412586537",
+      "haber_slug": "turkiye-den-somali-de-meydana-gelen-helikopter-kazasi-icin-taziye-mesa",
+      "ad": "Fatma K.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T23:33:10+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586976",
+      "haber_slug": "kahve-makinesinden-uyusturucu-cikti-3-tutuklama",
+      "ad": "Mehmet D.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T23:10:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586709",
+      "haber_slug": "kahve-makinesinden-uyusturucu-cikti-3-tutuklama",
+      "ad": "Hasan T.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-11T22:48:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586388",
+      "haber_slug": "kahve-makinesinden-uyusturucu-cikti-3-tutuklama",
+      "ad": "Emine C.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T22:51:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586842",
+      "haber_slug": "aydin-da-zincirleme-kaza-1-i-agir-5-yarali",
+      "ad": "Ayşe B.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T23:41:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586490",
+      "haber_slug": "agri-da-kar-yagisi-nedeniyle-bazi-yollar-ulasima-kapatildi",
+      "ad": "Mehmet D.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T21:23:01+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586753",
+      "haber_slug": "agri-da-kar-yagisi-nedeniyle-bazi-yollar-ulasima-kapatildi",
+      "ad": "Mustafa Ş.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T22:19:01+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586227",
+      "haber_slug": "agri-da-kar-yagisi-nedeniyle-bazi-yollar-ulasima-kapatildi",
+      "ad": "Ömer F.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T22:52:01+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586243",
+      "haber_slug": "mugla-da-merkezli-5-ilde-dolandiricilik-operasyonu-6-tutuklama",
+      "ad": "Ayşe B.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T21:29:08+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586774",
+      "haber_slug": "mugla-da-merkezli-5-ilde-dolandiricilik-operasyonu-6-tutuklama",
+      "ad": "Emine C.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T21:38:08+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586548",
+      "haber_slug": "diyarbakir-da-7-arac-zincirleme-kazaya-karisti-6-yarali",
+      "ad": "Büşra N.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T21:01:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586714",
+      "haber_slug": "diyarbakir-da-7-arac-zincirleme-kazaya-karisti-6-yarali",
+      "ad": "Cansu M.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T20:12:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586288",
+      "haber_slug": "diyarbakir-da-7-arac-zincirleme-kazaya-karisti-6-yarali",
+      "ad": "Ali R.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T20:21:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586330",
+      "haber_slug": "aselsan-ve-roketsan-dan-vietnamli-viettel-group-ile-is-birligi-anlasma",
+      "ad": "Ahmet Y.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T19:39:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586410",
+      "haber_slug": "aselsan-ve-roketsan-dan-vietnamli-viettel-group-ile-is-birligi-anlasma",
+      "ad": "Elif S.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T20:19:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586147",
+      "haber_slug": "kucukcekmece-de-cay-toptanciligi-maskesi-altinda-uyusturucu-ticareti-2",
+      "ad": "Mustafa Ş.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T19:34:19+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586306",
+      "haber_slug": "kucukcekmece-de-cay-toptanciligi-maskesi-altinda-uyusturucu-ticareti-2",
+      "ad": "Emine C.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T17:58:19+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586797",
+      "haber_slug": "grip-asinizi-ertelemeyin-mesele-kisi-evinizde-gecirmek",
+      "ad": "Hatice G.",
+      "metin": "Sağlık haberleri çok önemli.",
+      "tarih": "2026-12-11T06:42:36+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586929",
+      "haber_slug": "ari-zehrinden-beyin-kanserine-care",
+      "ad": "Fatma K.",
+      "metin": "Sağlık haberleri çok önemli.",
+      "tarih": "2026-12-10T17:07:52+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586482",
+      "haber_slug": "ari-zehrinden-beyin-kanserine-care",
+      "ad": "Fatma K.",
+      "metin": "Dikkat etmek gerekiyor.",
+      "tarih": "2026-12-10T17:18:52+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797026412586229",
+      "haber_slug": "ari-zehrinden-beyin-kanserine-care",
+      "ad": "Ayşe B.",
+      "metin": "Bu bilgileri paylaşın lütfen.",
+      "tarih": "2026-12-10T18:08:52+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
     }
   ]
 }

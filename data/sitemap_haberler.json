@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-11T20:57:58.258763+00:00",
-  "toplam": 142,
+  "guncelleme": "2026-12-11T22:00:12.588848+00:00",
+  "toplam": 152,
   "haberler": [
+    {
+      "slug": "turkiye-den-somali-de-meydana-gelen-helikopter-kazasi-icin-taziye-mesa",
+      "baslik": "Türkiye'den Somali'de meydana gelen helikopter kazası için taziye mesajı",
+      "tarih": "2026-12-11T21:51:10+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kahve-makinesinden-uyusturucu-cikti-3-tutuklama",
+      "baslik": "Kahve makinesinden uyuşturucu çıktı: 3 tutuklama",
+      "tarih": "2026-12-11T21:46:22+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aydin-da-zincirleme-kaza-1-i-agir-5-yarali",
+      "baslik": "Aydın'da zincirleme kaza: 1'i ağır, 5 yaralı",
+      "tarih": "2026-12-11T21:42:25+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "agri-da-kar-yagisi-nedeniyle-bazi-yollar-ulasima-kapatildi",
+      "baslik": "Ağrı'da kar yağışı nedeniyle bazı yollar ulaşıma kapatıldı",
+      "tarih": "2026-12-11T20:54:01+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mugla-da-merkezli-5-ilde-dolandiricilik-operasyonu-6-tutuklama",
+      "baslik": "Muğla'da merkezli 5 ilde dolandırıcılık operasyonu: 6 tutuklama",
+      "tarih": "2026-12-11T20:04:08+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "diyarbakir-da-7-arac-zincirleme-kazaya-karisti-6-yarali",
+      "baslik": "Diyarbakır'da 7 araç zincirleme kazaya karıştı: 6 yaralı",
+      "tarih": "2026-12-11T19:21:46+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aselsan-ve-roketsan-dan-vietnamli-viettel-group-ile-is-birligi-anlasma",
+      "baslik": "ASELSAN ve ROKETSAN'dan Vietnamlı Viettel Group ile iş birliği anlaşmaları",
+      "tarih": "2026-12-11T19:21:06+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kucukcekmece-de-cay-toptanciligi-maskesi-altinda-uyusturucu-ticareti-2",
+      "baslik": "Küçükçekmece’de çay toptancılığı maskesi altında uyuşturucu ticareti! 2 şüpheli tutuklandı",
+      "tarih": "2026-12-11T17:46:19+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "grip-asinizi-ertelemeyin-mesele-kisi-evinizde-gecirmek",
+      "baslik": "Grip aşınızı ertelemeyin: Mesele kışı evinizde geçirmek",
+      "tarih": "2026-12-11T06:10:36+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "ari-zehrinden-beyin-kanserine-care",
+      "baslik": "Arı zehrinden beyin kanserine çare",
+      "tarih": "2026-12-10T16:33:52+00:00",
+      "kategori": "Sağlık"
+    },
     {
       "slug": "efkan-ala-turkiye-nin-varacagi-hedef-buyuk",
       "baslik": "Efkan Ala: Türkiye'nin varacağı hedef büyük",
