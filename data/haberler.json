@@ -1517,10 +1517,16 @@
       "kaynak": "Cumhuriyet Siyaset",
       "kaynak_url": "https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-dem-parti-imrali-heyeti-gorusecek-tarih-belli-oldu-2563214",
       "tarih": "2026-12-08 18:28:00",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": true,
+      "slider": true,
+      "son_dakika": true,
+      "manset": true,
+      "guncelleme": "2026-12-11T07:53:02.094Z"
     },
     {
       "id": "179689263879225",
