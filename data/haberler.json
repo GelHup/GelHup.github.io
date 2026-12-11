@@ -1485,10 +1485,16 @@
       "kaynak": "Cumhuriyet Siyaset",
       "kaynak_url": "https://www.cumhuriyet.com.tr/siyaset/yeni-partili-gunaydin-dan-carpici-iddia-40-tan-fazla-vekil-fon-soygunundan-yararlandi-dedi-aralarinda-yeni-partili-varsa-ilk-once-onu-aciklayin-2563231",
       "tarih": "2026-12-08 19:52:00",
-      "durum": "taslak",
+      "durum": "yayinda",
       "goruntulenme": 0,
       "begeni": 0,
-      "begenmeme": 0
+      "begenmeme": 0,
+      "etiketler": [],
+      "one_cikan": true,
+      "slider": true,
+      "son_dakika": true,
+      "manset": true,
+      "guncelleme": "2026-12-11T07:53:26.694Z"
     },
     {
       "id": "179689263879223",
