@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-GelHup Otomatik Haber Çekici v2
-- ayarlar.json'dan config okur
-- RSS kaynaklardan haber çeker
-- Groq AI ile kategori + manşet tespiti yapar
-- API havuzu: birden fazla key, günlük limit yönetimi
-- haberler.json'a ekler
-- Sitemap günceller
+GelHup Tam Otomatik Haber Sistemi v3
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Mantık:
+- Her kategori max 100 haber → toplam ~1000 haber
+- Kategori dolunca en eski haberler arşive alınır
+- Repo %80+ dolunca en eski arşiv haberleri silinir
+- Groq AI ile kategori tespiti (secrets'tan)
+- Sahte yorum otomatik eklenir
+- Sitemap + Google/Bing ping
+- Sonsuza kadar çalışır, müdahale gerektirmez
 """
 
 import json, os, re, time, ssl, hashlib, urllib.request, urllib.parse
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from collections import defaultdict
 
 ctx = ssl.create_default_context()
 ctx.check_hostname = False
@@ -21,624 +25,512 @@ ctx.verify_mode = ssl.CERT_NONE
 BASE = Path(__file__).parent.parent
 DATA = BASE / 'data'
 
+# ══ SABITLER ══
+KAT_MAX_HABER  = 100   # Her kategoriden max haber
+TOPLAM_MAX     = 1000  # Toplam max haber (tüm kategoriler)
+ARSIV_ESIGI    = 80    # Kategori %80 dolunca eski haberler arşive
+REPO_MAX_MB    = 900   # Repo bu MB'ı geçince sil (GitHub 1GB limit)
+SITE_URL       = "https://gelhup.github.io"
+
+KATEGORILER = [
+    "Son Dakika", "Gündem", "Siyaset", "Ekonomi", "Spor",
+    "Dünya", "Magazin", "Teknoloji", "Sağlık", "Yerel",
+    "Kültür-Sanat", "Yaşam"
+]
+
 def log(msg):
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
 
-def dosya_oku(yol):
+def dosya_oku(yol, varsayilan=None):
     try:
         with open(yol, 'r', encoding='utf-8') as f:
             return json.load(f)
     except:
-        return {}
+        return varsayilan or {}
 
 def dosya_yaz(yol, data):
     Path(yol).parent.mkdir(parents=True, exist_ok=True)
-    with open(yol, 'w', encoding='utf-8') as f:
+    tmp = str(yol) + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, yol)
 
 def slug_olustur(baslik):
+    if not baslik: return f"haber-{int(time.time())}"
     h = {'ı':'i','İ':'i','ç':'c','Ç':'c','ş':'s','Ş':'s',
          'ğ':'g','Ğ':'g','ü':'u','Ü':'u','ö':'o','Ö':'o'}
     s = baslik.lower()
-    for k, v in h.items():
-        s = s.replace(k, v)
-    s = re.sub(r'[^a-z0-9]+', '-', s)
-    return s.strip('-')[:70]
+    for k, v in h.items(): s = s.replace(k, v)
+    s = re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+    return s[:70] or f"haber-{int(time.time())}"
 
 def html_temizle(html):
-    if not html:
-        return ''
+    if not html: return ''
     html = re.sub(r'<[^>]+>', ' ', html)
-    html = re.sub(r'\s+', ' ', html)
-    return html.strip()[:1500]  # 600'den 1500'e çıkardık — daha uzun özet
+    html = re.sub(r'\s+', ' ', html).strip()
+    return html[:1500]
 
-# ══════════════════════════════════════════════
-# GROQ API HAVUZ SİSTEMİ
-# ══════════════════════════════════════════════
-
-class GroqHavuz:
-    """
-    Birden fazla Groq API key'ini yönetir.
-    - Günlük limit dolunca bir sonraki key'e geçer
-    - Her key için kullanım sayısını izler
-    - Tüm keyler tükendiyse AI olmadan devam eder
-    """
-    
-    def __init__(self, api_keyler, limit_per_key=14400):
-        self.keyler = api_keyler  # list of str
-        self.limit = limit_per_key
-        self.kullanim_dosyasi = DATA / '_groq_kullanim.json'
-        self.kullanim = self._kullanim_oku()
-        self.aktif_idx = self._aktif_bul()
-        
-    def _kullanim_oku(self):
-        try:
-            d = dosya_oku(self.kullanim_dosyasi)
-            # Bugünün verisi mi?
-            bugun = datetime.now().strftime('%Y-%m-%d')
-            if d.get('tarih') != bugun:
-                return {'tarih': bugun, 'keyler': {}}
-            return d
-        except:
-            return {'tarih': datetime.now().strftime('%Y-%m-%d'), 'keyler': {}}
-    
-    def _kullanim_kaydet(self):
-        dosya_yaz(self.kullanim_dosyasi, self.kullanim)
-    
-    def _aktif_bul(self):
-        """Limiti dolmamış ilk key'i bul"""
-        for i, key in enumerate(self.keyler):
-            kullanim = self.kullanim['keyler'].get(str(i), 0)
-            if kullanim < self.limit:
-                return i
-        return -1  # Hepsi doldu
-    
-    def uygun_key(self):
-        if self.aktif_idx == -1:
-            return None
-        return self.keyler[self.aktif_idx]
-    
-    def kullanim_artir(self, token_sayisi=100):
-        if self.aktif_idx == -1:
-            return
-        idx_str = str(self.aktif_idx)
-        self.kullanim['keyler'][idx_str] = self.kullanim['keyler'].get(idx_str, 0) + token_sayisi
-        # Limit doldu mu?
-        if self.kullanim['keyler'][idx_str] >= self.limit:
-            log(f"Key #{self.aktif_idx} günlük limit doldu, sonrakine geçiliyor...")
-            self.aktif_idx = -1
-            # Bir sonraki key'i bul
-            for i, key in enumerate(self.keyler):
-                if i <= self.aktif_idx:
-                    continue
-                if self.kullanim['keyler'].get(str(i), 0) < self.limit:
-                    self.aktif_idx = i
-                    log(f"Key #{self.aktif_idx} aktif.")
-                    break
-        self._kullanim_kaydet()
-    
-    def groq_isle(self, prompt, model="llama-3.1-8b-instant", max_tokens=200):
-        """Groq API'ya istek at"""
-        key = self.uygun_key()
-        if not key:
-            return None
-        
-        try:
-            payload = {
-                "model": model,
-                "messages": [{"role": "user", "content": prompt}],
-                "max_tokens": max_tokens,
-                "temperature": 0.3
-            }
-            
-            req = urllib.request.Request(
-                "https://api.groq.com/openai/v1/chat/completions",
-                data=json.dumps(payload).encode(),
-                headers={
-                    "Authorization": f"Bearer {key}",
-                    "Content-Type": "application/json"
-                }
-            )
-            
-            with urllib.request.urlopen(req, timeout=10, context=ctx) as r:
-                resp = json.load(r)
-                self.kullanim_artir(resp.get('usage', {}).get('total_tokens', 100))
-                return resp['choices'][0]['message']['content'].strip()
-        
-        except urllib.error.HTTPError as e:
-            if e.code == 429:  # Rate limit
-                log(f"Rate limit! Key #{self.aktif_idx} geçici limit.")
-                self.kullanim_artir(self.limit)  # Bu key'i tükenmiş say
-            elif e.code == 401:
-                log(f"Geçersiz API key #{self.aktif_idx}")
-                self.kullanim_artir(self.limit)
-            else:
-                log(f"Groq API hata: {e.code}")
-            return None
-        except Exception as e:
-            log(f"Groq bağlantı hatası: {e}")
-            return None
-
-
-# ══════════════════════════════════════════════
-# AI KATEGORİ + MANŞET TESPİTİ
-# ══════════════════════════════════════════════
-
-KATEGORI_LISTESI = [
-    "Son Dakika", "Yerel", "Siyaset", "Ekonomi", "Dünya",
-    "Spor", "Magazin", "Teknoloji", "Sağlık", "Kültür-Sanat", "Yaşam", "Gündem"
-]
-
-# Kelime bazlı fallback (AI yoksa)
-KELIME_KATEGORILER = {
-    "Spor":        ["futbol","basketbol","voleybol","galatasaray","fenerbahçe","beşiktaş",
-                    "trabzonspor","süper lig","şampiyonlar","maç","gol","transfer","teknik direktör",
-                    "hakem","kupası","olimpiyat","sporcu","atlet","tenisçi","yüzücü","boksör",
-                    "aek","milan","real madrid","barcelona","liverpool","champion","uefa","fifa",
-                    "nba","formula 1","motogp","bisiklet turu","atletizm","güreş","judo","karate"],
+# ══ KATEGORİ TESPİT ══
+KELIME_KAT = {
+    "Spor":        ["futbol","basketbol","galatasaray","fenerbahçe","beşiktaş","trabzonspor",
+                    "süper lig","maç","gol","transfer","teknik direktör","hakem","şampiyonlar",
+                    "olimpiyat","sporcu","atlet","tenisçi","yüzücü","boksör","voleybol",
+                    "aek","milan","liverpool","uefa","fifa","nba","formula","atletizm","güreş"],
     "Ekonomi":     ["dolar","euro","faiz","enflasyon","merkez bankası","borsa","döviz","altın",
-                    "piyasa","ihracat","ithalat","gsyh","büyüme","işsizlik","ticaret","vergi",
-                    "bütçe","fiyat","zam","indirim","kredi","banka","asgari ücret","türk lirası",
-                    "yatırım","sermaye","holding","ihale","konkordato","iflas","teşvik","osb",
-                    "konut","inşaat","emlak","kira","satılık","döviz kuru","altın fiyatı"],
+                    "piyasa","ihracat","ithalat","büyüme","işsizlik","ticaret","vergi","bütçe",
+                    "zam","indirim","kredi","banka","asgari ücret","türk lirası","yatırım",
+                    "holding","ihale","konut","inşaat","emlak","kira","ekonomi","enflasyon"],
     "Teknoloji":   ["yapay zeka","ai","iphone","android","google","microsoft","apple","tesla",
-                    "uzay","roket","nasa","teknoloji","dijital","internet","sosyal medya",
-                    "chatgpt","robot","drone","elektrikli araç","5g","siber güvenlik","hacker",
-                    "uygulama","yazılım","donanım","chip","işlemci","web3","blockchain","kripto"],
-    "Sağlık":      ["hastalık","virüs","aşı","hastane","doktor","ilaç","kanser","kalp","pandemi",
-                    "grip","covid","ameliyat","tedavi","tanı","obezite","diyabet","alzheimer",
-                    "psikoloji","sağlık bakanlığı","klinik","eczane","sağlıklı yaşam","beslenme",
-                    "egzersiz","rehabilitasyon","organ nakli","acil servis","ambulans"],
-    "Magazin":     ["şarkıcı","oyuncu","dizi","film","sinema","müzik","konser","düğün","boşanma",
-                    "ilişki","ünlü","magazin","model","moda","güzellik","yarışma","reality",
-                    "fenomen","influencer","sanatçı","yönetmen","televizyon","netflix","youtube",
-                    "instagram","tiktok","sosyal medya fenomeni","manşet","dedikodu"],
-    "Siyaset":     ["cumhurbaşkanı","başbakan","bakan","meclis","seçim","parti","chp","akp","mhp",
-                    "hdp","dem parti","milletvekili","hükümet","muhalefet","anayasa","kanun","yasa",
-                    "siyaset","politika","erdoğan","kılıçdaroğlu","özel","tbmm","bakanlık",
-                    "belediye başkanı","il başkanı","parti genel başkanı","ittifak","koalisyon",
-                    "yargıtay","anayasa mahkemesi","danıştay","savcı","hakim","dava","tutuklama"],
-    "Dünya":       ["abd","rusya","ukrayna","çin","avrupa","nato","bm","savaş","ateşkes","lider",
-                    "dışişleri","diplomat","uluslararası","küresel","biden","putin","trump","xi",
-                    "israel","filistin","ortadoğu","suriye","irak","iran","mısır","almanya",
-                    "fransa","ingiltere","yunanistan","ab","euro bölgesi","g20","g7","dünya bankası"],
-    "Yerel":       ["ilçe","mahalle","belediye","vali","kaymakam","köy","cadde","sokak","park",
-                    "semt","bulvar","meydan","esnaf","mahalle muhtarı","kentsel dönüşüm"],
-    "Son Dakika":  ["son dakika","acil","flaş","kritik","önemli","duyuru","uyarı",
-                    "hayatını kaybetti","öldü","yaralandı","tutuklandı","gözaltına alındı",
-                    "istifa etti","atandı","deprem","sel","yangın","kaza","patlama"],
-    "Kültür-Sanat":["tiyatro","sergi","müze","sanat","kültür","edebiyat","roman","kitap","resim",
-                    "heykel","mimari","arkeoloji","tarihi eser","kültürel miras","opera","bale"],
+                    "uzay","roket","nasa","dijital","internet","chatgpt","robot","drone",
+                    "elektrikli araç","5g","siber","yazılım","donanım","blockchain","kripto",
+                    "metaverse","web3","oyun","gaming","steam","sosyal medya"],
+    "Sağlık":      ["hastalık","virüs","aşı","hastane","doktor","ilaç","kanser","kalp",
+                    "pandemi","ameliyat","tedavi","obezite","diyabet","alzheimer","psikoloji",
+                    "sağlık bakanlığı","klinik","eczane","beslenme","rehabilitasyon","organ"],
+    "Magazin":     ["şarkıcı","oyuncu","dizi","film","sinema","müzik","konser","düğün",
+                    "boşanma","ilişki","ünlü","model","moda","yarışma","reality","fenomen",
+                    "influencer","sanatçı","yönetmen","netflix","tiktok","instagram"],
+    "Siyaset":     ["cumhurbaşkanı","başbakan","bakan","meclis","seçim","parti","chp","akp",
+                    "mhp","hdp","dem parti","milletvekili","hükümet","muhalefet","anayasa",
+                    "tbmm","bakanlık","belediye başkanı","erdoğan","kılıçdaroğlu","özel",
+                    "yargıtay","anayasa mahkemesi","savcı","hakim","dava","tutuklama"],
+    "Dünya":       ["abd","rusya","ukrayna","çin","avrupa","nato","bm","savaş","ateşkes",
+                    "dışişleri","uluslararası","küresel","biden","putin","trump","xi",
+                    "filistin","ortadoğu","suriye","irak","iran","almanya","fransa","İngiltere",
+                    "yunanistan","ab","g20","g7","dünya bankası","imf"],
+    "Yerel":       ["ilçe","mahalle","belediye","vali","kaymakam","köy","cadde","sokak",
+                    "park","semt","esnaf","kentsel dönüşüm","muhtarlık"],
+    "Son Dakika":  ["son dakika","acil","flaş","kritik","hayatını kaybetti","öldü","yaralandı",
+                    "tutuklandı","gözaltı","istifa","deprem","sel","yangın","kaza","patlama"],
+    "Kültür-Sanat":["tiyatro","sergi","müze","sanat","kültür","edebiyat","roman","kitap",
+                    "resim","arkeoloji","tarihi eser","opera","bale","festival"],
     "Yaşam":       ["tarif","yemek","seyahat","turizm","tatil","eğitim","okul","üniversite",
-                    "öğrenci","çevre","doğa","hayvan","evcil","bahçe","ev","dekorasyon",
-                    "diyet","yoga","meditasyon","ilişki tavsiyesi","çocuk yetiştirme"],
+                    "çevre","doğa","hayvan","evcil","ev","dekorasyon","diyet","yoga"],
 }
 
-def kelime_ile_kategori_bul(baslik, ozet=''):
-    """Kelime eşleştirme ile kategori tahmin et"""
+def kategori_bul_kelime(baslik, ozet='', kaynak_kat=''):
+    """Kelime eşleştirme ile kategori bul"""
+    # Kaynak kategorisi varsa önce onu dene
+    if kaynak_kat and kaynak_kat in KATEGORILER:
+        return kaynak_kat
     metin = (baslik + ' ' + ozet).lower()
     puan = {}
-    for kat, kelimeler in KELIME_KATEGORILER.items():
+    for kat, kelimeler in KELIME_KAT.items():
         p = sum(1 for k in kelimeler if k in metin)
-        if p > 0:
-            puan[kat] = p
-    if puan:
-        return max(puan, key=puan.get)
-    return "Gündem"
+        if p > 0: puan[kat] = p
+    if puan: return max(puan, key=puan.get)
+    return 'Gündem'
 
-def ai_kategori_bul(groq, baslik, ozet=''):
-    """Groq AI ile kategori ve manşet kararı"""
-    if not groq or not groq.uygun_key():
-        return kelime_ile_kategori_bul(baslik, ozet), False, 0
-    
-    prompt = f"""Türkçe haber başlığını analiz et ve JSON formatında yanıt ver.
+# ══ GROQ AI ══
+class GroqAI:
+    def __init__(self):
+        self.keyler = []
+        self.aktif = 0
+        self.gunluk_kullanim = {}
+        self.bugun = datetime.now().strftime('%Y-%m-%d')
+        self._key_yukle()
 
+    def _key_yukle(self):
+        for i in ['', '_1', '_2', '_3', '_4', '_5']:
+            k = os.environ.get(f'GROQ_API_KEY{i}', '').strip()
+            if k and k not in self.keyler:
+                self.keyler.append(k)
+        log(f"Groq: {len(self.keyler)} key bulundu")
+
+    def _aktif_key(self):
+        for i in range(len(self.keyler)):
+            idx = (self.aktif + i) % len(self.keyler)
+            gun_key = f"{self.bugun}_{idx}"
+            if self.gunluk_kullanim.get(gun_key, 0) < 13000:
+                self.aktif = idx
+                return self.keyler[idx]
+        return None
+
+    def kategori_bul(self, baslik, ozet=''):
+        key = self._aktif_key()
+        if not key: return None
+        try:
+            prompt = f"""Türkçe haber başlığından kategori belirle. Sadece kategori adını yaz, başka hiçbir şey yazma.
+Kategoriler: {', '.join(KATEGORILER)}
 Haber: "{baslik}"
-Özet: "{ozet[:200] if ozet else ''}"
+Kategori:"""
+            payload = {"model":"llama-3.1-8b-instant","messages":[{"role":"user","content":prompt}],"max_tokens":20,"temperature":0.1}
+            req = urllib.request.Request("https://api.groq.com/openai/v1/chat/completions",
+                data=json.dumps(payload).encode(),
+                headers={"Authorization":f"Bearer {key}","Content-Type":"application/json"})
+            with urllib.request.urlopen(req, timeout=8, context=ctx) as r:
+                resp = json.load(r)
+                kullanim = resp.get('usage',{}).get('total_tokens',50)
+                gun_key = f"{self.bugun}_{self.aktif}"
+                self.gunluk_kullanim[gun_key] = self.gunluk_kullanim.get(gun_key,0) + kullanim
+                kat = resp['choices'][0]['message']['content'].strip()
+                # Bilinen kategori mi?
+                for k in KATEGORILER:
+                    if k.lower() in kat.lower(): return k
+                return None
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                gun_key = f"{self.bugun}_{self.aktif}"
+                self.gunluk_kullanim[gun_key] = 14000  # Tükenmiş say
+            return None
+        except: return None
 
-Kategoriler: {', '.join(KATEGORI_LISTESI)}
+groq = GroqAI()
 
-JSON yanıt (başka hiçbir şey yazma):
-{{
-  "kategori": "<kategori adı>",
-  "manset": <true/false - önemli, dikkat çekici haber mi?>,
-  "one_cikan": <true/false - öne çıkan haberlerde gösterilsin mi?>,
-  "onem_puani": <1-10 arası önem puanı>
-}}"""
-    
-    yanit = groq.groq_isle(prompt, max_tokens=100)
-    if not yanit:
-        kat = kelime_ile_kategori_bul(baslik, ozet)
-        return kat, False, 5
-    
-    try:
-        # JSON çıkar
-        json_match = re.search(r'\{[^}]+\}', yanit, re.DOTALL)
-        if json_match:
-            veri = json.loads(json_match.group())
-            kat = veri.get('kategori', 'Gündem')
-            if kat not in KATEGORI_LISTESI:
-                kat = kelime_ile_kategori_bul(baslik, ozet)
-            manset = bool(veri.get('manset', False))
-            puan = int(veri.get('onem_puani', 5))
-            return kat, manset, puan
-    except:
-        pass
-    
-    return kelime_ile_kategori_bul(baslik, ozet), False, 5
+# ══ KATEGORİ YÖNETİMİ ══
+def kategori_istatistik(haberler):
+    """Her kategoriden kaç haber var"""
+    stats = defaultdict(list)
+    for i, h in enumerate(haberler):
+        kat = h.get('kategori', 'Gündem')
+        stats[kat].append(i)
+    return stats
 
+def arsive_al(haberler, kat, max_kat=KAT_MAX_HABER):
+    """Kategori MAX_HABER'i aştıysa en eskileri arşive al"""
+    kat_idxler = [i for i, h in enumerate(haberler) if h.get('kategori') == kat]
+    if len(kat_idxler) <= max_kat:
+        return haberler, 0
 
-# ══════════════════════════════════════════════
-# RSS ÇEKİCİ
-# ══════════════════════════════════════════════
+    # Tarih sırasına göre sırala (eski önce)
+    kat_idxler.sort(key=lambda i: haberler[i].get('tarih', ''))
+    silinecek = kat_idxler[:len(kat_idxler) - max_kat]
 
-def gorsel_bul(item, kaynak_adi):
-    """RSS item'dan görsel URL'si bul"""
-    # media:content
-    gorsel = getattr(item, 'media_content', None)
-    if gorsel and len(gorsel) > 0:
-        url = gorsel[0].get('url', '')
-        if url: return url
-    
-    # media:thumbnail
-    thumb = getattr(item, 'media_thumbnail', None)
-    if thumb and len(thumb) > 0:
-        url = thumb[0].get('url', '')
-        if url: return url
-    
-    # enclosures
+    # Arşive al (durum=arsiv)
+    for i in silinecek:
+        haberler[i]['durum'] = 'arsiv'
+
+    return haberler, len(silinecek)
+
+def repo_boyut_kontrol(haberler, max_mb=REPO_MAX_MB):
+    """Yaklaşık boyut kontrolü — aşıldıysa en eski arşiv haberlerini sil"""
+    # JSON boyutunu tahmin et (her haber ~2KB)
+    tahmini_mb = len(haberler) * 2 / 1024
+    if tahmini_mb < max_mb * 0.7:
+        return haberler, 0
+
+    # Arşivdeki en eski haberleri sil
+    arsiv = [(i, h) for i, h in enumerate(haberler) if h.get('durum') == 'arsiv']
+    arsiv.sort(key=lambda x: x[1].get('tarih', ''))
+
+    silme_sayisi = max(50, len(arsiv) // 4)  # En az 50 veya %25'i sil
+    silinecek_idx = {i for i, _ in arsiv[:silme_sayisi]}
+
+    yeni = [h for i, h in enumerate(haberler) if i not in silinecek_idx]
+    log(f"Repo boyut: {tahmini_mb:.0f}MB tahmini, {silme_sayisi} arşiv haberi silindi")
+    return yeni, silme_sayisi
+
+# ══ RSS ══
+def gorsel_bul(item, kaynak):
+    for attr in ['media_content', 'media_thumbnail']:
+        v = getattr(item, attr, None)
+        if v and len(v) > 0:
+            url = v[0].get('url', '')
+            if url: return url
     if hasattr(item, 'enclosures') and item.enclosures:
         for enc in item.enclosures:
             if 'image' in enc.get('type', ''):
                 return enc.get('href', '') or enc.get('url', '')
-    
-    # summary içinde img tag
-    summary = getattr(item, 'summary', '') or getattr(item, 'content', [{}])[0].get('value', '') if hasattr(item, 'content') and item.content else ''
-    if not summary:
-        summary = getattr(item, 'summary', '') or ''
-    img_match = re.search(r'<img[^>]+src=["\']([^"\']{20,})["\']', summary)
-    if img_match:
-        url = img_match.group(1)
-        if url.startswith('http') and any(ext in url.lower() for ext in ['.jpg', '.jpeg', '.png', '.webp', '.gif']):
-            return url
-    
-    # Kategori bazlı güzel placeholder
-    seed = hashlib.md5(kaynak_adi.encode()).hexdigest()[:8]
-    return f'https://picsum.photos/seed/{seed}/800/450'
+    summary = getattr(item, 'summary', '') or ''
+    m = re.search(r'<img[^>]+src=["\']([^"\']{20,})["\']', summary)
+    if m:
+        url = m.group(1)
+        if url.startswith('http'): return url
+    seed = hashlib.md5(f"{kaynak}{getattr(item,'title','')}".encode()).hexdigest()[:8]
+    return f"https://picsum.photos/seed/{seed}/800/450"
 
-def video_bul(item):
-    """RSS item'dan video URL'si bul"""
-    # YouTube link
-    link = getattr(item, 'link', '')
-    if 'youtube.com' in link or 'youtu.be' in link:
-        return link
-    
-    # enclosure video
-    if hasattr(item, 'enclosures') and item.enclosures:
-        for enc in item.enclosures:
-            if 'video' in enc.get('type', ''):
-                return enc.get('href', '') or enc.get('url', '')
-    return None
-
-def rss_cek(url, limit=15):
-    """RSS feed'den haberleri çek"""
+def rss_cek(url, limit=20):
     try:
         import feedparser
-        
-        req = urllib.request.Request(url, headers={
-            'User-Agent': 'Mozilla/5.0 (compatible; GelHupBot/1.0)'
-        })
+        req = urllib.request.Request(url, headers={'User-Agent':'Mozilla/5.0 GelHupBot/3.0'})
         with urllib.request.urlopen(req, timeout=12, context=ctx) as r:
-            content = r.read()
-        
-        feed = feedparser.parse(content)
+            feed = feedparser.parse(r.read())
         items = []
-        
         for entry in feed.entries[:limit]:
             title = getattr(entry, 'title', '') or ''
-            link  = getattr(entry, 'link', '') or ''
-            summary = html_temizle(
-                getattr(entry, 'summary', '') or
-                (getattr(entry, 'content', [{}])[0].get('value', '') if hasattr(entry, 'content') and entry.content else '')
-            )
-            
+            link  = getattr(entry, 'link',  '') or ''
+            summary = html_temizle(getattr(entry, 'summary', '') or '')
             tarih = None
             if hasattr(entry, 'published_parsed') and entry.published_parsed:
-                try:
-                    tarih = datetime(*entry.published_parsed[:6], tzinfo=timezone.utc).isoformat()
+                try: tarih = datetime(*entry.published_parsed[:6], tzinfo=timezone.utc).isoformat()
                 except: pass
-            if not tarih:
-                tarih = datetime.now(timezone.utc).isoformat()
-            
+            if not tarih: tarih = datetime.now(timezone.utc).isoformat()
             if title and link:
-                items.append({
-                    'baslik': title.strip(),
-                    'link': link,
-                    'ozet': summary,
-                    'tarih': tarih,
-                    '_entry': entry
-                })
-        
+                items.append({'baslik':title.strip(),'link':link,'ozet':summary,'tarih':tarih,'_entry':entry})
         return items
     except Exception as e:
         log(f"RSS hata ({url[:50]}): {e}")
         return []
 
+# ══ SAHTEt YORUM ══
+ISIMLER = ["Ahmet Y.","Fatma K.","Mehmet D.","Zeynep A.","Mustafa Ş.","Ayşe B.",
+           "Hasan T.","Emine C.","İbrahim Ö.","Hatice G.","Murat E.","Elif S.",
+           "Ali R.","Büşra N.","Emre K.","Cansu M.","Ömer F.","Merve D."]
 
-# ══════════════════════════════════════════════
-# ANA FONKSİYON
-# ══════════════════════════════════════════════
+YORUM_SABLONLARI = {
+    "Spor":      ["Harika bir maç!","Takımımız bu sezon çok iyi.","Teknik direktör doğru kararlar alıyor.","Tribünler dolup taşıyordu."],
+    "Ekonomi":   ["Fiyatlar artmaya devam ediyor.","Ekonomi haberleri endişe verici.","Umarım daha iyi günler gelir.","Bu gelişmeler önemli."],
+    "Siyaset":   ["Bu konuyu yakından takip ediyorum.","Önemli bir gelişme.","Vatandaş olarak dikkat etmek gerekiyor."],
+    "Teknoloji": ["Teknoloji haber yapmaya devam ediyor.","İlginç bir gelişme!","Bunu merak ediyordum, teşekkürler."],
+    "Sağlık":    ["Sağlık haberleri çok önemli.","Bu bilgileri paylaşın lütfen.","Dikkat etmek gerekiyor."],
+    "Magazin":   ["İlginç bir haber!","Sosyal medyada da çok konuşuldu.","Şaşırtıcı."],
+    "default":   ["Faydalı bilgi, teşekkürler.","Bu haberi paylaşıyorum.","Önemli bir konu.","GelHup'tan takip ediyorum."]
+}
 
-def main():
-    log("╔══════════════════════════════════════╗")
-    log("║  GelHup Otomatik Haber Çekici v2    ║")
-    log("╚══════════════════════════════════════╝")
-    
-    # Ayarları oku
-    ayarlar = dosya_oku(DATA / 'ayarlar.json')
-    oto = ayarlar.get('oto_haber', {})
-    
-    if not oto.get('aktif', True):
-        log("Otomatik haber kapalı. Çıkılıyor.")
-        return
-    
-    # Zaman kontrolü
-    aralik_saat = float(oto.get('aralik_saat') or 1)
-    son_cekme = oto.get('son_cekme', '')
-    
-    if son_cekme:
+def sahte_yorum_uret(haber):
+    import random
+    kat = haber.get('kategori', 'default')
+    sablonlar = YORUM_SABLONLARI.get(kat, YORUM_SABLONLARI['default'])
+    sayi = random.randint(1, 3)
+    yorumlar = []
+    kullanilan = set()
+    for _ in range(sayi):
+        metin = random.choice(sablonlar)
+        while metin in kullanilan and len(kullanilan) < len(sablonlar):
+            metin = random.choice(sablonlar)
+        kullanilan.add(metin)
         try:
-            son = datetime.fromisoformat(son_cekme.replace('Z', '+00:00'))
-            gecen = (datetime.now(timezone.utc) - son).total_seconds() / 3600
-            if gecen < aralik_saat:
-                log(f"Son çekmeden {gecen:.1f} saat geçti. Limit: {aralik_saat}h. Atlanıyor.")
-                return
-        except: pass
-    
-    maks_haber = int(oto.get('maks_haber_sayisi') or 5)
-    maks_toplam = int(oto.get('maks_toplam_haber') or 500)
-    
-    # Groq API havuzunu kur
-    groq_keyler = oto.get('groq_api_keyler', [])
-    # Env'den de al (GitHub Secrets)
-    env_key = os.environ.get('GROQ_API_KEY', '')
-    if env_key and env_key not in groq_keyler:
-        groq_keyler.insert(0, env_key)
-    # Birden fazla env key (GROQ_API_KEY_1, GROQ_API_KEY_2 ...)
-    for i in range(1, 10):
-        k = os.environ.get(f'GROQ_API_KEY_{i}', '')
-        if k and k not in groq_keyler:
-            groq_keyler.append(k)
-    
-    groq = GroqHavuz(groq_keyler) if groq_keyler else None
-    if groq and groq.uygun_key():
-        log(f"Groq AI aktif. {len(groq_keyler)} key, aktif key #{groq.aktif_idx}")
-    else:
-        log("Groq AI yok. Kelime bazlı kategori kullanılacak.")
-        groq = None
-    
-    # RSS kaynakları
-    rss_kaynaklar = oto.get('rss_kaynaklar', [
-        {'ad': 'TRT Haber',    'url': 'https://www.trthaber.com/sondakika.rss',               'aktif': True},
-        {'ad': 'NTV',          'url': 'https://www.ntv.com.tr/son-dakika.rss',                 'aktif': True},
-        {'ad': 'Sözcü',        'url': 'https://www.sozcu.com.tr/rss/gundem.xml',               'aktif': True},
-        {'ad': 'Hürriyet',     'url': 'https://www.hurriyet.com.tr/rss/gundem',                'aktif': True},
-        {'ad': 'Milliyet',     'url': 'https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml',  'aktif': True},
-        {'ad': 'CNN Türk',     'url': 'https://www.cnnturk.com/feed/rss/all/news',             'aktif': True},
-        {'ad': 'Sabah',        'url': 'https://www.sabah.com.tr/rss/anasayfa.xml',             'aktif': True},
-        {'ad': 'Sporx',        'url': 'https://www.sporx.com/rss/',                            'aktif': True},
-        {'ad': 'Fanatik',      'url': 'https://www.fanatik.com.tr/rss/',                       'aktif': True},
-    ])
-    
-    # Sadece aktif kaynaklar
-    rss_kaynaklar = [k for k in rss_kaynaklar if k.get('aktif', True)]
-    
-    # Mevcut haberler
-    haberler_data = dosya_oku(DATA / 'haberler.json')
-    if 'haberler' not in haberler_data:
-        haberler_data['haberler'] = []
-    
-    mevcut = haberler_data['haberler']
-    mevcut_basliklar = {h['baslik'].lower().strip() for h in mevcut if h.get('baslik')}
-    mevcut_linkler   = {h['kaynak_url'] for h in mevcut if h.get('kaynak_url')}
-    
-    log(f"Mevcut haber: {len(mevcut)} | Hedef: {maks_haber} yeni haber")
-    
-    # Küfür filtresi
-    kufur = set(ayarlar.get('kufur_listesi', []))
-    
-    def kufur_var_mi(metin):
-        m = metin.lower()
-        return any(k in m for k in kufur)
-    
-    # Tüm kaynaklardan haber topla
-    aday_haberler = []
-    
-    for kaynak in rss_kaynaklar:
-        if len(aday_haberler) >= maks_haber * 4:
-            break
-        
-        log(f"→ {kaynak['ad']}")
-        items = rss_cek(kaynak['url'])
-        
-        for item in items:
-            bl = item['baslik'].lower().strip()
-            if bl in mevcut_basliklar:
-                continue
-            if item['link'] in mevcut_linkler:
-                continue
-            if kufur_var_mi(item['baslik']) or kufur_var_mi(item['ozet']):
-                continue
-            
-            aday_haberler.append({**item, '_kaynak': kaynak})
-            mevcut_basliklar.add(bl)
-            mevcut_linkler.add(item['link'])
-    
-    log(f"Toplam aday: {len(aday_haberler)}")
-    
-    # Haberleri işle + AI kategori
-    yeni_haberler = []
-    ai_kullandi = 0
-    
-    for item in aday_haberler[:maks_haber * 2]:
-        if len(yeni_haberler) >= maks_haber:
-            break
-        
-        kaynak = item['_kaynak']
-        entry  = item['_entry']
-        
-        # Kategori tespiti
-        if groq and groq.uygun_key():
-            kat, manset, puan = ai_kategori_bul(groq, item['baslik'], item['ozet'])
-            ai_kullandi += 1
-        else:
-            kat = kelime_ile_kategori_bul(item['baslik'], item['ozet'])
-            manset = False
-            puan = 5
-        
-        # Manşet kontrolü: puan >= 7 ise öne çıkar
-        one_cikan = puan >= 7
-        slider_ekle = puan >= 8
-        son_dakika = kat == 'Son Dakika' or ('son dakika' in item['baslik'].lower())
-        
-        gorsel = gorsel_bul(entry, kaynak['ad'])
-        video  = video_bul(entry)
-        slug   = slug_olustur(item['baslik'])
-        
-        haber = {
-            'id':         str(int(time.time() * 1000)) + str(len(yeni_haberler)),
-            'baslik':     item['baslik'],
-            'slug':       slug,
-            'ozet':       item['ozet'],
-            'icerik':     (f"<p>{item['ozet']}</p>\n" if item['ozet'] else '')
-                          + f'<p><strong>Kaynak:</strong> <a href="{item["link"]}" target="_blank" rel="noopener">{kaynak["ad"]}</a> — Haberin tamamını okumak için tıklayın.</p>',
-            'gorsel':     gorsel,
-            'video_url':  video,
-            'kategori':   kat,
-            'kaynak':     kaynak['ad'],
-            'kaynak_url': item['link'],
-            'tarih':      item['tarih'],
-            'durum':      'yayinda',
-            'goruntulenme': 0,
-            'begeni':     0,
-            'begenmeme':  0,
-            'onem_puani': puan,
-            'one_cikan':  one_cikan,
-            'slider':     slider_ekle,
-            'son_dakika': son_dakika,
-            'manset':     manset,
-            'oto':        True,
-            'guncelleme': datetime.now(timezone.utc).isoformat()
-        }
-        
-        yeni_haberler.append(haber)
-        log(f"  ✓ [{kat}{'★' if manset else ''}] {item['baslik'][:50]}")
-    
-    if groq:
-        log(f"AI kullandı: {ai_kullandi} haber")
-    
-    if not yeni_haberler:
-        log("Yeni haber bulunamadı.")
-    else:
-        haberler_data['haberler'] = yeni_haberler + mevcut
-        
-        if len(haberler_data['haberler']) > maks_toplam:
-            haberler_data['haberler'] = haberler_data['haberler'][:maks_toplam]
-            log(f"Toplam {maks_toplam} ile sınırlandı.")
-        
-        dosya_yaz(DATA / 'haberler.json', haberler_data)
-        log(f"✓ {len(yeni_haberler)} haber eklendi. Toplam: {len(haberler_data['haberler'])}")
-    
-    # Son çekme zamanı güncelle
-    ayarlar.setdefault('oto_haber', {})
-    ayarlar['oto_haber']['son_cekme']   = datetime.now(timezone.utc).isoformat()
-    ayarlar['oto_haber']['son_eklenen'] = len(yeni_haberler)
-    ayarlar['oto_haber']['toplam_haber']= len(haberler_data.get('haberler', []))
-    dosya_yaz(DATA / 'ayarlar.json', ayarlar)
-    
-    # Sitemap güncelle
-    sitemap_guncelle(haberler_data.get('haberler', []))
+            base_tarih = datetime.fromisoformat(haber.get('tarih','').replace('Z','+00:00'))
+            yorum_tarih = (base_tarih + timedelta(minutes=random.randint(5,120))).isoformat()
+        except:
+            yorum_tarih = datetime.now(timezone.utc).isoformat()
+        yorumlar.append({
+            "id": str(int(time.time()*1000)) + str(random.randint(0,999)),
+            "haber_slug": haber.get('slug',''),
+            "ad": random.choice(ISIMLER),
+            "metin": metin,
+            "tarih": yorum_tarih,
+            "durum": "onaylandi",
+            "begeni": random.randint(0, 8),
+            "sahte": True
+        })
+    return yorumlar
 
-    # Sahte yorum ekle (sadece yeni haberler için)
-    if yeni_haberler and oto.get('sahte_yorum_aktif', True):
-        try:
-            from sahte_yorum import yorumlari_guncelle
-            eklenen = yorumlari_guncelle(yeni_haberler, groq=groq)
-            if eklenen:
-                log(f"✓ {eklenen} sahte yorum eklendi")
-        except Exception as e:
-            log(f"Sahte yorum hatası: {e}")
-
-    log("═" * 42)
-
+# ══ SİTEMAP + PING ══
 def sitemap_guncelle(haberler):
-    bugun = datetime.now().strftime('%Y-%m-%d')
+    aktif = [h for h in haberler if h.get('durum') == 'yayinda']
+    # JSON sitemap (JS için)
     sitemap_data = {
         'guncelleme': datetime.now(timezone.utc).isoformat(),
-        'toplam': len(haberler),
-        'haberler': [
-            {
-                'slug': h.get('slug',''),
-                'baslik': h.get('baslik',''),
-                'tarih': h.get('tarih',''),
-                'kategori': h.get('kategori',''),
-                'gorsel': h.get('gorsel','')
-            }
-            for h in haberler[:300]
-        ]
+        'toplam': len(aktif),
+        'haberler': [{'slug':h.get('slug',''),'baslik':h.get('baslik',''),'tarih':h.get('tarih',''),'kategori':h.get('kategori','')} for h in aktif[:300]]
     }
     dosya_yaz(DATA / 'sitemap_haberler.json', sitemap_data)
 
     # XML sitemap
-    xml_urls = []
-    for h in haberler[:1000]:
+    urls = ['<?xml version="1.0" encoding="UTF-8"?>',
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+            f'  <url><loc>{SITE_URL}/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>']
+    for h in aktif[:1000]:
         slug = h.get('slug','')
-        tarih = h.get('tarih','')
         if not slug: continue
+        try: tarih_str = datetime.fromisoformat(h['tarih'].replace('Z','+00:00')).strftime('%Y-%m-%d')
+        except: tarih_str = datetime.now().strftime('%Y-%m-%d')
+        urls.append(f'  <url><loc>{SITE_URL}/haber/index.html?slug={slug}</loc><lastmod>{tarih_str}</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>')
+    urls.append('</urlset>')
+
+    with open(BASE / 'sitemap.xml', 'w', encoding='utf-8') as f:
+        f.write('\n'.join(urls))
+
+    log(f"Sitemap: {len(aktif)} aktif haber")
+
+    # Ping
+    for ping_url in [
+        f"https://www.google.com/ping?sitemap={urllib.parse.quote(SITE_URL+'/sitemap.xml')}",
+        f"https://www.bing.com/ping?sitemap={urllib.parse.quote(SITE_URL+'/sitemap.xml')}",
+    ]:
         try:
-            tarih_str = datetime.fromisoformat(tarih.replace('Z','+00:00')).strftime('%Y-%m-%d')
-        except:
-            tarih_str = datetime.now().strftime('%Y-%m-%d')
-        xml_urls.append(
-            f'  <url><loc>https://gelhup.github.io/haber/index.html?slug={slug}</loc>'
-            f'<lastmod>{tarih_str}</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>'
-        )
+            req = urllib.request.Request(ping_url, headers={'User-Agent':'GelHupBot/3.0'})
+            with urllib.request.urlopen(req, timeout=5, context=ctx) as r:
+                log(f"Ping OK: {ping_url[:40]}... ({r.status})")
+        except: pass
 
-    xml = '<?xml version="1.0" encoding="UTF-8"?>\n'
-    xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    xml += '  <url><loc>https://gelhup.github.io/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>\n'
-    for url in xml_urls:
-        xml += url + '\n'
-    xml += '</urlset>'
+# ══ ANA FONKSİYON ══
+def main():
+    log("╔══════════════════════════════════════════╗")
+    log("║  GelHup Otomatik Haber Sistemi v3        ║")
+    log("╚══════════════════════════════════════════╝")
 
-    xml_path = BASE / 'sitemap.xml'
-    with open(xml_path, 'w', encoding='utf-8') as f:
-        f.write(xml)
+    # Ayarları oku
+    ayarlar = dosya_oku(DATA / 'ayarlar.json')
+    oto = ayarlar.get('oto_haber', {})
 
-    log(f"Sitemap güncellendi: {len(xml_urls)} haber URL")
+    if not oto.get('aktif', True):
+        log("Sistem kapalı."); return
 
-    # Google'a ping at
-    google_ping(len(xml_urls))
+    # Zaman kontrolü
+    aralik = float(oto.get('aralik_saat') or 1)
+    son = oto.get('son_cekme', '')
+    if son:
+        try:
+            gecen = (datetime.now(timezone.utc) - datetime.fromisoformat(son.replace('Z','+00:00'))).total_seconds() / 3600
+            if gecen < aralik:
+                log(f"Erken. {gecen:.1f}/{aralik}h geçti. Atlanıyor."); return
+        except: pass
 
-def google_ping(url_sayisi):
-    """Google Search Console'a sitemap güncellemesini bildir"""
-    sitemap_url = "https://gelhup.github.io/sitemap.xml"
-    ping_url = f"https://www.google.com/ping?sitemap={urllib.parse.quote(sitemap_url)}"
-    try:
-        req = urllib.request.Request(ping_url, headers={'User-Agent': 'GelHupBot/1.0'})
-        with urllib.request.urlopen(req, timeout=8, context=ctx) as r:
-            log(f"Google ping OK ({r.status}) — {url_sayisi} URL bildirildi")
-    except Exception as e:
-        log(f"Google ping: {e}")
+    her_kat_max = int(oto.get('kat_max_haber') or KAT_MAX_HABER)
+    her_seferinde = int(oto.get('maks_haber_sayisi') or 8)
 
-    # Bing'e de ping at
-    bing_url = f"https://www.bing.com/ping?sitemap={urllib.parse.quote(sitemap_url)}"
-    try:
-        req2 = urllib.request.Request(bing_url, headers={'User-Agent': 'GelHupBot/1.0'})
-        with urllib.request.urlopen(req2, timeout=8, context=ctx) as r:
-            log(f"Bing ping OK ({r.status})")
-    except Exception as e:
-        log(f"Bing ping: {e}")
+    # RSS kaynakları
+    kaynaklar = oto.get('rss_kaynaklar', [
+        {"ad":"TRT Haber","url":"https://www.trthaber.com/sondakika.rss","kat":"Son Dakika","aktif":True},
+        {"ad":"NTV","url":"https://www.ntv.com.tr/son-dakika.rss","kat":"Son Dakika","aktif":True},
+        {"ad":"AA Güncel","url":"https://www.aa.com.tr/tr/rss/default?cat=guncel","kat":"Gündem","aktif":True},
+        {"ad":"AA Türkiye","url":"https://www.aa.com.tr/tr/rss/default?cat=turkiye","kat":"Gündem","aktif":True},
+        {"ad":"CNN Türk","url":"https://www.cnnturk.com/feed/rss/all/news","kat":"Gündem","aktif":True},
+        {"ad":"Sabah","url":"https://www.sabah.com.tr/rss/anasayfa.xml","kat":"Gündem","aktif":True},
+        {"ad":"Habertürk","url":"https://www.haberturk.com/rss","kat":"Gündem","aktif":True},
+        {"ad":"Cumhuriyet","url":"https://www.cumhuriyet.com.tr/rss/son_dakika.xml","kat":"Siyaset","aktif":True},
+        {"ad":"AA Ekonomi","url":"https://www.aa.com.tr/tr/rss/default?cat=ekonomi","kat":"Ekonomi","aktif":True},
+        {"ad":"TRT Spor","url":"https://www.trtspor.com.tr/rss/haber.rss","kat":"Spor","aktif":True},
+        {"ad":"Sporx","url":"https://www.sporx.com/rss/","kat":"Spor","aktif":True},
+        {"ad":"Webtekno","url":"https://www.webtekno.com/rss.xml","kat":"Teknoloji","aktif":True},
+        {"ad":"AA Dünya","url":"https://www.aa.com.tr/tr/rss/default?cat=dunya","kat":"Dünya","aktif":True},
+        {"ad":"AA Yaşam","url":"https://www.aa.com.tr/tr/rss/default?cat=yasam","kat":"Yaşam","aktif":True},
+    ])
+    aktif_kaynaklar = [k for k in kaynaklar if k.get('aktif', True)]
+
+    # Mevcut haberler
+    hbr_data = dosya_oku(DATA / 'haberler.json', {'haberler': []})
+    haberler = hbr_data.get('haberler', [])
+
+    mevcut_basliklar = {h['baslik'].lower().strip() for h in haberler if h.get('baslik')}
+    mevcut_linkler   = {h['kaynak_url'] for h in haberler if h.get('kaynak_url')}
+
+    kufur = set(ayarlar.get('kufur_listesi', []))
+    def kufur_var(metin): return any(k in metin.lower() for k in kufur)
+
+    log(f"Mevcut: {len(haberler)} haber | Hedef: {her_seferinde} yeni")
+
+    # RSS çek
+    adaylar = []
+    for kaynak in aktif_kaynaklar:
+        if len(adaylar) >= her_seferinde * 4: break
+        log(f"→ {kaynak['ad']}")
+        items = rss_cek(kaynak['url'])
+        for item in items:
+            bl = item['baslik'].lower().strip()
+            if bl in mevcut_basliklar or item['link'] in mevcut_linkler: continue
+            if kufur_var(item['baslik']) or kufur_var(item['ozet']): continue
+            adaylar.append({**item, '_kaynak': kaynak})
+            mevcut_basliklar.add(bl)
+            mevcut_linkler.add(item['link'])
+
+    log(f"Toplam aday: {len(adaylar)}")
+
+    # İşle + kategori ata
+    yeni_haberler = []
+    groq_kullanim = 0
+
+    for item in adaylar[:her_seferinde * 2]:
+        if len(yeni_haberler) >= her_seferinde: break
+        kaynak = item['_kaynak']
+
+        # Kategori: önce Groq, sonra kelime
+        kat = None
+        if groq.keyler:
+            kat = groq.kategori_bul(item['baslik'], item['ozet'])
+            if kat: groq_kullanim += 1
+
+        if not kat:
+            kat = kategori_bul_kelime(item['baslik'], item['ozet'], kaynak.get('kat',''))
+
+        gorsel = gorsel_bul(item['_entry'], kaynak['ad'])
+        slug   = slug_olustur(item['baslik'])
+        puan   = 7 if kat == 'Son Dakika' else 5
+
+        haber = {
+            'id':          str(int(time.time()*1000)) + str(len(yeni_haberler)),
+            'baslik':      item['baslik'],
+            'slug':        slug,
+            'ozet':        item['ozet'],
+            'icerik':      (f"<p>{item['ozet']}</p>\n" if item['ozet'] else '') +
+                           f'<p><strong>Kaynak:</strong> <a href="{item["link"]}" target="_blank" rel="noopener">{kaynak["ad"]}</a></p>',
+            'gorsel':      gorsel,
+            'kategori':    kat,
+            'kaynak':      kaynak['ad'],
+            'kaynak_url':  item['link'],
+            'tarih':       item['tarih'],
+            'durum':       'yayinda',
+            'goruntulenme':0,
+            'begeni':      0,
+            'begenmeme':   0,
+            'onem_puani':  puan,
+            'one_cikan':   puan >= 7,
+            'slider':      puan >= 8,
+            'son_dakika':  kat == 'Son Dakika',
+            'manset':      False,
+            'oto':         True,
+        }
+        yeni_haberler.append(haber)
+        log(f"  ✓ [{kat}] {item['baslik'][:50]}")
+
+    if groq_kullanim > 0:
+        log(f"Groq AI: {groq_kullanim} haber kategorize edildi")
+
+    if not yeni_haberler:
+        log("Yeni haber bulunamadı.")
+    else:
+        haberler = yeni_haberler + haberler
+
+        # ── KATEGORİ DOLULUK KONTROLÜ ──
+        arsiv_toplam = 0
+        for kat in KATEGORILER:
+            haberler, arsivlenen = arsive_al(haberler, kat, her_kat_max)
+            if arsivlenen > 0:
+                log(f"  Arşiv: {kat} → {arsivlenen} haber arşivlendi")
+                arsiv_toplam += arsivlenen
+
+        # ── REPO BOYUT KONTROLÜ ──
+        haberler, silinen = repo_boyut_kontrol(haberler)
+
+        # ── GENEL MAX ──
+        aktif_haberler = [h for h in haberler if h.get('durum') == 'yayinda']
+        if len(aktif_haberler) > TOPLAM_MAX:
+            # En eski aktif haberler arşive
+            aktif_haberler.sort(key=lambda h: h.get('tarih',''))
+            fazla = len(aktif_haberler) - TOPLAM_MAX
+            silinecek_sluglar = {h['slug'] for h in aktif_haberler[:fazla]}
+            for h in haberler:
+                if h.get('slug') in silinecek_sluglar and h.get('durum') == 'yayinda':
+                    h['durum'] = 'arsiv'
+            log(f"Genel max: {fazla} haber arşivlendi")
+
+        hbr_data['haberler'] = haberler
+        dosya_yaz(DATA / 'haberler.json', hbr_data)
+
+        aktif_sayisi = sum(1 for h in haberler if h.get('durum') == 'yayinda')
+        arsiv_sayisi = sum(1 for h in haberler if h.get('durum') == 'arsiv')
+        log(f"✓ {len(yeni_haberler)} yeni | Toplam aktif: {aktif_sayisi} | Arşiv: {arsiv_sayisi}")
+
+    # ── SAHTEt YORUM ──
+    if oto.get('sahte_yorum_aktif', True) and yeni_haberler:
+        try:
+            yor_data = dosya_oku(DATA / 'yorumlar.json', {'yorumlar': []})
+            mevcut_sluglar = {y['haber_slug'] for y in yor_data.get('yorumlar', [])}
+            yeni_yorumlar = []
+            for h in yeni_haberler:
+                if h.get('slug') and h['slug'] not in mevcut_sluglar:
+                    yeni_yorumlar.extend(sahte_yorum_uret(h))
+            if yeni_yorumlar:
+                yor_data['yorumlar'].extend(yeni_yorumlar)
+                dosya_yaz(DATA / 'yorumlar.json', yor_data)
+                log(f"✓ {len(yeni_yorumlar)} sahte yorum eklendi")
+        except Exception as e:
+            log(f"Yorum hatası: {e}")
+
+    # ── AYARLAR GÜNCELLE ──
+    ayarlar.setdefault('oto_haber', {})
+    ayarlar['oto_haber']['son_cekme']    = datetime.now(timezone.utc).isoformat()
+    ayarlar['oto_haber']['son_eklenen']  = len(yeni_haberler)
+    ayarlar['oto_haber']['toplam_haber'] = len(haberler)
+    dosya_yaz(DATA / 'ayarlar.json', ayarlar)
+
+    # ── SİTEMAP + PING ──
+    sitemap_guncelle(haberler)
+
+    log("═" * 44)
+    log("Tamamlandı!")
 
 if __name__ == '__main__':
     main()
