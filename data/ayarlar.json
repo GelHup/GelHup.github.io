@@ -66,7 +66,8 @@
     "aktif": true,
     "aralik_saat": 1,
     "maks_haber_sayisi": 8,
-    "maks_toplam_haber": 500,
+    "maks_toplam_haber": 1000,
+    "kat_max_haber": 100,
     "sahte_yorum_aktif": true,
     "sahte_yorum_haber_basi": 3,
     "son_cekme": "",
@@ -142,8 +143,20 @@
         "aktif": true
       },
       {
+        "ad": "Fanatik",
+        "url": "https://www.fanatik.com.tr/rss/",
+        "kat": "Spor",
+        "aktif": true
+      },
+      {
         "ad": "Webtekno",
         "url": "https://www.webtekno.com/rss.xml",
+        "kat": "Teknoloji",
+        "aktif": true
+      },
+      {
+        "ad": "Donanimhaber",
+        "url": "https://www.donanimhaber.com/rss/",
         "kat": "Teknoloji",
         "aktif": true
       },
@@ -154,8 +167,20 @@
         "aktif": true
       },
       {
-        "ad": "AA Magazin",
+        "ad": "AA Yaşam",
         "url": "https://www.aa.com.tr/tr/rss/default?cat=yasam",
+        "kat": "Yaşam",
+        "aktif": true
+      },
+      {
+        "ad": "AA Sağlık",
+        "url": "https://www.aa.com.tr/tr/rss/default?cat=saglik",
+        "kat": "Sağlık",
+        "aktif": true
+      },
+      {
+        "ad": "Sözcü Magazin",
+        "url": "https://www.sozcu.com.tr/rss/magazin.xml",
         "kat": "Magazin",
         "aktif": true
       }
