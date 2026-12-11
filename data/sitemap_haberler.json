@@ -1,7 +1,55 @@
 {
-  "guncelleme": "2026-12-11T05:26:28.642663+00:00",
-  "toplam": 45,
+  "guncelleme": "2026-12-11T07:29:39.412841+00:00",
+  "toplam": 53,
   "haberler": [
+    {
+      "slug": "perakende-satis-hacmi-ekimde-yillik-bazda-artti",
+      "baslik": "Perakende satış hacmi ekimde yıllık bazda arttı",
+      "tarih": "2026-12-11T07:21:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "atm-de-unutulan-51-bin-950-lirayi-calan-zanli-tutuklandi",
+      "baslik": "ATM'de unutulan 51 bin 950 lirayı çalan zanlı tutuklandı",
+      "tarih": "2026-12-11T07:09:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "kirmizi-bultenle-aranan-ozdemir-davran-turkiye-ye-getirildi",
+      "baslik": "Kırmızı bültenle aranan Özdemir Davran Türkiye'ye getirildi",
+      "tarih": "2026-12-11T07:07:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "i-cisleri-bakani-ciftci-gelecegimize-kasteden-kirli-elleri-kiracagiz",
+      "baslik": "İçişleri Bakanı Çiftçi: Geleceğimize kasteden kirli elleri kıracağız",
+      "tarih": "2026-12-11T07:02:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "i-stanbul-da-478-kilogram-uyusturucu-ele-gecirildi",
+      "baslik": "İstanbul'da 478 kilogram uyuşturucu ele geçirildi",
+      "tarih": "2026-12-11T06:56:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "altin-gune-dususle-basladi",
+      "baslik": "Altın güne düşüşle başladı",
+      "tarih": "2026-12-11T06:33:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "bm-den-guney-sudan-da-yaklasik-111-bin-kisi-icin-kitlik-uyarisi",
+      "baslik": "BM'den Güney Sudan'da yaklaşık 111 bin kişi için kıtlık uyarısı",
+      "tarih": "2026-12-11T06:50:00+00:00",
+      "kategori": "Son Dakika"
+    },
+    {
+      "slug": "kuresel-piyasalar-negatif-seyrediyor",
+      "baslik": "Küresel piyasalar negatif seyrediyor",
+      "tarih": "2026-12-11T06:32:00+00:00",
+      "kategori": "Son Dakika"
+    },
     {
       "slug": "bolu-da-4-3-buyuklugunde-deprem",
       "baslik": "Bolu'da 4,3 büyüklüğünde deprem",
