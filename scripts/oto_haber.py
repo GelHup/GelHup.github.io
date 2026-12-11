@@ -383,7 +383,7 @@ def main():
         return
     
     # Zaman kontrolü
-    aralik_saat = float(oto.get('aralik_saat', 1))
+    aralik_saat = float(oto.get('aralik_saat') or 1)
     son_cekme = oto.get('son_cekme', '')
     
     if son_cekme:
@@ -395,8 +395,8 @@ def main():
                 return
         except: pass
     
-    maks_haber = int(oto.get('maks_haber_sayisi', 5))
-    maks_toplam = int(oto.get('maks_toplam_haber', 500))
+    maks_haber = int(oto.get('maks_haber_sayisi') or 5)
+    maks_toplam = int(oto.get('maks_toplam_haber') or 500)
     
     # Groq API havuzunu kur
     groq_keyler = oto.get('groq_api_keyler', [])
