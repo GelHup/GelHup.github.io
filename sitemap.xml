@@ -1,16 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://gelhup.github.io/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://gelhup.github.io/kategori/son-dakika.html</loc><changefreq>hourly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://gelhup.github.io/kategori/siyaset.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gelhup.github.io/kategori/ekonomi.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gelhup.github.io/kategori/dunya.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gelhup.github.io/kategori/spor.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gelhup.github.io/kategori/magazin.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gelhup.github.io/kategori/teknoloji.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gelhup.github.io/kategori/saglik.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gelhup.github.io/kategori/yerel.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gelhup.github.io/hakkimizda.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://gelhup.github.io/kunye.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://gelhup.github.io/iletisim.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=temsilcimiz-besiktas-almanya-deplasmanindan-puansiz-donuyor</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=fransa-cumhurbaskani-macron-yapay-zeka-5-inci-savas-cagini-baslatti</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=chatgpt-felc-geciren-60-yasindaki-adamin-hayatini-kurtardi</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=atama-ve-gorevden-alma-kararlari-resmi-gazete-de</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=universite-sinavinin-kurucusundan-yapay-zeka-cagrisi-bu-sinav-artik-ka</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=netanyahu-nun-4-yillik-hukumeti-ardinda-soykirim-ve-irkci-bir-sicil-bi</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=bm-gazze-de-yagmurlar-nedeniyle-daha-fazla-insan-olmeye-devam-ediyor</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=i-srail-de-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=bir-zamanlar-milyonlar-kazanip-kupa-kaldiriyordu-efsane-isim-simdi-sokaklarda-yasiyor</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=koy-koy-virus-gibi-gezip-10-dakika-dinleyeni-dolandirdi</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=turk-i-s-ten-asgari-ucret-karari</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=aek-nin-sahibinden-okan-buruk-a-olay-sozler-o-sahneyle-uc-oscar-almali</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=olayli-aek-galatasaray-maci-yunan-basininda-mansetlerde-yavrum-ve-ciftetelli-detayi</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=cocuklariyla-yemege-giden-kulup-baskanini-kursunladilar</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=eltisinin-icecegine-ilac-koymustu-o-eltinin-cezasi-belli-oldu</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=sabah-mesaiye-gelen-isciler-kapida-yazan-notu-gorunce-donup-kaldi</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=bir-telefonla-kararan-umut-kizinin-3-kilo-altinini-sahtekarlara-kaptirdi</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=39-ilde-feto-operasyonu-118-supheli-yakalandi</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=maya-tedarikinde-subat-ayi-uyarisi-ekmek-uretimi-nasil-etkilenecek-fiyatlar-artacak-mi</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=i-zmir-de-kacak-vucut-gelistirme-urunleri-uretilen-adrese-operasyon</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=14-yasindaki-esat-in-olumunde-yeni-iddia-i-lk-motosiklet-dosyada-yok</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=aym-baskanligina-muhterem-i-nce-secildi</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=bekir-bozdag-icin-meclis-te-toren-cumhurbaskani-erdogan-da-katildi</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=dogum-gunu-surprizi-faciayla-bitmisti-acili-es-dehset-anlarini-anlatti</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=turkiye-nin-en-soguk-10-yeri-belli-oldu-zirvedeki-kent-eksi-27-5-dereceyi-gordu</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=yargitay-dan-yasa-disi-bahis-suphesiyle-hesap-kapatan-bankaya-onay-emsal-karar-cikti</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=10-cocuk-yapana-sifir-otomobil-sozu-vermisti-baskandan-ailelere-yeni-destek</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=yeni-partili-solakoglu-ndan-iddialara-yanit-gercegi-yansitmiyor</loc><lastmod>2026-12-08</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gelhup.github.io/haber/index.html?slug=cetin-uygur-yuruyusle-mezarliga-ugurlandi-fasizme-olum-tek-yol-devrim</loc><lastmod>2026-12-08</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>
 </urlset>

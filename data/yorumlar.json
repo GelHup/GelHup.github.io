@@ -9,6 +9,176 @@
       "tarih": "2026-12-10T09:03:21.020Z",
       "durum": "onaylandi",
       "begeni": 0
+    },
+    {
+      "id": "1796952738140398",
+      "haber_slug": "temsilcimiz-besiktas-almanya-deplasmanindan-puansiz-donuyor",
+      "ad": "Merve D.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-10T23:40:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140248",
+      "haber_slug": "fransa-cumhurbaskani-macron-yapay-zeka-5-inci-savas-cagini-baslatti",
+      "ad": "Ahmet Y.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-10T22:47:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140226",
+      "haber_slug": "fransa-cumhurbaskani-macron-yapay-zeka-5-inci-savas-cagini-baslatti",
+      "ad": "Ahmet Y.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-10T23:08:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140178",
+      "haber_slug": "fransa-cumhurbaskani-macron-yapay-zeka-5-inci-savas-cagini-baslatti",
+      "ad": "Mustafa Ş.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-10T23:10:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140771",
+      "haber_slug": "chatgpt-felc-geciren-60-yasindaki-adamin-hayatini-kurtardi",
+      "ad": "Ahmet Y.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-10T22:22:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140903",
+      "haber_slug": "atama-ve-gorevden-alma-kararlari-resmi-gazete-de",
+      "ad": "İbrahim Ö.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-10T22:57:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140856",
+      "haber_slug": "atama-ve-gorevden-alma-kararlari-resmi-gazete-de",
+      "ad": "Zeynep A.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-10T21:51:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140172",
+      "haber_slug": "atama-ve-gorevden-alma-kararlari-resmi-gazete-de",
+      "ad": "Zeynep A.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-10T21:35:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "179695273814082",
+      "haber_slug": "universite-sinavinin-kurucusundan-yapay-zeka-cagrisi-bu-sinav-artik-ka",
+      "ad": "Ahmet Y.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-10T21:26:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140644",
+      "haber_slug": "universite-sinavinin-kurucusundan-yapay-zeka-cagrisi-bu-sinav-artik-ka",
+      "ad": "Cansu M.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-10T22:51:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140727",
+      "haber_slug": "universite-sinavinin-kurucusundan-yapay-zeka-cagrisi-bu-sinav-artik-ka",
+      "ad": "Zeynep A.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-10T21:39:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140366",
+      "haber_slug": "netanyahu-nun-4-yillik-hukumeti-ardinda-soykirim-ve-irkci-bir-sicil-bi",
+      "ad": "Zeynep A.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-10T22:28:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140434",
+      "haber_slug": "bm-gazze-de-yagmurlar-nedeniyle-daha-fazla-insan-olmeye-devam-ediyor",
+      "ad": "Ahmet Y.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-10T22:28:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140466",
+      "haber_slug": "bm-gazze-de-yagmurlar-nedeniyle-daha-fazla-insan-olmeye-devam-ediyor",
+      "ad": "Hasan T.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-10T21:07:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140296",
+      "haber_slug": "bm-gazze-de-yagmurlar-nedeniyle-daha-fazla-insan-olmeye-devam-ediyor",
+      "ad": "Zeynep A.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-10T22:09:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140148",
+      "haber_slug": "i-srail-de-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu",
+      "ad": "Ali R.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-10T20:53:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1796952738140467",
+      "haber_slug": "i-srail-de-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu",
+      "ad": "Cansu M.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-10T21:48:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
     }
   ]
 }
