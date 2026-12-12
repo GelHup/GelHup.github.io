@@ -2879,6 +2879,166 @@
       "durum": "onaylandi",
       "begeni": 6,
       "sahte": true
+    },
+    {
+      "id": "179705224831291",
+      "haber_slug": "turkiye-yuzyili-maarif-modeli-ne-sans-verelim",
+      "ad": "Ali R.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T23:17:47+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312749",
+      "haber_slug": "turkiye-yuzyili-maarif-modeli-ne-sans-verelim",
+      "ad": "Mehmet D.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T23:40:47+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "179705224831217",
+      "haber_slug": "ak-parti-catalca-da-vatandasla-bulustu",
+      "ad": "Zeynep A.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T23:45:05+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312102",
+      "haber_slug": "i-bb-sorusturmasinda-11-tutuklama-daha",
+      "ad": "Cansu M.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-12T00:08:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312566",
+      "haber_slug": "turk-dunyasina-5-recete",
+      "ad": "Zeynep A.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-11T22:54:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312152",
+      "haber_slug": "turk-dunyasina-5-recete",
+      "ad": "İbrahim Ö.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T23:33:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "179705224831224",
+      "haber_slug": "turk-dunyasina-5-recete",
+      "ad": "Ahmet Y.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T23:10:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312156",
+      "haber_slug": "i-srail-de-degisen-ne",
+      "ad": "Mehmet D.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-11T22:33:58+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312211",
+      "haber_slug": "yabanci-dusmanligi-barisi-tehdit-ediyor",
+      "ad": "Fatma K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-11T21:25:56+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312951",
+      "haber_slug": "yabanci-dusmanligi-barisi-tehdit-ediyor",
+      "ad": "Mustafa Ş.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-11T21:46:56+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312607",
+      "haber_slug": "goreve-dondu-erdogan-a-tesekkur-etti",
+      "ad": "Zeynep A.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-11T21:34:17+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312426",
+      "haber_slug": "silahlar-susarsa-demokrasi-guclenir",
+      "ad": "Hatice G.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-11T22:48:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312786",
+      "haber_slug": "esenler-beledi-ye-baskanligindan",
+      "ad": "Ali R.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-11T23:02:17+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312306",
+      "haber_slug": "i-adede-14-is-gunu-hilesi",
+      "ad": "Ayşe B.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-11T20:03:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312555",
+      "haber_slug": "i-adede-14-is-gunu-hilesi",
+      "ad": "Emre K.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-11T19:10:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797052248312331",
+      "haber_slug": "i-adede-14-is-gunu-hilesi",
+      "ad": "Elif S.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-11T19:24:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
     }
   ]
 }
