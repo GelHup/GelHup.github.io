@@ -4669,6 +4669,176 @@
       "durum": "onaylandi",
       "begeni": 3,
       "sahte": true
+    },
+    {
+      "id": "179710654908080",
+      "haber_slug": "manchester-city-ile-chelsea-puanlari-paylasti",
+      "ad": "Ömer F.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-12T21:14:10+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080778",
+      "haber_slug": "manchester-city-ile-chelsea-puanlari-paylasti",
+      "ad": "Fatma K.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-12T21:10:10+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080965",
+      "haber_slug": "anadolu-efes-galatasaray-mct-technic-i-farkli-gecti",
+      "ad": "Ahmet Y.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-12T21:04:18+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080220",
+      "haber_slug": "anadolu-efes-galatasaray-mct-technic-i-farkli-gecti",
+      "ad": "Murat E.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-12T19:50:18+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080823",
+      "haber_slug": "barcelona-malaga-karsisinda-6-golle-galip",
+      "ad": "Mustafa Ş.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-12T20:49:49+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080296",
+      "haber_slug": "mustafa-dalci-bizim-icin-bir-sonraki-mac-cok-degerli",
+      "ad": "Mustafa Ş.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-12T19:20:31+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080714",
+      "haber_slug": "mustafa-dalci-bizim-icin-bir-sonraki-mac-cok-degerli",
+      "ad": "Zeynep A.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-12T19:34:31+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080105",
+      "haber_slug": "fatih-kulaksiz-yerli-oyuncu-agirlikli-bir-planlama-yapmak-istiyoruz",
+      "ad": "Murat E.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-12T20:08:34+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "179710654908071",
+      "haber_slug": "bolu-icin-kuvvetli-kar-yagisi-uyarisi-5-ila-20-santimetreye-kadar-ulas",
+      "ad": "Zeynep A.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-12T20:38:15+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080359",
+      "haber_slug": "bolu-icin-kuvvetli-kar-yagisi-uyarisi-5-ila-20-santimetreye-kadar-ulas",
+      "ad": "İbrahim Ö.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-12T20:17:15+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080593",
+      "haber_slug": "atasehir-de-i-ett-otobusunun-uzerine-agac-devrildi",
+      "ad": "Elif S.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-12T20:08:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080228",
+      "haber_slug": "atasehir-de-i-ett-otobusunun-uzerine-agac-devrildi",
+      "ad": "Emine C.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-12T21:05:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080705",
+      "haber_slug": "atasehir-de-i-ett-otobusunun-uzerine-agac-devrildi",
+      "ad": "Ayşe B.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-12T21:36:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080696",
+      "haber_slug": "harran-da-trafik-kazasi-surucu-yaralandi",
+      "ad": "Büşra N.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-12T20:08:55+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080181",
+      "haber_slug": "turkiye-de-koruyucu-aile-olabilmek-icin-gereken-sartlar-arasinda-hangi",
+      "ad": "Ömer F.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-12T19:39:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080152",
+      "haber_slug": "sayisal-loto-sonuclari-belli-oldu-12-aralik-mpi-online-ile-cilgin-sayi",
+      "ad": "Zeynep A.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-12T20:07:57+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797106549080770",
+      "haber_slug": "sayisal-loto-sonuclari-belli-oldu-12-aralik-mpi-online-ile-cilgin-sayi",
+      "ad": "Ali R.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-12T20:11:57+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
     }
   ]
 }
