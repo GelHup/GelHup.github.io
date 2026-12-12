@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-12T11:57:37.861100+00:00",
-  "toplam": 232,
+  "guncelleme": "2026-12-12T13:00:47.193521+00:00",
+  "toplam": 242,
   "haberler": [
+    {
+      "slug": "kilicdaroglu-ndan-ozgur-ozel-ekibine-gonderme-kirliliklere-asla-teslim",
+      "baslik": "Kılıçdaroğlu’ndan Özgür Özel ekibine gönderme: \"Kirliliklere asla teslim olmayacağız\"",
+      "tarih": "2026-12-12T12:32:32+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-cisleri-bakani-ciftci-valileri-uyardi-her-vatandasimiz-istedigi-zama",
+      "baslik": "İçişleri Bakanı Çiftçi Valileri uyardı: Her vatandaşımız istediği zaman ulaşabilmeli!",
+      "tarih": "2026-12-12T12:19:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "disisleri-bakanligi-ndan-sirbistan-daki-patlamalara-iliskin-aciklama-d",
+      "baslik": "Dışişleri Bakanlığı'ndan Sırbistan’daki patlamalara ilişkin açıklama! 'Derin üzüntü duyuyoruz'",
+      "tarih": "2026-12-12T12:00:28+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-tekin-ak-parti-turk-devletleri-i-le-i-liskiler-baskanligi-uc-kad",
+      "baslik": "Bakan Tekin, AK Parti Türk Devletleri İle İlişkiler Başkanlığı Üç Kademe Teşkilat Toplantısı'nda konuştu!",
+      "tarih": "2026-12-12T11:55:26+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "besiktas-ta-vlahovic-ve-murillo-antrenmana-cikti",
+      "baslik": "Beşiktaş'ta Vlahovic ve Murillo antrenmana çıktı!",
+      "tarih": "2026-12-12T12:59:12+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "erzurum-da-gulen-taraf-kasimpasa",
+      "baslik": "Erzurum'da gülen taraf Kasımpaşa!",
+      "tarih": "2026-12-12T12:30:36+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "son-daki-ka-trabzonspor-un-fenerbahce-maci-kafilesi-belli-oldu-muhamme",
+      "baslik": "SON DAKİKA | Trabzonspor'un Fenerbahçe maçı kafilesi belli oldu! Muhammed Salah oynayacak mı?",
+      "tarih": "2026-12-12T12:08:57+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-tarfin-bandirma-yi-10-sayi-farkla-devirdi",
+      "baslik": "Fenerbahçe Tarfin, Bandırma'yı 10 sayı farkla devirdi!",
+      "tarih": "2026-12-12T12:58:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "yer-bursa-ogrencileri-tasiyan-midibus-dehset-sacti-araclara-ve-dukkana",
+      "baslik": "Yer Bursa! Öğrencileri taşıyan midibüs dehşet saçtı! Araçlara ve dükkana çarptı: Yaralılar var!",
+      "tarih": "2026-12-12T12:46:06+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "26-yillik-cagla-tugaltay-cinayetinde-7-supheli-adliyede",
+      "baslik": "26 yıllık Çağla Tuğaltay cinayetinde 7 şüpheli adliyede",
+      "tarih": "2026-12-12T11:54:51+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-ciftci-igdir-dan-mesaj-verdi-terorsuz-turkiye-hedefinden-taviz-y",
       "baslik": "Bakan Çiftçi Iğdır’dan mesaj verdi: “Terörsüz Türkiye hedefinden taviz yok”",
