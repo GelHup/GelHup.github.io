@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-12T21:57:29.948505+00:00",
-  "toplam": 292,
+  "guncelleme": "2026-12-12T23:56:10.773741+00:00",
+  "toplam": 302,
   "haberler": [
+    {
+      "slug": "aracini-seven-herkes-balkona-bir-kova-koyuyor-hem-sifir-maliyet-hem-de",
+      "baslik": "Aracını seven herkes balkona bir kova koyuyor: Hem sıfır maliyet hem de iz bırakmıyor",
+      "tarih": "2026-12-12T22:33:23+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "tom-barrack-tan-bakan-bayraktar-a-tesekkur-turkiye-den-irak-a-elektrik",
+      "baslik": "Tom Barrack’tan Bakan Bayraktar’a teşekkür: Türkiye’den Irak’a elektrik akışı memnuniyetle karşılandı",
+      "tarih": "2026-12-12T15:43:33+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "belcika-da-butce-krizi-hukumetin-sonunu-getirdi-basbakan-de-wever-isti",
+      "baslik": "Belçika'da bütçe krizi hükümetin sonunu getirdi: Başbakan De Wever istifa etti!",
+      "tarih": "2026-12-12T14:40:59+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "tbmm-baskani-numan-kurtulmus-terorsuz-turkiye-bir-slogan-degildir",
+      "baslik": "TBMM Başkanı Numan Kurtulmuş: Terörsüz Türkiye bir slogan değildir",
+      "tarih": "2026-12-12T10:36:04+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "baskan-erdogan-g20-liderler-zirvesi-icin-abd-ye-gidecek",
+      "baslik": "Başkan Erdoğan, G20 Liderler Zirvesi için ABD'ye gidecek",
+      "tarih": "2026-12-12T10:00:27+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "disisleri-bakanligi-ndan-abd-deki-cami-saldirisina-sert-tepki",
+      "baslik": "Dışişleri Bakanlığı'ndan ABD'deki cami saldırısına sert tepki!",
+      "tarih": "2026-12-12T09:35:57+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "disisleri-bakanligi-ndan-i-srail-e-uyari-i-hlalleri-kiniyoruz",
+      "baslik": "Dışişleri Bakanlığı’ndan İsrail’e uyarı! ‘İhlalleri kınıyoruz’",
+      "tarih": "2026-12-12T08:37:26+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "tom-barrack-tan-bakan-bayraktar-a-tesekkur",
+      "baslik": "Tom Barrack’tan Bakan Bayraktar’a teşekkür",
+      "tarih": "2026-12-12T19:56:12+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "disisleri-bakani-hakan-fidan-dan-ege-ve-dogu-akdeniz-mesaji-hak-ve-men",
+      "baslik": "Dışişleri Bakanı Hakan Fidan'dan Ege ve Doğu Akdeniz mesajı: Hak ve menfaatlerimizi korumakta kararlıyız",
+      "tarih": "2026-12-12T20:04:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ukraynali-kadin-tartismasi-trump-zelenskiy-e-sesini-yukseltti",
+      "baslik": "'Ukraynalı kadın' tartışması! Trump, Zelenskiy'e sesini yükseltti",
+      "tarih": "2026-12-12T18:14:55+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "eczacibasi-peron-i-stanbul-finale-yukseldi",
       "baslik": "Eczacıbaşı Peron İstanbul finale yükseldi!",
@@ -1741,18 +1801,6 @@
       "baslik": "AİHM 'Ali İsmail Korkmaz' dosyasıyla ilgili kritik karar: Yaşam hakkı ihlal edildi",
       "tarih": "2026-12-08 17:25:00",
       "kategori": "Siyaset"
-    },
-    {
-      "slug": "yeni-partili-solakoglu-ndan-iddialara-yanit-gercegi-yansitmiyor",
-      "baslik": "YENİ Partili Solakoğlu'ndan iddialara yanıt: 'Gerçeği yansıtmıyor'",
-      "tarih": "2026-12-08 17:16:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "cetin-uygur-yuruyusle-mezarliga-ugurlandi-fasizme-olum-tek-yol-devrim",
-      "baslik": "Çetin Uygur, yürüyüşle mezarlığa uğurlandı: 'Faşizme ölüm, tek yol devrim'",
-      "tarih": "2026-12-08 16:19:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
