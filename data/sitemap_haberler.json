@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-12T13:00:47.193521+00:00",
-  "toplam": 242,
+  "guncelleme": "2026-12-12T14:56:05.881461+00:00",
+  "toplam": 252,
   "haberler": [
+    {
+      "slug": "baskan-erdogan-suudi-arabistan-savunma-bakani-el-suud-u-kabul-etti",
+      "baslik": "Başkan Erdoğan, Suudi Arabistan Savunma Bakanı El Suud'u kabul etti",
+      "tarih": "2026-12-12T14:46:53+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-baskan-erdogan-prens-selman-ile-gorustu-dikkat-ceken-mekke",
+      "baslik": "SON DAKİKA | Başkan Erdoğan, Prens Selman ile görüştü! Dikkat çeken Mekke İttifakı mesajı",
+      "tarih": "2026-12-12T14:02:48+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-i-stanbul-bolgesel-guvenlik-forumu-katilimcilarini-kabu",
+      "baslik": "Başkan Erdoğan, İstanbul Bölgesel Güvenlik Forumu katılımcılarını kabul etti!",
+      "tarih": "2026-12-12T13:54:27+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "haydarpasa-gari-nda-13-yil-sonra-bir-ilk-tren-sesleri-yeniden-yukseldi",
+      "baslik": "Haydarpaşa Garı'nda 13 yıl sonra bir ilk! Tren sesleri yeniden yükseldi: İşte yeni dönem planı...",
+      "tarih": "2026-12-12T10:41:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "abd-de-hukumetin-kapanmasi-onlendi-senatodan-gecici-butceye-onay",
+      "baslik": "ABD'de hükümetin kapanması önlendi! Senatodan geçici bütçeye onay",
+      "tarih": "2026-12-12T08:12:23+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "canli-super-lig-de-eyupspor-galatasaray-maci-i-lk-11-ler-belli-oldu",
+      "baslik": "CANLI | Süper Lig’de Eyüpspor – Galatasaray maçı! İlk 11'ler belli oldu",
+      "tarih": "2026-12-12T14:09:41+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "erzurumspor-fk-da-serkan-ozbalta-dan-istifa-sorusuna-cevap",
+      "baslik": "Erzurumspor FK'da Serkan Özbalta'dan istifa sorusuna cevap!",
+      "tarih": "2026-12-12T14:25:37+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "alfred-schreuder-3-puandan-dolayi-mutluyuz",
+      "baslik": "Alfred Schreuder: 3 puandan dolayı mutluyuz!",
+      "tarih": "2026-12-12T14:23:50+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ertugrul-dogan-i-nsallah-trabzon-a-guzel-bir-hafta-sonu-yasatacagiz",
+      "baslik": "Ertuğrul Doğan: \"İnşallah Trabzon'a güzel bir hafta sonu yaşatacağız\"",
+      "tarih": "2026-12-12T13:51:53+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "erzurumspor-fk-da-serkan-ozbalta-ya-istifa-cagrisi",
+      "baslik": "Erzurumspor FK'da Serkan Özbalta'ya istifa çağrısı!",
+      "tarih": "2026-12-12T14:36:31+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "kilicdaroglu-ndan-ozgur-ozel-ekibine-gonderme-kirliliklere-asla-teslim",
       "baslik": "Kılıçdaroğlu’ndan Özgür Özel ekibine gönderme: \"Kirliliklere asla teslim olmayacağız\"",
