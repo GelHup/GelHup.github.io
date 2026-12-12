@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-12T07:11:15.130026+00:00",
-  "toplam": 202,
+  "guncelleme": "2026-12-12T09:12:58.239403+00:00",
+  "toplam": 212,
   "haberler": [
+    {
+      "slug": "bakan-bayraktar-acikladi-gabar-da-petrol-uretimi-85-bin-varile-ulasti-",
+      "baslik": "Bakan Bayraktar açıkladı: Gabar'da petrol üretimi 85 bin varile ulaştı! Hedef 100 bin varilin üzerine çıkmak",
+      "tarih": "2026-12-12T08:43:16+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-isikhan-duyurdu-12-ilac-daha-sgk-nin-geri-odeme-listesinde-i-ste",
+      "baslik": "Bakan Işıkhan duyurdu! 12 ilaç daha SGK'nın geri ödeme listesinde: İşte yeni düzenlemenin detayları...",
+      "tarih": "2026-12-12T08:23:35+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "milyonlari-ilgilendiriyor-bakan-goktas-acikladi-dogal-gaz-destegine-yu",
+      "baslik": "Milyonları ilgilendiriyor! Bakan Göktaş açıkladı: Doğal gaz desteğine yüzde 160 artış! İşte yeni tutarlar...",
+      "tarih": "2026-12-12T07:16:26+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "yasa-disi-bahis-ve-sike-operasyonunda-43-tutuklama-4-hakem-13-futbolcu",
+      "baslik": "Yasa dışı bahis ve şike operasyonunda 43 tutuklama! 4 hakem 13 futbolcu...",
+      "tarih": "2026-12-12T07:37:48+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-thomas-reis-ile-88-gunde-ucuncu-buyuk-galibiyet-pesinde",
+      "baslik": "Trabzonspor, Thomas Reis ile 88 günde üçüncü büyük galibiyet peşinde",
+      "tarih": "2026-12-12T09:00:32+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nba-kupasi-nda-sampiyon-boston-celtics",
+      "baslik": "NBA Kupası'nda şampiyon Boston Celtics!",
+      "tarih": "2026-12-12T08:57:08+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fiba-eurobasket-2029-un-tarihleri-ve-mac-takvimi-belli-oldu",
+      "baslik": "FIBA EuroBasket 2029’un tarihleri ve maç takvimi belli oldu",
+      "tarih": "2026-12-12T08:53:40+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-ile-trabzonspor-140-randevuda",
+      "baslik": "Fenerbahçe ile Trabzonspor 140. randevuda!",
+      "tarih": "2026-12-12T07:13:33+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kktc-deki-feribot-faciasinda-cenazeler-karismisti-babanin-fotograf-sup",
+      "baslik": "KKTC’deki feribot faciasında cenazeler karışmıştı! Babanın fotoğraf şüphesi gerçeği ortaya çıkarmış",
+      "tarih": "2026-12-12T08:32:24+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "atasehir-de-telefondaki-sahte-polise-inandi-58-saniyede-2-2-milyonluk-",
+      "baslik": "Ataşehir'de telefondaki 'sahte polise' inandı: 58 saniyede 2.2 milyonluk vurgun!",
+      "tarih": "2026-12-12T08:29:53+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "epdk-dan-dogal-gaz-piyasasi-karari-2027-yili-icin-asgari-sermaye-tutar",
       "baslik": "EPDK'dan doğal gaz piyasası kararı! 2027 yılı için asgari sermaye tutarları değişti",
