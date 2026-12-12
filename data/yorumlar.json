@@ -3039,6 +3039,216 @@
       "durum": "onaylandi",
       "begeni": 5,
       "sahte": true
+    },
+    {
+      "id": "1797059475127839",
+      "haber_slug": "epdk-dan-dogal-gaz-piyasasi-karari-2027-yili-icin-asgari-sermaye-tutar",
+      "ad": "İbrahim Ö.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-12T08:37:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127367",
+      "haber_slug": "ticaret-bakanligi-nin-2027-butcesi-kabul-edildi-bakan-bolat-hedefleri-",
+      "ad": "Ahmet Y.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-12T08:05:30+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127739",
+      "haber_slug": "trabzonspor-dan-fenerbahce-ye-farkli-tarife-thomas-reis-kararini-verdi",
+      "ad": "Mehmet D.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-12T07:04:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127167",
+      "haber_slug": "trabzonspor-dan-fenerbahce-ye-farkli-tarife-thomas-reis-kararini-verdi",
+      "ad": "Merve D.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-12T07:06:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127693",
+      "haber_slug": "trabzonspor-dan-fenerbahce-ye-farkli-tarife-thomas-reis-kararini-verdi",
+      "ad": "Ayşe B.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-12T07:35:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127271",
+      "haber_slug": "fenerbahce-de-emre-belozoglu-ndan-hirs-yuklemesi",
+      "ad": "Emine C.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-12T08:21:02+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127299",
+      "haber_slug": "fenerbahce-de-emre-belozoglu-ndan-hirs-yuklemesi",
+      "ad": "Mehmet D.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-12T08:12:02+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127995",
+      "haber_slug": "fenerbahce-de-emre-belozoglu-ndan-hirs-yuklemesi",
+      "ad": "Hatice G.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-12T07:30:02+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127244",
+      "haber_slug": "besiktas-ta-savunma-alarm-veriyor",
+      "ad": "Ömer F.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-12T07:55:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127232",
+      "haber_slug": "besiktas-ta-savunma-alarm-veriyor",
+      "ad": "Zeynep A.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-12T07:34:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127293",
+      "haber_slug": "trabzonspor-da-andre-onana-performansinin-zirvesinde",
+      "ad": "Hatice G.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-12T06:41:29+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127208",
+      "haber_slug": "trabzonspor-da-andre-onana-performansinin-zirvesinde",
+      "ad": "Hatice G.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-12T07:03:29+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127888",
+      "haber_slug": "trabzonspor-da-andre-onana-performansinin-zirvesinde",
+      "ad": "Emre K.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-12T06:45:29+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127879",
+      "haber_slug": "besiktas-ta-2-isim-beklentileri-karsilayamadi",
+      "ad": "Ali R.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-12T08:14:18+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127306",
+      "haber_slug": "besiktas-ta-2-isim-beklentileri-karsilayamadi",
+      "ad": "Hatice G.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-12T07:25:18+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127873",
+      "haber_slug": "yer-uskudar-kiz-ogrenci-yurdunda-yangin-panigi-ogrenciler-tahliye-edil",
+      "ad": "İbrahim Ö.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-12T07:31:20+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127926",
+      "haber_slug": "yer-uskudar-kiz-ogrenci-yurdunda-yangin-panigi-ogrenciler-tahliye-edil",
+      "ad": "Emre K.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-12T08:09:20+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127261",
+      "haber_slug": "a101-aktuel-17-aralik-2026-tekli-katlanir-koltuk-elektrikli-isitici-ut",
+      "ad": "Hasan T.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-12T08:40:24+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "179705947512787",
+      "haber_slug": "sanliurfa-diyarbakir-yolunda-zincirleme-kaza-1-olu-14-yarali",
+      "ad": "Zeynep A.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-12T06:50:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127450",
+      "haber_slug": "sanliurfa-diyarbakir-yolunda-zincirleme-kaza-1-olu-14-yarali",
+      "ad": "Ayşe B.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-12T07:43:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797059475127402",
+      "haber_slug": "sanliurfa-diyarbakir-yolunda-zincirleme-kaza-1-olu-14-yarali",
+      "ad": "Zeynep A.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-12T07:37:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
     }
   ]
 }

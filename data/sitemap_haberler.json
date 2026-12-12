@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-12T05:10:48.314967+00:00",
-  "toplam": 192,
+  "guncelleme": "2026-12-12T07:11:15.130026+00:00",
+  "toplam": 202,
   "haberler": [
+    {
+      "slug": "epdk-dan-dogal-gaz-piyasasi-karari-2027-yili-icin-asgari-sermaye-tutar",
+      "baslik": "EPDK'dan doğal gaz piyasası kararı! 2027 yılı için asgari sermaye tutarları değişti",
+      "tarih": "2026-12-12T06:54:37+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ticaret-bakanligi-nin-2027-butcesi-kabul-edildi-bakan-bolat-hedefleri-",
+      "baslik": "Ticaret Bakanlığı'nın 2027 bütçesi kabul edildi! Bakan Bolat hedefleri açıkladı",
+      "tarih": "2026-12-12T06:32:30+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "trabzonspor-dan-fenerbahce-ye-farkli-tarife-thomas-reis-kararini-verdi",
+      "baslik": "Trabzonspor'dan Fenerbahçe'ye farklı tarife! Thomas Reis kararını verdi...",
+      "tarih": "2026-12-12T06:41:25+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-de-emre-belozoglu-ndan-hirs-yuklemesi",
+      "baslik": "Fenerbahçe'de Emre Belözoğlu'ndan hırs yüklemesi!",
+      "tarih": "2026-12-12T06:45:02+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-ta-savunma-alarm-veriyor",
+      "baslik": "Beşiktaş'ta savunma alarm veriyor!",
+      "tarih": "2026-12-12T06:25:40+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-da-andre-onana-performansinin-zirvesinde",
+      "baslik": "Trabzonspor'da Andre Onana performansının zirvesinde!",
+      "tarih": "2026-12-12T06:35:29+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-ta-2-isim-beklentileri-karsilayamadi",
+      "baslik": "Beşiktaş'ta 2 isim beklentileri karşılayamadı!",
+      "tarih": "2026-12-12T06:31:18+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "yer-uskudar-kiz-ogrenci-yurdunda-yangin-panigi-ogrenciler-tahliye-edil",
+      "baslik": "Yer Üsküdar! Kız öğrenci yurdunda yangın paniği: Öğrenciler tahliye edildi!",
+      "tarih": "2026-12-12T07:03:20+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "a101-aktuel-17-aralik-2026-tekli-katlanir-koltuk-elektrikli-isitici-ut",
+      "baslik": "A101 aktüel 17 Aralık 2026: Tekli katlanır koltuk, elektrikli ısıtıcı, ütü... Bu hafta A101'de neler var?",
+      "tarih": "2026-12-12T06:54:24+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sanliurfa-diyarbakir-yolunda-zincirleme-kaza-1-olu-14-yarali",
+      "baslik": "Şanlıurfa-Diyarbakır yolunda zincirleme kaza! 1 ölü, 14 yaralı",
+      "tarih": "2026-12-12T06:33:22+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "turkiye-yuzyili-maarif-modeli-ne-sans-verelim",
       "baslik": "Türkiye Yüzyılı Maarif Modeli'ne şans verelim",
