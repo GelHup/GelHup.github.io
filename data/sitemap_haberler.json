@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-12T01:07:00.336519+00:00",
-  "toplam": 172,
+  "guncelleme": "2026-12-12T03:17:12.649777+00:00",
+  "toplam": 182,
   "haberler": [
+    {
+      "slug": "ukmto-hurmuz-de-tanker-saldiriya-ugradi",
+      "baslik": "UKMTO: Hürmüz'de tanker saldırıya uğradı",
+      "tarih": "2026-12-12T01:57:44+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "vision-art-platform-dan-yeni-sergi-the-newness-of-the-gallery-sanatsev",
+      "baslik": "Vision Art Platform’dan yeni sergi: \"The Newness of the gallery\" sanatseverlerle buluştu",
+      "tarih": "2026-12-11T16:00:02+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "4-kuruma-kultur-sanat-odulu",
+      "baslik": "4 kuruma kültür sanat ödülü",
+      "tarih": "2026-12-10T19:18:57+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "turkiye-nin-guzellik-rotalari-belirlendi-turistler-illere-ozgu-bitkile",
+      "baslik": "Türkiye’nin güzellik rotaları belirlendi! Turistler illere özgü bitkilerle yerinde kozmetik ürün üretecek",
+      "tarih": "2026-12-08T12:41:30+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "i-dso-carmina-burana-yi-sahneye-tasidi",
+      "baslik": "İDSO, Carmina Burana’yı sahneye taşıdı",
+      "tarih": "2026-12-06T19:30:40+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "4-milli-sinema-gunleri-nde-yapay-zek-uyarisi",
+      "baslik": "'4. Milli Sinema Günleri'nde yapay zekâ uyarısı",
+      "tarih": "2026-12-05T20:47:20+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "yolu-tas-konaktan-gecenler-sanatseverlerle-bulustu",
+      "baslik": "'Yolu Taş Konaktan Geçenler' sanatseverlerle buluştu",
+      "tarih": "2026-12-04T16:04:02+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "haluk-akakce-nin-atolyesi-genc-sanatcilarin-eserlerine-ev-sahipligi-ya",
+      "baslik": "Haluk Akakçe'nin atölyesi genç sanatçıların eserlerine ev sahipliği yapacak",
+      "tarih": "2026-12-03T13:38:28+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "turkiye-den-somali-ye-bassagligi-mesaji",
+      "baslik": "Türkiye'den Somali'ye başsağlığı mesajı",
+      "tarih": "2026-12-11T21:27:27+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-ran-dan-abd-ye-ait-3-saldiri-i-ha-si-ele-gecirildi-aciklamasi",
+      "baslik": "İran'dan “ABD'ye ait 3 saldırı İHA'sı ele geçirildi' açıklaması",
+      "tarih": "2026-12-11T21:07:42+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazete-de",
       "baslik": "'Eğitim Süreçlerinin Güvenliği' konulu genelge Resmi Gazete'de",
