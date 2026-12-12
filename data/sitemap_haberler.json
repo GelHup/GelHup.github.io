@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-12T09:12:58.239403+00:00",
-  "toplam": 212,
+  "guncelleme": "2026-12-12T10:53:49.480165+00:00",
+  "toplam": 222,
   "haberler": [
+    {
+      "slug": "ak-parti-sozcusu-omer-celik-ten-abd-ye-ve-i-srail-e-sert-tepki",
+      "baslik": "AK Parti Sözcüsü Ömer Çelik'ten ABD'ye ve İsrail'e sert tepki!",
+      "tarih": "2026-12-12T10:12:00+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-uraloglu-acikladi-haydarpasa-gari-nda-13-yil-sonra-bir-ilk-tren-",
+      "baslik": "Bakan Uraloğlu açıkladı: Haydarpaşa Garı'nda 13 yıl sonra bir ilk! Tren sesleri yeniden yükseldi",
+      "tarih": "2026-12-12T10:41:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-ye-9-4-milyar-dolar-uluslararasi-dogrudan-yatirim-geldi",
+      "baslik": "Türkiye'ye 9,4 milyar dolar uluslararası doğrudan yatırım geldi",
+      "tarih": "2026-12-12T10:01:47+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-kurum-ayrintilariyla-acikladi-elektrikli-arac-sarj-istasyonlarin",
+      "baslik": "Bakan Kurum ayrıntılarıyla açıkladı: Elektrikli araç şarj istasyonlarında yeni dönem! Okul, hastane ve konutlara kurulabilecek",
+      "tarih": "2026-12-12T09:14:39+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "cristiano-ronaldo-ogluyla-takim-arkadasi-olacak-i-ste-kazanacagi-maas",
+      "baslik": "Cristiano Ronaldo oğluyla takım arkadaşı olacak! İşte kazanacağı maaş",
+      "tarih": "2026-12-12T10:30:13+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "manisa-daki-garda-korkunc-manzara-25-yasindaki-gencin-cesedi-bulundu",
+      "baslik": "Manisa'daki garda korkunç manzara: 25 yaşındaki gencin cesedi bulundu!",
+      "tarih": "2026-12-12T10:21:01+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sultangazi-de-feci-kaza-1-olu-2-agir-yarali",
+      "baslik": "Sultangazi'de feci kaza: 1 ölü, 2 ağır yaralı",
+      "tarih": "2026-12-12T10:03:34+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-nce-belli-cay-bardagi-devri-bitiyor-cay-saatlerinde-yeni-trend-belli",
+      "baslik": "İnce belli çay bardağı devri bitiyor! Çay saatlerinde yeni trend belli oldu",
+      "tarih": "2026-12-12T10:01:25+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aksaray-da-korkutan-yangin-akrabasiyla-tartisan-kadin-dehset-sacti-evi",
+      "baslik": "Aksaray’da korkutan yangın! Akrabasıyla tartışan kadın dehşet saçtı: Evin perdelerini tutuşturup kaçtı!",
+      "tarih": "2026-12-12T09:55:10+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aydin-da-yeni-parti-nin-icme-suyu-algisini-aski-nin-aciklamasi-bozdu-s",
+      "baslik": "Aydın’da Yeni Parti’nin içme suyu algısını ASKİ’nin açıklaması bozdu! Skandal paylaşıma erişim engeli getirildi",
+      "tarih": "2026-12-12T09:53:14+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-bayraktar-acikladi-gabar-da-petrol-uretimi-85-bin-varile-ulasti-",
       "baslik": "Bakan Bayraktar açıkladı: Gabar'da petrol üretimi 85 bin varile ulaştı! Hedef 100 bin varilin üzerine çıkmak",
