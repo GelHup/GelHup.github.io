@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T07:43:13.858080+00:00",
-  "toplam": 342,
+  "guncelleme": "2026-12-13T09:35:34.270456+00:00",
+  "toplam": 352,
   "haberler": [
+    {
+      "slug": "yat-turizmine-4-yeni-marina-bakan-uraloglu-acikladi",
+      "baslik": "Yat turizmine 4 yeni marina... Bakan Uraloğlu açıkladı",
+      "tarih": "2026-12-13T08:59:30+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-deki-sulanabilir-tarim-alanlari-kac-hektar-oldu",
+      "baslik": "Türkiye'deki sulanabilir tarım alanları kaç hektar oldu?",
+      "tarih": "2026-12-13T08:48:17+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ons-altin-18-kasim-dan-bu-yana-en-yuksek-seviyeyi-gordu",
+      "baslik": "Ons altın, 18 Kasım'dan bu yana en yüksek seviyeyi gördü",
+      "tarih": "2026-12-13T08:34:58+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "degerli-metaller-fed-karari-ile-baski-altinda-kaldi-brent-petrol-yuzde",
+      "baslik": "Değerli metaller FED kararı ile baskı altında kaldı: Brent petrol yüzde yüzde 7,8 geriledi",
+      "tarih": "2026-12-13T08:31:17+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turistik-dogu-ekspresi-nin-70-seferlik-yeni-donem-takvimi-netlesti",
+      "baslik": "Turistik Doğu Ekspresi'nin 70 seferlik yeni dönem takvimi netleşti",
+      "tarih": "2026-12-13T08:19:41+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "gumus-fiyatlari-sert-dustu-gram-gumus-ne-kadar-oldu",
+      "baslik": "Gümüş fiyatları sert düştü: Gram gümüş ne kadar oldu?",
+      "tarih": "2026-12-13T08:10:00+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "son-daki-ka-fenerbahce-trabzonspor-macinin-var-hakemi-aciklandi",
+      "baslik": "SON DAKİKA | Fenerbahçe-Trabzonspor maçının VAR hakemi açıklandı!",
+      "tarih": "2026-12-13T09:00:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "arjantin-de-sampiyon-river-plate",
+      "baslik": "Arjantin’de şampiyon River Plate!",
+      "tarih": "2026-12-13T09:22:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-gaziantep-fk-ye-konuk-olacak",
+      "baslik": "Beşiktaş, Gaziantep FK'ye konuk olacak!",
+      "tarih": "2026-12-13T08:03:00+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nba-de-miami-heat-evinde-ust-uste-10-galibiyetini-aldi",
+      "baslik": "NBA'de Miami Heat evinde üst üste 10. galibiyetini aldı",
+      "tarih": "2026-12-13T08:02:33+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "bakan-kacir-bi-lge-nin-buyuk-modeli-icin-tarih-verdi",
       "baslik": "Bakan Kacır, BİLGE'nin büyük modeli için tarih verdi",
@@ -1741,66 +1801,6 @@
       "baslik": "Bakan Güler, Suriyeli mevkidaşı ile görüştü",
       "tarih": "2026-12-10T18:45:00+00:00",
       "kategori": "Son Dakika"
-    },
-    {
-      "slug": "temsilcimiz-besiktas-almanya-deplasmanindan-puansiz-donuyor",
-      "baslik": "Temsilcimiz Beşiktaş Almanya deplasmanından puansız dönüyor",
-      "tarih": "2026-12-10T22:05:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "fransa-cumhurbaskani-macron-yapay-zeka-5-inci-savas-cagini-baslatti",
-      "baslik": "Fransa Cumhurbaşkanı Macron: Yapay zeka 5'inci savaş çağını başlattı",
-      "tarih": "2026-12-10T21:38:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "chatgpt-felc-geciren-60-yasindaki-adamin-hayatini-kurtardi",
-      "baslik": "ChatGPT felç geçiren 60 yaşındaki adamın hayatını kurtardı",
-      "tarih": "2026-12-10T21:25:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "atama-ve-gorevden-alma-kararlari-resmi-gazete-de",
-      "baslik": "Atama ve görevden alma kararları Resmi Gazete'de",
-      "tarih": "2026-12-10T21:18:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "universite-sinavinin-kurucusundan-yapay-zeka-cagrisi-bu-sinav-artik-ka",
-      "baslik": "Üniversite sınavının kurucusundan yapay zeka çağrısı: Bu sınav artık kaldırılmalı",
-      "tarih": "2026-12-10T21:02:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "netanyahu-nun-4-yillik-hukumeti-ardinda-soykirim-ve-irkci-bir-sicil-bi",
-      "baslik": "Netanyahu'nun 4 yıllık hükümeti ardında soykırım ve ırkçı bir sicil bıraktı",
-      "tarih": "2026-12-10T20:49:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "bm-gazze-de-yagmurlar-nedeniyle-daha-fazla-insan-olmeye-devam-ediyor",
-      "baslik": "BM: Gazze'de yağmurlar nedeniyle daha fazla insan ölmeye devam ediyor",
-      "tarih": "2026-12-10T20:39:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "i-srail-de-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu",
-      "baslik": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot başbakan oldu",
-      "tarih": "2026-12-10T20:19:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "bir-zamanlar-milyonlar-kazanip-kupa-kaldiriyordu-efsane-isim-simdi-sokaklarda-yasiyor",
-      "baslik": "Bir zamanlar milyonlar kazanıp kupa kaldırıyordu: Efsane isim şimdi sokaklarda yaşıyor",
-      "tarih": "2026-12-09 06:38:26",
-      "kategori": "Magazin"
-    },
-    {
-      "slug": "koy-koy-virus-gibi-gezip-10-dakika-dinleyeni-dolandirdi",
-      "baslik": "Köy köy virüs gibi gezip 10 dakika dinleyeni dolandırdı",
-      "tarih": "2026-12-09 06:30:55",
-      "kategori": "Yaşam"
     }
   ]
 }
