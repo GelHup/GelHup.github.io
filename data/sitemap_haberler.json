@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T21:53:14.822799+00:00",
-  "toplam": 438,
+  "guncelleme": "2026-12-13T22:55:01.171831+00:00",
+  "toplam": 447,
   "haberler": [
+    {
+      "slug": "aile-ve-sosyal-hizmetler-ile-milli-egitim-bakanliklarinin-2027-yili-bu",
+      "baslik": "Aile ve Sosyal Hizmetler ile Milli Eğitim bakanlıklarının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi",
+      "tarih": "2026-12-13T22:31:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dmm-den-turkiye-ucak-hibe-etti-iddialarina-yalanlama",
+      "baslik": "DMM’den “Türkiye uçak hibe etti” iddialarına yalanlama!",
+      "tarih": "2026-12-13T21:49:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "manchester-united-crystal-palace-a-maglup",
+      "baslik": "Manchester United, Crystal Palace’a mağlup!",
+      "tarih": "2026-12-13T21:50:01+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sanliurfa-da-dugun-cikisi-kaza-11-yarali",
+      "baslik": "Şanlıurfa’da düğün çıkışı kaza: 11 yaralı",
+      "tarih": "2026-12-13T22:40:24+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aksaray-da-2-katli-bahceli-evde-yangin-gorme-engelli-yasli-adam-feci-s",
+      "baslik": "Aksaray’da 2 katlı bahçeli evde yangın: Görme engelli yaşlı adam feci şekilde can verdi!",
+      "tarih": "2026-12-13T22:26:33+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "antalya-da-karavan-yangini-emekli-ogretmen-hayatini-kaybetti",
+      "baslik": "Antalya’da karavan yangını! Emekli öğretmen hayatını kaybetti",
+      "tarih": "2026-12-13T22:14:36+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aydin-da-iki-grup-arasinda-bicakli-kavga-1-olu-2-yarali",
+      "baslik": "Aydın'da iki grup arasında bıçaklı kavga: 1 ölü, 2 yaralı",
+      "tarih": "2026-12-13T22:06:28+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "yahudi-gazeteci-i-srail-in-gizli-planini-acikladi-dikkat-ceken-kibris-",
+      "baslik": "Yahudi gazeteci İsrail’in gizli planını açıkladı! Dikkat çeken Kıbrıs ve Türkiye detayı…",
+      "tarih": "2026-12-13T17:51:50+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "eisenkot-hukumeti-doneminde-de-i-srail-saldirilari-durmadi-son-24-saat",
+      "baslik": "Eisenkot hükümeti döneminde de İsrail saldırıları durmadı: Son 24 saatte 10 Filistinli katledildi",
+      "tarih": "2026-12-13T13:53:19+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "putin-den-avrupa-ya-sert-gozdagi-olasi-bir-saldiriya-haziriz",
+      "baslik": "Putin’den Avrupa’ya sert gözdağı: Olası bir saldırıya hazırız",
+      "tarih": "2026-12-13T10:50:08+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak",
       "baslik": "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak!",
@@ -1741,66 +1801,6 @@
       "baslik": "Rusya'dan Ukrayna'ya korkunç saldırı: Belediye otobüsünü vurdu! 20 ölü, 11 yaralı",
       "tarih": "2026-12-11T20:08:08+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "turkiye-den-somali-de-meydana-gelen-helikopter-kazasi-icin-taziye-mesa",
-      "baslik": "Türkiye'den Somali'de meydana gelen helikopter kazası için taziye mesajı",
-      "tarih": "2026-12-11T21:51:10+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kahve-makinesinden-uyusturucu-cikti-3-tutuklama",
-      "baslik": "Kahve makinesinden uyuşturucu çıktı: 3 tutuklama",
-      "tarih": "2026-12-11T21:46:22+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "aydin-da-zincirleme-kaza-1-i-agir-5-yarali",
-      "baslik": "Aydın'da zincirleme kaza: 1'i ağır, 5 yaralı",
-      "tarih": "2026-12-11T21:42:25+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "agri-da-kar-yagisi-nedeniyle-bazi-yollar-ulasima-kapatildi",
-      "baslik": "Ağrı'da kar yağışı nedeniyle bazı yollar ulaşıma kapatıldı",
-      "tarih": "2026-12-11T20:54:01+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "mugla-da-merkezli-5-ilde-dolandiricilik-operasyonu-6-tutuklama",
-      "baslik": "Muğla'da merkezli 5 ilde dolandırıcılık operasyonu: 6 tutuklama",
-      "tarih": "2026-12-11T20:04:08+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "diyarbakir-da-7-arac-zincirleme-kazaya-karisti-6-yarali",
-      "baslik": "Diyarbakır'da 7 araç zincirleme kazaya karıştı: 6 yaralı",
-      "tarih": "2026-12-11T19:21:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "aselsan-ve-roketsan-dan-vietnamli-viettel-group-ile-is-birligi-anlasma",
-      "baslik": "ASELSAN ve ROKETSAN'dan Vietnamlı Viettel Group ile iş birliği anlaşmaları",
-      "tarih": "2026-12-11T19:21:06+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kucukcekmece-de-cay-toptanciligi-maskesi-altinda-uyusturucu-ticareti-2",
-      "baslik": "Küçükçekmece’de çay toptancılığı maskesi altında uyuşturucu ticareti! 2 şüpheli tutuklandı",
-      "tarih": "2026-12-11T17:46:19+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "grip-asinizi-ertelemeyin-mesele-kisi-evinizde-gecirmek",
-      "baslik": "Grip aşınızı ertelemeyin: Mesele kışı evinizde geçirmek",
-      "tarih": "2026-12-11T06:10:36+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "ari-zehrinden-beyin-kanserine-care",
-      "baslik": "Arı zehrinden beyin kanserine çare",
-      "tarih": "2026-12-10T16:33:52+00:00",
-      "kategori": "Sağlık"
     }
   ]
 }
