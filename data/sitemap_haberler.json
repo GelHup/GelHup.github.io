@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T16:56:02.320526+00:00",
-  "toplam": 402,
+  "guncelleme": "2026-12-13T17:56:21.852122+00:00",
+  "toplam": 412,
   "haberler": [
+    {
+      "slug": "turkiye-dahil-8-ulkeden-i-srail-e-kinama",
+      "baslik": "Türkiye dahil 8 ülkeden İsrail'e kınama!",
+      "tarih": "2026-12-13T17:08:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "trabzonspor-a-kotu-haber-yildiz-isim-cezali-duruma-dustu",
+      "baslik": "Trabzonspor'a kötü haber! Yıldız isim cezalı duruma düştü",
+      "tarih": "2026-12-13T17:44:45+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "i-stanbul-da-bir-kisiyi-darbedip-silahla-yaralayan-3-supheliden-2-si-t",
+      "baslik": "İstanbul'da bir kişiyi darbedip silahla yaralayan 3 şüpheliden 2'si tutuklandı",
+      "tarih": "2026-12-13T17:16:13+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sattigi-otomobilden-kalan-borcunu-istedi-silahla-vuruldu",
+      "baslik": "Sattığı otomobilden kalan borcunu istedi: Silahla vuruldu!",
+      "tarih": "2026-12-13T17:00:17+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "yanlis-urun-kullanimi-karacigeri-yok-ediyor",
+      "baslik": "‘Yanlış ürün kullanımı karaciğeri yok ediyor’",
+      "tarih": "2026-12-13T01:04:21+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "12-yeni-ilac-sgk-geri-odeme-listesinde",
+      "baslik": "12 yeni ilaç SGK geri ödeme listesinde",
+      "tarih": "2026-12-13T00:05:56+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "grip-vakalari-artiyor-influenza-dolasimda",
+      "baslik": "Grip vakaları artıyor influenza dolaşımda",
+      "tarih": "2026-12-13T00:01:59+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "her-gebeye-ebe-uygulamasiyla-65-bin-anne-adayina-ulasildi",
+      "baslik": "‘Her Gebeye Ebe’ uygulamasıyla 65 bin anne adayına ulaşıldı",
+      "tarih": "2026-12-12T23:56:10+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "son-daki-ka-hurmuz-bogazi-nda-iki-petrol-tankerinde-patlama",
+      "baslik": "SON DAKİKA | Hürmüz Boğazı'nda iki petrol tankerinde patlama",
+      "tarih": "2026-12-13T15:39:30+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-ran-disisleri-bakani-arakci-libya-da-abd-ve-i-srail-e-yuklendi-tahra",
+      "baslik": "İran Dışişleri Bakanı Arakçi Libya’da: ABD ve İsrail'e yüklendi! ‘Tahran’a baskı çabaları ölü doğdu’",
+      "tarih": "2026-12-13T14:03:08+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "konyaspor-da-i-lhan-palut-tan-deniz-turuc-aciklamasi",
       "baslik": "Konyaspor'da İlhan Palut'tan Deniz Türüç açıklaması!",
@@ -1741,66 +1801,6 @@
       "baslik": "Rizespor'un eski başkanı Ali Baba Çillioğlu vefat etti!",
       "tarih": "2026-12-11T15:26:47+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "tbmm-baskani-kurtulmus-terorsuz-turkiye-suriye-ye-buyuk-bir-katki-sagl",
-      "baslik": "TBMM Başkanı Kurtulmuş: Terörsüz Türkiye, Suriye'ye büyük bir katkı sağlayacaktır!",
-      "tarih": "2026-12-11T13:57:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "tbmm-baskani-numan-kurtulmus-sam-daki-emevi-camii-nde-cuma-namazini-ki",
-      "baslik": "TBMM Başkanı Numan Kurtulmuş Şam’daki Emevi Camii’nde cuma namazını kıldı",
-      "tarih": "2026-12-11T13:29:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-kardesligimizi-kimse-bozamayacak",
-      "baslik": "Başkan Erdoğan: Kardeşliğimizi kimse bozamayacak",
-      "tarih": "2026-12-11T12:23:29+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "universite-ogrencileri-icin-hangi-laptop-secilmeli",
-      "baslik": "Üniversite öğrencileri için hangi laptop seçilmeli?",
-      "tarih": "2026-12-11T14:06:05+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "enerjide-tersine-beyin-gocu-tpao-nun-uluslararasi-tecrubesi-turkiye-ni",
-      "baslik": "Enerjide tersine beyin göçü: TPAO'nun uluslararası tecrübesi Türkiye'nin enerji hedeflerine güç katıyor",
-      "tarih": "2026-12-11T13:58:28+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-uraloglu-acikladi-turk-bogazlarindan-38-milyon-dolar-gelir",
-      "baslik": "Bakan Uraloğlu açıkladı: Türk Boğazlarından 38 milyon dolar gelir!",
-      "tarih": "2026-12-11T10:04:33+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "new-york-taki-3-lu-kibris-zirvesinde-tarihi-karar-i-ki-yeni-gecis-kapi",
-      "baslik": "New York'taki 3'lü \"Kıbrıs\" zirvesinde tarihi karar! İki yeni geçiş kapısı daha açılıyor",
-      "tarih": "2026-12-11T09:45:32+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "turkiye-dort-ay-ust-uste-cari-fazla-verdi-bakan-bolat-ekim-verilerini-",
-      "baslik": "Türkiye dört ay üst üste cari fazla verdi! Bakan Bolat ekim verilerini değerlendirdi",
-      "tarih": "2026-12-11T09:33:40+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-simsek-ten-cari-acik-mesaji-enerjide-yerli-uretimi-artiracak-pol",
-      "baslik": "Bakan Şimşek'ten cari açık mesajı: Enerjide yerli üretimi artıracak politikalar sürecek",
-      "tarih": "2026-12-11T08:23:02+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tcmb-ekim-odemeler-dengesi-verilerini-acikladi-cari-islemler-hesabi-fa",
-      "baslik": "TCMB Ekim ödemeler dengesi verilerini açıkladı: Cari işlemler hesabı fazla verdi",
-      "tarih": "2026-12-11T07:19:57+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
