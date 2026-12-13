@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T18:57:42.946535+00:00",
-  "toplam": 422,
+  "guncelleme": "2026-12-13T20:17:12.292292+00:00",
+  "toplam": 431,
   "haberler": [
+    {
+      "slug": "bakan-ciftci-fethiye-de-taskindan-etkilenenleri-kurtaran-ekipleri-tebr",
+      "baslik": "Bakan Çiftçi, Fethiye’de taşkından etkilenenleri kurtaran ekipleri tebrik etti!",
+      "tarih": "2026-12-13T19:40:31+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-lker-puren-yukselen-bir-grafigimiz-var",
+      "baslik": "İlker Püren: “Yükselen bir grafiğimiz var”",
+      "tarih": "2026-12-13T18:56:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mustafa-er-bunu-devam-ettirmek-istiyoruz",
+      "baslik": "Mustafa Er: Bunu devam ettirmek istiyoruz!",
+      "tarih": "2026-12-13T19:57:34+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-den-trabzonspor-a-karsi-6-maclik-galibiyet-serisi",
+      "baslik": "Fenerbahçe'den Trabzonspor'a karşı 6 maçlık galibiyet serisi!",
+      "tarih": "2026-12-13T19:00:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hakan-kutlu-hedefledigimiz-yere-gelecegimizi-dusunuyorum",
+      "baslik": "Hakan Kutlu: Hedeflediğimiz yere geleceğimizi düşünüyorum!",
+      "tarih": "2026-12-13T19:54:38+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-dan-kadikoy-deki-taraftarlarina-tesekkur-mesaji",
+      "baslik": "Trabzonspor'dan Kadıköy'deki taraftarlarına teşekkür mesajı!",
+      "tarih": "2026-12-13T19:37:17+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mantar-temizlerken-yapilan-hata-lezzetini-etkiliyor-dogru-yontem-ortay",
+      "baslik": "Mantar temizlerken yapılan hata lezzetini etkiliyor! Doğru yöntem ortaya çıktı",
+      "tarih": "2026-12-13T20:04:05+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kirikkale-de-2-firari-hukumlu-yakalandi",
+      "baslik": "Kırıkkale'de 2 firari hükümlü yakalandı",
+      "tarih": "2026-12-13T19:52:55+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "pastane-usulu-pogacalarin-sirri-ortaya-cikti-hamura-o-malzemeyi-ekliyo",
+      "baslik": "Pastane usulü poğaçaların sırrı ortaya çıktı! Hamura o malzemeyi ekliyorlarmış",
+      "tarih": "2026-12-13T19:45:48+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "filipinler-de-helikopter-kalkis-sirasinda-kaza-yapti-5-yarali",
+      "baslik": "Filipinler’de helikopter kalkış sırasında kaza yaptı: 5 yaralı",
+      "tarih": "2026-12-13T19:34:59+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "thy-yonetim-kurulu-ve-i-cra-komitesi-baskani-seker-lextalks-ta-deneyim",
       "baslik": "THY Yönetim Kurulu ve İcra Komitesi Başkanı Şeker, LexTalks’ta deneyimlerini paylaştı",
@@ -1741,66 +1801,6 @@
       "baslik": "Göztepe'de Konyaspor mesaisi devam etti!",
       "tarih": "2026-12-11T19:30:48+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "bakan-ersoy-tbmm-de-2027-hedeflerini-anlatti-basarilarimizi-kalici-ref",
-      "baslik": "Bakan Ersoy, TBMM'de 2027 hedeflerini anlattı: \"Başarılarımızı kalıcı refaha dönüştüreceğiz\"",
-      "tarih": "2026-12-11T18:45:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "amedspor-corum-fk-deplasmaninda-farkli-kazandi",
-      "baslik": "Amedspor, Çorum FK deplasmanında farklı kazandı!",
-      "tarih": "2026-12-11T18:50:18+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-dubai-basketbol-deplasmaninda-maglup",
-      "baslik": "Beşiktaş, Dubai Basketbol deplasmanında mağlup!",
-      "tarih": "2026-12-11T18:16:44+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "glint-cayirova-belediyespor-aliaga-petkimspor-a-takilmadi",
-      "baslik": "Glint Çayırova Belediyespor, Aliağa Petkimspor'a takılmadı!",
-      "tarih": "2026-12-11T18:12:30+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-eyupspor-macina-hazir",
-      "baslik": "Galatasaray, Eyüpspor maçına hazır!",
-      "tarih": "2026-12-11T17:16:45+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "konyaspor-goztepe-maci-hazirliklarini-surdurdu",
-      "baslik": "Konyaspor, Göztepe maçı hazırlıklarını sürdürdü!",
-      "tarih": "2026-12-11T15:28:27+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "myenty-abena-besiktas-maci-bizim-icin-onemli",
-      "baslik": "Myenty Abena: Beşiktaş maçı bizim için önemli!",
-      "tarih": "2026-12-11T13:05:11+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "xabi-alonso-cesaretli-ve-olgun-bir-oyun-ortaya-koymaliyiz",
-      "baslik": "Xabi Alonso: Cesaretli ve olgun bir oyun ortaya koymalıyız!",
-      "tarih": "2026-12-11T15:24:11+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sanliurfa-da-iki-otomobilin-carpistigi-kazada-2-kisi-yaralandi",
-      "baslik": "Şanlıurfa'da iki otomobilin çarpıştığı kazada 2 kişi yaralandı",
-      "tarih": "2026-12-11T18:55:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "90-larin-efsane-dekorasyonu-geri-dondu-yillar-once-sokulup-atilmisti-s",
-      "baslik": "90’ların efsane dekorasyonu geri döndü! Yıllar önce sökülüp atılmıştı, şimdi herkes yeniden yaptırıyor",
-      "tarih": "2026-12-11T18:42:09+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
