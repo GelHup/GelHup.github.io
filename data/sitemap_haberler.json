@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T01:22:23.547185+00:00",
-  "toplam": 312,
+  "guncelleme": "2026-12-13T03:34:07.665109+00:00",
+  "toplam": 322,
   "haberler": [
+    {
+      "slug": "bursa-da-5-katli-binada-yangin",
+      "baslik": "Bursa’da 5 katlı binada yangın",
+      "tarih": "2026-12-13T02:47:41+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "maltepe-de-luks-otomobil-onundeki-araca-carpti-7-kisi-yaralandi",
+      "baslik": "Maltepe’de lüks otomobil önündeki araca çarptı! 7 kişi yaralandı",
+      "tarih": "2026-12-13T02:53:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "otomobilin-egzoz-gazindan-zehirlendiler-2-genc-yogun-bakimda",
+      "baslik": "Otomobilin egzoz gazından zehirlendiler! 2 genç yoğun bakımda",
+      "tarih": "2026-12-13T02:04:47+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-in-abd-ziyareti-oncesi-vekalet-karari-cevdet-yilmaz-gor",
+      "baslik": "Başkan Erdoğan'ın ABD ziyareti öncesi vekalet kararı! Cevdet Yılmaz görevlendirildi",
+      "tarih": "2026-12-12T22:20:26+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kilicdaroglu-ndan-ozgur-ozel-ve-ekibine-gonderme-kirliliklere-asla-tes",
+      "baslik": "Kılıçdaroğlu'ndan Özgür Özel ve ekibine gönderme: \"Kirliliklere asla teslim olmayacağız\"",
+      "tarih": "2026-12-12T18:44:13+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kayyum-atanan-belediyeler-icin-goreve-iade-sinyali-bakan-ciftci-onumuz",
+      "baslik": "Kayyum atanan belediyeler için göreve iade sinyali!  Bakan Çiftçi \"Önümüzdeki günlerde\" diyerek duyurdu",
+      "tarih": "2026-12-12T17:18:21+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "20-yillik-sir-perdesinde-yeni-gelisme-cagla-tugaltay-dosyasinda-2-tutu",
+      "baslik": "20 yıllık sır perdesinde yeni gelişme! Çağla Tuğaltay dosyasında 2 tutuklama",
+      "tarih": "2026-12-12T16:55:36+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakanliktan-imar-affi-iddialarina-yalanlama-gercegi-yansitmamaktadir",
+      "baslik": "Bakanlıktan \"imar affı\" iddialarına yalanlama: Gerçeği yansıtmamaktadır",
+      "tarih": "2026-12-12T16:49:36+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-simsek-ten-emekli-maaslarina-iliskin-aciklama-kaynak-ayiriyoruz",
+      "baslik": "Bakan Şimşek'ten emekli maaşlarına ilişkin açıklama: \"Kaynak ayırıyoruz\"",
+      "tarih": "2026-12-12T16:48:42+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-cisleri-bakani-mustafa-ciftci-duyurdu-33-ilde-sari-kodlu-uyari-binle",
+      "baslik": "İçişleri Bakanı Mustafa Çiftçi duyurdu: 33 ilde sarı kodlu uyarı, binlerce personel görevde",
+      "tarih": "2026-12-12T16:28:02+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "esenyurt-ta-sokak-savas-alanina-dondu-sopalarla-saldiran-esinin-ailesi",
       "baslik": "Esenyurt'ta sokak savaş alanına döndü: Sopalarla saldıran eşinin ailesine aracıyla çarptı",
@@ -1741,66 +1801,6 @@
       "baslik": "Yeşilçam’ın 'Sultan'ı Türkan Şoray’ın hayalindeki meslek ortaya çıktı",
       "tarih": "2026-12-10 08:10:16",
       "kategori": "Magazin"
-    },
-    {
-      "slug": "1-5-yildir-bostaydi-riza-calimbay-geri-donuyor",
-      "baslik": "1.5 yıldır boştaydı: Rıza Çalımbay geri dönüyor",
-      "tarih": "2026-12-10 07:56:49",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "dunyaca-unlu-akademi-tarikata-donustu-ogrencisini-istismar-ederken-latince-siir-okudu",
-      "baslik": "Dünyaca ünlü akademi tarikata dönüştü: Öğrencisini istismar ederken Latince şiir okudu",
-      "tarih": "2026-12-10 08:11:57",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "3-hafta-sonra-elektrik-faturalarinda-yeni-donem-basliyor-6-5-milyon-aboneyi-dogrudan-etkileyecek",
-      "baslik": "3 hafta sonra elektrik faturalarında yeni dönem başlıyor: 6,5 milyon aboneyi doğrudan etkileyecek",
-      "tarih": "2026-12-10 07:53:10",
-      "kategori": "Genel"
-    },
-    {
-      "slug": "esenyurt-mitingindeki-konusmasi-yargiya-tasinmisti-erdogan-in-tazminat-davasinda-i-mamoglu-na-30-bin-liralik-ceza",
-      "baslik": "Esenyurt mitingindeki konuşması yargıya taşınmıştı: Erdoğan’ın tazminat davasında İmamoğlu’na 30 bin liralık ceza",
-      "tarih": "2026-12-10 08:48:00",
-      "kategori": "Siyaset"
-    },
-    {
-      "slug": "sila-dogru-nun-olumunde-celiskili-ifadeler-esi-intihar-ettigini-iddia-etmisti-otopsi-raporu-farkli-cikti",
-      "baslik": "Sıla Doğru'nun ölümünde çelişkili ifadeler... Eşi 'intihar ettiğini' iddia etmişti: Otopsi raporu farklı çıktı!",
-      "tarih": "2026-12-10 08:48:00",
-      "kategori": "Yerel"
-    },
-    {
-      "slug": "mugla-merkezli-3-ilde-yasa-disi-bahis-operasyonu-1-8-milyar-liralik-islem-hacmi",
-      "baslik": "Muğla merkezli 3 ilde yasa dışı bahis operasyonu: 1,8 milyar liralık işlem hacmi!",
-      "tarih": "2026-12-10 08:36:00",
-      "kategori": "Yerel"
-    },
-    {
-      "slug": "sabiha-gokcen-havalimani-ndaki-3-kisinin-oldugu-ucak-kazasi-sorusturma-tamamlandi-pilotlar-dahil-6-kisiye-hapis-istemi",
-      "baslik": "Sabiha Gökçen Havalimanı'ndaki 3 kişinin öldüğü uçak kazası... Soruşturma tamamlandı: Pilotlar dahil 6 kişiye hapis istemi!",
-      "tarih": "2026-12-10 08:25:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-stanbul-da-3-silahli-saldirinin-suphelisi-canli-yayinda-konum-paylasinca-yakalandi",
-      "baslik": "İstanbul'da 3 silahlı saldırının şüphelisi canlı yayında konum paylaşınca yakalandı",
-      "tarih": "2026-12-10 08:13:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "dogu-karadeniz-de-210-koy-ve-mahalle-yolu-kardan-kapandi",
-      "baslik": "Doğu Karadeniz’de 210 köy ve mahalle yolu kardan kapandı",
-      "tarih": "2026-12-10 08:10:00",
-      "kategori": "Yerel"
-    },
-    {
-      "slug": "i-mamoglu-i-nsaat-kimin-i-mamoglu-i-nsaat-in-sahibi-kim-kim-kurdu",
-      "baslik": "İmamoğlu İnşaat kimin? İmamoğlu İnşaat'ın sahibi kim, kim kurdu?",
-      "tarih": "2026-12-10 08:07:00",
-      "kategori": "Genel"
     }
   ]
 }
