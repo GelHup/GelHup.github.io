@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T14:24:44.661565+00:00",
-  "toplam": 382,
+  "guncelleme": "2026-12-13T15:55:07.892162+00:00",
+  "toplam": 392,
   "haberler": [
+    {
+      "slug": "bakan-gurlek-duyurdu-4-faili-mechul-cinayet-daha-aydinlatildi",
+      "baslik": "Bakan Gürlek duyurdu! 4 faili meçhul cinayet daha aydınlatıldı!",
+      "tarih": "2026-12-13T15:10:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "thomas-reis-ten-salah-aciklamasi",
+      "baslik": "Thomas Reis'ten Salah açıklaması!",
+      "tarih": "2026-12-13T15:40:15+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-kafilesi-gaziantep-te",
+      "baslik": "Beşiktaş kafilesi, Gaziantep’te",
+      "tarih": "2026-12-13T15:44:31+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-cagdas-faktoring-den-ogm-ormanspor-a-buyuk-fark",
+      "baslik": "Galatasaray Çağdaş Faktoring'den OGM Ormanspor'a büyük fark",
+      "tarih": "2026-12-13T15:47:06+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "bursaspor-basketbol-esenler-erokspor-u-maglup-etti",
+      "baslik": "Bursaspor Basketbol, Esenler Erokspor'u mağlup etti",
+      "tarih": "2026-12-13T15:42:55+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "umraniyespor-batman-petrolspor-u-maglup-etti",
+      "baslik": "Ümraniyespor, Batman Petrolspor’u mağlup etti!",
+      "tarih": "2026-12-13T15:03:27+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "rizespor-basaksehir-engeline-takilmadi",
+      "baslik": "Rizespor, Başakşehir engeline takılmadı!",
+      "tarih": "2026-12-13T14:52:08+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "goztepe-2-mac-sonra-guldu",
+      "baslik": "Göztepe 2 maç sonra güldü",
+      "tarih": "2026-12-13T14:58:40+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sariyer-de-toprak-kaymasi-yolda-cokme-tehlikesi-olustu",
+      "baslik": "Sarıyer’de toprak kayması: Yolda çökme tehlikesi oluştu!",
+      "tarih": "2026-12-13T15:45:20+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-zmir-polisinden-2-ayri-operasyon-3-gozalti",
+      "baslik": "İzmir polisinden 2 ayrı operasyon: 3 gözaltı!",
+      "tarih": "2026-12-13T15:35:33+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-ciftci-uluslararasi-ogrenciler-ikamet-izni-uzatma-islemlerini-ce",
       "baslik": "Bakan Çiftçi: Uluslararası öğrenciler, ikamet izni uzatma işlemlerini cep telefonundan yapabilecek!",
@@ -1741,66 +1801,6 @@
       "baslik": "CHP'ye şafak operasyonu: Adana İl Başkanı Bayram gözaltına alındı!",
       "tarih": "2026-12-11T07:04:11+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "numan-kurtulmus-suriye-halk-meclisine-cok-buyuk-sorumluluklar-dusuyor",
-      "baslik": "Numan Kurtulmuş: Suriye Halk Meclisine çok büyük sorumluluklar düşüyor",
-      "tarih": "2026-12-11T10:58:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "rusya-ukrayna-da-bir-haftada-11-gemiyi-vurduk-5-yerlesim-birimini-ele-",
-      "baslik": "Rusya: Ukrayna'da bir haftada 11 gemiyi vurduk, 5 yerleşim birimini ele geçirdik",
-      "tarih": "2026-12-11T10:37:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "i-letisim-baskani-duran-bolgesel-guvenlik-mimarisinin-tasiyici-kolonla",
-      "baslik": "İletişim Başkanı Duran: Bölgesel güvenlik mimarisinin taşıyıcı kolonlarından biri adalet olmalıdır",
-      "tarih": "2026-12-11T10:33:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "i-ran-hurmuz-bogazi-nda-2-tanker-deniz-mayinlarina-carparak-alev-aldi",
-      "baslik": "İran: Hürmüz Boğazı'nda 2 tanker deniz mayınlarına çarparak alev aldı",
-      "tarih": "2026-12-11T10:34:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "i-spanya-da-292-kurulus-filistin-e-destek-verdikleri-icin-kendilerine-",
-      "baslik": "İspanya'da 292 kuruluş Filistin'e destek verdikleri için kendilerine artan baskıyı kınadı",
-      "tarih": "2026-12-11T10:31:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "centcom-abd-nin-hurmuz-deki-ablukasi-i-ranin-35-milyar-dolarlik-petrol",
-      "baslik": "CENTCOM: ABD'nin Hürmüz'deki ablukası İranın 35 milyar dolarlık petrol gelirini engelledi",
-      "tarih": "2026-12-11T10:01:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "5-ilde-firari-feto-cuye-bilgi-akisi-saglayanlara-operasyon",
-      "baslik": "5 ilde firari FETÖ'cüye bilgi akışı sağlayanlara operasyon",
-      "tarih": "2026-12-11T09:47:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "abd-temsilciler-meclisi-i-ran-a-saldirilari-engellemeyi-amaclayan-kara",
-      "baslik": "ABD Temsilciler Meclisi, İran'a saldırıları engellemeyi amaçlayan karar tasarısını onayladı",
-      "tarih": "2026-12-11T09:48:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "bakan-bolat-cari-islemler-hesabi-art-arda-dort-ay-fazla-verdi",
-      "baslik": "Bakan Bolat: Cari işlemler hesabı art arda dört ay fazla verdi",
-      "tarih": "2026-12-11T09:27:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "profesyonel-futbolcular-iki-kat-daha-fazla-motor-noron-hastaligi-riski",
-      "baslik": "Profesyonel futbolcular iki kat daha fazla motor nöron hastalığı riskiyle karşı karşıya",
-      "tarih": "2026-12-11T09:26:00+00:00",
-      "kategori": "Son Dakika"
     }
   ]
 }
