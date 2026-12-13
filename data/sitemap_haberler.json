@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T12:57:43.052785+00:00",
-  "toplam": 372,
+  "guncelleme": "2026-12-13T14:24:44.661565+00:00",
+  "toplam": 382,
   "haberler": [
+    {
+      "slug": "bakan-ciftci-uluslararasi-ogrenciler-ikamet-izni-uzatma-islemlerini-ce",
+      "baslik": "Bakan Çiftçi: Uluslararası öğrenciler, ikamet izni uzatma işlemlerini cep telefonundan yapabilecek!",
+      "tarih": "2026-12-13T13:49:39+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-turkiye-nin-uzay-hedeflerini-paylasti-sirada-ay-gorevi-ve-",
+      "baslik": "Bakan Kacır, Türkiye’nin uzay hedeflerini paylaştı: \"Sırada Ay görevi ve Türk Uzay Limanı var\"",
+      "tarih": "2026-12-13T13:21:55+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "serie-a-da-baskent-derbisinde-kazanan-lazio",
+      "baslik": "Serie A'da başkent derbisinde kazanan Lazio!",
+      "tarih": "2026-12-13T14:09:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "canli-super-lig-de-fenerbahce-trabzonspor-derbisi-ne-zaman-saat-kacta-",
+      "baslik": "CANLI | Süper Lig’de Fenerbahçe – Trabzonspor derbisi! Ne zaman, saat kaçta, hangi kanalda?",
+      "tarih": "2026-12-13T14:07:13+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-taraftari-15-yil-sonra-kadikoy-de",
+      "baslik": "Trabzonspor taraftarı, 15 yıl sonra Kadıköy’de",
+      "tarih": "2026-12-13T13:39:40+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "muhammed-salah-in-son-durumu-belli-oldu-fenerbahce-trabzonspor-maci-on",
+      "baslik": "Muhammed Salah'ın son durumu belli oldu! Fenerbahçe-Trabzonspor maçı öncesi yeni gelişme",
+      "tarih": "2026-12-13T12:54:39+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "derbide-kazanan-lazio-gattuso-nun-bilegi-bukulmuyor",
+      "baslik": "Derbide kazanan Lazio! Gattuso'nun bileği bükülmüyor...",
+      "tarih": "2026-12-13T13:44:45+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "munir-yildirim-yine-devam-edecegiz-calisacagiz",
+      "baslik": "Münir Yıldırım: Yine devam edeceğiz, çalışacağız!",
+      "tarih": "2026-12-13T13:52:17+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "botlarinizin-icine-gece-boyunca-birakin-bu-yontem-kisin-cok-isinize-ya",
+      "baslik": "Botlarınızın içine gece boyunca bırakın! Bu yöntem kışın çok işinize yarayacak",
+      "tarih": "2026-12-13T14:00:07+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "vincle-duvar-arasinda-sikisan-isci-oldu",
+      "baslik": "Vinçle duvar arasında sıkışan işçi öldü",
+      "tarih": "2026-12-13T13:52:49+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "feto-cu-akin-i-pek-darbe-i-ngiliz-mahkemesinden-turkiye-lehine-karar",
       "baslik": "FETÖ'cü Akın İpek' darbe: İngiliz mahkemesinden Türkiye lehine karar",
@@ -1740,66 +1800,6 @@
       "slug": "profesyonel-futbolcular-iki-kat-daha-fazla-motor-noron-hastaligi-riski",
       "baslik": "Profesyonel futbolcular iki kat daha fazla motor nöron hastalığı riskiyle karşı karşıya",
       "tarih": "2026-12-11T09:26:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "turkiye-nin-turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu",
-      "baslik": "Türkiye'nin Türkçe büyük dil modeli Bilge kullanıma sunuldu",
-      "tarih": "2026-12-11T09:22:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "brent-petrolun-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi",
-      "baslik": "Brent petrolün varili ağustostan bu yana en düşük seviyesine geriledi",
-      "tarih": "2026-12-11T09:22:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "katil-netanyahu-nun-uluslararasi-mahkemelerdeki-davalari-surecek",
-      "baslik": "Katil Netanyahu'nun uluslararası mahkemelerdeki davaları sürecek",
-      "tarih": "2026-12-11T09:20:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "sahte-diploma-sorusturmasinda-i-mamoglu-nun-eski-danismanlarinin-ifade",
-      "baslik": "Sahte diploma soruşturmasında İmamoğlu'nun eski danışmanlarının ifadeleri ortaya çıktı",
-      "tarih": "2026-12-11T09:20:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "bruksel-in-kroniklesen-ucak-gurultusu-sorununa-karsi-yeni-adim",
-      "baslik": "Brüksel'in kronikleşen uçak gürültüsü sorununa karşı yeni adım",
-      "tarih": "2026-12-11T09:16:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "dogu-afrika-toplulugu-ulkelerinde-nufusun-yuzde-60-indan-fazlasi-cok-b",
-      "baslik": "Doğu Afrika Topluluğu ülkelerinde nüfusun yüzde 60'ından fazlası çok boyutlu yoksulluk yaşıyor",
-      "tarih": "2026-12-11T09:07:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "perakende-satis-hacmi-ekimde-yillik-bazda-artti",
-      "baslik": "Perakende satış hacmi ekimde yıllık bazda arttı",
-      "tarih": "2026-12-11T07:21:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "atm-de-unutulan-51-bin-950-lirayi-calan-zanli-tutuklandi",
-      "baslik": "ATM'de unutulan 51 bin 950 lirayı çalan zanlı tutuklandı",
-      "tarih": "2026-12-11T07:09:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "kirmizi-bultenle-aranan-ozdemir-davran-turkiye-ye-getirildi",
-      "baslik": "Kırmızı bültenle aranan Özdemir Davran Türkiye'ye getirildi",
-      "tarih": "2026-12-11T07:07:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "i-cisleri-bakani-ciftci-gelecegimize-kasteden-kirli-elleri-kiracagiz",
-      "baslik": "İçişleri Bakanı Çiftçi: Geleceğimize kasteden kirli elleri kıracağız",
-      "tarih": "2026-12-11T07:02:00+00:00",
       "kategori": "Son Dakika"
     }
   ]
