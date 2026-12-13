@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T15:55:07.892162+00:00",
-  "toplam": 392,
+  "guncelleme": "2026-12-13T16:56:02.320526+00:00",
+  "toplam": 402,
   "haberler": [
+    {
+      "slug": "konyaspor-da-i-lhan-palut-tan-deniz-turuc-aciklamasi",
+      "baslik": "Konyaspor'da İlhan Palut'tan Deniz Türüç açıklaması!",
+      "tarih": "2026-12-13T16:20:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nuri-sahin-hak-ettigimiz-bir-maglubiyet-aldik",
+      "baslik": "Nuri Şahin: Hak ettiğimiz bir mağlubiyet aldık!",
+      "tarih": "2026-12-13T16:28:16+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "bulent-bolukbasi-maci-daha-erken-koparabilirdik",
+      "baslik": "Bülent Bölükbaşı: Maçı daha erken koparabilirdik!",
+      "tarih": "2026-12-13T16:08:13+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "gaziantep-fk-besiktas-macina-hazir",
+      "baslik": "Gaziantep FK, Beşiktaş maçına hazır!",
+      "tarih": "2026-12-13T16:25:43+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "stanimir-stoilov-taraftarlarimizi-daha-da-mutlu-edecegiz",
+      "baslik": "Stanimir Stoilov: Taraftarlarımızı daha da mutlu edeceğiz!",
+      "tarih": "2026-12-13T16:23:49+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sanliurfa-da-otomobil-ile-tirin-carpismasi-sonucu-2-kisi-yaralandi",
+      "baslik": "Şanlıurfa'da otomobil ile tırın çarpışması sonucu 2 kişi yaralandı",
+      "tarih": "2026-12-13T16:35:16+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sakarya-da-otobus-terminalinde-hediye-paketiyle-uyusturucu-gondermeye-",
+      "baslik": "Sakarya'da otobüs terminalinde hediye paketiyle uyuşturucu göndermeye çalışan 2 şüpheli tutuklandı",
+      "tarih": "2026-12-13T15:58:59+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "11-yildir-kayip-olarak-araniyordu-i-smet-kahraman-cinayete-kurban-gitm",
+      "baslik": "11 yıldır kayıp olarak aranıyordu! İsmet Kahraman cinayete kurban gitmiş: 3 tutuklama",
+      "tarih": "2026-12-13T16:17:25+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-ran-devrim-muhafizlari-hurmuz-de-abd-ye-ait-i-ha-ele-gecirildi",
+      "baslik": "İran Devrim Muhafızları: Hürmüz’de ABD’ye ait İHA ele geçirildi!",
+      "tarih": "2026-12-13T15:57:22+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "429-kiloluk-uyusturucu-operasyonu-21-valiz-icinde-bulundu",
+      "baslik": "429 kiloluk uyuşturucu operasyonu! 21 valiz içinde bulundu",
+      "tarih": "2026-12-13T15:36:33+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-gurlek-duyurdu-4-faili-mechul-cinayet-daha-aydinlatildi",
       "baslik": "Bakan Gürlek duyurdu! 4 faili meçhul cinayet daha aydınlatıldı!",
@@ -1741,66 +1801,6 @@
       "baslik": "TCMB Ekim ödemeler dengesi verilerini açıkladı: Cari işlemler hesabı fazla verdi",
       "tarih": "2026-12-11T07:19:57+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "antalya-da-3-milyonluk-gumruk-oyunu-askeri-personel-yalaniyla-boyle-ka",
-      "baslik": "Antalya'da 3 milyonluk gümrük oyunu! Askeri personel yalanıyla böyle kandırdı",
-      "tarih": "2026-12-11T12:00:54+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-mamoglu-i-nsaat-in-4-projesine-usulsuzluk-sorusturmasi-kuzen-mevlut-",
-      "baslik": "İmamoğlu İnşaat'ın 4 projesine usulsüzlük soruşturması: Kuzen Mevlüt İmamoğlu adliyeye sevk edildi!",
-      "tarih": "2026-12-11T11:03:06+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "tbmm-baskani-kurtulmus-i-srail-suriye-nin-istikrarsizligi-icin-olaganu",
-      "baslik": "TBMM Başkanı Kurtulmuş: İsrail Suriye'nin istikrarsızlığı için olağanüstü bir gayret sarf ediyor",
-      "tarih": "2026-12-11T10:58:35+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-letisim-baskani-duran-karsilikli-guven-insa-etmek-siyasi-diyalogu-di",
-      "baslik": "İletişim Başkanı Duran: Karşılıklı güven inşa etmek, siyasi diyaloğu diri tutmak bizim elimizde!",
-      "tarih": "2026-12-11T10:32:23+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yok-baskani-ndan-universitelere-yeni-donem-mesaji-calisma-duzeni-degis",
-      "baslik": "YÖK Başkanı'ndan üniversitelere yeni dönem mesajı: ‘Çalışma düzeni değişiyor’",
-      "tarih": "2026-12-11T10:31:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "soyledigi-sarki-sirasinda-gozyaslarina-hakim-olamamisti-baskan-erdogan",
-      "baslik": "Söylediği şarkı sırasında gözyaşlarına hakim olamamıştı! Başkan Erdoğan Meryem ve Elif'i unutmadı",
-      "tarih": "2026-12-11T10:24:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-feto-cu-cevheri-guven-e-bilgi-sizdirma-iddiasi-9-supheliye",
-      "baslik": "SON DAKİKA | FETÖ'cü Cevheri Güven'e bilgi sızdırma iddiası: 9 şüpheliye işlem yapıldı!",
-      "tarih": "2026-12-11T09:57:14+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "s-400-f-35-ayyildiz-yerli-yerinde",
-      "baslik": "S-400, F-35! Ayyıldız yerli yerinde",
-      "tarih": "2026-12-11T07:50:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ekrem-i-mamoglu-na-siparis-diplomanin-belcika-ayagini-yonetti-avukati-",
-      "baslik": "Ekrem İmamoğlu’na sipariş diplomanın Belçika ayağını yönetti! Avukatı dilekçe verdi: Kritik isim İfadeye gelmiyor",
-      "tarih": "2026-12-11T07:47:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "chp-ye-safak-operasyonu-adana-i-l-baskani-bayram-gozaltina-alindi",
-      "baslik": "CHP'ye şafak operasyonu: Adana İl Başkanı Bayram gözaltına alındı!",
-      "tarih": "2026-12-11T07:04:11+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
