@@ -6259,6 +6259,216 @@
       "durum": "onaylandi",
       "begeni": 0,
       "sahte": true
+    },
+    {
+      "id": "179716003648571",
+      "haber_slug": "kultur-ve-turizm-bakani-mehmet-nuri-ersoy-i-sam-i-ziyaret-etti-guvenil",
+      "ad": "Emine C.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-13T11:05:49+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485224",
+      "haber_slug": "kultur-ve-turizm-bakani-mehmet-nuri-ersoy-i-sam-i-ziyaret-etti-guvenil",
+      "ad": "Emine C.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-13T11:43:49+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485676",
+      "haber_slug": "thy-den-zemzem-suyu-tasima-hakkina-iliskin-aciklama",
+      "ad": "Merve D.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-13T11:30:10+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485885",
+      "haber_slug": "thy-den-zemzem-suyu-tasima-hakkina-iliskin-aciklama",
+      "ad": "Emre K.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-13T11:20:10+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485780",
+      "haber_slug": "thy-den-zemzem-suyu-tasima-hakkina-iliskin-aciklama",
+      "ad": "Ali R.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-13T11:33:10+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485274",
+      "haber_slug": "ab-ekonomisinin-zorlu-sinavi-enerji-krizi-ve-enflasyon-yine-sahnede-ol",
+      "ad": "Murat E.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-13T11:14:28+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485122",
+      "haber_slug": "fenerbahce-de-2-oyuncu-trabzon-macinda-yok",
+      "ad": "Mehmet D.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-13T11:53:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "179716003648529",
+      "haber_slug": "fenerbahce-de-2-oyuncu-trabzon-macinda-yok",
+      "ad": "Mehmet D.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-13T11:02:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485866",
+      "haber_slug": "fenerbahce-de-2-oyuncu-trabzon-macinda-yok",
+      "ad": "Emre K.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-13T11:22:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485512",
+      "haber_slug": "mutfakta-mermer-devri-bitiyor-leke-tutmayan-yeni-tezgahlar-geliyor",
+      "ad": "Hasan T.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-13T10:59:31+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485771",
+      "haber_slug": "mutfakta-mermer-devri-bitiyor-leke-tutmayan-yeni-tezgahlar-geliyor",
+      "ad": "Elif S.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-13T12:06:31+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485969",
+      "haber_slug": "mutfakta-mermer-devri-bitiyor-leke-tutmayan-yeni-tezgahlar-geliyor",
+      "ad": "Ömer F.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-13T10:29:31+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485577",
+      "haber_slug": "trabzon-da-istinat-duvari-coktu-gok-gurultusu-gibi-bir-gurultuydu-o-an",
+      "ad": "Hatice G.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-13T10:25:39+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485791",
+      "haber_slug": "emine-erdogan-in-projesinden-ilham-aldi-evinin-duvarlarini-atik-malzem",
+      "ad": "İbrahim Ö.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-13T11:39:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485892",
+      "haber_slug": "emine-erdogan-in-projesinden-ilham-aldi-evinin-duvarlarini-atik-malzem",
+      "ad": "Emre K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-13T10:23:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485659",
+      "haber_slug": "emine-erdogan-in-projesinden-ilham-aldi-evinin-duvarlarini-atik-malzem",
+      "ad": "Mustafa Ş.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-13T11:51:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485849",
+      "haber_slug": "bulasikliklar-artik-tezgahta-durmuyor-yeni-mutfaklarda-yerini-bu-siste",
+      "ad": "Ayşe B.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-13T10:48:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485408",
+      "haber_slug": "bulasikliklar-artik-tezgahta-durmuyor-yeni-mutfaklarda-yerini-bu-siste",
+      "ad": "Zeynep A.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-13T11:07:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485225",
+      "haber_slug": "samsun-da-feci-kaza-minibus-ucuruma-yuvarlandi-2-kisi-hayatini-kaybett",
+      "ad": "Emre K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-13T10:23:55+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485372",
+      "haber_slug": "emniyet-amiri-nurcan-kurt-son-yolculuguna-ugurlandi",
+      "ad": "Ömer F.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-13T11:10:05+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797160036485504",
+      "haber_slug": "emniyet-amiri-nurcan-kurt-son-yolculuguna-ugurlandi",
+      "ad": "Ömer F.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-13T10:59:05+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
     }
   ]
 }

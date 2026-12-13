@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T09:35:34.270456+00:00",
-  "toplam": 352,
+  "guncelleme": "2026-12-13T11:07:16.489846+00:00",
+  "toplam": 362,
   "haberler": [
+    {
+      "slug": "kultur-ve-turizm-bakani-mehmet-nuri-ersoy-i-sam-i-ziyaret-etti-guvenil",
+      "baslik": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy İSAM'ı ziyaret etti! 'Güvenilir bilginin geniş kitlelerle buluşması kıymetli'",
+      "tarih": "2026-12-13T10:45:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "thy-den-zemzem-suyu-tasima-hakkina-iliskin-aciklama",
+      "baslik": "THY'den zemzem suyu taşıma hakkına ilişkin açıklama",
+      "tarih": "2026-12-13T10:41:10+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ab-ekonomisinin-zorlu-sinavi-enerji-krizi-ve-enflasyon-yine-sahnede-ol",
+      "baslik": "AB ekonomisinin zorlu sınavı: Enerji krizi ve enflasyon yine sahnede olacak",
+      "tarih": "2026-12-13T10:38:28+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fenerbahce-de-2-oyuncu-trabzon-macinda-yok",
+      "baslik": "Fenerbahçe'de 2 oyuncu Trabzon maçında yok!",
+      "tarih": "2026-12-13T10:36:22+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mutfakta-mermer-devri-bitiyor-leke-tutmayan-yeni-tezgahlar-geliyor",
+      "baslik": "Mutfakta mermer devri bitiyor: Leke tutmayan yeni tezgahlar geliyor",
+      "tarih": "2026-12-13T10:17:31+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "trabzon-da-istinat-duvari-coktu-gok-gurultusu-gibi-bir-gurultuydu-o-an",
+      "baslik": "Trabzon'da istinat duvarı çöktü:\"Gök gürültüsü gibi bir gürültüydü!\" O anlar saniye saniye kameraya yansıdı",
+      "tarih": "2026-12-13T09:55:39+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "emine-erdogan-in-projesinden-ilham-aldi-evinin-duvarlarini-atik-malzem",
+      "baslik": "Emine Erdoğan'ın projesinden ilham aldı, evinin duvarlarını atık malzemelerle süsledi",
+      "tarih": "2026-12-13T09:52:00+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bulasikliklar-artik-tezgahta-durmuyor-yeni-mutfaklarda-yerini-bu-siste",
+      "baslik": "Bulaşıklıklar artık tezgahta durmuyor! Yeni mutfaklarda yerini bu sistemler alıyor",
+      "tarih": "2026-12-13T09:28:40+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "samsun-da-feci-kaza-minibus-ucuruma-yuvarlandi-2-kisi-hayatini-kaybett",
+      "baslik": "Samsun'da feci kaza! Minibüs uçuruma yuvarlandı: 2 kişi hayatını kaybetti",
+      "tarih": "2026-12-13T09:21:55+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "emniyet-amiri-nurcan-kurt-son-yolculuguna-ugurlandi",
+      "baslik": "Emniyet Amiri Nurcan Kurt son yolculuğuna uğurlandı",
+      "tarih": "2026-12-13T09:28:05+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "yat-turizmine-4-yeni-marina-bakan-uraloglu-acikladi",
       "baslik": "Yat turizmine 4 yeni marina... Bakan Uraloğlu açıkladı",
@@ -1740,66 +1800,6 @@
       "slug": "i-letisim-baskanligi-ayin-tarihi-nin-kasim-sayisini-yayimladi",
       "baslik": "İletişim Başkanlığı 'Ayın Tarihi'nin kasım sayısını yayımladı",
       "tarih": "2026-12-11T04:12:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "napolyon-un-tarihi-savastaki-kilici-3-2-milyon-euroya-satildi",
-      "baslik": "Napolyon'un tarihi savaştaki kılıcı 3,2 milyon euroya satıldı",
-      "tarih": "2026-12-11T03:58:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "mars-tamamen-olu-bir-gezegen-olmayabilir",
-      "baslik": "Mars tamamen ölü bir gezegen olmayabilir",
-      "tarih": "2026-12-11T03:56:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "hanuka-bayrami-dolayisiyla-1962-isgalci-i-srailli-mescidi-aksa-ya-bask",
-      "baslik": "Hanuka Bayramı dolayısıyla 1962 işgalci İsrailli Mescidi Aksa'ya baskın düzenledi",
-      "tarih": "2026-12-11T03:20:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "i-ngiltere-basbakani-burnham-i-srail-de-yeni-hukumeti-kuran-eisenkot-u",
-      "baslik": "İngiltere Başbakanı Burnham İsrail'de yeni hükümeti kuran Eisenkot'u tebrik etti",
-      "tarih": "2026-12-11T03:19:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "trabzonspor-jablonec-i-maglup-etti",
-      "baslik": "Trabzonspor, Jablonec'i mağlup etti",
-      "tarih": "2026-12-10T19:48:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiye-ye-iade-ediliyor",
-      "baslik": "Kırmızı bültenle aranan suç örgütü üyesi Türkiye'ye iade ediliyor",
-      "tarih": "2026-12-10T19:42:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "bakan-kacir-turksat-7a-uydumuzun-calismalarina-basladik",
-      "baslik": "Bakan Kacır: TÜRKSAT 7A uydumuzun çalışmalarına başladık",
-      "tarih": "2026-12-10T19:31:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "abd-siber-komutanliginin-iki-aginin-siber-saldiriya-ugradigi-one-surul",
-      "baslik": "ABD Siber Komutanlığının iki ağının siber saldırıya uğradığı öne sürüldü",
-      "tarih": "2026-12-10T19:18:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "bm-bati-seria-daki-zeytin-hasadinda-i-sraillilerin-saldirilari-son-20-",
-      "baslik": "BM: Batı Şeria'daki zeytin hasadında İsraillilerin saldırıları son 20 yılın en yüksek seviyesinde",
-      "tarih": "2026-12-10T19:05:00+00:00",
-      "kategori": "Son Dakika"
-    },
-    {
-      "slug": "bakan-guler-suriyeli-mevkidasi-ile-gorustu",
-      "baslik": "Bakan Güler, Suriyeli mevkidaşı ile görüştü",
-      "tarih": "2026-12-10T18:45:00+00:00",
       "kategori": "Son Dakika"
     }
   ]
