@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T05:53:36.119821+00:00",
-  "toplam": 332,
+  "guncelleme": "2026-12-13T07:43:13.858080+00:00",
+  "toplam": 342,
   "haberler": [
+    {
+      "slug": "bakan-kacir-bi-lge-nin-buyuk-modeli-icin-tarih-verdi",
+      "baslik": "Bakan Kacır, BİLGE'nin büyük modeli için tarih verdi",
+      "tarih": "2026-12-13T06:07:30+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "depremzedeye-indirim-mujdesi",
+      "baslik": "Depremzedeye indirim müjdesi",
+      "tarih": "2026-12-12T23:23:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ayb-turkiye-de-yeni-yatirimlari-degerlendirmeye-haziriz",
+      "baslik": "AYB: Türkiye’de yeni yatırımları değerlendirmeye hazırız",
+      "tarih": "2026-12-12T23:22:14+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-de-i-ha-pilotu-sayisi-1-9-milyonu-asti",
+      "baslik": "Türkiye’de İHA pilotu sayısı 1.9 milyonu aştı",
+      "tarih": "2026-12-12T23:19:15+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "i-htiyac-sahibi-hanelere-rekor-dogalgaz-destegi-en-dusuk-490-lira-en-y",
+      "baslik": "İhtiyaç sahibi hanelere rekor doğalgaz desteği: En düşük 490 lira en yüksek bin 140 lira",
+      "tarih": "2026-12-12T23:15:09+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kucuk-oteller-mevzuat-kiskacinda",
+      "baslik": "Küçük oteller mevzuat kıskacında",
+      "tarih": "2026-12-12T23:10:50+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "erzurumspor-fk-dan-en-iyi-15-hafta-derecesi",
+      "baslik": "Erzurumspor FK’dan en iyi 15. hafta derecesi",
+      "tarih": "2026-12-13T06:58:48+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sivasspor-un-galibiyet-hasreti-9-maca-cikti",
+      "baslik": "Sivasspor'un galibiyet hasreti 9 maça çıktı",
+      "tarih": "2026-12-13T06:58:32+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "bursa-da-6-milyon-750-bin-kacak-sigara-ele-gecirildi-3-kisi-tutuklandi",
+      "baslik": "Bursa’da 6 milyon 750 bin kaçak sigara ele geçirildi: 3 kişi tutuklandı",
+      "tarih": "2026-12-13T07:30:47+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "basaksehir-de-feci-olay-i-s-yerinin-demir-kapisi-uzerine-dustu-hayatin",
+      "baslik": "Başakşehir’de feci olay: İş yerinin demir kapısı üzerine düştü hayatını kaybetti!",
+      "tarih": "2026-12-13T07:17:45+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "ozgur-ozel-in-memleketi-manisa-da-skandallar-bitmiyor-i-mar-usulsuzlug",
       "baslik": "Özgür Özel'in memleketi Manisa'da skandallar bitmiyor! İmar usulsüzlüğü Sayıştay raporunda",
@@ -1741,66 +1801,6 @@
       "baslik": "Köy köy virüs gibi gezip 10 dakika dinleyeni dolandırdı",
       "tarih": "2026-12-09 06:30:55",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "turk-i-s-ten-asgari-ucret-karari",
-      "baslik": "TÜRK-İŞ'ten asgari ücret kararı",
-      "tarih": "2026-12-09 06:42:27",
-      "kategori": "Siyaset"
-    },
-    {
-      "slug": "aek-nin-sahibinden-okan-buruk-a-olay-sozler-o-sahneyle-uc-oscar-almali",
-      "baslik": "AEK'nın sahibinden Okan Buruk'a olay sözler! 'O sahneyle üç Oscar almalı'",
-      "tarih": "2026-12-09 06:34:04",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "olayli-aek-galatasaray-maci-yunan-basininda-mansetlerde-yavrum-ve-ciftetelli-detayi",
-      "baslik": "Olaylı AEK - Galatasaray maçı Yunan basınında: Manşetlerde \"yavrum\" ve \"çiftetelli\" detayı",
-      "tarih": "2026-12-09 06:07:34",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "cocuklariyla-yemege-giden-kulup-baskanini-kursunladilar",
-      "baslik": "Çocuklarıyla yemeğe giden kulüp başkanını kurşunladılar",
-      "tarih": "2026-12-09 06:37:08",
-      "kategori": "Siyaset"
-    },
-    {
-      "slug": "eltisinin-icecegine-ilac-koymustu-o-eltinin-cezasi-belli-oldu",
-      "baslik": "Eltisinin içeceğine ilaç koymuştu: O eltinin cezası belli oldu",
-      "tarih": "2026-12-09 06:28:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sabah-mesaiye-gelen-isciler-kapida-yazan-notu-gorunce-donup-kaldi",
-      "baslik": "Sabah mesaiye gelen işçiler kapıda yazan notu görünce donup kaldı",
-      "tarih": "2026-12-09 06:22:21",
-      "kategori": "Siyaset"
-    },
-    {
-      "slug": "bir-telefonla-kararan-umut-kizinin-3-kilo-altinini-sahtekarlara-kaptirdi",
-      "baslik": "Bir telefonla kararan umut... Kızının 3 kilo altınını sahtekarlara kaptırdı",
-      "tarih": "2026-12-09 06:04:16",
-      "kategori": "Siyaset"
-    },
-    {
-      "slug": "39-ilde-feto-operasyonu-118-supheli-yakalandi",
-      "baslik": "39 ilde FETÖ operasyonu: 118 şüpheli yakalandı",
-      "tarih": "2026-12-09 08:01:17",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "maya-tedarikinde-subat-ayi-uyarisi-ekmek-uretimi-nasil-etkilenecek-fiyatlar-artacak-mi",
-      "baslik": "Maya tedarikinde ‘Şubat ayı’ uyarısı: Ekmek üretimi nasıl etkilenecek? Fiyatlar artacak mı?",
-      "tarih": "2026-12-09 07:57:16",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "i-zmir-de-kacak-vucut-gelistirme-urunleri-uretilen-adrese-operasyon",
-      "baslik": "İzmir'de kaçak vücut geliştirme ürünleri üretilen adrese operasyon",
-      "tarih": "2026-12-09 07:17:00",
-      "kategori": "Yerel"
     }
   ]
 }
