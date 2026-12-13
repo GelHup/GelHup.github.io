@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T20:17:12.292292+00:00",
-  "toplam": 431,
+  "guncelleme": "2026-12-13T21:53:14.822799+00:00",
+  "toplam": 438,
   "haberler": [
+    {
+      "slug": "siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak",
+      "baslik": "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak!",
+      "tarih": "2026-12-13T21:38:38+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "napoli-ile-milan-puanlari-paylasti",
+      "baslik": "Napoli ile Milan puanları paylaştı!",
+      "tarih": "2026-12-13T21:46:26+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "marsilya-lyon-deplasmaninda-galip",
+      "baslik": "Marsilya, Lyon deplasmanında galip!",
+      "tarih": "2026-12-13T21:42:19+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sultanlar-ligi-nde-ilk-yarinin-lideri-fenerbahce-medicana",
+      "baslik": "Sultanlar Ligi'nde ilk yarının lideri Fenerbahçe Medicana!",
+      "tarih": "2026-12-13T20:37:43+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "samsun-da-feci-kaza-otomobil-dere-yatagina-devrildi-1-olu-5-yarali",
+      "baslik": "Samsun'da feci kaza! Otomobil dere yatağına devrildi: 1 ölü, 5 yaralı",
+      "tarih": "2026-12-13T21:11:37+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "limonu-kesmeden-once-bunu-yapin-cok-daha-fazla-su-cikariyor",
+      "baslik": "Limonu kesmeden önce bunu yapın! Çok daha fazla su çıkarıyor",
+      "tarih": "2026-12-13T20:39:48+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "samsun-da-otomobil-sarampole-yuvarlandi-1-olu-5-yarali",
+      "baslik": "Samsun'da otomobil şarampole yuvarlandı: 1 ölü, 5 yaralı",
+      "tarih": "2026-12-13T19:23:04+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "98-yasindaki-vatandas-icin-ekipler-seferber-oldu",
+      "baslik": "98 yaşındaki vatandaş için ekipler seferber oldu",
+      "tarih": "2026-12-13T19:18:22+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "malatya-da-otomobil-bariyerlere-carpti-1-olu",
+      "baslik": "Malatya'da otomobil bariyerlere çarptı: 1 ölü",
+      "tarih": "2026-12-13T19:08:13+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ab-den-korfez-hamlesi-enerji-ticaret-ve-turizm-yol-haritasi-ortaya-cik",
+      "baslik": "AB'den Körfez hamlesi! Enerji, ticaret ve turizm... Yol haritası ortaya çıktı",
+      "tarih": "2026-12-13T20:16:37+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "bakan-ciftci-fethiye-de-taskindan-etkilenenleri-kurtaran-ekipleri-tebr",
       "baslik": "Bakan Çiftçi, Fethiye’de taşkından etkilenenleri kurtaran ekipleri tebrik etti!",
@@ -1741,66 +1801,6 @@
       "baslik": "Arı zehrinden beyin kanserine çare",
       "tarih": "2026-12-10T16:33:52+00:00",
       "kategori": "Sağlık"
-    },
-    {
-      "slug": "efkan-ala-turkiye-nin-varacagi-hedef-buyuk",
-      "baslik": "Efkan Ala: Türkiye'nin varacağı hedef büyük",
-      "tarih": "2026-12-11T20:02:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "tbmm-baskani-kurtulmus-suriye-devlet-baskani-es-sara-ile-bir-araya-gel",
-      "baslik": "TBMM Başkanı Kurtulmuş, Suriye Devlet Başkanı Eş-Şara ile bir araya geldi",
-      "tarih": "2026-12-11T19:25:17+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "burak-yilmaz-bu-sikintili-surecin-sorumlusu-benim",
-      "baslik": "Burak Yılmaz: Bu sıkıntılı sürecin sorumlusu benim!",
-      "tarih": "2026-12-11T20:34:38+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besnik-hasi-samuel-ballet-e-cok-sinirlendim",
-      "baslik": "Besnik Hasi: Samuel Ballet’e çok sinirlendim!",
-      "tarih": "2026-12-11T20:33:21+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-tan-leandro-trossard-ve-wilfried-ndidi-aciklamasi",
-      "baslik": "Beşiktaş'tan Leandro Trossard ve Wilfried Ndidi açıklaması!",
-      "tarih": "2026-12-11T20:09:50+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "slobodan-kovac-a-turkuaz-kart-takdim-edildi",
-      "baslik": "Slobodan Kovac'a Turkuaz Kart takdim edildi!",
-      "tarih": "2026-12-11T19:20:58+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "osman-ozkoylu-bu-takim-dagilirsa-ben-de-cok-uzulurum",
-      "baslik": "Osman Özköylü: Bu takım dağılırsa ben de çok üzülürüm!",
-      "tarih": "2026-12-11T19:53:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "nestor-el-maestro-galibiyetlerin-gelecegine-inaniyoruz",
-      "baslik": "Nestor El Maestro: Galibiyetlerin geleceğine inanıyoruz!",
-      "tarih": "2026-12-11T19:52:22+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "antalyaspor-manisa-fk-karsisinda-geri-dondu",
-      "baslik": "Antalyaspor, Manisa FK karşısında geri döndü!",
-      "tarih": "2026-12-11T18:59:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "goztepe-de-konyaspor-mesaisi-devam-etti",
-      "baslik": "Göztepe'de Konyaspor mesaisi devam etti!",
-      "tarih": "2026-12-11T19:30:48+00:00",
-      "kategori": "Spor"
     }
   ]
 }
