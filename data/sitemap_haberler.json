@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-14T03:27:18.544378+00:00",
-  "toplam": 466,
+  "guncelleme": "2026-12-14T05:36:07.951173+00:00",
+  "toplam": 472,
   "haberler": [
+    {
+      "slug": "dort-faili-mechul-cinayet-daha-cozuldu",
+      "baslik": "Dört faili meçhul cinayet daha çözüldü",
+      "tarih": "2026-12-13T22:29:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "perincek-in-penceresinden",
+      "baslik": "Perinçek’in penceresinden",
+      "tarih": "2026-12-13T21:55:58+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "2027-de-7-bin-personel-atamasi-yapacagiz",
+      "baslik": "2027'de 7 bin personel ataması yapacağız",
+      "tarih": "2026-12-13T20:06:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ak-parti-den-kadin-girisimciler-icin-seferberlik",
+      "baslik": "AK Parti'den kadın girişimciler için seferberlik",
+      "tarih": "2026-12-13T20:05:36+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-abd-de",
+      "baslik": "Başkan Erdoğan ABD'de",
+      "tarih": "2026-12-13T20:00:27+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ciftciye-fatura-mujdesi",
+      "baslik": "Çiftçiye fatura müjdesi",
+      "tarih": "2026-12-13T17:18:22+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "depremzedeye-10-da-1-fiyatina-ev",
+      "baslik": "Depremzedeye 10'da 1 fiyatına ev",
+      "tarih": "2026-12-13T17:17:33+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "gumus-fiyatlari-neden-dusuyor-gram-gumus-yeniden-yukselecek-mi",
+      "baslik": "Gümüş fiyatları neden düşüyor? Gram gümüş yeniden yükselecek mi?",
+      "tarih": "2026-12-14T04:14:52+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "petrol-ulkeleri-de-elektrikli-otoya-yoneldi",
+      "baslik": "Petrol ülkeleri de elektrikli otoya yöneldi",
+      "tarih": "2026-12-13T17:25:12+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "10-milyar-dolarlik-firsat",
+      "baslik": "10 milyar dolarlık fırsat",
+      "tarih": "2026-12-13T17:23:29+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "baskan-erdogan-endonezya-cumhurbaskani-subianto-ile-gorustu",
       "baslik": "Başkan Erdoğan, Endonezya Cumhurbaşkanı Subianto ile görüştü",
@@ -987,18 +1047,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "eski-bakan-necmettin-cevheri-vefat-etti",
-      "baslik": "Eski bakan Necmettin Cevheri vefat etti",
-      "tarih": "2023-09-06T04:01:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "disisleri-sozcusu-bilgic-turkiye-nin-kimseden-tarih-dersi-almaya-ihtiy",
-      "baslik": "Dışişleri Sözcüsü Bilgiç: Türkiye'nin kimseden tarih dersi almaya ihtiyacı yoktur",
-      "tarih": "2023-02-08T21:02:12+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bakan-simsek-fon-tasfiyesinde-son-durumu-acikladi-444-bin-995-yatirimc",
       "baslik": "Bakan Şimşek fon tasfiyesinde son durumu açıkladı: 444 bin 995 yatırımcıya 200 milyar lira ödendi",
       "tarih": "2026-12-12T19:00:17+00:00",
@@ -1753,54 +1801,6 @@
       "baslik": "Vision Art Platform’dan yeni sergi: \"The Newness of the gallery\" sanatseverlerle buluştu",
       "tarih": "2026-12-11T16:00:02+00:00",
       "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "4-kuruma-kultur-sanat-odulu",
-      "baslik": "4 kuruma kültür sanat ödülü",
-      "tarih": "2026-12-10T19:18:57+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "turkiye-nin-guzellik-rotalari-belirlendi-turistler-illere-ozgu-bitkile",
-      "baslik": "Türkiye’nin güzellik rotaları belirlendi! Turistler illere özgü bitkilerle yerinde kozmetik ürün üretecek",
-      "tarih": "2026-12-08T12:41:30+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "i-dso-carmina-burana-yi-sahneye-tasidi",
-      "baslik": "İDSO, Carmina Burana’yı sahneye taşıdı",
-      "tarih": "2026-12-06T19:30:40+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "4-milli-sinema-gunleri-nde-yapay-zek-uyarisi",
-      "baslik": "'4. Milli Sinema Günleri'nde yapay zekâ uyarısı",
-      "tarih": "2026-12-05T20:47:20+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "yolu-tas-konaktan-gecenler-sanatseverlerle-bulustu",
-      "baslik": "'Yolu Taş Konaktan Geçenler' sanatseverlerle buluştu",
-      "tarih": "2026-12-04T16:04:02+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "haluk-akakce-nin-atolyesi-genc-sanatcilarin-eserlerine-ev-sahipligi-ya",
-      "baslik": "Haluk Akakçe'nin atölyesi genç sanatçıların eserlerine ev sahipliği yapacak",
-      "tarih": "2026-12-03T13:38:28+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "turkiye-den-somali-ye-bassagligi-mesaji",
-      "baslik": "Türkiye'den Somali'ye başsağlığı mesajı",
-      "tarih": "2026-12-11T21:27:27+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-ran-dan-abd-ye-ait-3-saldiri-i-ha-si-ele-gecirildi-aciklamasi",
-      "baslik": "İran'dan “ABD'ye ait 3 saldırı İHA'sı ele geçirildi' açıklaması",
-      "tarih": "2026-12-11T21:07:42+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
