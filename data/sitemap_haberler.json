@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-13T22:55:01.171831+00:00",
-  "toplam": 447,
+  "guncelleme": "2026-12-14T01:09:02.323208+00:00",
+  "toplam": 456,
   "haberler": [
+    {
+      "slug": "vakifbank-dunya-sampiyonu",
+      "baslik": "VakıfBank dünya şampiyonu",
+      "tarih": "2026-12-14T00:25:23+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kayseri-de-silahla-rastgele-ates-eden-zanli-gozaltina-alindi",
+      "baslik": "Kayseri'de silahla rastgele ateş eden zanlı gözaltına alındı",
+      "tarih": "2026-12-13T23:57:51+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "baskan-erdogan-a-miami-de-coskulu-karsilama",
+      "baslik": "Başkan Erdoğan'a Miami'de coşkulu karşılama",
+      "tarih": "2026-12-14T00:11:09+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "washington-dan-yeni-ekonomik-donem-ilani-kuresellesme-sona-erdi",
+      "baslik": "Washington’dan yeni ekonomik dönem ilanı: Küreselleşme sona erdi",
+      "tarih": "2026-12-13T10:45:34+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "putin-trump-in-g20-teklifini-kabul-etti-rus-lider-zirveye-cevrim-ici-k",
+      "baslik": "Putin Trump’ın G20 teklifini kabul etti: Rus lider zirveye çevrim içi katılacak",
+      "tarih": "2026-12-13T10:16:12+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "kapadokya-da-ilk-tumulus-kazisi-basliyor",
+      "baslik": "Kapadokya’da ilk tümülüs kazısı başlıyor",
+      "tarih": "2026-12-12T20:03:38+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "seb-i-arus-torenlerinde-46-yildir-ayni-sahnede",
+      "baslik": "Şeb-i Arus törenlerinde 46 yıldır aynı sahnede",
+      "tarih": "2026-12-12T20:00:52+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "kultur-yolu-32-ile-yayilacak",
+      "baslik": "Kültür Yolu 32 ile yayılacak",
+      "tarih": "2026-12-12T20:00:15+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "i-srail-basini-tarihi-duyurdu-eisenkot-trump-ile-gorusmek-uzere-abd-ye",
+      "baslik": "İsrail basını tarihi duyurdu! Eisenkot, Trump ile görüşmek üzere ABD'ye gidiyor",
+      "tarih": "2026-12-13T20:41:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "karanlik-plan-yahudi-gazeteci-itiraf-etti-turkiye-nin-bazi-bolumleri-v",
+      "baslik": "Karanlık plan! Yahudi gazeteci itiraf etti: Türkiye'nin bazı bölümleri ve Kıbrıs dahil",
+      "tarih": "2026-12-13T20:36:43+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "aile-ve-sosyal-hizmetler-ile-milli-egitim-bakanliklarinin-2027-yili-bu",
       "baslik": "Aile ve Sosyal Hizmetler ile Milli Eğitim bakanlıklarının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi",
@@ -1740,66 +1800,6 @@
       "slug": "ab-ulkeleri-sigaradan-alinan-asgari-verginin-iki-katindan-fazla-artiri",
       "baslik": "AB ülkeleri sigaradan alınan asgari verginin iki katından fazla artırılmasında anlaştı",
       "tarih": "2026-12-11T12:17:08+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "soya-meme-kanseri-riskini-yuzde-20-azaltiyor",
-      "baslik": "Soya meme kanseri riskini yüzde 20 azaltıyor",
-      "tarih": "2026-12-09T15:54:53+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "anlam-ve-hakikat-arayisinin-longevity-gucunun-farkinda-miyiz",
-      "baslik": "Anlam ve hakikat arayışının Longevity gücünün farkında mıyız?",
-      "tarih": "2026-12-09T04:23:45+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "alzheimer-a-zeki-muren-parkinson-a-i-brahim-tatlises",
-      "baslik": "Alzheimer’a Zeki Müren parkinson’a İbrahim Tatlıses",
-      "tarih": "2026-12-08T16:10:10+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "geleneksel-tipta-yapay-zeka-donemi",
-      "baslik": "Geleneksel tıpta yapay zeka dönemi",
-      "tarih": "2026-12-07T15:37:47+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "omrunuze-yillar-yillariniza-saglik-katin",
-      "baslik": "Ömrünüze yıllar yıllarınıza sağlık katın",
-      "tarih": "2026-12-06T20:53:34+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "kisin-sagligi-olumsuz-etkileyen-6-aliskanlik",
-      "baslik": "Kışın sağlığı olumsuz etkileyen 6 alışkanlık",
-      "tarih": "2026-12-06T19:22:45+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "soguk-havalar-kasintiya-yol-acabilir",
-      "baslik": "Soğuk havalar kaşıntıya yol açabilir",
-      "tarih": "2026-12-06T19:18:37+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "kilo-verince-kalp-krizi-riski-yuzde-20-azaliyor",
-      "baslik": "Kilo verince kalp krizi riski yüzde 20 azalıyor",
-      "tarih": "2026-12-05T15:35:29+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "i-ran-duyurdu-abd-ye-ait-3-i-ha-ele-gecirildi",
-      "baslik": "İran duyurdu: ABD'ye ait 3 İHA ele geçirildi",
-      "tarih": "2026-12-11T21:47:42+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "rusya-dan-ukrayna-ya-korkunc-saldiri-belediye-otobusunu-vurdu-20-olu-1",
-      "baslik": "Rusya'dan Ukrayna'ya korkunç saldırı: Belediye otobüsünü vurdu! 20 ölü, 11 yaralı",
-      "tarih": "2026-12-11T20:08:08+00:00",
       "kategori": "Dünya"
     }
   ]
