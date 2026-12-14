@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-14T01:09:02.323208+00:00",
-  "toplam": 456,
+  "guncelleme": "2026-12-14T03:27:18.544378+00:00",
+  "toplam": 466,
   "haberler": [
+    {
+      "slug": "baskan-erdogan-endonezya-cumhurbaskani-subianto-ile-gorustu",
+      "baslik": "Başkan Erdoğan, Endonezya Cumhurbaşkanı Subianto ile görüştü",
+      "tarih": "2026-12-14T01:41:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bodrum-da-tek-katli-evde-yangin-1-kisi-hayatini-kaybetti",
+      "baslik": "Bodrum’da tek katlı evde yangın: 1 kişi hayatını kaybetti",
+      "tarih": "2026-12-14T02:18:04+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "duzce-de-toprak-kaymasi-10-katli-bina-tahlile-edildi",
+      "baslik": "Düzce’de toprak kayması: 10 katlı bina tahlile edildi",
+      "tarih": "2026-12-14T01:07:16+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "cumhurbaskani-erdogan-endonezya-cumhurbaskani-subianto-ile-gorustu",
+      "baslik": "Cumhurbaşkanı Erdoğan, Endonezya Cumhurbaşkanı Subianto ile görüştü",
+      "tarih": "2026-12-14T02:41:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "duzce-de-toprak-kaymasi-10-katli-bina-bosaltildi",
+      "baslik": "Düzce'de toprak kayması! 10 katlı bina boşaltıldı",
+      "tarih": "2026-12-13T23:34:42+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "egitime-kar-engeli-4-ilde-okullar-tatil-edildi",
+      "baslik": "Eğitime kar engeli! 4 ilde okullar tatil edildi",
+      "tarih": "2026-12-13T22:07:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-nin-baska-bir-ulkeye-ucak-hibe-ettigi-iddialarina-dmm-den-yala",
+      "baslik": "'Türkiye’nin başka bir ülkeye uçak hibe ettiği' iddialarına DMM'den yalanlama",
+      "tarih": "2026-12-13T21:58:17+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "cumhurbaskani-recep-tayyip-erdogan-g20-zirvesi-icin-abd-ye-geldi",
+      "baslik": "Cumhurbaşkanı Recep Tayyip Erdoğan G20 Zirvesi için ABD'ye geldi",
+      "tarih": "2026-12-14T02:15:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-uraloglu-kar-nedeniyle-ulasima-kapali-otoyol-ve-devlet-yolu-bulu",
+      "baslik": "Bakan Uraloğlu: Kar nedeniyle ulaşıma kapalı otoyol ve devlet yolu bulunmadı",
+      "tarih": "2026-12-13T12:32:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bolat-esnaf-kredileri-210-milyar-tl-yi-asacak",
+      "baslik": "Bolat: Esnaf kredileri 210 milyar TL’yi aşacak",
+      "tarih": "2026-12-13T04:01:52+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "vakifbank-dunya-sampiyonu",
       "baslik": "VakıfBank dünya şampiyonu",
@@ -1741,66 +1801,6 @@
       "baslik": "İran'dan “ABD'ye ait 3 saldırı İHA'sı ele geçirildi' açıklaması",
       "tarih": "2026-12-11T21:07:42+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazete-de",
-      "baslik": "'Eğitim Süreçlerinin Güvenliği' konulu genelge Resmi Gazete'de",
-      "tarih": "2026-12-12T00:24:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sanliurfa-da-20-arac-zincirleme-kazaya-karisti-11-kisi-yaralandi",
-      "baslik": "Şanlıurfa’da 20 araç zincirleme kazaya karıştı: 11 kişi yaralandı!",
-      "tarih": "2026-12-12T00:26:27+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "son-daki-ka-i-abd-de-camiye-silahli-saldiri-olu-ve-yaralilar-var",
-      "baslik": "SON DAKİKA I ABD'de camiye silahlı saldırı: Ölü ve yaralılar var!",
-      "tarih": "2026-12-11T20:18:29+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "somali-de-askeri-helikopter-dustu-13-olu",
-      "baslik": "Somali'de askeri helikopter düştü: 13 ölü",
-      "tarih": "2026-12-11T19:05:51+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "abd-baskani-trump-tarih-vererek-duyurdu-putin-yilbasi-ateskesini-kabul",
-      "baslik": "ABD Başkanı Trump tarih vererek duyurdu! Putin ‘yılbaşı ateşkesini’ kabul etti",
-      "tarih": "2026-12-11T17:29:26+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "rus-ordusu-zaporijya-da-bir-minibusu-vurdu-cok-sayida-olu-ve-yarali-va",
-      "baslik": "Rus ordusu Zaporijya'da bir minibüsü vurdu: Çok sayıda ölü ve yaralı var",
-      "tarih": "2026-12-11T15:18:04+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "siyonist-ben-gvir-e-boyle-haddini-bildirdiler-senin-de-gunun-geldi",
-      "baslik": "Siyonist Ben Gvir'e böyle haddini bildirdiler: Senin de günün geldi...",
-      "tarih": "2026-12-11T15:06:17+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "kiev-de-aracta-patlama-4-olu",
-      "baslik": "Kiev'de araçta patlama! 4 ölü",
-      "tarih": "2026-12-11T13:11:16+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "disisleri-sozcusu-keceli-turkiye-abd-deki-uclu-gorusmeden-memnuniyet-d",
-      "baslik": "Dışişleri Sözcüsü Keçeli: Türkiye ABD'deki üçlü görüşmeden memnuniyet duyuyor!",
-      "tarih": "2026-12-11T13:07:22+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "ab-ulkeleri-sigaradan-alinan-asgari-verginin-iki-katindan-fazla-artiri",
-      "baslik": "AB ülkeleri sigaradan alınan asgari verginin iki katından fazla artırılmasında anlaştı",
-      "tarih": "2026-12-11T12:17:08+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
