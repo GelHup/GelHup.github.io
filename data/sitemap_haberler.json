@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-14T18:09:27.335306+00:00",
+  "guncelleme": "2026-12-14T20:09:08.282636+00:00",
   "toplam": 492,
   "haberler": [
+    {
+      "slug": "euroleague-de-takim-sayisi-24-e-cikacak",
+      "baslik": "EuroLeague'de takım sayısı 24'e çıkacak!",
+      "tarih": "2026-12-14T20:01:27+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-ta-dusan-vlahovic-ten-transfer-cevabi",
+      "baslik": "Beşiktaş’ta Dusan Vlahovic’ten transfer cevabı!",
+      "tarih": "2026-12-14T19:36:10+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "yasin-ozcan-oynamasak-bile-herkes-hazir-oluyor",
+      "baslik": "Yasin Özcan: Oynamasak bile herkes hazır oluyor!",
+      "tarih": "2026-12-14T19:32:25+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hyeongyu-oh-hazir-olmak-zorundayim",
+      "baslik": "Hyeongyu Oh: Hazır olmak zorundayım!",
+      "tarih": "2026-12-14T19:28:35+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "turkcell-super-kupa-organizasyon-toplantisi-yapildi",
+      "baslik": "Turkcell Süper Kupa organizasyon toplantısı yapıldı!",
+      "tarih": "2026-12-14T18:29:31+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "son-dakika-besiktas-son-dakikalarda-acildi-gaziantep-fk-da-puan-hasret",
+      "baslik": "Son dakika: Beşiktaş son dakikalarda açıldı! Gaziantep FK’da puan hasreti 10 maça çıktı",
+      "tarih": "2026-12-14T14:48:20+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "esenler-erokspor-vanspor-fk-deplasmaninda-kazandi",
+      "baslik": "Esenler Erokspor, Vanspor FK deplasmanında kazandı!",
+      "tarih": "2026-12-14T18:53:38+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "rennes-walid-regragui-ile-anlasma-sagladi",
+      "baslik": "Rennes, Walid Regragui ile anlaşma sağladı!",
+      "tarih": "2026-12-14T18:38:30+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "timur-cihantimur-davasinda-yeni-gelisme-ara-karar-aciklandi",
+      "baslik": "Timur Cihantimur davasında yeni gelişme: Ara karar açıklandı!",
+      "tarih": "2026-12-14T19:31:25+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "meteorolojiden-denizlerde-firtina-uyarisi",
+      "baslik": "Meteorolojiden denizlerde fırtına uyarısı",
+      "tarih": "2026-12-14T18:50:20+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-kurum-dan-nerede-bu-toki-konutlari-diyen-vekile-sert-cevap-gelec",
       "baslik": "Bakan Kurum’dan “Nerede bu TOKİ konutları?” diyen vekile sert cevap: “Geleceksin sahaya bakacaksın”",
@@ -1740,66 +1800,6 @@
       "slug": "son-daki-ka-baskan-erdogan-prens-selman-ile-gorustu-dikkat-ceken-mekke",
       "baslik": "SON DAKİKA | Başkan Erdoğan, Prens Selman ile görüştü! Dikkat çeken Mekke İttifakı mesajı",
       "tarih": "2026-12-12T14:02:48+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-i-stanbul-bolgesel-guvenlik-forumu-katilimcilarini-kabu",
-      "baslik": "Başkan Erdoğan, İstanbul Bölgesel Güvenlik Forumu katılımcılarını kabul etti!",
-      "tarih": "2026-12-12T13:54:27+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "haydarpasa-gari-nda-13-yil-sonra-bir-ilk-tren-sesleri-yeniden-yukseldi",
-      "baslik": "Haydarpaşa Garı'nda 13 yıl sonra bir ilk! Tren sesleri yeniden yükseldi: İşte yeni dönem planı...",
-      "tarih": "2026-12-12T10:41:18+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "abd-de-hukumetin-kapanmasi-onlendi-senatodan-gecici-butceye-onay",
-      "baslik": "ABD'de hükümetin kapanması önlendi! Senatodan geçici bütçeye onay",
-      "tarih": "2026-12-12T08:12:23+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "canli-super-lig-de-eyupspor-galatasaray-maci-i-lk-11-ler-belli-oldu",
-      "baslik": "CANLI | Süper Lig’de Eyüpspor – Galatasaray maçı! İlk 11'ler belli oldu",
-      "tarih": "2026-12-12T14:09:41+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "erzurumspor-fk-da-serkan-ozbalta-dan-istifa-sorusuna-cevap",
-      "baslik": "Erzurumspor FK'da Serkan Özbalta'dan istifa sorusuna cevap!",
-      "tarih": "2026-12-12T14:25:37+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "alfred-schreuder-3-puandan-dolayi-mutluyuz",
-      "baslik": "Alfred Schreuder: 3 puandan dolayı mutluyuz!",
-      "tarih": "2026-12-12T14:23:50+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "ertugrul-dogan-i-nsallah-trabzon-a-guzel-bir-hafta-sonu-yasatacagiz",
-      "baslik": "Ertuğrul Doğan: \"İnşallah Trabzon'a güzel bir hafta sonu yaşatacağız\"",
-      "tarih": "2026-12-12T13:51:53+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "erzurumspor-fk-da-serkan-ozbalta-ya-istifa-cagrisi",
-      "baslik": "Erzurumspor FK'da Serkan Özbalta'ya istifa çağrısı!",
-      "tarih": "2026-12-12T14:36:31+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kilicdaroglu-ndan-ozgur-ozel-ekibine-gonderme-kirliliklere-asla-teslim",
-      "baslik": "Kılıçdaroğlu’ndan Özgür Özel ekibine gönderme: \"Kirliliklere asla teslim olmayacağız\"",
-      "tarih": "2026-12-12T12:32:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-cisleri-bakani-ciftci-valileri-uyardi-her-vatandasimiz-istedigi-zama",
-      "baslik": "İçişleri Bakanı Çiftçi Valileri uyardı: Her vatandaşımız istediği zaman ulaşabilmeli!",
-      "tarih": "2026-12-12T12:19:16+00:00",
       "kategori": "Gündem"
     }
   ]
