@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-14T21:52:07.105098+00:00",
-  "toplam": 494,
+  "guncelleme": "2026-12-14T23:06:52.274669+00:00",
+  "toplam": 500,
   "haberler": [
+    {
+      "slug": "benfica-braga-yi-90-5-te-yikti",
+      "baslik": "Benfica, Braga’yı 90+5’te yıktı!",
+      "tarih": "2026-12-14T22:16:03+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hull-city-tottenham-i-2-golle-devirdi",
+      "baslik": "Hull City, Tottenham’ı 2 golle devirdi!",
+      "tarih": "2026-12-14T21:57:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "gazzeli-emel-bebek-tedavi-icin-turkiye-ye-getiriliyor",
+      "baslik": "Gazzeli Emel bebek tedavi için Türkiye'ye getiriliyor",
+      "tarih": "2026-12-14T22:58:49+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aydin-da-uyusturucu-operasyonu-2-tutuklama",
+      "baslik": "Aydın’da uyuşturucu operasyonu: 2 tutuklama",
+      "tarih": "2026-12-14T22:55:04+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ateskesi-ihlal-ettiler-katil-i-srail-ordusu-lubnan-in-dogusuna-hava-sa",
+      "baslik": "Ateşkesi ihlal ettiler! Katil İsrail ordusu, Lübnan’ın doğusuna hava saldırıları düzenledi",
+      "tarih": "2026-12-14T22:21:25+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "suriye-de-i-ha-saldirisi-2-guvenlik-gorevlisi-yaralandi",
+      "baslik": "Suriye’de İHA saldırısı: 2 güvenlik görevlisi yaralandı",
+      "tarih": "2026-12-14T21:48:51+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "abd-de-gundem-baskan-erdogan-zirvedeki-mesajlar-genis-yanki-uyandirdi",
+      "baslik": "ABD’de gündem Başkan Erdoğan: Zirvedeki mesajlar geniş yankı uyandırdı!",
+      "tarih": "2026-12-14T21:24:47+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "son-daki-ka-baskan-erdogan-trump-zirvesi-sona-erdi-f-35-konusunda-anla",
+      "baslik": "SON DAKİKA | Başkan Erdoğan-Trump zirvesi sona erdi! \"F-35 konusunda anlaştık diyebiliriz”",
+      "tarih": "2026-12-14T20:42:54+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "merz-g20-de-lavrov-a-dogrudan-seslendi-bu-anlamsiz-savas-icin-daha-kac",
+      "baslik": "Merz, G20’de Lavrov’a doğrudan seslendi: Bu anlamsız savaş için daha kaç Rus askerini feda etmeyi planlıyorsunuz?",
+      "tarih": "2026-12-14T20:34:23+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "baskan-erdogan-dan-g20-zirvesi-nde-onemli-mesajlar-turkiye-siz-avrupa-",
+      "baslik": "Başkan Erdoğan'dan G20 Zirvesi'nde önemli mesajlar: Türkiye'siz Avrupa ekonomisi olmaz",
+      "tarih": "2026-12-14T19:27:44+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "kenan-yildiz-geri-dondu-juventus-a-evinde-sok-skor",
       "baslik": "Kenan Yıldız geri döndü! Juventus’a evinde şok skor",
@@ -1740,66 +1800,6 @@
       "slug": "son-daki-ka-i-beyaz-saray-duyurdu-baskan-erdogan-ile-trump-g-20-zirves",
       "baslik": "SON DAKİKA I Beyaz Saray duyurdu: Başkan Erdoğan ile Trump G-20 Zirvesi'nde görüşecek!",
       "tarih": "2026-12-12T15:51:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "okan-buruk-tan-leao-ve-osimhen-aciklamasi",
-      "baslik": "Okan Buruk’tan Leao ve Osimhen açıklaması!",
-      "tarih": "2026-12-12T18:37:30+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-lkay-gundogan-onumuzde-uzun-bir-yol-var",
-      "baslik": "İlkay Gündoğan: Önümüzde uzun bir yol var!",
-      "tarih": "2026-12-12T18:30:11+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "renato-nhaga-lider-olarak-devam-ediyoruz",
-      "baslik": "Renato Nhaga: Lider olarak devam ediyoruz!",
-      "tarih": "2026-12-12T18:23:59+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "gabriel-sara-acikcasi-cok-zor-bir-macti",
-      "baslik": "Gabriel Sara: Açıkçası çok zor bir maçtı!",
-      "tarih": "2026-12-12T18:21:15+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "son-dakika-galatasaray-liderligini-percinledi-eyupspor-u-farkli-gecti",
-      "baslik": "Son dakika: Galatasaray liderliğini perçinledi! Eyüpspor’u farklı geçti",
-      "tarih": "2026-12-12T14:09:41+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "goztepe-konyaspor-macina-hazir",
-      "baslik": "Göztepe, Konyaspor maçına hazır!",
-      "tarih": "2026-12-12T18:26:50+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-de-aziz-yildirim-dan-akademi-toplantisi",
-      "baslik": "Fenerbahçe'de Aziz Yıldırım'dan akademi toplantısı!",
-      "tarih": "2026-12-12T18:42:13+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "igdir-fk-bodrum-fk-deplasmaninda-geri-dondu",
-      "baslik": "Iğdır FK, Bodrum FK deplasmanında geri döndü!",
-      "tarih": "2026-12-12T18:02:42+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "son-daki-ka-i-mehmet-simsek-ten-2027-butcesi-aciklamasi-emeklilerimiz-",
-      "baslik": "SON DAKİKA I Mehmet Şimşek'ten 2027 bütçesi açıklaması: Emeklilerimiz alım gücünü destekleyeceğiz",
-      "tarih": "2026-12-12T16:37:36+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-mar-affi-iddialarina-yalanlama-bakanliktan-net-yanit-gercegi-yansitm",
-      "baslik": "İmar affı iddialarına yalanlama! Bakanlıktan net yanıt: Gerçeği yansıtmıyor",
-      "tarih": "2026-12-12T16:16:14+00:00",
       "kategori": "Gündem"
     }
   ]

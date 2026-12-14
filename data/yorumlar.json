@@ -10459,6 +10459,226 @@
       "durum": "onaylandi",
       "begeni": 0,
       "sahte": true
+    },
+    {
+      "id": "1797289612265912",
+      "haber_slug": "benfica-braga-yi-90-5-te-yikti",
+      "ad": "Mehmet D.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-14T22:34:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265124",
+      "haber_slug": "benfica-braga-yi-90-5-te-yikti",
+      "ad": "Murat E.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-14T23:11:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265259",
+      "haber_slug": "hull-city-tottenham-i-2-golle-devirdi",
+      "ad": "İbrahim Ö.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-14T22:44:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265122",
+      "haber_slug": "hull-city-tottenham-i-2-golle-devirdi",
+      "ad": "Mustafa Ş.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-14T23:43:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265218",
+      "haber_slug": "gazzeli-emel-bebek-tedavi-icin-turkiye-ye-getiriliyor",
+      "ad": "Elif S.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T23:20:49+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265993",
+      "haber_slug": "gazzeli-emel-bebek-tedavi-icin-turkiye-ye-getiriliyor",
+      "ad": "Mehmet D.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-14T23:50:49+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265751",
+      "haber_slug": "gazzeli-emel-bebek-tedavi-icin-turkiye-ye-getiriliyor",
+      "ad": "Ali R.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-15T00:26:49+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265228",
+      "haber_slug": "aydin-da-uyusturucu-operasyonu-2-tutuklama",
+      "ad": "Murat E.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-14T23:52:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265761",
+      "haber_slug": "ateskesi-ihlal-ettiler-katil-i-srail-ordusu-lubnan-in-dogusuna-hava-sa",
+      "ad": "İbrahim Ö.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-14T22:26:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265643",
+      "haber_slug": "ateskesi-ihlal-ettiler-katil-i-srail-ordusu-lubnan-in-dogusuna-hava-sa",
+      "ad": "Büşra N.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-15T00:04:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265889",
+      "haber_slug": "ateskesi-ihlal-ettiler-katil-i-srail-ordusu-lubnan-in-dogusuna-hava-sa",
+      "ad": "Emre K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-15T00:04:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265778",
+      "haber_slug": "suriye-de-i-ha-saldirisi-2-guvenlik-gorevlisi-yaralandi",
+      "ad": "Fatma K.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-14T23:12:51+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265202",
+      "haber_slug": "suriye-de-i-ha-saldirisi-2-guvenlik-gorevlisi-yaralandi",
+      "ad": "Hasan T.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T22:32:51+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265987",
+      "haber_slug": "suriye-de-i-ha-saldirisi-2-guvenlik-gorevlisi-yaralandi",
+      "ad": "Hasan T.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-14T21:54:51+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265753",
+      "haber_slug": "abd-de-gundem-baskan-erdogan-zirvedeki-mesajlar-genis-yanki-uyandirdi",
+      "ad": "Merve D.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-14T21:58:47+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265787",
+      "haber_slug": "son-daki-ka-baskan-erdogan-trump-zirvesi-sona-erdi-f-35-konusunda-anla",
+      "ad": "Hatice G.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-14T20:55:54+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265361",
+      "haber_slug": "son-daki-ka-baskan-erdogan-trump-zirvesi-sona-erdi-f-35-konusunda-anla",
+      "ad": "Ahmet Y.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T22:04:54+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265428",
+      "haber_slug": "son-daki-ka-baskan-erdogan-trump-zirvesi-sona-erdi-f-35-konusunda-anla",
+      "ad": "Ömer F.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-14T21:51:54+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265863",
+      "haber_slug": "merz-g20-de-lavrov-a-dogrudan-seslendi-bu-anlamsiz-savas-icin-daha-kac",
+      "ad": "Fatma K.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-14T21:40:23+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265779",
+      "haber_slug": "merz-g20-de-lavrov-a-dogrudan-seslendi-bu-anlamsiz-savas-icin-daha-kac",
+      "ad": "Cansu M.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T22:05:23+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265910",
+      "haber_slug": "merz-g20-de-lavrov-a-dogrudan-seslendi-bu-anlamsiz-savas-icin-daha-kac",
+      "ad": "İbrahim Ö.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-14T21:06:23+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797289612265722",
+      "haber_slug": "baskan-erdogan-dan-g20-zirvesi-nde-onemli-mesajlar-turkiye-siz-avrupa-",
+      "ad": "Merve D.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-14T20:41:44+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
     }
   ]
 }
