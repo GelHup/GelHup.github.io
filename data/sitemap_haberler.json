@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-14T20:09:08.282636+00:00",
-  "toplam": 492,
+  "guncelleme": "2026-12-14T21:52:07.105098+00:00",
+  "toplam": 494,
   "haberler": [
+    {
+      "slug": "kenan-yildiz-geri-dondu-juventus-a-evinde-sok-skor",
+      "baslik": "Kenan Yıldız geri döndü! Juventus’a evinde şok skor",
+      "tarih": "2026-12-14T21:45:13+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "tiago-djalo-daha-iyi-olmayi-hedefliyoruz",
+      "baslik": "Tiago Djalo: Daha iyi olmayı hedefliyoruz!",
+      "tarih": "2026-12-14T21:02:19+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-ta-vincenzo-italiano-dan-leandro-trossard-aciklamasi",
+      "baslik": "Beşiktaş'ta Vincenzo Italiano'dan Leandro Trossard açıklaması!",
+      "tarih": "2026-12-14T20:14:50+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "volkan-demirel-benim-rakibim-besiktas-degil",
+      "baslik": "Volkan Demirel: Benim rakibim Beşiktaş değil!",
+      "tarih": "2026-12-14T20:21:06+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "omer-onan-evimizdeki-gibi-olacagindan-hicbir-suphem-yok",
+      "baslik": "Ömer Onan: Evimizdeki gibi olacağından hiçbir şüphem yok!",
+      "tarih": "2026-12-14T20:24:47+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sariyer-de-ahsap-binada-yangin",
+      "baslik": "Sarıyer’de ahşap binada yangın!",
+      "tarih": "2026-12-14T20:12:47+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "cide-bartin-yolunda-heyelan-yolun-yarisi-denize-kaydi",
+      "baslik": "Cide-Bartın yolunda heyelan: Yolun yarısı denize kaydı!",
+      "tarih": "2026-12-14T18:27:32+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "igdir-da-fuhus-operasyonu-18-supheli-gozaltinda",
+      "baslik": "Iğdır’da fuhuş operasyonu: 18 şüpheli gözaltında!",
+      "tarih": "2026-12-14T18:17:30+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-yilestim-derken-yeniden-hastalaniyorsaniz-dikkat-3-temel-nedeni-var",
+      "baslik": "İyileştim derken yeniden hastalanıyorsanız dikkat: 3 temel nedeni var",
+      "tarih": "2026-12-14T10:50:13+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "her-gun-bir-yudum-zeytinyagi-omru-uzatiyor",
+      "baslik": "Her gün bir yudum zeytinyağı ömrü uzatıyor",
+      "tarih": "2026-12-13T16:07:34+00:00",
+      "kategori": "Sağlık"
+    },
     {
       "slug": "euroleague-de-takim-sayisi-24-e-cikacak",
       "baslik": "EuroLeague'de takım sayısı 24'e çıkacak!",
@@ -1740,66 +1800,6 @@
       "slug": "i-mar-affi-iddialarina-yalanlama-bakanliktan-net-yanit-gercegi-yansitm",
       "baslik": "İmar affı iddialarına yalanlama! Bakanlıktan net yanıt: Gerçeği yansıtmıyor",
       "tarih": "2026-12-12T16:16:14+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-memisoglu-son-3-yilda-3-milyondan-fazla-anne-adayimiza-egitim-ve",
-      "baslik": "Bakan Memişoğlu: Son 3 yılda 3 milyondan fazla anne adayımıza eğitim verdik",
-      "tarih": "2026-12-12T16:12:24+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-i-beyaz-saray-duyurdu-baskan-erdogan-ile-trump-g-20-zirves",
-      "baslik": "SON DAKİKA I Beyaz Saray duyurdu: Başkan Erdoğan ile Trump G-20 Zirvesinde görüşecek!",
-      "tarih": "2026-12-12T15:51:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakanlar-uraloglu-bolat-ve-bak-trabzon-yoresel-gunleri-ne-katildi",
-      "baslik": "Bakanlar Uraloğlu, Bolat ve Bak Trabzon Yöresel Günleri'ne katıldı",
-      "tarih": "2026-12-12T15:02:59+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "muglaspor-pendikspor-deplasmaninda-ilk-yarida-fisi-cekti",
-      "baslik": "Muğlaspor, Pendikspor deplasmanında ilk yarıda fişi çekti!",
-      "tarih": "2026-12-12T15:00:43+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "baskan-recep-tayyip-erdogan-besiktas-baskani-serdal-adali-yi-kabul-ett",
-      "baslik": "Başkan Recep Tayyip Erdoğan, Beşiktaş Başkanı Serdal Adalı'yı kabul etti!",
-      "tarih": "2026-12-12T14:54:20+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "nenad-bjelica-bizim-adimiza-cok-degerli-ve-onemliydi",
-      "baslik": "Nenad Bjelica: Bizim adımıza çok değerli ve önemliydi!",
-      "tarih": "2026-12-12T16:28:15+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "samsunspor-alanyaspor-deplasmaninda-galip",
-      "baslik": "Samsunspor, Alanyaspor deplasmanında galip!",
-      "tarih": "2026-12-12T15:09:13+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "alp-aksoy-adana-da-formula-tutkunlariyla-bulustu",
-      "baslik": "Alp Aksoy, Adana'da formula tutkunlarıyla buluştu!",
-      "tarih": "2026-12-12T15:46:34+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "baskan-erdogan-suudi-arabistan-savunma-bakani-el-suud-u-kabul-etti",
-      "baslik": "Başkan Erdoğan, Suudi Arabistan Savunma Bakanı El Suud'u kabul etti",
-      "tarih": "2026-12-12T14:46:53+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-baskan-erdogan-prens-selman-ile-gorustu-dikkat-ceken-mekke",
-      "baslik": "SON DAKİKA | Başkan Erdoğan, Prens Selman ile görüştü! Dikkat çeken Mekke İttifakı mesajı",
-      "tarih": "2026-12-12T14:02:48+00:00",
       "kategori": "Gündem"
     }
   ]
