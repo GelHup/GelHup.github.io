@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-15T19:05:44.080487+00:00",
+  "guncelleme": "2026-12-15T20:58:00.558586+00:00",
   "toplam": 518,
   "haberler": [
+    {
+      "slug": "baskan-erdogan-dan-g20-zirvesi-nde-anlamli-hareket-turkiye-yazisini-bi",
+      "baslik": "Başkan Erdoğan’dan G20 Zirvesi’nde anlamlı hareket: ‘Türkiye’ yazısını bırakmadı!",
+      "tarih": "2026-12-15T20:36:42+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-letisim-baskani-duran-dan-si-per-urun-2-nin-basarili-atisina-iliskin",
+      "baslik": "İletişim Başkanı Duran’dan SİPER Ürün-2’nin başarılı atışına ilişkin paylaşım",
+      "tarih": "2026-12-15T19:45:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "devlet-bahceli-den-made-in-eu-tepkisi",
+      "baslik": "Devlet Bahçeli'den Made in EU tepkisi!",
+      "tarih": "2026-12-15T19:41:25+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-kalici-barisa-vesile-olmasini-gonulden-temenni-ediyorum",
+      "baslik": "Başkan Erdoğan: “Kalıcı barışa vesile olmasını gönülden temenni ediyorum”",
+      "tarih": "2026-12-15T19:17:06+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "rizespor-un-eski-baskanlarindan-sadan-tuzcu-vefat-etti",
+      "baslik": "Rizespor'un eski başkanlarından Şadan Tuzcu vefat etti!",
+      "tarih": "2026-12-15T19:12:02+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kalin-halilarin-modasi-geciyor-evlerde-bu-modeller-one-cikmaya-basladi",
+      "baslik": "Kalın halıların modası geçiyor! Evlerde bu modeller öne çıkmaya başladı",
+      "tarih": "2026-12-15T20:00:23+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sanliurfa-nin-birecik-ilcesinde-2-kilo-150-gram-skunk-ele-gecirildi",
+      "baslik": "Şanlıurfa'nın Birecik ilçesinde 2 kilo 150 gram skunk ele geçirildi",
+      "tarih": "2026-12-15T19:05:37+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "igdir-da-otomobil-sulama-kanalina-dustu-4-yarali",
+      "baslik": "Iğdır’da otomobil sulama kanalına düştü: 4 yaralı",
+      "tarih": "2026-12-15T19:03:05+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "fatih-te-ruhsatsiz-silah-operasyonu-2-kisi-tutuklandi",
+      "baslik": "Fatih'te ruhsatsız silah operasyonu: 2 kişi tutuklandı!",
+      "tarih": "2026-12-15T18:59:46+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "beyoglu-nda-korsan-otoparkcilik-yaptiklari-iddiasiyla-5-supheli-yakala",
+      "baslik": "Beyoğlu'nda korsan otoparkçılık yaptıkları iddiasıyla 5 şüpheli yakalandı",
+      "tarih": "2026-12-15T18:58:13+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "si-per-urun-2-ilk-dikey-atista-hedefi-imha-etti",
       "baslik": "SİPER Ürün-2 ilk dikey atışta hedefi imha etti!",
@@ -1740,66 +1800,6 @@
       "slug": "i-zmir-polisinden-2-ayri-operasyon-3-gozalti",
       "baslik": "İzmir polisinden 2 ayrı operasyon: 3 gözaltı!",
       "tarih": "2026-12-13T15:35:33+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-ciftci-uluslararasi-ogrenciler-ikamet-izni-uzatma-islemlerini-ce",
-      "baslik": "Bakan Çiftçi: Uluslararası öğrenciler, ikamet izni uzatma işlemlerini cep telefonundan yapabilecek!",
-      "tarih": "2026-12-13T13:49:39+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kacir-turkiye-nin-uzay-hedeflerini-paylasti-sirada-ay-gorevi-ve-",
-      "baslik": "Bakan Kacır, Türkiye’nin uzay hedeflerini paylaştı: \"Sırada Ay görevi ve Türk Uzay Limanı var\"",
-      "tarih": "2026-12-13T13:21:55+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "serie-a-da-baskent-derbisinde-kazanan-lazio",
-      "baslik": "Serie A'da başkent derbisinde kazanan Lazio!",
-      "tarih": "2026-12-13T14:09:56+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "canli-super-lig-de-fenerbahce-trabzonspor-derbisi-ne-zaman-saat-kacta-",
-      "baslik": "CANLI | Süper Lig’de Fenerbahçe – Trabzonspor derbisi! Ne zaman, saat kaçta, hangi kanalda?",
-      "tarih": "2026-12-13T14:07:13+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-taraftari-15-yil-sonra-kadikoy-de",
-      "baslik": "Trabzonspor taraftarı, 15 yıl sonra Kadıköy’de",
-      "tarih": "2026-12-13T13:39:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "muhammed-salah-in-son-durumu-belli-oldu-fenerbahce-trabzonspor-maci-on",
-      "baslik": "Muhammed Salah'ın son durumu belli oldu! Fenerbahçe-Trabzonspor maçı öncesi yeni gelişme",
-      "tarih": "2026-12-13T12:54:39+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "derbide-kazanan-lazio-gattuso-nun-bilegi-bukulmuyor",
-      "baslik": "Derbide kazanan Lazio! Gattuso'nun bileği bükülmüyor...",
-      "tarih": "2026-12-13T13:44:45+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "munir-yildirim-yine-devam-edecegiz-calisacagiz",
-      "baslik": "Münir Yıldırım: Yine devam edeceğiz, çalışacağız!",
-      "tarih": "2026-12-13T13:52:17+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "botlarinizin-icine-gece-boyunca-birakin-bu-yontem-kisin-cok-isinize-ya",
-      "baslik": "Botlarınızın içine gece boyunca bırakın! Bu yöntem kışın çok işinize yarayacak",
-      "tarih": "2026-12-13T14:00:07+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "vincle-duvar-arasinda-sikisan-isci-oldu",
-      "baslik": "Vinçle duvar arasında sıkışan işçi öldü",
-      "tarih": "2026-12-13T13:52:49+00:00",
       "kategori": "Yaşam"
     }
   ]
