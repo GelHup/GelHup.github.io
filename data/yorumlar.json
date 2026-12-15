@@ -11119,6 +11119,256 @@
       "durum": "onaylandi",
       "begeni": 6,
       "sahte": true
+    },
+    {
+      "id": "1797312597458164",
+      "haber_slug": "f-35-konusunda-anlasma-tamam",
+      "ad": "Mehmet D.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-14T23:55:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797312597458285",
+      "haber_slug": "f-35-konusunda-anlasma-tamam",
+      "ad": "Murat E.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T23:50:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797312597458248",
+      "haber_slug": "f-35-konusunda-anlasma-tamam",
+      "ad": "Ömer F.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-14T22:41:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797312597458314",
+      "haber_slug": "turkiye-siz-avrupa-ekonomisi-olmaz",
+      "ad": "Cansu M.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-14T22:42:15+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459134",
+      "haber_slug": "turkiye-siz-avrupa-ekonomisi-olmaz",
+      "ad": "Ali R.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-15T00:07:15+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459467",
+      "haber_slug": "turkiye-siz-avrupa-ekonomisi-olmaz",
+      "ad": "Merve D.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-14T23:34:15+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459262",
+      "haber_slug": "seb-i-arus-dugun-gecesi",
+      "ad": "Ali R.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-15T00:00:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459898",
+      "haber_slug": "seb-i-arus-dugun-gecesi",
+      "ad": "Cansu M.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-14T22:37:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459777",
+      "haber_slug": "seb-i-arus-dugun-gecesi",
+      "ad": "Ayşe B.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T22:09:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459869",
+      "haber_slug": "f-35-i-anladik-da-muhim-olan-insansiz-savas-ucaklari",
+      "ad": "Hatice G.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-14T22:21:52+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459656",
+      "haber_slug": "sanatcilarimiz-korkuyor-mu",
+      "ad": "Hasan T.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-14T21:19:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459277",
+      "haber_slug": "sanatcilarimiz-korkuyor-mu",
+      "ad": "Elif S.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-14T21:07:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459921",
+      "haber_slug": "sanatcilarimiz-korkuyor-mu",
+      "ad": "Murat E.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T21:19:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459992",
+      "haber_slug": "eisenkot-ezber-bozabilir-mi",
+      "ad": "Fatma K.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-14T21:40:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459950",
+      "haber_slug": "eisenkot-ezber-bozabilir-mi",
+      "ad": "Emre K.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T20:46:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459741",
+      "haber_slug": "eisenkot-ezber-bozabilir-mi",
+      "ad": "Ali R.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-14T21:49:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459384",
+      "haber_slug": "kriminal-muhalefette-yedek-parti-oyunu-bir-avuc-delegeyle-parti-alip-i",
+      "ad": "Emre K.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T21:39:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "17973125974592",
+      "haber_slug": "kriminal-muhalefette-yedek-parti-oyunu-bir-avuc-delegeyle-parti-alip-i",
+      "ad": "Ali R.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-14T21:23:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459455",
+      "haber_slug": "chp-de-ilk-aday-oguz-kaan-salici",
+      "ad": "Ahmet Y.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-14T21:52:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "179731259745939",
+      "haber_slug": "chp-de-ilk-aday-oguz-kaan-salici",
+      "ad": "Emre K.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T21:54:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459686",
+      "haber_slug": "okullarin-temizligi-icin-144-bin-personel-gorevde",
+      "ad": "Cansu M.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-14T20:23:15+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459591",
+      "haber_slug": "okullarin-temizligi-icin-144-bin-personel-gorevde",
+      "ad": "Zeynep A.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-14T22:15:15+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459844",
+      "haber_slug": "okullarin-temizligi-icin-144-bin-personel-gorevde",
+      "ad": "Ayşe B.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-14T22:14:15+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459975",
+      "haber_slug": "soykirimin-burokratlari",
+      "ad": "Emine C.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-14T20:33:30+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797312597459420",
+      "haber_slug": "soykirimin-burokratlari",
+      "ad": "Ömer F.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-14T19:49:30+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
     }
   ]
 }

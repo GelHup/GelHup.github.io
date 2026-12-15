@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-15T03:27:55.431464+00:00",
+  "guncelleme": "2026-12-15T05:29:57.467181+00:00",
   "toplam": 504,
   "haberler": [
+    {
+      "slug": "f-35-konusunda-anlasma-tamam",
+      "baslik": "F-35 konusunda anlaşma tamam",
+      "tarih": "2026-12-14T22:32:25+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-siz-avrupa-ekonomisi-olmaz",
+      "baslik": "Türkiye’siz Avrupa ekonomisi olmaz",
+      "tarih": "2026-12-14T22:30:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "seb-i-arus-dugun-gecesi",
+      "baslik": "Şeb-i Arus... Düğün gecesi",
+      "tarih": "2026-12-14T22:02:26+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "f-35-i-anladik-da-muhim-olan-insansiz-savas-ucaklari",
+      "baslik": "F-35’i anladık da mühim olan ‘insansız savaş uçakları’...",
+      "tarih": "2026-12-14T21:37:52+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "sanatcilarimiz-korkuyor-mu",
+      "baslik": "Sanatçılarımız korkuyor mu?",
+      "tarih": "2026-12-14T20:27:09+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "eisenkot-ezber-bozabilir-mi",
+      "baslik": "Eisenkot ezber bozabilir mi?",
+      "tarih": "2026-12-14T20:21:22+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kriminal-muhalefette-yedek-parti-oyunu-bir-avuc-delegeyle-parti-alip-i",
+      "baslik": "Kriminal muhalefette ‘yedek parti’ oyunu! Bir avuç delegeyle parti alıp isim-logo değiştirdiler",
+      "tarih": "2026-12-14T20:19:04+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "chp-de-ilk-aday-oguz-kaan-salici",
+      "baslik": "CHP'de ilk aday Oğuz Kaan Salıcı",
+      "tarih": "2026-12-14T20:16:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "okullarin-temizligi-icin-144-bin-personel-gorevde",
+      "baslik": "Okulların temizliği için 144 bin personel görevde",
+      "tarih": "2026-12-14T20:15:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "soykirimin-burokratlari",
+      "baslik": "Soykırımın bürokratları",
+      "tarih": "2026-12-14T19:08:30+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "balkondan-gizlice-eve-giren-abla-kiz-kardesini-bicakladi",
       "baslik": "Balkondan gizlice eve giren abla, kız kardeşini bıçakladı",
@@ -1741,66 +1801,6 @@
       "baslik": "Tom Barrack’tan Bakan Bayraktar’a teşekkür: Türkiye’den Irak’a elektrik akışı memnuniyetle karşılandı",
       "tarih": "2026-12-12T15:43:33+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "belcika-da-butce-krizi-hukumetin-sonunu-getirdi-basbakan-de-wever-isti",
-      "baslik": "Belçika'da bütçe krizi hükümetin sonunu getirdi: Başbakan De Wever istifa etti!",
-      "tarih": "2026-12-12T14:40:59+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "tbmm-baskani-numan-kurtulmus-terorsuz-turkiye-bir-slogan-degildir",
-      "baslik": "TBMM Başkanı Numan Kurtulmuş: Terörsüz Türkiye bir slogan değildir",
-      "tarih": "2026-12-12T10:36:04+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "baskan-erdogan-g20-liderler-zirvesi-icin-abd-ye-gidecek",
-      "baslik": "Başkan Erdoğan, G20 Liderler Zirvesi için ABD'ye gidecek",
-      "tarih": "2026-12-12T10:00:27+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "disisleri-bakanligi-ndan-abd-deki-cami-saldirisina-sert-tepki",
-      "baslik": "Dışişleri Bakanlığı'ndan ABD'deki cami saldırısına sert tepki!",
-      "tarih": "2026-12-12T09:35:57+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "disisleri-bakanligi-ndan-i-srail-e-uyari-i-hlalleri-kiniyoruz",
-      "baslik": "Dışişleri Bakanlığı’ndan İsrail’e uyarı! ‘İhlalleri kınıyoruz’",
-      "tarih": "2026-12-12T08:37:26+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "tom-barrack-tan-bakan-bayraktar-a-tesekkur",
-      "baslik": "Tom Barrack’tan Bakan Bayraktar’a teşekkür",
-      "tarih": "2026-12-12T19:56:12+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "disisleri-bakani-hakan-fidan-dan-ege-ve-dogu-akdeniz-mesaji-hak-ve-men",
-      "baslik": "Dışişleri Bakanı Hakan Fidan'dan Ege ve Doğu Akdeniz mesajı: Hak ve menfaatlerimizi korumakta kararlıyız",
-      "tarih": "2026-12-12T20:04:49+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ukraynali-kadin-tartismasi-trump-zelenskiy-e-sesini-yukseltti",
-      "baslik": "'Ukraynalı kadın' tartışması! Trump, Zelenskiy'e sesini yükseltti",
-      "tarih": "2026-12-12T18:14:55+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "eczacibasi-peron-i-stanbul-finale-yukseldi",
-      "baslik": "Eczacıbaşı Peron İstanbul finale yükseldi!",
-      "tarih": "2026-12-12T21:13:01+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "biotekno-korfez-basket-karsiyaka-deplasmaninda-kazandi",
-      "baslik": "Biotekno Körfez Basket, Karşıyaka deplasmanında kazandı!",
-      "tarih": "2026-12-12T20:25:21+00:00",
-      "kategori": "Spor"
     }
   ]
 }
