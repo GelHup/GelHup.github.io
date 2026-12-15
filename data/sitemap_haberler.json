@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-15T07:34:29.477978+00:00",
-  "toplam": 510,
+  "guncelleme": "2026-12-15T09:49:55.038526+00:00",
+  "toplam": 515,
   "haberler": [
+    {
+      "slug": "akbasoglu-ndan-muhalefete-konut-tepkisi-2-5-yilda-670-bin-konut-yaptik",
+      "baslik": "Akbaşoğlu’ndan muhalefete konut tepkisi! “2,5 yılda 670 bin konut yaptık, siz 7 yılda 7 bin bile yapmadınız!”",
+      "tarih": "2026-12-15T09:14:17+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-66-ilde-dev-operasyon-77-milyar-200-milyon-tl-islem-hacmi-",
+      "baslik": "SON DAKİKA | 66 ilde dev operasyon: 77 milyar 200 milyon TL işlem hacmi tespit edildi! 1.012 şüpheli yakalandı",
+      "tarih": "2026-12-15T09:03:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kktc-cumhurbaskani-erhurman-dan-liman-onerisi-aciklamasi-maras-ile-ilg",
+      "baslik": "KKTC Cumhurbaşkanı Erhürman'dan 'liman önerisi' açıklaması: Maraş ile ilgisi yok!",
+      "tarih": "2026-12-15T08:20:28+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "emine-erdogan-dan-g20-liderler-zirvesi-paylasimi-daha-guvenli-dijital-",
+      "baslik": "Emine Erdoğan'dan G20 Liderler Zirvesi paylaşımı! 'Daha güvenli dijital dünya' mesajı",
+      "tarih": "2026-12-15T08:00:39+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-letisim-baskani-duran-dan-dunya-turk-dili-ailesi-gunu-mesaji",
+      "baslik": "İletişim Başkanı Duran'dan 'Dünya Türk Dili Ailesi Günü' mesajı",
+      "tarih": "2026-12-15T07:28:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "enerji-sektorunde-istihdamin-yeni-adresi-belli-oldu-elektrikte-yuzde-6",
+      "baslik": "Enerji sektöründe istihdamın yeni adresi belli oldu: Elektrikte yüzde 6 artış",
+      "tarih": "2026-12-15T09:10:11+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-uraloglu-rakamlarla-acikladi-turkiye-nin-denizcilik-gucu-buyuyor",
+      "baslik": "Bakan Uraloğlu rakamlarla açıkladı: Türkiye'nin denizcilik gücü büyüyor: Türk filosu 6 kat genişledi",
+      "tarih": "2026-12-15T09:00:08+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ajet-ten-yurt-disi-ucuslarda-buyuk-indirim-bilet-fiyatlari-29-dolardan",
+      "baslik": "AJet'ten yurt dışı uçuşlarda büyük indirim! Bilet fiyatları 29 dolardan başlıyor",
+      "tarih": "2026-12-15T08:36:14+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "butce-kasim-da-fazla-verdi-gelirler-1-7-trilyon-lirayi-asti",
+      "baslik": "Bütçe Kasım'da fazla verdi: Gelirler 1,7 trilyon lirayı aştı",
+      "tarih": "2026-12-15T08:17:53+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ar-ge-ve-teknoloji-yatirimlarinda-yeni-hedef-12-yeni-bolge-kurulacak",
+      "baslik": "AR-GE ve teknoloji yatırımlarında yeni hedef! 12 yeni bölge kurulacak",
+      "tarih": "2026-12-15T08:09:56+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "i-stanbul-merkezli-13-ilde-yasa-disi-cerrahi-mudahale-operasyonunda-39",
       "baslik": "İstanbul merkezli 13 ilde yasa dışı cerrahi müdahale operasyonunda 39 gözaltı",
@@ -1741,66 +1801,6 @@
       "baslik": "Şarj istasyonuna erişim derdi bitiyor",
       "tarih": "2026-12-12T23:25:36+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bursa-da-5-katli-binada-yangin",
-      "baslik": "Bursa’da 5 katlı binada yangın",
-      "tarih": "2026-12-13T02:47:41+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "maltepe-de-luks-otomobil-onundeki-araca-carpti-7-kisi-yaralandi",
-      "baslik": "Maltepe’de lüks otomobil önündeki araca çarptı! 7 kişi yaralandı",
-      "tarih": "2026-12-13T02:53:07+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "otomobilin-egzoz-gazindan-zehirlendiler-2-genc-yogun-bakimda",
-      "baslik": "Otomobilin egzoz gazından zehirlendiler! 2 genç yoğun bakımda",
-      "tarih": "2026-12-13T02:04:47+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-in-abd-ziyareti-oncesi-vekalet-karari-cevdet-yilmaz-gor",
-      "baslik": "Başkan Erdoğan'ın ABD ziyareti öncesi vekalet kararı! Cevdet Yılmaz görevlendirildi",
-      "tarih": "2026-12-12T22:20:26+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kilicdaroglu-ndan-ozgur-ozel-ve-ekibine-gonderme-kirliliklere-asla-tes",
-      "baslik": "Kılıçdaroğlu'ndan Özgür Özel ve ekibine gönderme: \"Kirliliklere asla teslim olmayacağız\"",
-      "tarih": "2026-12-12T18:44:13+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kayyum-atanan-belediyeler-icin-goreve-iade-sinyali-bakan-ciftci-onumuz",
-      "baslik": "Kayyum atanan belediyeler için göreve iade sinyali!  Bakan Çiftçi \"Önümüzdeki günlerde\" diyerek duyurdu",
-      "tarih": "2026-12-12T17:18:21+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "20-yillik-sir-perdesinde-yeni-gelisme-cagla-tugaltay-dosyasinda-2-tutu",
-      "baslik": "20 yıllık sır perdesinde yeni gelişme! Çağla Tuğaltay dosyasında 2 tutuklama",
-      "tarih": "2026-12-12T16:55:36+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakanliktan-imar-affi-iddialarina-yalanlama-gercegi-yansitmamaktadir",
-      "baslik": "Bakanlıktan \"imar affı\" iddialarına yalanlama: Gerçeği yansıtmamaktadır",
-      "tarih": "2026-12-12T16:49:36+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-simsek-ten-emekli-maaslarina-iliskin-aciklama-kaynak-ayiriyoruz",
-      "baslik": "Bakan Şimşek'ten emekli maaşlarına ilişkin açıklama: \"Kaynak ayırıyoruz\"",
-      "tarih": "2026-12-12T16:48:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-cisleri-bakani-mustafa-ciftci-duyurdu-33-ilde-sari-kodlu-uyari-binle",
-      "baslik": "İçişleri Bakanı Mustafa Çiftçi duyurdu: 33 ilde sarı kodlu uyarı, binlerce personel görevde",
-      "tarih": "2026-12-12T16:28:02+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
