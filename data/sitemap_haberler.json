@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-15T20:58:00.558586+00:00",
-  "toplam": 518,
+  "guncelleme": "2026-12-15T22:04:46.445359+00:00",
+  "toplam": 523,
   "haberler": [
+    {
+      "slug": "g20-zirvesi-sona-erdi-baskan-erdogan-abd-den-ayrildi",
+      "baslik": "G20 Zirvesi sona erdi! Başkan Erdoğan ABD'den ayrıldı",
+      "tarih": "2026-12-15T21:56:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "masterchef-dokunulmazligi-kim-kazandi-15-aralik-eleme-adayi-belli-oldu",
+      "baslik": "MasterChef dokunulmazlığı kim kazandı? 15 Aralık eleme adayı belli oldu!",
+      "tarih": "2026-12-15T21:20:06+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "fissiz-urun-iadesi-almayan-kasiyer-bicaklandi",
+      "baslik": "Fişsiz ürün iadesi almayan kasiyer bıçaklandı!",
+      "tarih": "2026-12-15T18:28:44+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "fotograf-albumlerinin-devri-kapaniyor-anilari-saklamanin-yeni-yolu",
+      "baslik": "Fotoğraf albümlerinin devri kapanıyor! Anıları saklamanın yeni yolu",
+      "tarih": "2026-12-15T18:13:31+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "25-ilde-duzenlenen-golge-ag-5-operasyonunda-32-tutuklama",
+      "baslik": "25 ilde düzenlenen ‘Gölge Ağ-5’ operasyonunda 32 tutuklama",
+      "tarih": "2026-12-15T18:05:37+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "zelenskiy-rusya-savasi-durdurursa-gorevi-birakacagim",
+      "baslik": "Zelenskiy: Rusya savaşı durdurursa görevi bırakacağım",
+      "tarih": "2026-12-15T21:05:57+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "zelenskiy-rusya-ile-esir-takasini-degerlendirdi-tum-insanlarimizi-rus-",
+      "baslik": "Zelenskiy, Rusya ile esir takasını değerlendirdi: \"Tüm insanlarımızı Rus esaretinden kesinlikle geri getireceğiz”",
+      "tarih": "2026-12-15T15:55:00+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "rusya-ve-ukrayna-arasinda-esir-takasi",
+      "baslik": "Rusya ve Ukrayna arasında esir takası!",
+      "tarih": "2026-12-15T14:57:35+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "trump-zelenskiy-nin-baris-konusundaki-talepleri-radikal-oldugunu-soyle",
+      "baslik": "Trump, Zelenskiy'nin barış konusundaki talepleri \"radikal\" olduğunu söyledi",
+      "tarih": "2026-12-15T14:44:46+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-ran-dan-abd-ye-sert-tepki-petrolumuz-var-ve-satiyoruz",
+      "baslik": "İran’dan ABD’ye sert tepki: Petrolümüz var ve satıyoruz",
+      "tarih": "2026-12-15T14:00:00+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "baskan-erdogan-dan-g20-zirvesi-nde-anlamli-hareket-turkiye-yazisini-bi",
       "baslik": "Başkan Erdoğan’dan G20 Zirvesi’nde anlamlı hareket: ‘Türkiye’ yazısını bırakmadı!",
@@ -1740,66 +1800,6 @@
       "slug": "429-kiloluk-uyusturucu-operasyonu-21-valiz-icinde-bulundu",
       "baslik": "429 kiloluk uyuşturucu operasyonu! 21 valiz içinde bulundu",
       "tarih": "2026-12-13T15:36:33+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-gurlek-duyurdu-4-faili-mechul-cinayet-daha-aydinlatildi",
-      "baslik": "Bakan Gürlek duyurdu! 4 faili meçhul cinayet daha aydınlatıldı!",
-      "tarih": "2026-12-13T15:10:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "thomas-reis-ten-salah-aciklamasi",
-      "baslik": "Thomas Reis'ten Salah açıklaması!",
-      "tarih": "2026-12-13T15:40:15+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-kafilesi-gaziantep-te",
-      "baslik": "Beşiktaş kafilesi, Gaziantep’te",
-      "tarih": "2026-12-13T15:44:31+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-cagdas-faktoring-den-ogm-ormanspor-a-buyuk-fark",
-      "baslik": "Galatasaray Çağdaş Faktoring'den OGM Ormanspor'a büyük fark",
-      "tarih": "2026-12-13T15:47:06+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bursaspor-basketbol-esenler-erokspor-u-maglup-etti",
-      "baslik": "Bursaspor Basketbol, Esenler Erokspor'u mağlup etti",
-      "tarih": "2026-12-13T15:42:55+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "umraniyespor-batman-petrolspor-u-maglup-etti",
-      "baslik": "Ümraniyespor, Batman Petrolspor’u mağlup etti!",
-      "tarih": "2026-12-13T15:03:27+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "rizespor-basaksehir-engeline-takilmadi",
-      "baslik": "Rizespor, Başakşehir engeline takılmadı!",
-      "tarih": "2026-12-13T14:52:08+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "goztepe-2-mac-sonra-guldu",
-      "baslik": "Göztepe 2 maç sonra güldü",
-      "tarih": "2026-12-13T14:58:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sariyer-de-toprak-kaymasi-yolda-cokme-tehlikesi-olustu",
-      "baslik": "Sarıyer’de toprak kayması: Yolda çökme tehlikesi oluştu!",
-      "tarih": "2026-12-13T15:45:20+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-zmir-polisinden-2-ayri-operasyon-3-gozalti",
-      "baslik": "İzmir polisinden 2 ayrı operasyon: 3 gözaltı!",
-      "tarih": "2026-12-13T15:35:33+00:00",
       "kategori": "Yaşam"
     }
   ]
