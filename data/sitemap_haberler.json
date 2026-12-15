@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-14T23:06:52.274669+00:00",
-  "toplam": 500,
+  "guncelleme": "2026-12-15T01:10:06.516638+00:00",
+  "toplam": 504,
   "haberler": [
+    {
+      "slug": "akrabalar-arasinda-silahli-kavga-2-yarali-2-gozalti",
+      "baslik": "Akrabalar arasında silahlı kavga: 2 yaralı, 2 gözaltı",
+      "tarih": "2026-12-14T23:18:57+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "tunceli-de-sokak-ortasinda-silahli-saldiri",
+      "baslik": "Tunceli’de sokak ortasında silahlı saldırı",
+      "tarih": "2026-12-14T23:15:17+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "uyusturucu-yuklu-tekne-karaya-oturmustu-9-supheli-tutuklandi",
+      "baslik": "Uyuşturucu yüklü tekne karaya oturmuştu! 9 şüpheli tutuklandı",
+      "tarih": "2026-12-14T23:09:01+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "baskan-erdogan-aliyev-ile-pasinyan-in-sohbetine-dahil-oldu-muhabbetini",
+      "baslik": "Başkan Erdoğan, Aliyev ile Paşinyan’ın sohbetine dahil oldu: Muhabbetiniz iyi",
+      "tarih": "2026-12-14T19:10:20+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "aliyev-den-g20-zirvesi-aciklamasi-davet-edilmek-bizim-icin-buyuk-bir-o",
+      "baslik": "Aliyev'den \"G20 Zirvesi\" açıklaması: Davet edilmek bizim için büyük bir onur",
+      "tarih": "2026-12-14T19:03:47+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "kolombiya-da-ev-partisine-silahli-saldiri-13-olu",
+      "baslik": "Kolombiya'da ev partisine silahlı saldırı: 13 ölü",
+      "tarih": "2026-12-14T18:39:16+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "hurmuz-bogazi-nda-petrol-tankeri-deniz-mayinina-carpti-yangin-cikti",
+      "baslik": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı, yangın çıktı",
+      "tarih": "2026-12-14T17:42:44+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "abd-de-gundem-cumhurbaskani-erdogan-mesajlari-da-liderlerle-verdigi-go",
+      "baslik": "ABD'de gündem Cumhurbaşkanı Erdoğan! Mesajları da liderlerle verdiği görüntüler de geniş yankı uyandırdı",
+      "tarih": "2026-12-14T23:00:59+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "meloni-den-putin-e-g20-de-net-cagri-kalici-ateskesi-kabul-et-ve-masaya",
+      "baslik": "Meloni'den Putin'e G20'de net çağrı: Kalıcı ateşkesi kabul et ve masaya otur",
+      "tarih": "2026-12-14T20:49:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "erdogan-dan-ab-ye-made-in-eu-uyarisi-turkiyesiz-olmaz",
+      "baslik": "Erdoğan'dan AB'ye 'Made in EU' Uyarısı: Türkiyesiz olmaz!",
+      "tarih": "2026-12-14T20:39:43+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "benfica-braga-yi-90-5-te-yikti",
       "baslik": "Benfica, Braga’yı 90+5’te yıktı!",
@@ -1741,66 +1801,6 @@
       "baslik": "Anadolu Efes, Galatasaray MCT Technic'i farklı geçti!",
       "tarih": "2026-12-12T19:40:18+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "barcelona-malaga-karsisinda-6-golle-galip",
-      "baslik": "Barcelona, Malaga karşısında 6 golle galip!",
-      "tarih": "2026-12-12T19:57:49+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mustafa-dalci-bizim-icin-bir-sonraki-mac-cok-degerli",
-      "baslik": "Mustafa Dalcı: Bizim için bir sonraki maç çok değerli!",
-      "tarih": "2026-12-12T18:57:31+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fatih-kulaksiz-yerli-oyuncu-agirlikli-bir-planlama-yapmak-istiyoruz",
-      "baslik": "Fatih Kulaksız: Yerli oyuncu ağırlıklı bir planlama yapmak istiyoruz!",
-      "tarih": "2026-12-12T19:48:34+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bolu-icin-kuvvetli-kar-yagisi-uyarisi-5-ila-20-santimetreye-kadar-ulas",
-      "baslik": "Bolu için kuvvetli kar yağışı uyarısı! 5 ila 20 santimetreye kadar ulaşabilir",
-      "tarih": "2026-12-12T20:00:15+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "atasehir-de-i-ett-otobusunun-uzerine-agac-devrildi",
-      "baslik": "Ataşehir'de İETT otobüsünün üzerine ağaç devrildi",
-      "tarih": "2026-12-12T19:48:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "harran-da-trafik-kazasi-surucu-yaralandi",
-      "baslik": "Harran’da trafik kazası: Sürücü yaralandı",
-      "tarih": "2026-12-12T19:24:55+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "turkiye-de-koruyucu-aile-olabilmek-icin-gereken-sartlar-arasinda-hangi",
-      "baslik": "Türkiye'de koruyucu aile olabilmek için gereken şartlar arasında hangisi yoktur?",
-      "tarih": "2026-12-12T19:24:37+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sayisal-loto-sonuclari-belli-oldu-12-aralik-mpi-online-ile-cilgin-sayi",
-      "baslik": "Sayısal Loto sonuçları belli oldu! 12 Aralık MPİ Online ile Çılgın Sayısal Loto sonucu sorgulama",
-      "tarih": "2026-12-12T18:34:57+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-ciftci-den-kayyum-atanan-belediyelere-iliskin-aciklama-yeni-iade",
-      "baslik": "Bakan Çiftçi'den kayyum atanan belediyelere ilişkin açıklama: \"Yeni iadeler olabilir\"",
-      "tarih": "2026-12-12T17:34:03+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-i-beyaz-saray-duyurdu-baskan-erdogan-ile-trump-g-20-zirves",
-      "baslik": "SON DAKİKA I Beyaz Saray duyurdu: Başkan Erdoğan ile Trump G-20 Zirvesi'nde görüşecek!",
-      "tarih": "2026-12-12T15:51:34+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
