@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-15T01:10:06.516638+00:00",
+  "guncelleme": "2026-12-15T03:27:55.431464+00:00",
   "toplam": 504,
   "haberler": [
+    {
+      "slug": "balkondan-gizlice-eve-giren-abla-kiz-kardesini-bicakladi",
+      "baslik": "Balkondan gizlice eve giren abla, kız kardeşini bıçakladı",
+      "tarih": "2026-12-15T02:40:56+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "eyupsultan-da-otoparkta-patlamada-araclar-hasar-gordu",
+      "baslik": "Eyüpsultan'da otoparkta patlamada! Araçlar hasar gördü",
+      "tarih": "2026-12-15T02:39:19+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "trump-g20-zirvesi-nde-liderleri-mar-a-lago-da-aksam-yemeginde-agirladi",
+      "baslik": "Trump, G20 Zirvesi'nde liderleri Mar-a-Lago'da akşam yemeğinde ağırladı",
+      "tarih": "2026-12-15T02:36:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-srail-gazze-de-pazar-yerini-vurdu-2-olu",
+      "baslik": "İsrail, Gazze'de pazar yerini vurdu: 2 ölü",
+      "tarih": "2026-12-15T01:27:14+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "eyupsultan-da-otoparkta-patlama-ekipler-harekete-gecti",
+      "baslik": "Eyüpsultan'da otoparkta patlama! Ekipler harekete geçti",
+      "tarih": "2026-12-15T00:55:40+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "erdogan-miami-de-ford-ceo-su-jim-farley-i-kabul-etti",
+      "baslik": "Erdoğan, Miami'de Ford CEO'su Jim Farley'i kabul etti",
+      "tarih": "2026-12-14T23:22:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "g20-de-cumhurbaskani-erdogan-trump-gorusmesi-i-letisim-baskanligi-ndan",
+      "baslik": "G20'de Cumhurbaşkanı Erdoğan-Trump görüşmesi! İletişim Başkanlığı'ndan açıklama",
+      "tarih": "2026-12-14T23:15:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kurum-dan-yeni-partili-gunaydin-a-yanit-bildigin-en-iyi-sey-siya",
+      "baslik": "Bakan Kurum’dan Yeni Partili Günaydın’a yanıt: Bildiğin en iyi şey siyasi ikiyüzlülük",
+      "tarih": "2026-12-14T20:29:17+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-bayraktar-turkiye-ile-endonezya-arasinda-enerji-is-birligi-gucle",
+      "baslik": "Bakan Bayraktar: Türkiye ile Endonezya arasında enerji iş birliği güçlenecek",
+      "tarih": "2026-12-14T08:02:42+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-g20-zirvesi-nde-gundem-oldu-mesajlari-ve-temaslari-geni",
+      "baslik": "Başkan Erdoğan G20 Zirvesi'nde gündem oldu! Mesajları ve temasları geniş yankı uyandırdı",
+      "tarih": "2026-12-14T21:32:06+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "akrabalar-arasinda-silahli-kavga-2-yarali-2-gozalti",
       "baslik": "Akrabalar arasında silahlı kavga: 2 yaralı, 2 gözaltı",
@@ -1740,66 +1800,6 @@
       "slug": "biotekno-korfez-basket-karsiyaka-deplasmaninda-kazandi",
       "baslik": "Biotekno Körfez Basket, Karşıyaka deplasmanında kazandı!",
       "tarih": "2026-12-12T20:25:21+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "umraniye-de-istinat-duvari-evin-kapisina-coktu-3-kisi-kurtarildi",
-      "baslik": "Ümraniye’de istinat duvarı evin kapısına çöktü! 3 kişi kurtarıldı",
-      "tarih": "2026-12-12T21:11:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "masterchef-kim-kazandi-eleme-potasina-kim-girdi-12-aralik-masterchef-e",
-      "baslik": "MasterChef kim kazandı, eleme potasına kim girdi? 12 Aralık MasterChef eleme adayı ve kazanan takım",
-      "tarih": "2026-12-12T21:05:40+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bodrum-aciklarinda-52-duzensiz-gocmen-yakalandi",
-      "baslik": "Bodrum açıklarında 52 düzensiz göçmen yakalandı",
-      "tarih": "2026-12-12T20:56:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "guller-ve-gunahlar-son-bolum-izle-kanal-d-ile-guller-ve-gunahlar-45-bo",
-      "baslik": "Güller ve Günahlar son bölüm izle: Kanal D ile Güller ve Günahlar 45. bölüm izleme ekranı",
-      "tarih": "2026-12-12T20:54:31+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "adiyaman-da-feci-kaza-otomobil-bariyerlere-carpti-yaralilar-var",
-      "baslik": "Adıyaman'da feci kaza! Otomobil bariyerlere çarptı: Yaralılar var",
-      "tarih": "2026-12-12T18:15:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "suriye-den-deas-operasyonu-ust-duzey-yonetici-yakalandi",
-      "baslik": "Suriye'den DEAŞ operasyonu: Üst düzey yönetici yakalandı!",
-      "tarih": "2026-12-12T19:33:48+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "trump-ve-zelenski-arasinda-gerginlik-iddiasi-telefon-gorusmesinde-sesi",
-      "baslik": "Trump ve Zelenski arasında gerginlik iddiası: Telefon görüşmesinde sesini yükselttiği öne sürüldü",
-      "tarih": "2026-12-12T18:39:39+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ran-abd-ye-ait-mq-9-tipi-i-ha-dusurdugunu-duyurdu",
-      "baslik": "İran, ABD'ye ait MQ-9 tipi İHA düşürdüğünü duyurdu",
-      "tarih": "2026-12-12T17:55:20+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "manchester-city-ile-chelsea-puanlari-paylasti",
-      "baslik": "Manchester City ile Chelsea puanları paylaştı!",
-      "tarih": "2026-12-12T19:45:10+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "anadolu-efes-galatasaray-mct-technic-i-farkli-gecti",
-      "baslik": "Anadolu Efes, Galatasaray MCT Technic'i farklı geçti!",
-      "tarih": "2026-12-12T19:40:18+00:00",
       "kategori": "Spor"
     }
   ]
