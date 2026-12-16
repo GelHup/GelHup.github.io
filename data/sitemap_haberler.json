@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-16T04:35:20.045525+00:00",
-  "toplam": 530,
+  "guncelleme": "2026-12-16T06:37:52.836268+00:00",
+  "toplam": 535,
   "haberler": [
+    {
+      "slug": "son-daki-ka-kasif-kozinoglu-sorusturmasinda-yeni-gelisme-kurtlar-vadis",
+      "baslik": "SON DAKİKA | Kaşif Kozinoğlu soruşturmasında yeni gelişme: Kurtlar Vadisi Pusu oyuncuları Erdem Ergüney ve Adnan Erdoğan gözaltına alındı",
+      "tarih": "2026-12-16T06:26:58+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-uraloglu-acikladi-ankara-nigde-otoyolu-6-yasinda-seyahat-suresi-",
+      "baslik": "Bakan Uraloğlu açıkladı: Ankara-Niğde Otoyolu 6 yaşında! Seyahat süresi 2 saat 22 dakikaya indi",
+      "tarih": "2026-12-16T06:21:06+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "i-s-ve-oyun-i-cin-hangi-laptop-secilmeli",
+      "baslik": "İş ve Oyun İçin Hangi Laptop Seçilmeli?",
+      "tarih": "2026-12-16T05:44:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "dis-finansmanda-para-birimi-kurali-degisti-yeni-istisnalar-getirildi",
+      "baslik": "Dış finansmanda para birimi kuralı değişti: Yeni istisnalar getirildi",
+      "tarih": "2026-12-16T05:20:10+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "marketleri-ve-perakendecileri-ilgilendiriyor-2027-ceza-tarifesi-acikla",
+      "baslik": "Marketleri ve perakendecileri ilgilendiriyor! 2027 ceza tarifesi açıklandı: İşte yeni rakamlar...",
+      "tarih": "2026-12-16T05:01:47+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "resmi-gazete-de-yayimlandi-e-ticarette-yeni-idari-para-cezalari-belli-",
+      "baslik": "Resmi Gazete'de yayımlandı! E-ticarette yeni idari para cezaları belli oldu: İşte 2027 tarifesi...",
+      "tarih": "2026-12-16T04:58:48+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "yeni-yili-gorduk-mayis-i-da-gorecegiz",
+      "baslik": "Yeni yılı gördük Mayıs’ı da göreceğiz",
+      "tarih": "2026-12-15T21:40:48+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "oosterwolde-icin-i-talyan-derbisi",
+      "baslik": "Oosterwolde için İtalyan derbisi!",
+      "tarih": "2026-12-15T21:37:49+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "saviolo-ya-cizme-kancasi",
+      "baslik": "Saviolo’ya çizme kancası",
+      "tarih": "2026-12-15T21:37:04+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ziraat-bankkart-tan-kusursuz-baslangic",
+      "baslik": "Ziraat Bankkart’tan kusursuz başlangıç",
+      "tarih": "2026-12-15T21:36:00+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "g20-zirvesi-nde-zengezur-koridoru-icin-imzalar-atildi-f-16-ve-f-35-ler",
       "baslik": "G20 Zirvesi'nde Zengezur Koridoru için imzalar atıldı, F-16 ve F-35'ler teslime hazır",
@@ -1740,66 +1800,6 @@
       "slug": "putin-den-avrupa-ya-sert-gozdagi-olasi-bir-saldiriya-haziriz",
       "baslik": "Putin’den Avrupa’ya sert gözdağı: Olası bir saldırıya hazırız",
       "tarih": "2026-12-13T10:50:08+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak",
-      "baslik": "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak!",
-      "tarih": "2026-12-13T21:38:38+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "napoli-ile-milan-puanlari-paylasti",
-      "baslik": "Napoli ile Milan puanları paylaştı!",
-      "tarih": "2026-12-13T21:46:26+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "marsilya-lyon-deplasmaninda-galip",
-      "baslik": "Marsilya, Lyon deplasmanında galip!",
-      "tarih": "2026-12-13T21:42:19+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sultanlar-ligi-nde-ilk-yarinin-lideri-fenerbahce-medicana",
-      "baslik": "Sultanlar Ligi'nde ilk yarının lideri Fenerbahçe Medicana!",
-      "tarih": "2026-12-13T20:37:43+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "samsun-da-feci-kaza-otomobil-dere-yatagina-devrildi-1-olu-5-yarali",
-      "baslik": "Samsun'da feci kaza! Otomobil dere yatağına devrildi: 1 ölü, 5 yaralı",
-      "tarih": "2026-12-13T21:11:37+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "limonu-kesmeden-once-bunu-yapin-cok-daha-fazla-su-cikariyor",
-      "baslik": "Limonu kesmeden önce bunu yapın! Çok daha fazla su çıkarıyor",
-      "tarih": "2026-12-13T20:39:48+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "samsun-da-otomobil-sarampole-yuvarlandi-1-olu-5-yarali",
-      "baslik": "Samsun'da otomobil şarampole yuvarlandı: 1 ölü, 5 yaralı",
-      "tarih": "2026-12-13T19:23:04+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "98-yasindaki-vatandas-icin-ekipler-seferber-oldu",
-      "baslik": "98 yaşındaki vatandaş için ekipler seferber oldu",
-      "tarih": "2026-12-13T19:18:22+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "malatya-da-otomobil-bariyerlere-carpti-1-olu",
-      "baslik": "Malatya'da otomobil bariyerlere çarptı: 1 ölü",
-      "tarih": "2026-12-13T19:08:13+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ab-den-korfez-hamlesi-enerji-ticaret-ve-turizm-yol-haritasi-ortaya-cik",
-      "baslik": "AB'den Körfez hamlesi! Enerji, ticaret ve turizm... Yol haritası ortaya çıktı",
-      "tarih": "2026-12-13T20:16:37+00:00",
       "kategori": "Dünya"
     }
   ]
