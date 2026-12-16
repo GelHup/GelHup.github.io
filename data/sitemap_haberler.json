@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-16T13:44:54.546180+00:00",
+  "guncelleme": "2026-12-16T15:30:36.754590+00:00",
   "toplam": 549,
   "haberler": [
+    {
+      "slug": "emine-erdogan-g20-nin-dunya-barisina-hizmet-etmesini-temenni-ediyorum",
+      "baslik": "Emine Erdoğan: G20'nin dünya barışına hizmet etmesini temenni ediyorum",
+      "tarih": "2026-12-16T15:10:00+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-dan-abd-donusu-carpici-aciklamalar-f-35-ayri-yerli-haml",
+      "baslik": "Başkan Erdoğan’dan ABD dönüşü çarpıcı açıklamalar! F-35 ayrı yerli hamleler ayrı",
+      "tarih": "2026-12-16T13:57:13+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "fenerbahce-de-kasimpasa-mesaisi-devam-etti",
+      "baslik": "Fenerbahçe'de Kasımpaşa mesaisi devam etti!",
+      "tarih": "2026-12-16T15:01:52+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "umit-ozat-tan-fenerbahce-maci-sozleri",
+      "baslik": "Ümit Özat'tan Fenerbahçe maçı sözleri!",
+      "tarih": "2026-12-16T15:25:12+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "albert-riera-fantastik-bir-mac-oynamak-istiyoruz",
+      "baslik": "Albert Riera: Fantastik bir maç oynamak istiyoruz!",
+      "tarih": "2026-12-16T14:22:50+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "umit-ozat-imzayi-atti-fenerbahce-ye-rakip-oldu",
+      "baslik": "Ümit Özat imzayı attı, Fenerbahçe’ye rakip oldu!",
+      "tarih": "2026-12-16T13:43:32+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "genclerbirligi-nde-corum-fk-hazirliklari-basladi",
+      "baslik": "Gençlerbirliği'nde Çorum FK hazırlıkları başladı!",
+      "tarih": "2026-12-16T14:55:43+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-dan-taraftara-kizilyildiz-maci-uyarisi",
+      "baslik": "Trabzonspor'dan taraftara Kızılyıldız maçı uyarısı!",
+      "tarih": "2026-12-16T14:39:39+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "gaziantep-fk-da-samsunspor-mesaisi-devam-etti",
+      "baslik": "Gaziantep FK'da Samsunspor mesaisi devam etti!",
+      "tarih": "2026-12-16T14:41:08+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "aydin-da-33-duzensiz-gocmen-yakalandi-1-kisi-tutuklandi",
+      "baslik": "Aydın’da 33 düzensiz göçmen yakalandı: 1 kişi tutuklandı!",
+      "tarih": "2026-12-16T15:17:39+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-tekin-kuzey-makedonya-basbakan-yardimcisi-sali-ile-gorustu",
       "baslik": "Bakan Tekin, Kuzey Makedonya Başbakan Yardımcısı Sali ile görüştü!",
@@ -1740,66 +1800,6 @@
       "slug": "pilavi-tereyagi-veya-sivi-yagla-kavurmayi-birakin-puf-noktasi-baska-ci",
       "baslik": "Pilavı tereyağı veya sıvı yağla kavurmayı bırakın! Püf noktası başka çıktı",
       "tarih": "2026-12-14T11:29:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "baskan-erdogan-in-abd-deki-diplomasi-trafigi-basladi-endonezya-cumhurb",
-      "baslik": "Başkan Erdoğan'ın ABD'deki diplomasi trafiği başladı: Endonezya Cumhurbaşkanı ile neler görüşüldü?",
-      "tarih": "2026-12-14T09:18:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "mi-a-nin-yapay-zeka-caginda-kriptografik-egemenlik-ve-turkiye-analizi-",
-      "baslik": "MİA'nın \"Yapay Zeka Çağında Kriptografik Egemenlik ve Türkiye\" analizi yayımlandı!",
-      "tarih": "2026-12-14T08:33:26+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "elektrikli-araclara-190-yeni-sarj-istasyonu-geliyor-i-ste-milli-teknol",
-      "baslik": "Elektrikli araçlara 190 yeni şarj istasyonu geliyor! İşte Milli teknolojilerde 2027 hamleleri",
-      "tarih": "2026-12-14T09:41:30+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kuraklik-ve-taskina-karsi-akilli-sistem-su-kaynaklari-icin-pilot-uygul",
-      "baslik": "Kuraklık ve taşkına karşı akıllı sistem! Su kaynakları için pilot uygulama 2027'de başlıyor",
-      "tarih": "2026-12-14T09:30:01+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "petrol-dogal-gaz-ve-yenilenebilir-enerji-bakan-bayrak-tar-dan-endonezy",
-      "baslik": "Petrol, doğal gaz ve yenilenebilir enerji... Bakan Bayrak'tar'dan Endonezya ile güçlü iş birliği mesajı",
-      "tarih": "2026-12-14T08:44:20+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-ersoy-dan-2027-michelin-rehberi-turkiye-ulusal-seckisi-aciklamas",
-      "baslik": "Bakan Ersoy'dan 2027 Michelin Rehberi Türkiye Ulusal Seçkisi açıklaması: 28 il, 286 restoran, 118 işletme...",
-      "tarih": "2026-12-14T08:41:17+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "gaziantep-fk-besiktas-macinin-var-i-belli-oldu",
-      "baslik": "Gaziantep FK - Beşiktaş maçının VAR’ı belli oldu!",
-      "tarih": "2026-12-14T09:12:55+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bursasporlu-kelechi-iheanacho-kariyer-sezonunu-yasiyor",
-      "baslik": "Bursasporlu Kelechi Iheanacho kariyer sezonunu yaşıyor!",
-      "tarih": "2026-12-14T08:25:43+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "antalya-dan-aci-haber-dereye-duserek-kaybolan-2-kardesten-birinin-cans",
-      "baslik": "Antalya'dan acı haber: Dereye düşerek kaybolan 2 kardeşten birinin cansız bedenine ulaşıldı!",
-      "tarih": "2026-12-14T09:38:43+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "recel-kavanozlarini-saklamak-icin-7-neden-mutfak-disinda-da-cok-ise-ya",
-      "baslik": "Reçel kavanozlarını saklamak için 7 neden! Mutfak dışında da çok işe yarıyor",
-      "tarih": "2026-12-14T09:36:53+00:00",
       "kategori": "Yaşam"
     }
   ]
