@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-16T00:02:40.221571+00:00",
-  "toplam": 528,
+  "guncelleme": "2026-12-16T01:54:31.180983+00:00",
+  "toplam": 529,
   "haberler": [
+    {
+      "slug": "kirsehir-de-2-ilcede-okullara-kar-tatili",
+      "baslik": "Kırşehir'de 2 ilçede okullara kar tatili",
+      "tarih": "2026-12-16T01:06:47+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "konya-da-zehirlenme-suphesi-26-kisi-hastanelik-oldu",
+      "baslik": "Konya'da zehirlenme şüphesi: 26 kişi hastanelik oldu",
+      "tarih": "2026-12-16T01:04:50+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aydin-merkezli-5-ilde-yasadisi-bahis-operasyonu",
+      "baslik": "Aydın merkezli 5 ilde yasadışı bahis operasyonu",
+      "tarih": "2026-12-16T00:58:24+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "budo-ya-olumsuz-hava-engeli-2-sefer-iptal-edildi",
+      "baslik": "BUDO'ya olumsuz hava engeli! 2 sefer iptal edildi",
+      "tarih": "2026-12-16T00:40:38+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "konya-nin-8-ilcesinde-egitime-kar-engeli",
+      "baslik": "Konya'nın 8 ilçesinde eğitime kar engeli",
+      "tarih": "2026-12-16T00:31:48+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "pompali-tufekle-is-yerine-saldirdi-1-yarali-1-gozalti",
+      "baslik": "Pompalı tüfekle iş yerine saldırdı: 1 yaralı, 1 gözaltı",
+      "tarih": "2026-12-16T00:19:53+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "fransa-rekabet-kurumu-ndan-haksiz-rekabet-karari-meta-ya-275-milyon-av",
+      "baslik": "Fransa Rekabet Kurumu'ndan 'haksız rekabet' kararı: Meta’ya 275 milyon avroluk para cezası",
+      "tarih": "2026-12-15T12:17:59+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "cumhurbaskani-erdogan-abd-den-ayrildi",
+      "baslik": "Cumhurbaşkanı Erdoğan ABD'den ayrıldı",
+      "tarih": "2026-12-15T21:57:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-dakika-abd-baskani-trump-tan-g20-zirvesi-sonrasi-aciklamalar",
+      "baslik": "Son dakika: ABD Başkanı Trump'tan G20 Zirvesi sonrası açıklamalar",
+      "tarih": "2026-12-16T01:38:19+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "miami-g20-zirvesi-nin-ardindan-doral-deklarasyonu-yayimlandi",
+      "baslik": "Miami G20 Zirvesi'nin ardından Doral Deklarasyonu yayımlandı",
+      "tarih": "2026-12-15T21:46:30+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "bakan-bayraktar-ve-trump-arasinda-surpriz-gorusme",
       "baslik": "Bakan Bayraktar ve Trump arasında sürpriz görüşme!",
@@ -1741,66 +1801,6 @@
       "baslik": "Bıçaklı kavgada 4 kişi yaralandı! “Oh canıma değsin” dedi",
       "tarih": "2026-12-13T18:22:28+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "turkiye-dahil-8-ulkeden-i-srail-e-kinama",
-      "baslik": "Türkiye dahil 8 ülkeden İsrail'e kınama!",
-      "tarih": "2026-12-13T17:08:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "trabzonspor-a-kotu-haber-yildiz-isim-cezali-duruma-dustu",
-      "baslik": "Trabzonspor'a kötü haber! Yıldız isim cezalı duruma düştü",
-      "tarih": "2026-12-13T17:44:45+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-stanbul-da-bir-kisiyi-darbedip-silahla-yaralayan-3-supheliden-2-si-t",
-      "baslik": "İstanbul'da bir kişiyi darbedip silahla yaralayan 3 şüpheliden 2'si tutuklandı",
-      "tarih": "2026-12-13T17:16:13+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sattigi-otomobilden-kalan-borcunu-istedi-silahla-vuruldu",
-      "baslik": "Sattığı otomobilden kalan borcunu istedi: Silahla vuruldu!",
-      "tarih": "2026-12-13T17:00:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yanlis-urun-kullanimi-karacigeri-yok-ediyor",
-      "baslik": "‘Yanlış ürün kullanımı karaciğeri yok ediyor’",
-      "tarih": "2026-12-13T01:04:21+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "12-yeni-ilac-sgk-geri-odeme-listesinde",
-      "baslik": "12 yeni ilaç SGK geri ödeme listesinde",
-      "tarih": "2026-12-13T00:05:56+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "grip-vakalari-artiyor-influenza-dolasimda",
-      "baslik": "Grip vakaları artıyor influenza dolaşımda",
-      "tarih": "2026-12-13T00:01:59+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "her-gebeye-ebe-uygulamasiyla-65-bin-anne-adayina-ulasildi",
-      "baslik": "‘Her Gebeye Ebe’ uygulamasıyla 65 bin anne adayına ulaşıldı",
-      "tarih": "2026-12-12T23:56:10+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "son-daki-ka-hurmuz-bogazi-nda-iki-petrol-tankerinde-patlama",
-      "baslik": "SON DAKİKA | Hürmüz Boğazı'nda iki petrol tankerinde patlama",
-      "tarih": "2026-12-13T15:39:30+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ran-disisleri-bakani-arakci-libya-da-abd-ve-i-srail-e-yuklendi-tahra",
-      "baslik": "İran Dışişleri Bakanı Arakçi Libya’da: ABD ve İsrail'e yüklendi! ‘Tahran’a baskı çabaları ölü doğdu’",
-      "tarih": "2026-12-13T14:03:08+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
