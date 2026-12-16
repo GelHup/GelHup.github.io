@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-15T22:04:46.445359+00:00",
-  "toplam": 523,
+  "guncelleme": "2026-12-16T00:02:40.221571+00:00",
+  "toplam": 528,
   "haberler": [
+    {
+      "slug": "bakan-bayraktar-ve-trump-arasinda-surpriz-gorusme",
+      "baslik": "Bakan Bayraktar ve Trump arasında sürpriz görüşme!",
+      "tarih": "2026-12-15T22:02:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "akaryakitta-otv-duzenlemesi-resmi-gazete-de",
+      "baslik": "Akaryakıtta ÖTV düzenlemesi Resmi Gazete'de",
+      "tarih": "2026-12-15T21:59:50+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fenerbahce-tarfin-hapoel-tel-aviv-i-ezdi-gecti",
+      "baslik": "Fenerbahçe Tarfin, Hapoel Tel Aviv'i ezdi geçti!",
+      "tarih": "2026-12-15T23:17:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-mct-technic-strasbourg-deplasmaninda-galip",
+      "baslik": "Galatasaray MCT Technic, Strasbourg deplasmanında galip!",
+      "tarih": "2026-12-15T23:15:39+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "pablo-laso-konsantrasyonumuz-ust-duzeydeydi",
+      "baslik": "Pablo Laso: Konsantrasyonumuz üst düzeydeydi!",
+      "tarih": "2026-12-15T23:13:50+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "bursaspor-da-halil-akbunar-ameliyat-edildi",
+      "baslik": "Bursaspor’da Halil Akbunar ameliyat edildi!",
+      "tarih": "2026-12-15T23:21:55+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "microsoft-taki-guvenlik-acigi-abd-yi-sarsti-hackerlar-devlet-sistemler",
+      "baslik": "Microsoft’taki güvenlik açığı ABD’yi sarstı: Hackerlar devlet sistemlerine sızdı",
+      "tarih": "2026-12-15T13:52:52+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "ankara-kahire-hattinda-kritik-imza-savunma-i-s-birligi-yol-haritasi-im",
+      "baslik": "Ankara-Kahire hattında kritik imza: ‘Savunma İş Birliği Yol Haritası’ imzalandı",
+      "tarih": "2026-12-15T13:16:29+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "baskan-erdogan-dan-macron-ve-merz-e-made-in-eu-tepkisi-gumruk-birligi-",
+      "baslik": "Başkan Erdoğan'dan Macron ve Merz'e \"Made in EU\" tepkisi: \"Gümrük Birliği'ne aykırı\"",
+      "tarih": "2026-12-15T20:18:29+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "baskan-erdogan-buyumenin-adil-ve-kurallara-dayali-ticaret-duzeniyle-su",
+      "baslik": "Başkan Erdoğan: Büyümenin adil ve kurallara dayalı ticaret düzeniyle sürdürüleceğine inanıyoruz",
+      "tarih": "2026-12-15T12:42:47+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "g20-zirvesi-sona-erdi-baskan-erdogan-abd-den-ayrildi",
       "baslik": "G20 Zirvesi sona erdi! Başkan Erdoğan ABD'den ayrıldı",
@@ -1741,66 +1801,6 @@
       "baslik": "İran Dışişleri Bakanı Arakçi Libya’da: ABD ve İsrail'e yüklendi! ‘Tahran’a baskı çabaları ölü doğdu’",
       "tarih": "2026-12-13T14:03:08+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "konyaspor-da-i-lhan-palut-tan-deniz-turuc-aciklamasi",
-      "baslik": "Konyaspor'da İlhan Palut'tan Deniz Türüç açıklaması!",
-      "tarih": "2026-12-13T16:20:09+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "nuri-sahin-hak-ettigimiz-bir-maglubiyet-aldik",
-      "baslik": "Nuri Şahin: Hak ettiğimiz bir mağlubiyet aldık!",
-      "tarih": "2026-12-13T16:28:16+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bulent-bolukbasi-maci-daha-erken-koparabilirdik",
-      "baslik": "Bülent Bölükbaşı: Maçı daha erken koparabilirdik!",
-      "tarih": "2026-12-13T16:08:13+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "gaziantep-fk-besiktas-macina-hazir",
-      "baslik": "Gaziantep FK, Beşiktaş maçına hazır!",
-      "tarih": "2026-12-13T16:25:43+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "stanimir-stoilov-taraftarlarimizi-daha-da-mutlu-edecegiz",
-      "baslik": "Stanimir Stoilov: Taraftarlarımızı daha da mutlu edeceğiz!",
-      "tarih": "2026-12-13T16:23:49+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sanliurfa-da-otomobil-ile-tirin-carpismasi-sonucu-2-kisi-yaralandi",
-      "baslik": "Şanlıurfa'da otomobil ile tırın çarpışması sonucu 2 kişi yaralandı",
-      "tarih": "2026-12-13T16:35:16+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sakarya-da-otobus-terminalinde-hediye-paketiyle-uyusturucu-gondermeye-",
-      "baslik": "Sakarya'da otobüs terminalinde hediye paketiyle uyuşturucu göndermeye çalışan 2 şüpheli tutuklandı",
-      "tarih": "2026-12-13T15:58:59+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "11-yildir-kayip-olarak-araniyordu-i-smet-kahraman-cinayete-kurban-gitm",
-      "baslik": "11 yıldır kayıp olarak aranıyordu! İsmet Kahraman cinayete kurban gitmiş: 3 tutuklama",
-      "tarih": "2026-12-13T16:17:25+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-ran-devrim-muhafizlari-hurmuz-de-abd-ye-ait-i-ha-ele-gecirildi",
-      "baslik": "İran Devrim Muhafızları: Hürmüz’de ABD’ye ait İHA ele geçirildi!",
-      "tarih": "2026-12-13T15:57:22+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "429-kiloluk-uyusturucu-operasyonu-21-valiz-icinde-bulundu",
-      "baslik": "429 kiloluk uyuşturucu operasyonu! 21 valiz içinde bulundu",
-      "tarih": "2026-12-13T15:36:33+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
