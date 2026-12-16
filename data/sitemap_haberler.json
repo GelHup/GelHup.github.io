@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-16T01:54:31.180983+00:00",
-  "toplam": 529,
+  "guncelleme": "2026-12-16T03:31:33.629514+00:00",
+  "toplam": 530,
   "haberler": [
+    {
+      "slug": "eskisehir-de-silahli-kavga-1-agir-yarali",
+      "baslik": "Eskişehir'de silahlı kavga: 1 ağır yaralı",
+      "tarih": "2026-12-16T03:04:41+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "donald-trump-ile-si-cinping-miami-de-gorustu",
+      "baslik": "Donald Trump ile Şi Cinping Miami'de görüştü",
+      "tarih": "2026-12-16T03:08:40+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "trump-cin-devlet-baskani-si-ile-miami-de-gorustu",
+      "baslik": "Trump, Çin Devlet Başkanı Şi ile Miami'de görüştü",
+      "tarih": "2026-12-16T02:52:30+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kadin-ogretmen-esini-bicaklayarak-oldurdu",
+      "baslik": "Kadın öğretmen, eşini bıçaklayarak öldürdü!",
+      "tarih": "2026-12-16T01:25:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "budo-nun-2-seferi-olumsuz-hava-kosullari-nedeniyle-iptal-edildi",
+      "baslik": "BUDO'nun 2 seferi olumsuz hava koşulları nedeniyle iptal edildi",
+      "tarih": "2026-12-16T00:28:42+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yer-konya-kafedeki-26-kiside-karbonmonoksit-zehirlenmesi-suphesi",
+      "baslik": "Yer: Konya! Kafedeki 26 kişide karbonmonoksit zehirlenmesi şüphesi",
+      "tarih": "2026-12-16T00:25:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "g-20-liderler-zirvesi-sona-erdi-cumhurbaskani-erdogan-dan-yogun-diplom",
+      "baslik": "G-20 Liderler Zirvesi sona erdi! Cumhurbaşkanı Erdoğan'dan yoğun diplomasi trafiği",
+      "tarih": "2026-12-15T23:29:47+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "cumhurbaskani-erdogan-g20-zirvesi-nin-sonunda-turkiye-levhasini-ani-ol",
+      "baslik": "Cumhurbaşkanı Erdoğan G20 Zirvesi'nin sonunda 'Türkiye' levhasını anı olarak yanına aldı",
+      "tarih": "2026-12-15T20:49:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "sanayi-ve-teknoloji-bakanligi-teknoloji-gelistirme-bolgelerinde-hedef-",
+      "baslik": "Sanayi ve Teknoloji Bakanlığı teknoloji geliştirme bölgelerinde hedef büyüttü",
+      "tarih": "2026-12-15T08:27:40+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "atlas-in-ailesine-silahli-tehdit-evlat-acisi-bitmedi-simdi-de-ikiz-kar",
+      "baslik": "Atlas'ın ailesine silahlı tehdit! Evlat acısı bitmedi, şimdi de ikiz kardeşi hedefte",
+      "tarih": "2026-12-15T23:36:57+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "kirsehir-de-2-ilcede-okullara-kar-tatili",
       "baslik": "Kırşehir'de 2 ilçede okullara kar tatili",
@@ -1740,66 +1800,6 @@
       "slug": "filipinler-de-helikopter-kalkis-sirasinda-kaza-yapti-5-yarali",
       "baslik": "Filipinler’de helikopter kalkış sırasında kaza yaptı: 5 yaralı",
       "tarih": "2026-12-13T19:34:59+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "thy-yonetim-kurulu-ve-i-cra-komitesi-baskani-seker-lextalks-ta-deneyim",
-      "baslik": "THY Yönetim Kurulu ve İcra Komitesi Başkanı Şeker, LexTalks’ta deneyimlerini paylaştı",
-      "tarih": "2026-12-13T18:16:44+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-dakika-yilin-son-derbisini-fenerbahce-kazandi-trabzonspor-macinda-",
-      "baslik": "Son dakika: Yılın son derbisini Fenerbahçe kazandı! Trabzonspor maçında müthiş geri dönüş",
-      "tarih": "2026-12-13T14:07:13+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-da-thomas-reis-kirilma-anini-acikladi",
-      "baslik": "Trabzonspor’da Thomas Reis kırılma anını açıkladı!",
-      "tarih": "2026-12-13T18:52:37+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "milan-skriniar-plana-sadik-kaldik",
-      "baslik": "Milan Skriniar: “Plana sadık kaldık”",
-      "tarih": "2026-12-13T18:37:24+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "stefan-savic-i-lginc-hakem-kararlari-vardi",
-      "baslik": "Stefan Savic: İlginç hakem kararları vardı!",
-      "tarih": "2026-12-13T18:17:27+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-da-andre-onana-dan-hakem-tepkisi",
-      "baslik": "Trabzonspor’da Andre Onana’dan hakem tepkisi!",
-      "tarih": "2026-12-13T18:13:29+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-da-thomas-reis-le-super-lig-de-ilk-yenilgi",
-      "baslik": "Trabzonspor'da Thomas Reis'le Süper Lig'de ilk yenilgi!",
-      "tarih": "2026-12-13T18:20:43+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bursaspor-deplasmanda-kazandi",
-      "baslik": "Bursaspor deplasmanda kazandı",
-      "tarih": "2026-12-13T18:33:30+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kahramanmaras-ta-iki-ayri-trafik-kazasi-8-yarali",
-      "baslik": "Kahramanmaraş’ta iki ayrı trafik kazası: 8 yaralı!",
-      "tarih": "2026-12-13T18:24:43+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bicakli-kavgada-4-kisi-yaralandi-oh-canima-degsin-dedi",
-      "baslik": "Bıçaklı kavgada 4 kişi yaralandı! “Oh canıma değsin” dedi",
-      "tarih": "2026-12-13T18:22:28+00:00",
       "kategori": "Yaşam"
     }
   ]
