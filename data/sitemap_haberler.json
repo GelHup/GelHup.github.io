@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-16T21:29:07.016267+00:00",
-  "toplam": 549,
+  "guncelleme": "2026-12-16T23:23:05.209937+00:00",
+  "toplam": 552,
   "haberler": [
+    {
+      "slug": "i-letisim-baskani-duran-2027-yili-butcemiz-ulkemiz-icin-hayirli-olsun",
+      "baslik": "İletişim Başkanı Duran: 2027 yılı bütçemiz ülkemiz için hayırlı olsun",
+      "tarih": "2026-12-16T21:55:26+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "atletico-madrid-arosa-ya-karsi-farkli-kazandi",
+      "baslik": "Atletico Madrid, Arosa’ya karşı farklı kazandı!",
+      "tarih": "2026-12-16T22:01:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "liverpool-bournemouth-u-4-golle-eledi",
+      "baslik": "Liverpool, Bournemouth’u 4 golle eledi!",
+      "tarih": "2026-12-16T21:57:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sirtina-ortu-baglayip-bebek-susu-vermisti-o-dilenciye-sucustu",
+      "baslik": "Sırtına örtü bağlayıp bebek süsü vermişti: O dilenciye suçüstü!",
+      "tarih": "2026-12-16T22:02:26+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aydin-da-bunalima-giren-sahis-ortaligi-birbirine-katti-evini-atese-ver",
+      "baslik": "Aydın'da bunalıma giren şahıs ortalığı birbirine kattı: Evini ateşe verdi polislere direndi!",
+      "tarih": "2026-12-16T21:50:21+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "vicdansizlar-yeni-dogmus-bebegi-sokaga-terk-etmisti-6-gozalti",
+      "baslik": "Vicdansızlar yeni doğmuş bebeği sokağa terk etmişti: 6 gözaltı",
+      "tarih": "2026-12-16T19:42:13+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "antalya-da-yurekleri-agza-getiren-kaza-100-metre-boyunca-onune-geleni-",
+      "baslik": "Antalya’da yürekleri ağza getiren kaza: 100 metre boyunca önüne geleni yıktı",
+      "tarih": "2026-12-16T19:40:37+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "balkanlar-in-saglik-ussu",
+      "baslik": "Balkanlar’ın sağlık üssü",
+      "tarih": "2026-12-15T15:38:15+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "irak-basbakani-zeydi-den-orduya-ketaib-hizbullah-in-bulundugu-bolgeye-",
+      "baslik": "Irak Başbakanı Zeydi’den orduya Ketaib Hizbullah’ın bulunduğu bölgeye ilerleme talimatı!",
+      "tarih": "2026-12-16T20:58:45+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-ran-abd-nin-deniz-ablukasina-yardim-eden-ulkeler-sorumlu-tutulacak",
+      "baslik": "İran: “ABD’nin deniz ablukasına yardım eden ülkeler sorumlu tutulacak”",
+      "tarih": "2026-12-16T19:05:27+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "disisleri-nden-i-srail-in-suriye-deki-bm-saldirisina-tepki-hukuku-hice",
       "baslik": "Dışişleri'nden İsrail'in Suriye'deki BM saldırısına tepki: Hukuku hiçe sayan eylemlerinin yeni bir örneği",
@@ -1741,66 +1801,6 @@
       "baslik": "Her gün bir yudum zeytinyağı ömrü uzatıyor",
       "tarih": "2026-12-13T16:07:34+00:00",
       "kategori": "Sağlık"
-    },
-    {
-      "slug": "euroleague-de-takim-sayisi-24-e-cikacak",
-      "baslik": "EuroLeague'de takım sayısı 24'e çıkacak!",
-      "tarih": "2026-12-14T20:01:27+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-ta-dusan-vlahovic-ten-transfer-cevabi",
-      "baslik": "Beşiktaş’ta Dusan Vlahovic’ten transfer cevabı!",
-      "tarih": "2026-12-14T19:36:10+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "yasin-ozcan-oynamasak-bile-herkes-hazir-oluyor",
-      "baslik": "Yasin Özcan: Oynamasak bile herkes hazır oluyor!",
-      "tarih": "2026-12-14T19:32:25+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "hyeongyu-oh-hazir-olmak-zorundayim",
-      "baslik": "Hyeongyu Oh: Hazır olmak zorundayım!",
-      "tarih": "2026-12-14T19:28:35+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "turkcell-super-kupa-organizasyon-toplantisi-yapildi",
-      "baslik": "Turkcell Süper Kupa organizasyon toplantısı yapıldı!",
-      "tarih": "2026-12-14T18:29:31+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "son-dakika-besiktas-son-dakikalarda-acildi-gaziantep-fk-da-puan-hasret",
-      "baslik": "Son dakika: Beşiktaş son dakikalarda açıldı! Gaziantep FK’da puan hasreti 10 maça çıktı",
-      "tarih": "2026-12-14T14:48:20+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "esenler-erokspor-vanspor-fk-deplasmaninda-kazandi",
-      "baslik": "Esenler Erokspor, Vanspor FK deplasmanında kazandı!",
-      "tarih": "2026-12-14T18:53:38+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "rennes-walid-regragui-ile-anlasma-sagladi",
-      "baslik": "Rennes, Walid Regragui ile anlaşma sağladı!",
-      "tarih": "2026-12-14T18:38:30+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "timur-cihantimur-davasinda-yeni-gelisme-ara-karar-aciklandi",
-      "baslik": "Timur Cihantimur davasında yeni gelişme: Ara karar açıklandı!",
-      "tarih": "2026-12-14T19:31:25+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "meteorolojiden-denizlerde-firtina-uyarisi",
-      "baslik": "Meteorolojiden denizlerde fırtına uyarısı",
-      "tarih": "2026-12-14T18:50:20+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }

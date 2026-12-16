@@ -16069,6 +16069,216 @@
       "durum": "onaylandi",
       "begeni": 1,
       "sahte": true
+    },
+    {
+      "id": "1797463385201550",
+      "haber_slug": "i-letisim-baskani-duran-2027-yili-butcemiz-ulkemiz-icin-hayirli-olsun",
+      "ad": "Merve D.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-16T23:26:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "179746338520141",
+      "haber_slug": "atletico-madrid-arosa-ya-karsi-farkli-kazandi",
+      "ad": "Ömer F.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-16T22:09:56+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201202",
+      "haber_slug": "atletico-madrid-arosa-ya-karsi-farkli-kazandi",
+      "ad": "İbrahim Ö.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-16T22:47:56+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "179746338520113",
+      "haber_slug": "atletico-madrid-arosa-ya-karsi-farkli-kazandi",
+      "ad": "Mehmet D.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-16T22:12:56+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201701",
+      "haber_slug": "liverpool-bournemouth-u-4-golle-eledi",
+      "ad": "Fatma K.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-16T23:39:56+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201557",
+      "haber_slug": "sirtina-ortu-baglayip-bebek-susu-vermisti-o-dilenciye-sucustu",
+      "ad": "Mehmet D.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-16T22:25:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "179746338520131",
+      "haber_slug": "sirtina-ortu-baglayip-bebek-susu-vermisti-o-dilenciye-sucustu",
+      "ad": "Ahmet Y.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-16T23:46:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201720",
+      "haber_slug": "sirtina-ortu-baglayip-bebek-susu-vermisti-o-dilenciye-sucustu",
+      "ad": "Ahmet Y.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-16T23:57:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201791",
+      "haber_slug": "aydin-da-bunalima-giren-sahis-ortaligi-birbirine-katti-evini-atese-ver",
+      "ad": "Ali R.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-16T22:01:21+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201321",
+      "haber_slug": "aydin-da-bunalima-giren-sahis-ortaligi-birbirine-katti-evini-atese-ver",
+      "ad": "Fatma K.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-16T22:05:21+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201210",
+      "haber_slug": "vicdansizlar-yeni-dogmus-bebegi-sokaga-terk-etmisti-6-gozalti",
+      "ad": "Mehmet D.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-16T19:52:13+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201525",
+      "haber_slug": "vicdansizlar-yeni-dogmus-bebegi-sokaga-terk-etmisti-6-gozalti",
+      "ad": "Emre K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-16T20:19:13+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201629",
+      "haber_slug": "vicdansizlar-yeni-dogmus-bebegi-sokaga-terk-etmisti-6-gozalti",
+      "ad": "Ahmet Y.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-16T21:16:13+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201727",
+      "haber_slug": "antalya-da-yurekleri-agza-getiren-kaza-100-metre-boyunca-onune-geleni-",
+      "ad": "Hatice G.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-16T20:04:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201633",
+      "haber_slug": "antalya-da-yurekleri-agza-getiren-kaza-100-metre-boyunca-onune-geleni-",
+      "ad": "Büşra N.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-16T20:18:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201859",
+      "haber_slug": "balkanlar-in-saglik-ussu",
+      "ad": "Büşra N.",
+      "metin": "Bu bilgileri paylaşın lütfen.",
+      "tarih": "2026-12-15T16:53:15+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "179746338520179",
+      "haber_slug": "balkanlar-in-saglik-ussu",
+      "ad": "İbrahim Ö.",
+      "metin": "Sağlık haberleri çok önemli.",
+      "tarih": "2026-12-15T16:59:15+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201943",
+      "haber_slug": "irak-basbakani-zeydi-den-orduya-ketaib-hizbullah-in-bulundugu-bolgeye-",
+      "ad": "Emre K.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-16T21:36:45+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201427",
+      "haber_slug": "irak-basbakani-zeydi-den-orduya-ketaib-hizbullah-in-bulundugu-bolgeye-",
+      "ad": "Ayşe B.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-16T21:18:45+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201907",
+      "haber_slug": "i-ran-abd-nin-deniz-ablukasina-yardim-eden-ulkeler-sorumlu-tutulacak",
+      "ad": "Ömer F.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-16T20:19:27+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797463385201399",
+      "haber_slug": "i-ran-abd-nin-deniz-ablukasina-yardim-eden-ulkeler-sorumlu-tutulacak",
+      "ad": "Murat E.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-16T20:07:27+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
     }
   ]
 }
