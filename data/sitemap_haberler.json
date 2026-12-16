@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-16T03:31:33.629514+00:00",
+  "guncelleme": "2026-12-16T04:35:20.045525+00:00",
   "toplam": 530,
   "haberler": [
+    {
+      "slug": "g20-zirvesi-nde-zengezur-koridoru-icin-imzalar-atildi-f-16-ve-f-35-ler",
+      "baslik": "G20 Zirvesi'nde Zengezur Koridoru için imzalar atıldı, F-16 ve F-35'ler teslime hazır",
+      "tarih": "2026-12-15T21:57:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "abd-baskani-donald-trump-erdogan-cok-buyuk-bir-insan",
+      "baslik": "ABD Başkanı Donald Trump: Erdoğan çok büyük bir insan",
+      "tarih": "2026-12-15T21:45:37+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "miami-de-liderlik-dersi",
+      "baslik": "Miami’de liderlik dersi",
+      "tarih": "2026-12-15T21:43:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "s-400-u-hemen-gommeyin",
+      "baslik": "S-400’ü hemen gömmeyin",
+      "tarih": "2026-12-15T19:20:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kampuste-fiskiran-petrole-sondaj-kuleleri-kuruldu",
+      "baslik": "Kampüste fışkıran petrole sondaj kuleleri kuruldu",
+      "tarih": "2026-12-15T19:18:05+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkuvaz-da-dev-bulusma",
+      "baslik": "Turkuvaz’da dev buluşma!",
+      "tarih": "2026-12-15T22:15:38+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kimsenin-sozune-inanmayin",
+      "baslik": "Kimsenin sözüne inanmayın",
+      "tarih": "2026-12-15T22:27:10+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "filistin-e-destegimiz-avrupa-da-rahatsizlik-yaratti",
+      "baslik": "Filistin’e desteğimiz Avrupa’da rahatsızlık yarattı",
+      "tarih": "2026-12-15T22:20:11+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "baris-alper-i-biz-okuttuk-bonservisten-pay-isteriz",
+      "baslik": "\"Barış Alper'i biz okuttuk, bonservisten pay isteriz!\"",
+      "tarih": "2026-12-15T22:06:40+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "f-bahce-de-sadece-hata-konusuluyor",
+      "baslik": "F.Bahçe’de sadece hata konuşuluyor",
+      "tarih": "2026-12-15T22:01:53+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "eskisehir-de-silahli-kavga-1-agir-yarali",
       "baslik": "Eskişehir'de silahlı kavga: 1 ağır yaralı",
@@ -1741,66 +1801,6 @@
       "baslik": "AB'den Körfez hamlesi! Enerji, ticaret ve turizm... Yol haritası ortaya çıktı",
       "tarih": "2026-12-13T20:16:37+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "bakan-ciftci-fethiye-de-taskindan-etkilenenleri-kurtaran-ekipleri-tebr",
-      "baslik": "Bakan Çiftçi, Fethiye’de taşkından etkilenenleri kurtaran ekipleri tebrik etti!",
-      "tarih": "2026-12-13T19:40:31+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-lker-puren-yukselen-bir-grafigimiz-var",
-      "baslik": "İlker Püren: “Yükselen bir grafiğimiz var”",
-      "tarih": "2026-12-13T18:56:09+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mustafa-er-bunu-devam-ettirmek-istiyoruz",
-      "baslik": "Mustafa Er: Bunu devam ettirmek istiyoruz!",
-      "tarih": "2026-12-13T19:57:34+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-den-trabzonspor-a-karsi-6-maclik-galibiyet-serisi",
-      "baslik": "Fenerbahçe'den Trabzonspor'a karşı 6 maçlık galibiyet serisi!",
-      "tarih": "2026-12-13T19:00:56+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "hakan-kutlu-hedefledigimiz-yere-gelecegimizi-dusunuyorum",
-      "baslik": "Hakan Kutlu: Hedeflediğimiz yere geleceğimizi düşünüyorum!",
-      "tarih": "2026-12-13T19:54:38+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-dan-kadikoy-deki-taraftarlarina-tesekkur-mesaji",
-      "baslik": "Trabzonspor'dan Kadıköy'deki taraftarlarına teşekkür mesajı!",
-      "tarih": "2026-12-13T19:37:17+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mantar-temizlerken-yapilan-hata-lezzetini-etkiliyor-dogru-yontem-ortay",
-      "baslik": "Mantar temizlerken yapılan hata lezzetini etkiliyor! Doğru yöntem ortaya çıktı",
-      "tarih": "2026-12-13T20:04:05+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kirikkale-de-2-firari-hukumlu-yakalandi",
-      "baslik": "Kırıkkale'de 2 firari hükümlü yakalandı",
-      "tarih": "2026-12-13T19:52:55+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "pastane-usulu-pogacalarin-sirri-ortaya-cikti-hamura-o-malzemeyi-ekliyo",
-      "baslik": "Pastane usulü poğaçaların sırrı ortaya çıktı! Hamura o malzemeyi ekliyorlarmış",
-      "tarih": "2026-12-13T19:45:48+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "filipinler-de-helikopter-kalkis-sirasinda-kaza-yapti-5-yarali",
-      "baslik": "Filipinler’de helikopter kalkış sırasında kaza yaptı: 5 yaralı",
-      "tarih": "2026-12-13T19:34:59+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
