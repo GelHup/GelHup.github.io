@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-17T03:30:20.370022+00:00",
-  "toplam": 561,
+  "guncelleme": "2026-12-17T04:33:49.296952+00:00",
+  "toplam": 563,
   "haberler": [
+    {
+      "slug": "turkiye-kuresel-siyasetin-merkezinde",
+      "baslik": "Türkiye küresel siyasetin merkezinde",
+      "tarih": "2026-12-16T22:29:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kaan-dan-asla-vazgecmeyiz",
+      "baslik": "Kaan’dan asla vazgeçmeyiz",
+      "tarih": "2026-12-16T22:23:13+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "trump-la-enerji-diplomasisi",
+      "baslik": "Trump’la ‘enerji diplomasisi’",
+      "tarih": "2026-12-16T21:24:39+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bir-alisveris-merkezinde-hayat",
+      "baslik": "Bir alışveriş merkezinde hayat",
+      "tarih": "2026-12-16T20:43:04+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "15-temmuz-da-tanka-cikan-o-avukat-bassavci-oldu",
+      "baslik": "15 Temmuz’da tanka çıkan o avukat başsavcı oldu",
+      "tarih": "2026-12-16T20:23:52+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "trump-si-erdogan-ve-uclu-fotografin-sirri",
+      "baslik": "Trump-Şi-Erdoğan ve üçlü fotoğrafın sırrı",
+      "tarih": "2026-12-16T20:17:31+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "meclis-te-terorsuz-turkiye-bulusmasi",
+      "baslik": "Meclis'te terörsüz Türkiye buluşması",
+      "tarih": "2026-12-16T20:14:28+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "devletin-gucu-kadinlar-icin-sahada",
+      "baslik": "Devletin gücü kadınlar için sahada",
+      "tarih": "2026-12-16T20:06:42+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "argela-dan-kurumsal-yapay-zek-ya-yerli-guvenlik-kalkani-pasban",
+      "baslik": "Argela’dan kurumsal yapay zekâya yerli güvenlik kalkanı: PASBAN",
+      "tarih": "2026-12-16T18:55:57+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "2-2-trilyon-lira-vergiyi-odememisler",
+      "baslik": "2.2 trilyon lira vergiyi ödememişler!",
+      "tarih": "2026-12-16T18:46:51+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "kpss-merkezi-atama-tercih-ekrani-bekleniyor-kpss-2026-2-merkezi-atama-",
       "baslik": "KPSS merkezi atama tercih ekranı bekleniyor! KPSS 2026/2 merkezi atama ne zaman, kılavuz yayımlandı mı?",
@@ -1740,66 +1800,6 @@
       "slug": "soykirimin-burokratlari",
       "baslik": "Soykırımın bürokratları",
       "tarih": "2026-12-14T19:08:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "balkondan-gizlice-eve-giren-abla-kiz-kardesini-bicakladi",
-      "baslik": "Balkondan gizlice eve giren abla, kız kardeşini bıçakladı",
-      "tarih": "2026-12-15T02:40:56+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "eyupsultan-da-otoparkta-patlamada-araclar-hasar-gordu",
-      "baslik": "Eyüpsultan'da otoparkta patlamada! Araçlar hasar gördü",
-      "tarih": "2026-12-15T02:39:19+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "trump-g20-zirvesi-nde-liderleri-mar-a-lago-da-aksam-yemeginde-agirladi",
-      "baslik": "Trump, G20 Zirvesi'nde liderleri Mar-a-Lago'da akşam yemeğinde ağırladı",
-      "tarih": "2026-12-15T02:36:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-srail-gazze-de-pazar-yerini-vurdu-2-olu",
-      "baslik": "İsrail, Gazze'de pazar yerini vurdu: 2 ölü",
-      "tarih": "2026-12-15T01:27:14+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "eyupsultan-da-otoparkta-patlama-ekipler-harekete-gecti",
-      "baslik": "Eyüpsultan'da otoparkta patlama! Ekipler harekete geçti",
-      "tarih": "2026-12-15T00:55:40+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "erdogan-miami-de-ford-ceo-su-jim-farley-i-kabul-etti",
-      "baslik": "Erdoğan, Miami'de Ford CEO'su Jim Farley'i kabul etti",
-      "tarih": "2026-12-14T23:22:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "g20-de-cumhurbaskani-erdogan-trump-gorusmesi-i-letisim-baskanligi-ndan",
-      "baslik": "G20'de Cumhurbaşkanı Erdoğan-Trump görüşmesi! İletişim Başkanlığı'ndan açıklama",
-      "tarih": "2026-12-14T23:15:07+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kurum-dan-yeni-partili-gunaydin-a-yanit-bildigin-en-iyi-sey-siya",
-      "baslik": "Bakan Kurum’dan Yeni Partili Günaydın’a yanıt: Bildiğin en iyi şey siyasi ikiyüzlülük",
-      "tarih": "2026-12-14T20:29:17+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-bayraktar-turkiye-ile-endonezya-arasinda-enerji-is-birligi-gucle",
-      "baslik": "Bakan Bayraktar: Türkiye ile Endonezya arasında enerji iş birliği güçlenecek",
-      "tarih": "2026-12-14T08:02:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-g20-zirvesi-nde-gundem-oldu-mesajlari-ve-temaslari-geni",
-      "baslik": "Başkan Erdoğan G20 Zirvesi'nde gündem oldu! Mesajları ve temasları geniş yankı uyandırdı",
-      "tarih": "2026-12-14T21:32:06+00:00",
       "kategori": "Gündem"
     }
   ]
