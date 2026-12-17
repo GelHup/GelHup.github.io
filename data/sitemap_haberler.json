@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-17T11:26:35.978538+00:00",
-  "toplam": 565,
+  "guncelleme": "2026-12-17T12:33:12.098288+00:00",
+  "toplam": 569,
   "haberler": [
+    {
+      "slug": "bankacilik-sektorunun-mevduati-artti",
+      "baslik": "Bankacılık sektörünün mevduatı arttı",
+      "tarih": "2026-12-17T12:19:25+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "yabancilarin-hisse-senedi-alimi-298-milyon-dolari-asti",
+      "baslik": "Yabancıların hisse senedi alımı 298 milyon doları aştı",
+      "tarih": "2026-12-17T11:56:35+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "merkez-bankasi-rezervleri-144-3-milyar-dolara-yukseldi",
+      "baslik": "Merkez Bankası rezervleri 144,3 milyar dolara yükseldi",
+      "tarih": "2026-12-17T11:48:09+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bankacilik-sektorunun-kredi-hacmi-belli-oldu",
+      "baslik": "Bankacılık sektörünün kredi hacmi belli oldu",
+      "tarih": "2026-12-17T11:40:08+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "son-daki-ka-merkez-den-milyonlari-ilgilendiren-enflasyon-sinyali-tcmb-",
+      "baslik": "SON DAKİKA! Merkez'den milyonları ilgilendiren enflasyon sinyali! TCMB faiz kararı gerekçesini açıkladı",
+      "tarih": "2026-12-17T11:30:12+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "akkuyu-ngs-de-onemli-gelisme-sistem-montaji-tamamlandi",
+      "baslik": "Akkuyu NGS'de önemli gelişme: Sistem montajı tamamlandı",
+      "tarih": "2026-12-17T11:25:54+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "eisenkot-trump-la-gorusup-ayni-gun-donecek-toplantinin-tarihi-ve-saati",
+      "baslik": "Eisenkot Trump’la görüşüp aynı gün dönecek! Toplantının tarihi ve saati açıklandı",
+      "tarih": "2026-12-17T11:04:39+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "carney-nin-20-yillik-dostlugu-basina-dert-oldu-100-dolar-ceza-odedi",
+      "baslik": "Carney’nin 20 yıllık dostluğu başına dert oldu: 100 dolar ceza ödedi",
+      "tarih": "2026-12-17T09:52:56+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "dunya-i-srail-e-rest-cekti-filistin-in-bagimsizligi-icin-bm-de-tarihi-",
+      "baslik": "Dünya İsrail’e rest çekti: Filistin’in bağımsızlığı için BM’de tarihi karar! 163 ülke işgalin son bulmasını istedi",
+      "tarih": "2026-12-17T07:40:14+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "donald-trump-tan-amazon-ve-microsoft-karari-beyaz-saray-super-zeka-mut",
+      "baslik": "Donald Trump'tan Amazon ve Microsoft kararı: Beyaz Saray Süper Zeka Mutabakatı imzalamasına izin verdi",
+      "tarih": "2026-12-17T06:02:00+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "ttk-101-sozlesmeli-personel-alacak",
       "baslik": "TTK 101 sözleşmeli personel alacak",
@@ -1740,66 +1800,6 @@
       "slug": "aydin-da-depoya-operasyon-10-milyon-liralik-urun-ele-gecirildi",
       "baslik": "Aydın’da depoya operasyon: 10 milyon liralık ürün ele geçirildi!",
       "tarih": "2026-12-15T14:36:49+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "milli-savunma-bakani-yasar-guler-misir-da-askeri-torenle-karsilandi",
-      "baslik": "Milli Savunma Bakanı Yaşar Güler Mısır’da askeri törenle karşılandı",
-      "tarih": "2026-12-15T13:04:47+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "mhp-lideri-devlet-bahceli-den-15-aralik-dunya-turk-dili-ailesi-gunu-me",
-      "baslik": "MHP lideri Devlet Bahçeli'den '15 Aralık Dünya Türk Dili Ailesi Günü' mesajı",
-      "tarih": "2026-12-15T11:33:38+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-bolat-arnavutluk-un-ankara-buyukelcisi-kadzadej-i-kabul-etti",
-      "baslik": "Bakan Bolat, Arnavutluk'un Ankara Büyükelçisi Kadzadej'i kabul etti",
-      "tarih": "2026-12-15T12:24:03+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "muz-kabuklarini-cope-atmayin-1-kavanoz-suda-2-gun-bekletin",
-      "baslik": "Muz kabuklarını çöpe atmayın! 1 kavanoz suda 2 gün bekletin",
-      "tarih": "2026-12-15T13:03:14+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "daginik-evleri-toparlamanin-yeni-yontemi-kayak-pisti-teknigiyle-tanisi",
-      "baslik": "Dağınık evleri toparlamanın yeni yöntemi! Kayak pisti tekniğiyle tanışın...",
-      "tarih": "2026-12-15T13:01:53+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sarkici-i-lyas-yalcintas-a-uyusturucu-davasindan-1-yil-8-ay-hapis-ceza",
-      "baslik": "Şarkıcı İlyas Yalçıntaş’a uyuşturucu davasından 1 yıl 8 ay hapis cezası",
-      "tarih": "2026-12-15T12:56:44+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "evlerde-perdeye-veda-ediliyor-pencerelerin-yeni-gozdesi-belli-oldu",
-      "baslik": "Evlerde perdeye veda ediliyor! Pencerelerin yeni gözdesi belli oldu",
-      "tarih": "2026-12-15T12:49:25+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "tekirdag-da-calinti-aracla-dolastilar-hirsizlarin-kacislari-kumeste-so",
-      "baslik": "Tekirdağ’da çalıntı araçla dolaştılar! Hırsızların kaçışları kümeste son buldu: Şüpheliler suç makinesi çıktı!",
-      "tarih": "2026-12-15T12:43:35+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "2026-yili-1-donem-2-ortak-sinav-ne-zaman-yapilacak-meb-ortak-sinav-tar",
-      "baslik": "2026 yılı 1. dönem 2. ortak sınav ne zaman yapılacak? MEB ortak sınav tarihleri açıklandı!",
-      "tarih": "2026-12-15T12:43:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "mhp-li-cetinkaya-nin-trafik-kazasinda-hayatini-kaybeden-oglu-atilla-ce",
-      "baslik": "MHP'li Çetinkaya'nın trafik kazasında hayatını kaybeden oğlu Atilla Çetinkaya son yolculuğuna uğurlandı",
-      "tarih": "2026-12-15T12:43:08+00:00",
       "kategori": "Yaşam"
     }
   ]
