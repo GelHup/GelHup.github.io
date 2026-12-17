@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-17T19:33:49.995698+00:00",
+  "guncelleme": "2026-12-17T21:27:44.856975+00:00",
   "toplam": 576,
   "haberler": [
+    {
+      "slug": "t-c-kastamonu-i-cra-dai-resi",
+      "baslik": "T.C. KASTAMONU İCRA DAİRESİ",
+      "tarih": "2026-12-17T21:19:59+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "emi-rdag-sulh-hukuk-mahkemesi-nden",
+      "baslik": "EMİRDAĞ SULH HUKUK MAHKEMESİNDEN",
+      "tarih": "2026-12-17T21:17:52+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-hopa-1-asli-ye-ceza-mahkemesi",
+      "baslik": "T.C. HOPA 1. ASLİYE CEZA MAHKEMESİ",
+      "tarih": "2026-12-17T21:15:46+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-i-zmi-r-50-asli-ye-ceza-mahkemesi-nden",
+      "baslik": "T.C. İZMİR 50. ASLİYE CEZA MAHKEMESİNDEN",
+      "tarih": "2026-12-17T21:14:06+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "endustri-yel-nem-alma-ci-hazi-alimi",
+      "baslik": "ENDÜSTRİYEL NEM ALMA CİHAZI ALIMI",
+      "tarih": "2026-12-17T21:12:32+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-ankara-bati-8-ai-le-mahkemesi-nden",
+      "baslik": "T.C. ANKARA BATI 8. AİLE MAHKEMESİNDEN",
+      "tarih": "2026-12-17T21:09:50+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-sakarya-2-i-cra-dai-resi",
+      "baslik": "T.C. SAKARYA 2. İCRA DAİRESİ",
+      "tarih": "2026-12-17T21:08:29+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-di-yarbakir-4-sulh-hukuk-mahkemesi-nden-baskanligindan",
+      "baslik": "T.C. DİYARBAKIR 4. SULH HUKUK MAHKEMESİNDEN / BAŞKANLIĞINDAN",
+      "tarih": "2026-12-17T21:06:13+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-antalya-18-sulh-hukuk-mahkemesi-nden",
+      "baslik": "T.C. ANTALYA 18. SULH HUKUK MAHKEMESİNDEN",
+      "tarih": "2026-12-17T21:04:48+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-geli-bolu-2-asli-ye-hukuk-mahkemesi",
+      "baslik": "T.C. GELİBOLU 2. ASLİYE HUKUK MAHKEMESİ",
+      "tarih": "2026-12-17T21:02:34+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "i-spanya-da-49-kulube-1-milyar-883-milyon-400-bin-avro-aktarildi",
       "baslik": "İspanya'da 49 kulübe 1 milyar 883 milyon 400 bin avro aktarıldı",
@@ -1741,66 +1801,6 @@
       "baslik": "Miami G20 Zirvesi'nin ardından Doral Deklarasyonu yayımlandı",
       "tarih": "2026-12-15T21:46:30+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-bayraktar-ve-trump-arasinda-surpriz-gorusme",
-      "baslik": "Bakan Bayraktar ve Trump arasında sürpriz görüşme!",
-      "tarih": "2026-12-15T22:02:35+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "akaryakitta-otv-duzenlemesi-resmi-gazete-de",
-      "baslik": "Akaryakıtta ÖTV düzenlemesi Resmi Gazete'de",
-      "tarih": "2026-12-15T21:59:50+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "fenerbahce-tarfin-hapoel-tel-aviv-i-ezdi-gecti",
-      "baslik": "Fenerbahçe Tarfin, Hapoel Tel Aviv'i ezdi geçti!",
-      "tarih": "2026-12-15T23:17:09+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-mct-technic-strasbourg-deplasmaninda-galip",
-      "baslik": "Galatasaray MCT Technic, Strasbourg deplasmanında galip!",
-      "tarih": "2026-12-15T23:15:39+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "pablo-laso-konsantrasyonumuz-ust-duzeydeydi",
-      "baslik": "Pablo Laso: Konsantrasyonumuz üst düzeydeydi!",
-      "tarih": "2026-12-15T23:13:50+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bursaspor-da-halil-akbunar-ameliyat-edildi",
-      "baslik": "Bursaspor’da Halil Akbunar ameliyat edildi!",
-      "tarih": "2026-12-15T23:21:55+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "microsoft-taki-guvenlik-acigi-abd-yi-sarsti-hackerlar-devlet-sistemler",
-      "baslik": "Microsoft’taki güvenlik açığı ABD’yi sarstı: Hackerlar devlet sistemlerine sızdı",
-      "tarih": "2026-12-15T13:52:52+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "ankara-kahire-hattinda-kritik-imza-savunma-i-s-birligi-yol-haritasi-im",
-      "baslik": "Ankara-Kahire hattında kritik imza: ‘Savunma İş Birliği Yol Haritası’ imzalandı",
-      "tarih": "2026-12-15T13:16:29+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "baskan-erdogan-dan-macron-ve-merz-e-made-in-eu-tepkisi-gumruk-birligi-",
-      "baslik": "Başkan Erdoğan'dan Macron ve Merz'e \"Made in EU\" tepkisi: \"Gümrük Birliği'ne aykırı\"",
-      "tarih": "2026-12-15T20:18:29+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "baskan-erdogan-buyumenin-adil-ve-kurallara-dayali-ticaret-duzeniyle-su",
-      "baslik": "Başkan Erdoğan: Büyümenin adil ve kurallara dayalı ticaret düzeniyle sürdürüleceğine inanıyoruz",
-      "tarih": "2026-12-15T12:42:47+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
