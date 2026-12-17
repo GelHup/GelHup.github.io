@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-17T09:37:18.395164+00:00",
+  "guncelleme": "2026-12-17T11:26:35.978538+00:00",
   "toplam": 565,
   "haberler": [
+    {
+      "slug": "ttk-101-sozlesmeli-personel-alacak",
+      "baslik": "TTK 101 sözleşmeli personel alacak",
+      "tarih": "2026-12-17T11:19:36+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-yumakli-acikladi-aydin-in-su-sorununa-13-2-milyar-liralik-cozum-",
+      "baslik": "Bakan Yumaklı açıkladı: Aydın'ın su sorununa 13,2 milyar liralık çözüm! 300 bin kişiye hizmet verecek",
+      "tarih": "2026-12-17T11:15:39+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-arnavutluk-ticaretinde-yeni-donem-hedef-2-milyar-dolar",
+      "baslik": "Türkiye-Arnavutluk ticaretinde yeni dönem! Hedef 2 milyar dolar",
+      "tarih": "2026-12-17T09:57:38+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ajet-ten-kktc-kampanyasi-i-ndirimli-biletler-satista",
+      "baslik": "AJet'ten KKTC kampanyası: İndirimli biletler satışta!",
+      "tarih": "2026-12-17T09:49:08+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-uraloglu-acikladi-ankara-kirikkale-arasi-43-dakikaya-dusecek-elm",
+      "baslik": "Bakan Uraloğlu açıkladı: Ankara-Kırıkkale arası 43 dakikaya düşecek! Elmadağ geçişleri tarih oluyor",
+      "tarih": "2026-12-17T09:46:25+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "pep-guardiola-dan-filistin-e-anlamli-destek",
+      "baslik": "Pep Guardiola’dan Filistin’e anlamlı destek!",
+      "tarih": "2026-12-17T10:05:52+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "super-lig-de-16-haftanin-hakemleri-aciklandi",
+      "baslik": "Süper Lig'de 16. haftanın hakemleri açıklandı!",
+      "tarih": "2026-12-17T09:07:39+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "1-lig-de-19-hafta-maclarini-yonetecek-hakemler-belli-oldu",
+      "baslik": "1. Lig'de 19. hafta maçlarını yönetecek hakemler belli oldu",
+      "tarih": "2026-12-17T11:10:22+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kasimpasali-matei-ilie-fenerbahce-macina-en-iyi-sekilde-hazirlaniyoruz",
+      "baslik": "Kasımpaşalı Matei Ilie: Fenerbahçe maçına en iyi şekilde hazırlanıyoruz",
+      "tarih": "2026-12-17T08:06:34+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "aaron-gordon-takasla-los-angeles-clippers-a-gitti",
+      "baslik": "Aaron Gordon takasla Los Angeles Clippers'a gitti",
+      "tarih": "2026-12-17T08:02:21+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "son-daki-ka-msb-den-f-35-ve-f-16-aciklamasi-teslimat-takvimi-icin-sure",
       "baslik": "SON DAKİKA... MSB'den F-35 ve F-16 açıklaması: Teslimat takvimi için süreç işliyor",
@@ -1740,66 +1800,6 @@
       "slug": "mhp-li-cetinkaya-nin-trafik-kazasinda-hayatini-kaybeden-oglu-atilla-ce",
       "baslik": "MHP'li Çetinkaya'nın trafik kazasında hayatını kaybeden oğlu Atilla Çetinkaya son yolculuğuna uğurlandı",
       "tarih": "2026-12-15T12:43:08+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "altindan-gayrimenkule-hisseden-fonlara-seddk-dan-sirket-yatirimlarina-",
-      "baslik": "Altından gayrimenkule, hisseden fonlara... SEDDK'dan şirket yatırımlarına yeni sınırlar",
-      "tarih": "2026-12-15T10:21:53+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "mario-lemina-dan-victor-osimhen-aciklamasi",
-      "baslik": "Mario Lemina'dan Victor Osimhen açıklaması",
-      "tarih": "2026-12-15T10:34:52+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-in-rakibi-teknik-direktorunu-gonderdi",
-      "baslik": "Galatasaray'ın rakibi teknik direktörünü gönderdi",
-      "tarih": "2026-12-15T10:27:24+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "canli-turkuvaz-medya-spor-zirvesi-basladi-futbolun-oscarlari-sahipleri",
-      "baslik": "CANLI | Turkuvaz Medya Spor Zirvesi başladı | Futbolun Oscarları sahiplerini buluyor",
-      "tarih": "2026-12-15T09:48:38+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "goztepe-de-juan-tarihe-gecti",
-      "baslik": "Göztepe'de Juan tarihe geçti",
-      "tarih": "2026-12-15T10:03:47+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-kizilyildiz-macinin-hakemi-aciklandi",
-      "baslik": "Trabzonspor-Kızılyıldız maçının hakemi açıklandı!",
-      "tarih": "2026-12-15T09:16:51+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "gift-orban-gol-kralliginda-vlahovic-ile-zirvede",
-      "baslik": "Gift Orban, gol krallığında Vlahovic ile zirvede",
-      "tarih": "2026-12-15T08:08:56+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "celikten-saglam-telefondan-ucuz-1-haftada-kuruluyor-7-7-lik-depreme-bi",
-      "baslik": "Çelikten sağlam, telefondan ucuz: 1 haftada kuruluyor, 7.7'lik depreme bile dayanıyor",
-      "tarih": "2026-12-15T11:26:06+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "eskisehir-de-uvey-baba-cinayetinde-karar-cikti-sanigin-cezasi-belli-ol",
-      "baslik": "Eskişehir’de üvey baba cinayetinde karar çıktı: Sanığın cezası belli oldu!",
-      "tarih": "2026-12-15T11:21:12+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "milyarlik-bahis-carki-desifre-edildi-25-supheli-gozaltina-alindi",
-      "baslik": "Milyarlık bahis çarkı deşifre edildi! 25 şüpheli gözaltına alındı",
-      "tarih": "2026-12-15T11:12:25+00:00",
       "kategori": "Yaşam"
     }
   ]
