@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-17T17:25:20.559274+00:00",
-  "toplam": 569,
+  "guncelleme": "2026-12-17T18:28:40.132003+00:00",
+  "toplam": 572,
   "haberler": [
+    {
+      "slug": "bakan-memisoglu-butun-toplumun-saglikli-kalma-cabasina-ihtiyacimiz-var",
+      "baslik": "Bakan Memişoğlu: Bütün toplumun sağlıklı kalma çabasına ihtiyacımız var",
+      "tarih": "2026-12-17T17:38:19+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "halkbank-hubrica-girisimcilik-ve-i-novasyon-merkezi-acildi",
+      "baslik": "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi Açıldı!",
+      "tarih": "2026-12-17T18:00:48+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "nba-ile-katar-spor-yatirimlari-arasinda-sezon-oncesi-hazirlik-maci-anl",
+      "baslik": "NBA ile Katar Spor Yatırımları arasında sezon öncesi hazırlık maçı anlaşması",
+      "tarih": "2026-12-17T17:53:52+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "eyupsultan-da-2-katli-gecekonduda-yangin",
+      "baslik": "Eyüpsultan’da 2 katlı gecekonduda yangın!",
+      "tarih": "2026-12-17T18:08:49+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "elazig-da-zincirleme-kaza-1-yarali",
+      "baslik": "Elazığ’da zincirleme kaza: 1 yaralı!",
+      "tarih": "2026-12-17T17:30:20+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sakarya-da-5-katli-binada-yangin-1-kisi-dumandan-etkilendi",
+      "baslik": "Sakarya'da 5 katlı binada yangın: 1 kişi dumandan etkilendi",
+      "tarih": "2026-12-17T15:45:52+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-stanbul-da-drift-atan-2-surucuye-245-bin-719-lira-ceza",
+      "baslik": "İstanbul'da drift atan 2 sürücüye 245 bin 719 lira ceza!",
+      "tarih": "2026-12-17T15:42:44+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "tek-tup-kanla-kanser-teshisi",
+      "baslik": "Tek tüp kanla kanser teşhisi",
+      "tarih": "2026-12-16T19:45:26+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "domuz-gribi-geri-dondu",
+      "baslik": "Domuz gribi geri döndü",
+      "tarih": "2026-12-16T15:34:25+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "son-daki-ka-bm-den-katil-i-srail-e-sorusturma-4-baris-gucu-askeri-haya",
+      "baslik": "SON DAKİKA | BM'den katil İsrail'e soruşturma! 4 barış gücü askeri hayatını kaybetmişti",
+      "tarih": "2026-12-17T17:51:44+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "disisleri-bakani-fidan-bosna-hersek-i-slam-birligi-baskani-grabus-ile-",
       "baslik": "Dışişleri Bakanı Fidan, Bosna Hersek İslam Birliği Başkanı Grabus ile görüştü",
@@ -1741,66 +1801,6 @@
       "baslik": "İran’dan ABD’ye sert tepki: Petrolümüz var ve satıyoruz",
       "tarih": "2026-12-15T14:00:00+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "baskan-erdogan-dan-g20-zirvesi-nde-anlamli-hareket-turkiye-yazisini-bi",
-      "baslik": "Başkan Erdoğan’dan G20 Zirvesi’nde anlamlı hareket: ‘Türkiye’ yazısını bırakmadı!",
-      "tarih": "2026-12-15T20:36:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-letisim-baskani-duran-dan-si-per-urun-2-nin-basarili-atisina-iliskin",
-      "baslik": "İletişim Başkanı Duran’dan SİPER Ürün-2’nin başarılı atışına ilişkin paylaşım",
-      "tarih": "2026-12-15T19:45:07+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "devlet-bahceli-den-made-in-eu-tepkisi",
-      "baslik": "Devlet Bahçeli'den Made in EU tepkisi!",
-      "tarih": "2026-12-15T19:41:25+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-kalici-barisa-vesile-olmasini-gonulden-temenni-ediyorum",
-      "baslik": "Başkan Erdoğan: “Kalıcı barışa vesile olmasını gönülden temenni ediyorum”",
-      "tarih": "2026-12-15T19:17:06+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "rizespor-un-eski-baskanlarindan-sadan-tuzcu-vefat-etti",
-      "baslik": "Rizespor'un eski başkanlarından Şadan Tuzcu vefat etti!",
-      "tarih": "2026-12-15T19:12:02+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kalin-halilarin-modasi-geciyor-evlerde-bu-modeller-one-cikmaya-basladi",
-      "baslik": "Kalın halıların modası geçiyor! Evlerde bu modeller öne çıkmaya başladı",
-      "tarih": "2026-12-15T20:00:23+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sanliurfa-nin-birecik-ilcesinde-2-kilo-150-gram-skunk-ele-gecirildi",
-      "baslik": "Şanlıurfa'nın Birecik ilçesinde 2 kilo 150 gram skunk ele geçirildi",
-      "tarih": "2026-12-15T19:05:37+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "igdir-da-otomobil-sulama-kanalina-dustu-4-yarali",
-      "baslik": "Iğdır’da otomobil sulama kanalına düştü: 4 yaralı",
-      "tarih": "2026-12-15T19:03:05+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "fatih-te-ruhsatsiz-silah-operasyonu-2-kisi-tutuklandi",
-      "baslik": "Fatih'te ruhsatsız silah operasyonu: 2 kişi tutuklandı!",
-      "tarih": "2026-12-15T18:59:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "beyoglu-nda-korsan-otoparkcilik-yaptiklari-iddiasiyla-5-supheli-yakala",
-      "baslik": "Beyoğlu'nda korsan otoparkçılık yaptıkları iddiasıyla 5 şüpheli yakalandı",
-      "tarih": "2026-12-15T18:58:13+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
