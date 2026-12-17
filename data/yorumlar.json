@@ -19439,6 +19439,196 @@
       "durum": "onaylandi",
       "begeni": 2,
       "sahte": true
+    },
+    {
+      "id": "1797549821543343",
+      "haber_slug": "thomas-reis-kirmizi-kart-gordu",
+      "ad": "Murat E.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-17T22:51:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543805",
+      "haber_slug": "tim-jabol-folcarelli-7-sirada-bitirmeyi-basardik-mutluyuz",
+      "ad": "Murat E.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-17T23:11:51+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543247",
+      "haber_slug": "thomas-reis-fenerbahce-macindaki-hatayi-yaptik",
+      "ad": "Fatma K.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-17T23:04:28+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543316",
+      "haber_slug": "thomas-reis-fenerbahce-macindaki-hatayi-yaptik",
+      "ad": "Elif S.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-18T00:37:28+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543712",
+      "haber_slug": "fenerbahce-tarfin-den-euroleague-de-dev-seri",
+      "ad": "Ahmet Y.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-17T22:54:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "17975498215438",
+      "haber_slug": "fenerbahce-tarfin-den-euroleague-de-dev-seri",
+      "ad": "Ömer F.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-18T00:20:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543241",
+      "haber_slug": "eczacibasi-2027-cev-sampiyonlar-ligi-nde-3-te-3-yapti",
+      "ad": "Ali R.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-17T21:18:08+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543356",
+      "haber_slug": "eczacibasi-2027-cev-sampiyonlar-ligi-nde-3-te-3-yapti",
+      "ad": "Mustafa Ş.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-17T20:27:08+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543368",
+      "haber_slug": "eczacibasi-2027-cev-sampiyonlar-ligi-nde-3-te-3-yapti",
+      "ad": "Fatma K.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-17T21:38:08+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543266",
+      "haber_slug": "trabzonspor-kizilyildiz-a-kaybetti-firtina-maglubiyete-ragmen-ilk-8-de",
+      "ad": "Büşra N.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-17T18:50:43+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543249",
+      "haber_slug": "trabzonspor-kizilyildiz-a-kaybetti-firtina-maglubiyete-ragmen-ilk-8-de",
+      "ad": "İbrahim Ö.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-17T17:56:43+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543277",
+      "haber_slug": "trabzonspor-kizilyildiz-a-kaybetti-firtina-maglubiyete-ragmen-ilk-8-de",
+      "ad": "Elif S.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-17T17:27:43+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543869",
+      "haber_slug": "kutahya-da-kontrolden-cikan-tir-devrildi-1-yarali",
+      "ad": "Hatice G.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-18T00:12:32+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543879",
+      "haber_slug": "kirikkale-de-bicakli-kavga-2-yarali",
+      "ad": "Cansu M.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-17T23:34:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543281",
+      "haber_slug": "kirikkale-de-bicakli-kavga-2-yarali",
+      "ad": "Ayşe B.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-17T23:52:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543164",
+      "haber_slug": "yol-coktu-kamyon-icine-dustu",
+      "ad": "Elif S.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-17T22:11:23+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543790",
+      "haber_slug": "ankara-da-silahli-saldiri-1-i-agir-2-yarali",
+      "ad": "Büşra N.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-17T22:45:35+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797549821543205",
+      "haber_slug": "ankara-da-silahli-saldiri-1-i-agir-2-yarali",
+      "ad": "Murat E.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-17T21:13:35+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "179754982154342",
+      "haber_slug": "ankara-da-silahli-saldiri-1-i-agir-2-yarali",
+      "ad": "Cansu M.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-17T21:40:35+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
     }
   ]
 }
