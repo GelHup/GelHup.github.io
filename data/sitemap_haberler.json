@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-17T12:33:12.098288+00:00",
+  "guncelleme": "2026-12-17T13:47:50.094600+00:00",
   "toplam": 569,
   "haberler": [
+    {
+      "slug": "tbmm-baskani-kurtulmus-gannusi-ye-muebbet-cezasinin-onanmasini-buyuk-b",
+      "baslik": "TBMM Başkanı Kurtulmuş: Gannuşi'ye müebbet cezasının onanmasını büyük bir üzüntüyle karşılıyorum",
+      "tarih": "2026-12-17T13:37:20+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ak-partili-mustafa-elitas-tan-secim-aciklamasi-secim-atmosferine-girmi",
+      "baslik": "AK Partili Mustafa Elitaş'tan seçim açıklaması: Seçim atmosferine girmiş durumdayız",
+      "tarih": "2026-12-17T13:32:58+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ak-parti-sozcusu-omer-celik-gannusi-ve-arkadaslarina-verilen-cezalar-h",
+      "baslik": "AK Parti Sözcüsü Ömer Çelik: Gannuşi ve arkadaşlarına verilen cezalar hukuk kavramlarıyla bağdaşmıyor",
+      "tarih": "2026-12-17T12:17:36+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-skandal-made-in-europe-duzenlemesi-icin-ap-den-karar-ankar",
+      "baslik": "SON DAKİKA | Skandal 'Made in Europe' düzenlemesi için AP'den karar: Ankara'dan misilleme hazırlığı",
+      "tarih": "2026-12-17T11:29:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-fidan-kuzey-makedonya-basbakan-yardimcisi-sali-ile-gorustu",
+      "baslik": "Bakan Fidan, Kuzey Makedonya Başbakan Yardımcısı Sali ile görüştü!",
+      "tarih": "2026-12-17T11:24:53+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turizm-ve-sinema-sektorunde-yeni-donem-filmler-dijital-platformlara-he",
+      "baslik": "Turizm ve sinema sektöründe yeni dönem: Filmler dijital platformlara hemen gelemeyecek! 5 ve 6 ay şartı",
+      "tarih": "2026-12-17T13:10:27+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "muhendis-avukat-mimar-ve-tekniker-alinacak-bakanliktan-498-kisilik-ali",
+      "baslik": "Mühendis, avukat, mimar ve tekniker alınacak! Bakanlıktan 498 kişilik alım",
+      "tarih": "2026-12-17T12:38:30+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "galatasaray-alanyaspor-macinin-hazirliklarini-surdurdu",
+      "baslik": "Galatasaray, Alanyaspor maçının hazırlıklarını sürdürdü",
+      "tarih": "2026-12-17T12:18:59+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-caykur-rizespor-mesaisinde",
+      "baslik": "Beşiktaş, Çaykur Rizespor mesaisinde!",
+      "tarih": "2026-12-17T12:03:02+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "cagdas-atan-i-lk-ic-saha-macini-kazanmak-istiyoruz",
+      "baslik": "Çağdaş Atan: İlk iç saha maçını kazanmak istiyoruz",
+      "tarih": "2026-12-17T12:25:03+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "bankacilik-sektorunun-mevduati-artti",
       "baslik": "Bankacılık sektörünün mevduatı arttı",
@@ -1741,66 +1801,6 @@
       "baslik": "Yemek sonrası uyukluyor musunuz? İnsülin direnciniz olabilir",
       "tarih": "2026-12-14T15:57:48+00:00",
       "kategori": "Sağlık"
-    },
-    {
-      "slug": "g20-de-zengezur-imzasi-trump-tan-f-35-mesaji-hepsi-turkiye-ye-gonderil",
-      "baslik": "G20'de \"Zengezur\" imzası! Trump'tan F-35 mesajı: Hepsi Türkiye'ye gönderilmeye hazır",
-      "tarih": "2026-12-15T14:48:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-turk-dunyasinin-dunya-turk-dili-ailesi-gunu-nu-tebrik-e",
-      "baslik": "Başkan Erdoğan, Türk dünyasının 'Dünya Türk Dili Ailesi Günü'nü tebrik etti",
-      "tarih": "2026-12-15T14:38:40+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "orkun-kokcu-den-net-mesaj-besiktas-ta-hedef-hep-en-usttur",
-      "baslik": "Orkun Kökçü'den net mesaj! 'Beşiktaş'ta hedef hep en üsttür'",
-      "tarih": "2026-12-15T14:43:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-da-kizilyildiz-mesaisi-devam-etti",
-      "baslik": "Trabzonspor'da Kızılyıldız mesaisi devam etti!",
-      "tarih": "2026-12-15T15:03:34+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-stanbul-da-trafik-cilesi-yogunluk-yuzde-89-a-ulasti",
-      "baslik": "İstanbul’da trafik çilesi: Yoğunluk yüzde 89’a ulaştı!",
-      "tarih": "2026-12-15T15:11:02+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "rojin-kabais-sorusturmasinda-yeni-gelisme-yurt-gorevlisi-9-kisi-hakkin",
-      "baslik": "Rojin Kabaiş soruşturmasında yeni gelişme: Yurt görevlisi 9 kişi hakkında dava!",
-      "tarih": "2026-12-15T15:00:19+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "dolandiricilarin-tuzagi-jandarmaya-takildi-1-milyon-liralik-altin-boyl",
-      "baslik": "Dolandırıcıların tuzağı jandarmaya takıldı: 1 milyon liralık altın böyle kurtarıldı!",
-      "tarih": "2026-12-15T14:48:58+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "banyonun-en-cok-ihmal-edilen-esyasi-banyo-paspasini-kac-gunde-bir-yika",
-      "baslik": "Banyonun en çok ihmal edilen eşyası! Banyo paspasını kaç günde bir yıkamalısınız?",
-      "tarih": "2026-12-15T14:48:13+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "turkiye-nin-pisa-basarisi-norvec-ile-yapilan-gorusmede-ele-alindi",
-      "baslik": "Türkiye’nin PISA başarısı, Norveç ile yapılan görüşmede ele alındı",
-      "tarih": "2026-12-15T14:23:54+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "aydin-da-depoya-operasyon-10-milyon-liralik-urun-ele-gecirildi",
-      "baslik": "Aydın’da depoya operasyon: 10 milyon liralık ürün ele geçirildi!",
-      "tarih": "2026-12-15T14:36:49+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
