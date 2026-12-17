@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-17T06:38:20.739537+00:00",
+  "guncelleme": "2026-12-17T07:49:17.541689+00:00",
   "toplam": 565,
   "haberler": [
+    {
+      "slug": "emine-erdogan-mevlana-celaleddin-i-rumi-yi-vuslatinin-753-yil-donumund",
+      "baslik": "Emine Erdoğan, Mevlana Celaleddin-i Rumi'yi vuslatının 753. yıl dönümünde andı",
+      "tarih": "2026-12-17T07:31:13+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-ak-parti-sozcusu-omer-celik-ten-katil-i-srail-e-tepki-suri",
+      "baslik": "SON DAKİKA | AK Parti Sözcüsü Ömer Çelik'ten Katil İsrail'e tepki: Suriye’nin egemenliğine dönük saldırılar kabul edilemez",
+      "tarih": "2026-12-17T07:18:39+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-duyurdu-sanayide-yesil-donusum-icin-kritik-imza-turkiye-il",
+      "baslik": "Bakan Kacır duyurdu! Sanayide yeşil dönüşüm için kritik imza! Türkiye ile İKB'den yeni iş birliği",
+      "tarih": "2026-12-17T07:39:38+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tcmb-acikladi-kisa-vadeli-dis-borc-ekim-de-azaldi",
+      "baslik": "TCMB açıkladı: Kısa vadeli dış borç Ekim'de azaldı!",
+      "tarih": "2026-12-17T07:19:34+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "cevreyi-korumaya-2025-te-604-milyar-lira-harcandi",
+      "baslik": "Çevreyi korumaya 2025'te 604 milyar lira harcandı",
+      "tarih": "2026-12-17T07:18:49+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "milli-yapay-zeka-bilge-ye-buyuk-ilgi-bakan-kacir-yeni-hedefi-acikladi-",
+      "baslik": "Milli yapay zeka Bilge'ye büyük ilgi! Bakan Kacır yeni hedefi açıkladı: Geliştirici ağı genişliyor",
+      "tarih": "2026-12-17T07:03:09+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-kurum-10-milyona-yakin-vatandasimiza-yuva-olduk",
+      "baslik": "Bakan Kurum: \"10 milyona yakın vatandaşımıza yuva olduk\"",
+      "tarih": "2026-12-17T06:54:43+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "vergi-denetim-kurulu-mufettis-yardimcisi-alacak-basvurular-ne-zaman-ve",
+      "baslik": "Vergi Denetim Kurulu müfettiş yardımcısı alacak! Başvurular ne zaman ve nereden yapılacak?",
+      "tarih": "2026-12-17T06:50:16+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "besiktas-ta-gozler-italiano-nun-raporunda-3-oyuncu-yol-ayriminda",
+      "baslik": "Beşiktaş'ta gözler Italiano'nun raporunda! 3 oyuncu yol ayrımında...",
+      "tarih": "2026-12-17T06:54:50+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-ile-kasimpasa-ligde-47-randevuda",
+      "baslik": "Fenerbahçe ile Kasımpaşa ligde 47. randevuda!",
+      "tarih": "2026-12-17T06:50:31+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "turkiye-nin-kredi-notu-icin-kritik-takvim-2027-de-gozler-bu-4-tarihte",
       "baslik": "Türkiye'nin kredi notu için kritik takvim: 2027'de gözler bu 4 tarihte",
@@ -1741,66 +1801,6 @@
       "baslik": "AR-GE ve teknoloji yatırımlarında yeni hedef! 12 yeni bölge kurulacak",
       "tarih": "2026-12-15T08:09:56+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "i-stanbul-merkezli-13-ilde-yasa-disi-cerrahi-mudahale-operasyonunda-39",
-      "baslik": "İstanbul merkezli 13 ilde yasa dışı cerrahi müdahale operasyonunda 39 gözaltı",
-      "tarih": "2026-12-15T06:07:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "hizmet-uretimi-ekimde-yillik-yuzde-1-1-artti",
-      "baslik": "Hizmet üretimi ekimde yıllık yüzde 1,1 arttı",
-      "tarih": "2026-12-15T07:12:46+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "ekim-de-insaat-uretimi-geriledi-i-ste-alt-sektorlerdeki-degisim",
-      "baslik": "Ekim'de inşaat üretimi geriledi! İşte alt sektörlerdeki değişim...",
-      "tarih": "2026-12-15T07:10:36+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tui-k-acikladi-ekimde-ucretli-calisan-sayisi-16-2-milyona-yukseldi",
-      "baslik": "TÜİK açıkladı: Ekimde ücretli çalışan sayısı 16,2 milyona yükseldi",
-      "tarih": "2026-12-15T07:06:57+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "otomotiv-akumulatorleri-icin-iki-yeni-gumruk-yetkisi",
-      "baslik": "Otomotiv akümülatörleri için iki yeni gümrük yetkisi",
-      "tarih": "2026-12-15T06:40:00+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "i-stanbul-da-1-milyondan-fazla-konut-yenilendi-bakan-kurum-dan-kentsel",
-      "baslik": "İstanbul'da 1 milyondan fazla konut yenilendi! Bakan Kurum'dan kentsel dönüşüm açıklaması: \"Sahaya çıksalar görecekler\"",
-      "tarih": "2026-12-15T06:05:07+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "zehir-tacirlerine-gecit-yok-1-ton-915-kilo-uyusturucu-ele-gecirildi",
-      "baslik": "Zehir tacirlerine geçit yok! 1 ton 915 kilo uyuşturucu ele geçirildi",
-      "tarih": "2026-12-15T05:51:44+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bursaspor-un-zirve-yuruyusunde-iheanacho-firtinasi",
-      "baslik": "Bursaspor'un zirve yürüyüşünde Iheanacho fırtınası",
-      "tarih": "2026-12-15T06:43:48+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "nba-de-boston-celtics-ust-uste-6-galibiyetini-aldi",
-      "baslik": "NBA'de Boston Celtics üst üste 6. galibiyetini aldı",
-      "tarih": "2026-12-15T07:26:11+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-ta-rota-john-stones-eduard-graf-bizzat-izledi",
-      "baslik": "Beşiktaş'ta rota John Stones! Eduard Graf bizzat izledi",
-      "tarih": "2026-12-15T05:31:09+00:00",
-      "kategori": "Spor"
     }
   ]
 }
