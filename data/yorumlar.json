@@ -16279,6 +16279,206 @@
       "durum": "onaylandi",
       "begeni": 0,
       "sahte": true
+    },
+    {
+      "id": "1797467686898627",
+      "haber_slug": "kuba-da-700-den-fazla-mahkum-icin-af-ilan-edildi",
+      "ad": "Hasan T.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-17T01:46:56+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898311",
+      "haber_slug": "abd-tom-barrack-in-gorev-suresini-uzatti",
+      "ad": "Ahmet Y.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-16T18:34:42+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898922",
+      "haber_slug": "abd-tom-barrack-in-gorev-suresini-uzatti",
+      "ad": "Mehmet D.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-16T19:21:42+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898734",
+      "haber_slug": "abd-tom-barrack-in-gorev-suresini-uzatti",
+      "ad": "Ali R.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-16T19:14:42+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898432",
+      "haber_slug": "pezeskiyan-abd-karsisinda-geri-adim-atmayacagiz",
+      "ad": "Ali R.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-16T20:09:32+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898208",
+      "haber_slug": "pezeskiyan-abd-karsisinda-geri-adim-atmayacagiz",
+      "ad": "Büşra N.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-16T19:16:32+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898730",
+      "haber_slug": "pezeskiyan-abd-karsisinda-geri-adim-atmayacagiz",
+      "ad": "Murat E.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-16T19:28:32+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "179746768689883",
+      "haber_slug": "tahran-duyurdu-hurmuz-de-pes-pese-patlamalar-4-tanker-isabet-aldi",
+      "ad": "Emine C.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-16T17:41:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898447",
+      "haber_slug": "tahran-duyurdu-hurmuz-de-pes-pese-patlamalar-4-tanker-isabet-aldi",
+      "ad": "Ayşe B.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-16T18:59:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898338",
+      "haber_slug": "gazze-den-i-srail-in-kis-yardimi-iddialarina-yalanlama",
+      "ad": "Ali R.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-16T17:09:43+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "179746768689858",
+      "haber_slug": "i-srail-den-gkry-de-savunma-sanayi-hamlesi-i-ha-sirketine-ortak-oldu",
+      "ad": "Zeynep A.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-16T16:57:47+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "179746768689846",
+      "haber_slug": "i-srail-den-gkry-de-savunma-sanayi-hamlesi-i-ha-sirketine-ortak-oldu",
+      "ad": "Murat E.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-16T16:41:47+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "179746768689840",
+      "haber_slug": "hirvatistan-da-hukumet-koalisyonu-dagildi",
+      "ad": "Zeynep A.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-16T17:52:20+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898244",
+      "haber_slug": "bm-genel-kurulu-ndan-filistin-karari-9-a-karsi-163-oyla-kabul-edildi-i",
+      "ad": "Emine C.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-16T23:19:54+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898538",
+      "haber_slug": "bm-genel-kurulu-ndan-filistin-karari-9-a-karsi-163-oyla-kabul-edildi-i",
+      "ad": "Ali R.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-17T00:26:54+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898196",
+      "haber_slug": "bm-genel-kurulu-ndan-filistin-karari-9-a-karsi-163-oyla-kabul-edildi-i",
+      "ad": "Ayşe B.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-16T22:56:54+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898815",
+      "haber_slug": "irak-basbakani-zeydi-den-orduya-kritik-bolgeye-ilerleme-talimati",
+      "ad": "Murat E.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-16T23:14:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898538",
+      "haber_slug": "irak-basbakani-zeydi-den-orduya-kritik-bolgeye-ilerleme-talimati",
+      "ad": "Hatice G.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-17T00:15:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898577",
+      "haber_slug": "irak-basbakani-zeydi-den-orduya-kritik-bolgeye-ilerleme-talimati",
+      "ad": "Murat E.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-16T23:01:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797467686898633",
+      "haber_slug": "i-srail-suriye-de-bm-tesisini-vurdu-i-ste-i-srail-in-gecmisteki-bm-sal",
+      "ad": "Mustafa Ş.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-16T18:58:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
     }
   ]
 }
