@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-18T12:35:18.326023+00:00",
+  "guncelleme": "2026-12-18T13:42:42.996567+00:00",
   "toplam": 582,
   "haberler": [
+    {
+      "slug": "baskan-recep-tayyip-erdogan-i-zmir-koordinasyon-toplantisi-na-katildi",
+      "baslik": "Başkan Recep Tayyip Erdoğan İzmir Koordinasyon Toplantısı'na katıldı",
+      "tarih": "2026-12-18T13:27:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ciftcilerin-merakla-bekledigi-odeme-basliyor-3-milyar-93-milyon-lira-y",
+      "baslik": "Çiftçilerin merakla beklediği ödeme başlıyor! 3 milyar 93 milyon lira yatırılacak",
+      "tarih": "2026-12-18T12:42:34+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "besiktas-ta-caykur-rizespor-maci-hazirliklari-devam-etti",
+      "baslik": "Beşiktaş'ta Çaykur Rizespor maçı hazırlıkları devam etti",
+      "tarih": "2026-12-18T12:48:06+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sok-aktuel-19-22-aralik-2026-yilbasi-susleri-patlamis-misir-makinesi-b",
+      "baslik": "ŞOK aktüel 19-22 Aralık 2026: Yılbaşı süsleri, patlamış mısır makinesi... Bu hafta ŞOK'ta neler var?",
+      "tarih": "2026-12-18T13:38:07+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bi-k-genel-muduru-abdulkadir-cay-dan-dezenformasyon-uyarisi-guvenilir-",
+      "baslik": "BİK Genel Müdürü Abdulkadir Çay'dan 'dezenformasyon' uyarısı: Güvenilir habercilik her zamankinden daha kritik hale geldi",
+      "tarih": "2026-12-18T13:35:50+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "zeytinburnu-nda-yikim-sirasinda-facia-bina-kepcenin-uzerine-coktu",
+      "baslik": "Zeytinburnu'nda yıkım sırasında facia! Bina kepçenin üzerine çöktü",
+      "tarih": "2026-12-18T13:14:38+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "feto-nun-gizli-sosyal-medya-agi-desifre-oldu-magazin-hesaplarindan-pro",
+      "baslik": "FETÖ'nün gizli sosyal medya ağı deşifre oldu! Magazin hesaplarından propaganda yapmışlar",
+      "tarih": "2026-12-18T13:04:25+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "esi-yunus-kagan-eroglu-tarafindan-oldurulmustu-doktor-nazli-can-eroglu",
+      "baslik": "Eşi Yunus Kağan Eroğlu tarafından öldürülmüştü! Doktor Nazlı Can Eroğlu gözyaşları ile toprağa verildi",
+      "tarih": "2026-12-18T12:23:28+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "4-kisinin-oldugu-kazada-surucuden-kalbim-sikisti-savunmasi",
+      "baslik": "4 kişinin öldüğü kazada sürücüden “kalbim sıkıştı” savunması",
+      "tarih": "2026-12-18T12:21:02+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "devremulk-operasyonunda-42-tutuklama",
+      "baslik": "Devremülk operasyonunda 42 tutuklama",
+      "tarih": "2026-12-18T12:05:56+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "roketsan-genel-muduru-murat-i-kinci-si-per-2-fuzesi-kisa-zamanda-seri-",
       "baslik": "ROKETSAN Genel Müdürü Murat İkinci: SİPER 2 füzesi kısa zamanda seri üretime başlayacak",
@@ -1740,66 +1800,6 @@
       "slug": "sirnak-ta-minibus-sarampole-devrildi-1-olu-9-yarali",
       "baslik": "Şırnak'ta minibüs şarampole devrildi: 1 ölü, 9 yaralı",
       "tarih": "2026-12-16T17:26:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "tbmm-baskani-numan-kurtulmus-tan-terorsuz-turkiye-aciklamasi-komisyon-",
-      "baslik": "TBMM Başkanı Numan Kurtulmuş'tan Terörsüz Türkiye açıklaması: \"Komisyon ile süreci izleyeceğiz\"",
-      "tarih": "2026-12-16T17:05:36+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "galatasaray-da-alanyaspor-mesaisi-devam-etti",
-      "baslik": "Galatasaray'da Alanyaspor mesaisi devam etti!",
-      "tarih": "2026-12-16T17:04:33+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "cam-silme-bezlerinin-yerini-bu-cihazlar-almaya-basladi-temizlikte-yeni",
-      "baslik": "Cam silme bezlerinin yerini bu cihazlar almaya başladı! Temizlikte yeni dönem",
-      "tarih": "2026-12-16T17:24:20+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sans-topu-sonuclari-16-aralik-2026-sans-topu-cekilisinde-kazandiran-nu",
-      "baslik": "Şans Topu sonuçları 16 Aralık 2026: Şans topu çekilişinde kazandıran numaralar açıklandı!",
-      "tarih": "2026-12-16T16:59:23+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "alper-gezeravci-genc-neslin-ilham-kaynagi-turkiye-olmali",
-      "baslik": "Alper Gezeravcı: Genç neslin ilham kaynağı Türkiye olmalı",
-      "tarih": "2026-12-16T16:47:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "tatvan-da-zincirleme-trafik-kazasi-1-yarali",
-      "baslik": "Tatvan’da zincirleme trafik kazası: 1 yaralı",
-      "tarih": "2026-12-16T16:30:01+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "malatya-da-katliam-gibi-kaza-otomobil-istinat-duvarina-carpti-2-olu-4-",
-      "baslik": "Malatya'da katliam gibi kaza: Otomobil istinat duvarına çarptı! 2 ölü, 4 yaralı",
-      "tarih": "2026-12-16T16:26:19+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "turkiye-nin-en-iyi-universiteleri-aciklandi-zirvedeki-iki-isim-dikkat-",
-      "baslik": "Türkiye'nin en iyi üniversiteleri açıklandı! Zirvedeki iki isim dikkat çekti",
-      "tarih": "2026-12-16T16:19:14+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "parkeye-rakip-cikti-yeni-zemin-trendi-hizla-yayiliyor",
-      "baslik": "Parkeye rakip çıktı! Yeni zemin trendi hızla yayılıyor",
-      "tarih": "2026-12-16T16:01:29+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "gelecegin-rotasi-wired-future-summit-te-cizildi-odakta-yapay-zek-guven",
-      "baslik": "Geleceğin rotası WIRED Future Summit'te çizildi: Odakta yapay zekâ, güven ve üretim var",
-      "tarih": "2026-12-16T16:00:22+00:00",
       "kategori": "Yaşam"
     }
   ]
