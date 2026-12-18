@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-18T03:35:06.440304+00:00",
+  "guncelleme": "2026-12-18T04:36:53.488922+00:00",
   "toplam": 582,
   "haberler": [
+    {
+      "slug": "doktorluktan-basbakanlik-koltuguna",
+      "baslik": "Doktorluktan başbakanlık koltuğuna",
+      "tarih": "2026-12-17T22:40:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-mamoglu-nun-durdurdugu-tunel-nihayet-akillarina-geldi",
+      "baslik": "İmamoğlu’nun durdurduğu tünel nihayet akıllarına geldi",
+      "tarih": "2026-12-17T22:22:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "suc-orgutu-uyesi-akarsu-turkiye-ye-iade-edildi",
+      "baslik": "Suç örgütü üyesi Akarsu Türkiye’ye iade edildi",
+      "tarih": "2026-12-17T21:25:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "uluslararasi-uyusmazliklarda-soz-sahibi-olacagiz",
+      "baslik": "Uluslararası uyuşmazlıklarda söz sahibi olacağız",
+      "tarih": "2026-12-17T20:36:12+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "siparis-diplomada-19-soru-belcika-ya-ulasti",
+      "baslik": "Sipariş diplomada 19 soru Belçika'ya ulaştı",
+      "tarih": "2026-12-17T20:26:38+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "eisenkot-geri-adim-atmaya-mecbur",
+      "baslik": "Eisenkot geri adım atmaya mecbur",
+      "tarih": "2026-12-17T19:49:37+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "g-20-protokolunden-daha-onemli-olan",
+      "baslik": "G-20 protokolünden daha önemli olan",
+      "tarih": "2026-12-17T19:32:29+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "binlerce-mevlana-dostu-konya-da-bulustu",
+      "baslik": "Binlerce Mevlana dostu Konya’da buluştu",
+      "tarih": "2026-12-17T19:30:28+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "alman-medyasi-made-in-europe-u-elestirdi-avrupa-bu-hatadan-donmeli",
+      "baslik": "Alman medyası Made in Europe'u eleştirdi: Avrupa bu hatadan dönmeli",
+      "tarih": "2026-12-17T19:03:55+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "enerji-faturalarina-605-milyar-liralik-destek",
+      "baslik": "Enerji faturalarına 605 milyar liralık destek",
+      "tarih": "2026-12-17T21:16:16+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "saglik-bakanligi-personel-alimi-basvurulari-ne-zaman-baslayacak-kadro-",
       "baslik": "Sağlık Bakanlığı personel alımı başvuruları ne zaman başlayacak? Kadro ve kontenjan listesi!",
@@ -1740,66 +1800,6 @@
       "slug": "esini-agir-yaralayip-cezaevinden-kacmisti-10-yillik-firar-boyle-son-bu",
       "baslik": "Eşini ağır yaralayıp cezaevinden kaçmıştı! 10 yıllık firar böyle son buldu",
       "tarih": "2026-12-16T09:32:25+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yapi-ve-yangin-guvenliginde-uclu-is-birligi-bakanlik-tobb-ve-tse-proto",
-      "baslik": "Yapı ve yangın güvenliğinde üçlü iş birliği! Bakanlık, TOBB ve TSE protokol imzalayacak",
-      "tarih": "2026-12-16T07:33:39+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tcmb-acikladi-konut-fiyatlarinda-reel-dusus-ankara-i-stanbul-ve-i-zmir",
-      "baslik": "TCMB açıkladı: Konut fiyatlarında reel düşüş! Ankara, İstanbul ve İzmir'de kiralar ne kadar oldu?",
-      "tarih": "2026-12-16T07:14:37+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tarimda-uretici-fiyat-artisi-yavasladi-tarim-ufe-kasimda-yuzde-14-16-a",
-      "baslik": "Tarımda üretici fiyat artışı yavaşladı: Tarım-ÜFE kasımda yüzde 14,16 arttı",
-      "tarih": "2026-12-16T07:07:43+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "dolar-endeksi-21-ayin-zirvesinde",
-      "baslik": "Dolar endeksi 21 ayın zirvesinde",
-      "tarih": "2026-12-16T06:58:44+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "super-lig-den-11-kulup-pfdk-ye-sevk-edildi",
-      "baslik": "Süper Lig'den 11 kulüp PFDK'ye sevk edildi",
-      "tarih": "2026-12-16T07:29:07+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "victor-wembanyama-39-sayi-atti-san-antonio-spurs-deplasmanda-kazandi",
-      "baslik": "Victor Wembanyama 39 sayı attı, San Antonio Spurs deplasmanda kazandı",
-      "tarih": "2026-12-16T07:27:03+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-uefa-konferans-ligi-nde-kizilyildiz-ile-karsilasacak",
-      "baslik": "Trabzonspor, UEFA Konferans Ligi'nde Kızılyıldız ile karşılaşacak",
-      "tarih": "2026-12-16T06:50:28+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "goztepe-brezilyali-stoperi-kadrosuna-katti",
-      "baslik": "Göztepe, Brezilyalı stoperi kadrosuna kattı",
-      "tarih": "2026-12-16T06:59:04+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bakan-ersoy-ilk-kez-duyurdu-i-stanbul-da-uluslararasi-dizi-ve-film-fua",
-      "baslik": "Bakan Ersoy ilk kez duyurdu! İstanbul’da uluslararası dizi ve film fuarı başlıyor",
-      "tarih": "2026-12-16T07:30:53+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "murat-4-uncu-gunde-karadan-havadan-ve-denizde-araniyor",
-      "baslik": "Murat 4’üncü günde karadan, havadan ve denizde aranıyor",
-      "tarih": "2026-12-16T07:24:36+00:00",
       "kategori": "Yaşam"
     }
   ]
