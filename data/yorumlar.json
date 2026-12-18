@@ -20769,6 +20769,216 @@
       "durum": "onaylandi",
       "begeni": 4,
       "sahte": true
+    },
+    {
+      "id": "1797586576298903",
+      "haber_slug": "g20-mutfagi",
+      "ad": "Merve D.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-18T10:01:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298914",
+      "haber_slug": "g20-mutfagi",
+      "ad": "Cansu M.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-18T08:56:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298305",
+      "haber_slug": "g20-mutfagi",
+      "ad": "Murat E.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-18T08:42:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298453",
+      "haber_slug": "petrolde-dengeler-degisiyor-goldman-sachs-2027-yi-isaret-etti",
+      "ad": "Zeynep A.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-18T09:51:17+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298324",
+      "haber_slug": "bakan-ersoy-dan-81-ile-talimat-her-sehrin-kendi-turizm-yol-haritasi-ol",
+      "ad": "Mustafa Ş.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-18T09:32:42+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298508",
+      "haber_slug": "bakan-ersoy-dan-81-ile-talimat-her-sehrin-kendi-turizm-yol-haritasi-ol",
+      "ad": "Murat E.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-18T09:44:42+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298974",
+      "haber_slug": "bakan-ersoy-dan-81-ile-talimat-her-sehrin-kendi-turizm-yol-haritasi-ol",
+      "ad": "Fatma K.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-18T09:48:42+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298233",
+      "haber_slug": "bakan-yumakli-duyurdu-atik-sular-yeniden-kullanilacak-2027-icin-tarih-",
+      "ad": "Ahmet Y.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-18T10:36:24+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298765",
+      "haber_slug": "bakan-yumakli-duyurdu-atik-sular-yeniden-kullanilacak-2027-icin-tarih-",
+      "ad": "Zeynep A.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-18T09:32:24+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298118",
+      "haber_slug": "bakan-isikhan-acikladi-sgk-hizmetlerinde-tiklanma-rekoru-e-devlet-te-e",
+      "ad": "Mustafa Ş.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-18T08:37:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298672",
+      "haber_slug": "bakan-isikhan-acikladi-sgk-hizmetlerinde-tiklanma-rekoru-e-devlet-te-e",
+      "ad": "Ali R.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-18T09:07:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298321",
+      "haber_slug": "besiktas-in-yildizina-i-talyan-kancasi",
+      "ad": "Zeynep A.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-18T09:38:43+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298961",
+      "haber_slug": "besiktas-in-yildizina-i-talyan-kancasi",
+      "ad": "Cansu M.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-18T09:13:43+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "179758657629861",
+      "haber_slug": "konyaspor-ile-eyupspor-5-randevuda",
+      "ad": "Hasan T.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-18T11:00:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "179758657629854",
+      "haber_slug": "konyaspor-ile-eyupspor-5-randevuda",
+      "ad": "Hatice G.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-18T10:40:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298543",
+      "haber_slug": "konyaspor-ile-eyupspor-5-randevuda",
+      "ad": "Fatma K.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-18T11:07:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298764",
+      "haber_slug": "teknik-direktor-okan-buruk-super-lig-de-200-galibiyetinin-pesinde",
+      "ad": "Hatice G.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-18T10:27:21+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "17975865762985",
+      "haber_slug": "teknik-direktor-okan-buruk-super-lig-de-200-galibiyetinin-pesinde",
+      "ad": "Murat E.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-18T09:59:21+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298234",
+      "haber_slug": "kawhi-leonard-2-ay-daha-parkeden-uzak-kalacak",
+      "ad": "Emine C.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-18T09:03:41+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "179758657629890",
+      "haber_slug": "galatasaray-da-kalacak-mi-aleksey-batrakov-acikladi",
+      "ad": "Ayşe B.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-18T07:57:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797586576298789",
+      "haber_slug": "galatasaray-da-kalacak-mi-aleksey-batrakov-acikladi",
+      "ad": "Hasan T.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-18T08:13:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
     }
   ]
 }
