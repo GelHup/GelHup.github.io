@@ -21749,6 +21749,206 @@
       "durum": "onaylandi",
       "begeni": 7,
       "sahte": true
+    },
+    {
+      "id": "1797614780703243",
+      "haber_slug": "bakan-fidan-r4-e4-disisleri-bakanlari-toplantisi-na-katildi-pakistanli",
+      "ad": "Ömer F.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-18T17:40:30+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703313",
+      "haber_slug": "bakan-fidan-r4-e4-disisleri-bakanlari-toplantisi-na-katildi-pakistanli",
+      "ad": "Mustafa Ş.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-18T18:01:30+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703774",
+      "haber_slug": "bakan-fidan-r4-e4-disisleri-bakanlari-toplantisi-na-katildi-pakistanli",
+      "ad": "Cansu M.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-18T18:08:30+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "179761478070323",
+      "haber_slug": "milli-savunma-bakani-yasar-guler-den-s-400-aciklamasi-elimizden-cikarm",
+      "ad": "Hatice G.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-18T16:44:36+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703697",
+      "haber_slug": "milli-savunma-bakani-yasar-guler-den-s-400-aciklamasi-elimizden-cikarm",
+      "ad": "Hasan T.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-18T17:04:36+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703270",
+      "haber_slug": "gaziantep-fk-baskani-memik-yilmaz-istifa-etti",
+      "ad": "Murat E.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-18T16:57:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703337",
+      "haber_slug": "fenerbahce-de-nelson-semedo-kasimpasa-macinda-yok",
+      "ad": "Ali R.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-18T16:26:57+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703413",
+      "haber_slug": "galatasaray-alanyaspor-macina-hazir",
+      "ad": "Merve D.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-18T17:41:59+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703108",
+      "haber_slug": "galatasaray-alanyaspor-macina-hazir",
+      "ad": "Zeynep A.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-18T18:01:59+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703609",
+      "haber_slug": "galatasaray-alanyaspor-macina-hazir",
+      "ad": "Murat E.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-18T18:20:59+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703151",
+      "haber_slug": "trabzonspor-sponsorluk-sozlesmesinin-feshini-acikladi",
+      "ad": "Ömer F.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-18T16:52:33+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703728",
+      "haber_slug": "trabzonspor-sponsorluk-sozlesmesinin-feshini-acikladi",
+      "ad": "Fatma K.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-18T16:58:33+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703676",
+      "haber_slug": "on-numara-cekilis-sonuclari-aciklandi-18-aralik-2026-on-numara-sonucla",
+      "ad": "Emre K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-18T18:17:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703249",
+      "haber_slug": "on-numara-cekilis-sonuclari-aciklandi-18-aralik-2026-on-numara-sonucla",
+      "ad": "Emre K.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-18T17:48:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "179761478070312",
+      "haber_slug": "on-numara-cekilis-sonuclari-aciklandi-18-aralik-2026-on-numara-sonucla",
+      "ad": "Emre K.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-18T17:35:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703580",
+      "haber_slug": "elazig-da-telefonla-tehdit-ve-gasp-cetesine-operasyon-5-supheli-tutukl",
+      "ad": "Mustafa Ş.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-18T17:22:10+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703968",
+      "haber_slug": "yaya-gecidinde-otomobilin-carptigi-yasli-kadin-agir-yaralandi",
+      "ad": "Hatice G.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-18T16:08:41+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703485",
+      "haber_slug": "yaya-gecidinde-otomobilin-carptigi-yasli-kadin-agir-yaralandi",
+      "ad": "Mustafa Ş.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-18T16:20:41+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703712",
+      "haber_slug": "i-stanbul-da-hafta-sonu-hava-durumu-nasil-olacak-i-stanbul-a-yalanci-b",
+      "ad": "Fatma K.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-18T14:24:58+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797614780703531",
+      "haber_slug": "i-stanbul-da-hafta-sonu-hava-durumu-nasil-olacak-i-stanbul-a-yalanci-b",
+      "ad": "Büşra N.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-18T15:30:58+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
     }
   ]
 }
