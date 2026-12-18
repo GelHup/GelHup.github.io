@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-18T17:26:20.717095+00:00",
-  "toplam": 582,
+  "guncelleme": "2026-12-18T18:30:40.808527+00:00",
+  "toplam": 586,
   "haberler": [
+    {
+      "slug": "fenerbahce-de-mason-greenwood-soku-amedspor-macinda-yok",
+      "baslik": "Fenerbahçe’de Mason Greenwood şoku! Amedspor maçında yok",
+      "tarih": "2026-12-18T17:38:11+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "akwasi-yeboah-turk-telekom-a-imza-atti",
+      "baslik": "Akwasi Yeboah, Türk Telekom'a imza attı!",
+      "tarih": "2026-12-18T17:40:43+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "milyarlik-bahis-carki-desifre-edilmisti-25-supheli-tutuklandi",
+      "baslik": "Milyarlık bahis çarkı deşifre edilmişti! 25 şüpheli tutuklandı",
+      "tarih": "2026-12-18T18:11:09+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mus-merkezli-yasa-disi-bahis-operasyonunda-32-supheli-tutuklandi",
+      "baslik": "Muş merkezli yasa dışı bahis operasyonunda 32 şüpheli tutuklandı",
+      "tarih": "2026-12-18T18:07:14+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "adana-merkezli-suc-orgutu-operasyonunda-56-supheli-tutuklandi",
+      "baslik": "Adana merkezli suç örgütü operasyonunda 56 şüpheli tutuklandı",
+      "tarih": "2026-12-18T17:41:35+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "tunceli-de-yolcu-otobusu-devrildi-13-yarali",
+      "baslik": "Tunceli'de yolcu otobüsü devrildi: 13 yaralı",
+      "tarih": "2026-12-18T17:32:17+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kanseri-dna-parcaciklarindan-yakaliyor",
+      "baslik": "Kanseri DNA parçacıklarından yakalıyor",
+      "tarih": "2026-12-17T15:51:15+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "husiler-suudi-arabistan-daki-petrol-vce-enerji-tesislerini-vurdu",
+      "baslik": "Husiler Suudi Arabistan'daki petrol vce enerji tesislerini vurdu",
+      "tarih": "2026-12-18T17:07:03+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "rihanna-nin-evine-saldirida-chatgpt-detayi-saldirgan-plani-boyle-yapmi",
+      "baslik": "Rihanna'nın evine saldırıda ChatGPT detayı! Saldırgan planı böyle yapmış",
+      "tarih": "2026-12-18T15:09:02+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "peru-da-heyelan-faciasi-19-olu",
+      "baslik": "Peru’da heyelan faciası: 19 ölü",
+      "tarih": "2026-12-18T14:16:12+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "bakan-fidan-r4-e4-disisleri-bakanlari-toplantisi-na-katildi-pakistanli",
       "baslik": "Bakan Fidan, R4+E4 Dışişleri Bakanları Toplantısı'na katıldı: Pakistanlı mevkidaşı ile görüştü",
@@ -1741,66 +1801,6 @@
       "baslik": "İran: “ABD’nin deniz ablukasına yardım eden ülkeler sorumlu tutulacak”",
       "tarih": "2026-12-16T19:05:27+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "disisleri-nden-i-srail-in-suriye-deki-bm-saldirisina-tepki-hukuku-hice",
-      "baslik": "Dışişleri'nden İsrail'in Suriye'deki BM saldırısına tepki: Hukuku hiçe sayan eylemlerinin yeni bir örneği",
-      "tarih": "2026-12-16T20:39:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "emlak-konut-valencia-ya-farkli-maglup",
-      "baslik": "Emlak Konut, Valencia'ya farklı mağlup!",
-      "tarih": "2026-12-16T21:00:21+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "ziraat-bankkart-dunya-kulupler-sampiyonasi-nda-maglup",
-      "baslik": "Ziraat Bankkart, Dünya Kulüpler Şampiyonası'nda mağlup!",
-      "tarih": "2026-12-16T20:20:53+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "dusan-alimpijevic-her-seyin-kolay-oldugunu-soylersem-yalan-olur",
-      "baslik": "Dusan Alimpijevic: Her şeyin kolay olduğunu söylersem yalan olur!",
-      "tarih": "2026-12-16T19:42:34+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-kizilyildiz-macina-hazir",
-      "baslik": "Trabzonspor, Kızılyıldız maçına hazır!",
-      "tarih": "2026-12-16T19:32:53+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "16-aralik-masterchef-te-dokunulmazligi-hangi-takim-kazandi-eleme-adayi",
-      "baslik": "16 Aralık MasterChef'te dokunulmazlığı hangi takım kazandı? Eleme adayı açıklandı",
-      "tarih": "2026-12-16T21:15:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kaynasli-belediye-baskani-efdal-altundal-kazada-yaralandi",
-      "baslik": "Kaynaşlı Belediye Başkanı Efdal Altundal kazada yaralandı",
-      "tarih": "2026-12-16T20:08:28+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "hakkari-merkez-ve-cukurca-ilcesinde-egitime-kar-engeli",
-      "baslik": "Hakkari merkez ve Çukurca ilçesinde eğitime kar engeli",
-      "tarih": "2026-12-16T20:04:50+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ankara-da-ego-otobusu-kamyon-ile-carpisti-14-yarali",
-      "baslik": "Ankara'da EGO otobüsü kamyon ile çarpıştı: 14 yaralı",
-      "tarih": "2026-12-16T20:00:47+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "arac-dereye-uctu-surucuyu-itfaiye-kurtardi",
-      "baslik": "Araç dereye uçtu, sürücüyü itfaiye kurtardı",
-      "tarih": "2026-12-16T19:44:56+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
