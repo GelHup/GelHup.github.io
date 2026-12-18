@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-18T21:24:18.764893+00:00",
+  "guncelleme": "2026-12-18T23:20:37.659214+00:00",
   "toplam": 586,
   "haberler": [
+    {
+      "slug": "inter-lecce-deplasmaninda-farkli-galip",
+      "baslik": "Inter, Lecce deplasmanında farklı galip!",
+      "tarih": "2026-12-18T21:53:45+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "bayern-munih-werder-bremen-e-takilmadi",
+      "baslik": "Bayern Münih, Werder Bremen’e takılmadı!",
+      "tarih": "2026-12-18T21:50:26+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-fuzul-kizilyildiz-a-farkli-maglup",
+      "baslik": "Beşiktaş Fuzul, Kızılyıldız'a farklı mağlup!",
+      "tarih": "2026-12-18T21:37:18+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "elazig-da-tehdit-ve-harac-operasyonu-5-gozalti",
+      "baslik": "Elazığ’da tehdit ve haraç operasyonu: 5 gözaltı",
+      "tarih": "2026-12-18T21:25:10+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bagcilar-da-seyir-halindeki-otomobil-alev-aldi",
+      "baslik": "Bağcılar'da seyir halindeki otomobil alev aldı",
+      "tarih": "2026-12-18T21:17:38+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "hatay-da-apartman-dairesinde-yangin-2-kisi-dumandan-etkilendi",
+      "baslik": "Hatay'da apartman dairesinde yangın: 2 kişi dumandan etkilendi!",
+      "tarih": "2026-12-18T20:21:19+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bursa-da-devrilen-otomobilin-yayalara-carptigi-kazada-4-kisi-yaralandi",
+      "baslik": "Bursa'da devrilen otomobilin yayalara çarptığı kazada 4 kişi yaralandı",
+      "tarih": "2026-12-18T20:19:36+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "nigde-de-kamyonet-taziye-cadirina-carpti-7-yarali",
+      "baslik": "Niğde’de kamyonet taziye çadırına çarptı: 7 yaralı!",
+      "tarih": "2026-12-18T20:04:06+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kozan-da-cikan-yangin-cardagi-kule-cevirdi-i-nceleme-baslatildi",
+      "baslik": "Kozan’da çıkan yangın çardağı küle çevirdi! İnceleme başlatıldı",
+      "tarih": "2026-12-18T19:52:51+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "antrelerde-portmantolara-veda-ediliyor-ayakkabi-ve-montlar-icin-yeni-d",
+      "baslik": "Antrelerde portmantolara veda ediliyor! Ayakkabı ve montlar için yeni düzen",
+      "tarih": "2026-12-18T19:52:11+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-bolat-tan-made-in-eu-aciklamasi-avrupali-firmalara-buyuk-zarar-v",
       "baslik": "Bakan Bolat’tan “Made in EU\" açıklaması: Avrupalı firmalara büyük zarar vereceğini anlattık",
@@ -1740,66 +1800,6 @@
       "slug": "saglik-bakanligi-38-bin-personel-alimi-yapacak-i-ste-hemsire-ebe-ve-te",
       "baslik": "Sağlık Bakanlığı 38 bin personel alımı yapacak: İşte hemşire, ebe ve tekniker kadro dağılımı",
       "tarih": "2026-12-16T10:47:17+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "edirne-de-36-kacak-gocmen-yakalandi",
-      "baslik": "Edirne’de 36 kaçak göçmen yakalandı",
-      "tarih": "2026-12-17T01:19:42+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "duzce-de-yasa-disi-silah-operasyonu-3-tutuklama",
-      "baslik": "Düzce’de yasa dışı silah operasyonu: 3 tutuklama",
-      "tarih": "2026-12-17T01:18:23+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "balikesir-de-denizde-kadin-cesedi-bulundu",
-      "baslik": "Balıkesir'de denizde kadın cesedi bulundu",
-      "tarih": "2026-12-17T00:51:06+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "zelenskiy-putin-in-moskova-davetini-reddetti",
-      "baslik": "Zelenskiy, Putin'in Moskova davetini reddetti",
-      "tarih": "2026-12-17T01:25:30+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "bm-den-filistin-karari-163-oyla-kabul-edildi",
-      "baslik": "BM'den Filistin kararı! 163 oyla kabul edildi",
-      "tarih": "2026-12-17T01:08:26+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "eisenkot-tan-bati-seria-da-ilk-hamle-2-binden-fazla-yasa-disi-yerlesim",
-      "baslik": "Eisenkot'tan Batı Şeria'da ilk hamle: 2 binden fazla yasa dışı yerleşime onay",
-      "tarih": "2026-12-16T15:44:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "meteoroloji-uyarmisti-ankara-da-gece-saatlerinde-havuzlar-dondu",
-      "baslik": "Meteoroloji uyarmıştı! Ankara'da gece saatlerinde havuzlar dondu",
-      "tarih": "2026-12-17T01:44:27+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-letisim-baskani-duran-2027-yili-butcemizin-hayirli-olmasini-diliyoru",
-      "baslik": "İletişim Başkanı Duran: 2027 yılı bütçemizin hayırlı olmasını diliyorum",
-      "tarih": "2026-12-16T21:36:40+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-goktas-15-binden-fazla-kadin-girisimciyi-e-ticaretle-bulusturduk",
-      "baslik": "Bakan Göktaş: 15 binden fazla kadın girişimciyi e-ticaretle buluşturduk",
-      "tarih": "2026-12-16T14:25:26+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ankara-nigde-otoyolu-ile-6-yilda-48-milyar-lira-tasarruf-saglandi",
-      "baslik": "Ankara-Niğde Otoyolu ile 6 yılda 48 milyar lira tasarruf sağlandı",
-      "tarih": "2026-12-16T12:11:23+00:00",
       "kategori": "Gündem"
     }
   ]
