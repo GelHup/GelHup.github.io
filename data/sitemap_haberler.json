@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-18T06:35:11.120655+00:00",
+  "guncelleme": "2026-12-18T07:51:26.833943+00:00",
   "toplam": 582,
   "haberler": [
+    {
+      "slug": "tui-k-rakamlarla-acikladi-devletin-sosyal-koruma-harcamalari-artti-eme",
+      "baslik": "TÜİK rakamlarla açıkladı: Devletin sosyal koruma harcamaları arttı! Emekli, dul ve yetimlere milyarlarca liralık destek",
+      "tarih": "2026-12-18T07:36:21+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tcmb-acikladi-turkiye-nin-net-uyp-si-belli-oldu",
+      "baslik": "TCMB açıkladı: Türkiye'nin net UYP'si belli oldu",
+      "tarih": "2026-12-18T07:27:32+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kapanan-sirket-sayisi-kasim-da-azaldi",
+      "baslik": "Kapanan şirket sayısı Kasım'da azaldı",
+      "tarih": "2026-12-18T07:22:41+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tahil-tohumu-uretiminde-yeni-donem-bakanliktan-ureticilere-yeni-sart",
+      "baslik": "Tahıl tohumu üretiminde yeni dönem! Bakanlıktan üreticilere yeni şart",
+      "tarih": "2026-12-18T07:06:38+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ticaret-bakanligi-ndan-made-in-eu-aciklamasi-gumruk-birligi-haklarimiz",
+      "baslik": "Ticaret Bakanlığı'ndan 'Made in EU' açıklaması: Gümrük Birliği haklarımızı koruyacağız",
+      "tarih": "2026-12-18T06:46:15+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "adem-bona-li-76ers-nba-de-4-mac-sonra-kazandi",
+      "baslik": "Adem Bona'lı 76ers, NBA'de 4 maç sonra kazandı",
+      "tarih": "2026-12-18T07:30:37+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-ile-alanyaspor-21-randevuda",
+      "baslik": "Galatasaray ile Alanyaspor 21. randevuda!",
+      "tarih": "2026-12-18T07:30:31+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nba-de-demar-derozan-dan-en-cok-sayi-atan-15-oyuncu-oldu",
+      "baslik": "NBA'de DeMar DeRozan'dan en çok sayı atan 15. oyuncu oldu!",
+      "tarih": "2026-12-18T07:37:05+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-divan-kurulu-toplaniyor",
+      "baslik": "Beşiktaş Divan Kurulu toplanıyor!",
+      "tarih": "2026-12-18T06:55:15+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "parkelerin-devri-kapaniyor-2027-nin-yeni-zemin-dekorasyonu-trendi-bell",
+      "baslik": "Parkelerin devri kapanıyor! 2027'nin yeni zemin dekorasyonu trendi belli oldu",
+      "tarih": "2026-12-18T07:23:53+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "nukleer-tesislerde-kurallara-uymayanlara-ceza-2027-yili-tarifesi-belli",
       "baslik": "Nükleer tesislerde kurallara uymayanlara ceza! 2027 yılı tarifesi belli oldu",
@@ -1740,66 +1800,6 @@
       "slug": "aile-ve-sosyal-hizmetler-bakanligi-personel-alimi-ne-zaman-7-bin-perso",
       "baslik": "Aile ve Sosyal Hizmetler Bakanlığı personel alımı ne zaman? 7 bin personel için gözler takvimde!",
       "tarih": "2026-12-16T11:38:24+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ulke-genelinde-uyusturucu-operasyonlarinda-bin-194-supheli-tutuklandi",
-      "baslik": "Ülke genelinde uyuşturucu operasyonlarında bin 194 şüpheli tutuklandı!",
-      "tarih": "2026-12-16T11:17:01+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-arnavutluk-ticaretinde-yeni-donem-2-milyar-dolarlik-hedef-icin",
-      "baslik": "Türkiye-Arnavutluk ticaretinde yeni dönem! 2 milyar dolarlık hedef için kritik adım",
-      "tarih": "2026-12-16T11:09:00+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "argela-dan-kurumlarda-yapay-zeka-kullanimi-icin-yerli-cozum",
-      "baslik": "Argela’dan kurumlarda yapay zeka kullanımı için yerli çözüm",
-      "tarih": "2026-12-16T10:32:01+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "zengezur-koridoru-nda-engel-kalmadi-bakan-uraloglu-yapimina-hizla-basl",
-      "baslik": "Zengezur Koridoru'nda engel kalmadı! Bakan Uraloğlu: Yapımına hızla başlanacak",
-      "tarih": "2026-12-16T10:01:38+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "thy-9-ncu-ozel-yolcu-salonunu-hong-kong-da-acti",
-      "baslik": "THY, 9’ncu özel yolcu salonunu Hong Kong’da açtı",
-      "tarih": "2026-12-16T09:39:17+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "ev-hayalleri-kabusa-dondu-sahte-ev-ilanlariyla-akilalmaz-vurgun-doland",
-      "baslik": "Ev hayalleri kabusa döndü! Sahte ev ilanlarıyla akılalmaz vurgun: Dolandırıldıklarını tapuda öğrendiler!",
-      "tarih": "2026-12-16T11:28:42+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kpss-2026-2-merkezi-atama-kilavuzu-ne-zaman-yayimlanacak-kpss-2026-2-a",
-      "baslik": "KPSS 2026/2 merkezi atama kılavuzu ne zaman yayımlanacak? KPSS 2026/2 atama kılavuzuna geri sayım!",
-      "tarih": "2026-12-16T11:21:00+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "beyaz-camasirlar-neden-grilesir-makineye-1-cay-kasigi-eklemek-yetiyor",
-      "baslik": "Beyaz çamaşırlar neden grileşir? Makineye 1 çay kaşığı eklemek yetiyor!",
-      "tarih": "2026-12-16T11:12:21+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kagithane-de-19-yasindaki-motokurye-hayatini-kaybetmisti-o-surucuden-m",
-      "baslik": "Kağıthane’de 19 yaşındaki motokurye hayatını kaybetmişti: O sürücüden mahkemede pes dedirten ifade!",
-      "tarih": "2026-12-16T11:04:04+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "son-daki-ka-malatya-puturge-de-4-7-buyuklugunde-deprem",
-      "baslik": "SON DAKİKA! Malatya-Pütürge'de 4.7 büyüklüğünde deprem!",
-      "tarih": "2026-12-16T10:55:16+00:00",
       "kategori": "Yaşam"
     }
   ]
