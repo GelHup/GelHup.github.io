@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-18T13:42:42.996567+00:00",
+  "guncelleme": "2026-12-18T15:29:58.298815+00:00",
   "toplam": 582,
   "haberler": [
+    {
+      "slug": "baskan-erdogan-afyonkarahisar-belediye-baskani-burcu-koksal-i-kabul-et",
+      "baslik": "Başkan Erdoğan, Afyonkarahisar Belediye Başkanı Burcu Köksal'ı kabul etti",
+      "tarih": "2026-12-18T14:29:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yuksekogretim-kurulu-baskani-erol-ozvar-ulkemizin-stratejik-alanlardak",
+      "baslik": "Yükseköğretim Kurulu Başkanı Erol Özvar: Ülkemizin stratejik alanlardaki araştırma kapasitesini güçlendireceğiz",
+      "tarih": "2026-12-18T13:40:04+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bankalar-icin-yeni-donem-basliyor-bakanlik-2027-kriterlerini-acikladi",
+      "baslik": "Bankalar için yeni dönem başlıyor! Bakanlık 2027 kriterlerini açıkladı",
+      "tarih": "2026-12-18T14:09:14+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "canli-super-lig-de-kasimpasa-fenerbahce-maci-ne-zaman-saat-kacta-hangi",
+      "baslik": "CANLI | Süper Lig’de Kasımpaşa - Fenerbahçe maçı! Ne zaman, saat kaçta, hangi kanalda?",
+      "tarih": "2026-12-18T14:54:26+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-mus-spor-macinin-stadi-degisti",
+      "baslik": "Galatasaray - Muş Spor maçının stadı değişti!",
+      "tarih": "2026-12-18T14:30:41+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "corum-fk-da-genclerbirligi-hazirliklari-surduruldu",
+      "baslik": "Çorum FK'da Gençlerbirliği hazırlıkları sürdürüldü!",
+      "tarih": "2026-12-18T13:59:30+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "samsunspor-da-veysel-bilen-den-galatasaray-ve-besiktas-maci-aciklamasi",
+      "baslik": "Samsunspor'da Veysel Bilen'den Galatasaray ve Beşiktaş maçı açıklaması!",
+      "tarih": "2026-12-18T14:57:19+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-ta-semih-kilicsoy-ehliyetini-aldi",
+      "baslik": "Beşiktaş'ta Semih Kılıçsoy ehliyetini aldı!",
+      "tarih": "2026-12-18T14:32:05+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hasan-cavusoglu-ndan-i-brahim-haciosmanoglu-na-ziyaret",
+      "baslik": "Hasan Çavuşoğlu'ndan İbrahim Hacıosmanoğlu'na ziyaret!",
+      "tarih": "2026-12-18T14:27:34+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "samsunspor-teknik-direktoru-bjelica-dan-transfer-aciklamasi",
+      "baslik": "Samsunspor Teknik Direktörü Bjelica'dan transfer açıklaması!",
+      "tarih": "2026-12-18T13:42:56+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "baskan-recep-tayyip-erdogan-i-zmir-koordinasyon-toplantisi-na-katildi",
       "baslik": "Başkan Recep Tayyip Erdoğan İzmir Koordinasyon Toplantısı'na katıldı",
@@ -1740,66 +1800,6 @@
       "slug": "bursa-da-hafif-ticari-arac-dereye-uctu-surucu-mahsur-kaldi",
       "baslik": "Bursa’da hafif ticari araç dereye uçtu: Sürücü mahsur kaldı!",
       "tarih": "2026-12-16T18:57:07+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-letisim-baskani-duran-dan-g20-zirvesi-paylasimi-turkiye-hakli-tezler",
-      "baslik": "İletişim Başkanı Duran'dan G20 Zirvesi paylaşımı: Türkiye haklı tezlerini dile getirdi",
-      "tarih": "2026-12-16T17:46:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-ciftci-sehitlerimizin-emaneti-vicdanimizin-pusulasidir",
-      "baslik": "Bakan Çiftçi: \"Şehitlerimizin emaneti vicdanımızın pusulasıdır\"",
-      "tarih": "2026-12-16T17:31:51+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "fifa-kitalararasi-kupa-da-sampiyon-psg",
-      "baslik": "FIFA Kıtalararası Kupa’da şampiyon PSG!",
-      "tarih": "2026-12-16T18:02:53+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "2030-dunya-kupasi-nin-formati-onaylandi",
-      "baslik": "2030 Dünya Kupası'nın formatı onaylandı!",
-      "tarih": "2026-12-16T17:42:57+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "samet-akaydin-i-lk-8-icinde-yer-almak-istiyoruz",
-      "baslik": "Samet Akaydin: İlk 8 içinde yer almak istiyoruz!",
-      "tarih": "2026-12-16T17:24:27+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "vincenzo-italiano-dan-besiktas-taraftarina-cagri",
-      "baslik": "Vincenzo Italiano'dan Beşiktaş taraftarına çağrı!",
-      "tarih": "2026-12-16T17:41:15+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mugla-da-yilbasi-oncesi-denetimler-artirildi-bin-295-litre-kacak-icki-",
-      "baslik": "Muğla'da yılbaşı öncesi denetimler artırıldı: Bin 295 litre kaçak içki ele geçirildi",
-      "tarih": "2026-12-16T18:09:04+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kayseri-de-makaslayan-tir-kazaya-sebep-oldu-4-yarali",
-      "baslik": "Kayseri'de makaslayan tır kazaya sebep oldu: 4 yaralı",
-      "tarih": "2026-12-16T18:03:29+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ardahan-da-kar-yagisi-etkili-oluyor",
-      "baslik": "Ardahan'da kar yağışı etkili oluyor",
-      "tarih": "2026-12-16T17:28:37+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sirnak-ta-minibus-sarampole-devrildi-1-olu-9-yarali",
-      "baslik": "Şırnak'ta minibüs şarampole devrildi: 1 ölü, 9 yaralı",
-      "tarih": "2026-12-16T17:26:38+00:00",
       "kategori": "Yaşam"
     }
   ]
