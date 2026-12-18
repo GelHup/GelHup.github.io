@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-18T00:33:48.439465+00:00",
-  "toplam": 580,
+  "guncelleme": "2026-12-18T01:44:19.109957+00:00",
+  "toplam": 582,
   "haberler": [
+    {
+      "slug": "eskisehir-de-esini-bicakla-rehin-alan-sahis-yakalandi",
+      "baslik": "Eskişehir'de eşini bıçakla rehin alan şahıs yakalandı",
+      "tarih": "2026-12-18T01:12:45+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "katar-dan-gazze-ye-yakit-destegi",
+      "baslik": "Katar'dan Gazze'ye yakıt desteği",
+      "tarih": "2026-12-17T16:05:28+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "yildiz-holding-anadolu-nun-koklu-nakis-gelenegini-bir-i-lmek-bin-zaraf",
+      "baslik": "Yıldız Holding, Anadolu'nun köklü nakış geleneğini “Bir İlmek Bin Zarafet” ile geleceğe taşıyor",
+      "tarih": "2026-12-17T08:55:08+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "putin-den-nato-ya-gozdagi-asker-konuslandirmamiz-gerekiyor",
+      "baslik": "Putin'den NATO'ya gözdağı: Asker konuşlandırmamız gerekiyor",
+      "tarih": "2026-12-17T20:30:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-haberi-trump-in-veto-ettigi-epstein-yasa-tasarisi-senato-d",
+      "baslik": "SON DAKİKA HABERİ: Trump'ın veto ettiği Epstein yasa tasarısı Senato'da kabul edildi",
+      "tarih": "2026-12-17T20:38:31+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-haberi-bm-den-i-srail-hamlesi-sahada-sorusturma-karari",
+      "baslik": "SON DAKİKA HABERİ: BM'den İsrail hamlesi! Sahada soruşturma kararı",
+      "tarih": "2026-12-17T19:18:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "eskisehir-de-dehset-esini-bicakla-rehin-aldi-mudahale-esnasinda-polisi",
+      "baslik": "Eskişehir’de dehşet! Eşini bıçakla rehin aldı, müdahale esnasında polisin bacağı kırıldı",
+      "tarih": "2026-12-18T00:54:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "valilik-duyurdu-elazig-da-tasimali-egitime-1-gun-ara",
+      "baslik": "Valilik duyurdu! Elazığ’da taşımalı eğitime 1 gün ara",
+      "tarih": "2026-12-17T22:54:29+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kutahya-da-kontrolden-cikan-tir-devrildi-1-yarali",
+      "baslik": "Kütahya’da kontrolden çıkan TIR devrildi: 1 yaralı",
+      "tarih": "2026-12-17T22:42:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tbmm-genel-kurulu-nda-2027-butce-kanunu-teklifi-nin-8-maddesi-kabul-ed",
+      "baslik": "TBMM Genel Kurulu'nda 2027 Bütçe Kanunu Teklifi'nin 8. maddesi kabul edildi",
+      "tarih": "2026-12-17T21:20:50+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "uefa-konferans-ligi-nde-toplu-sonuclar",
       "baslik": "UEFA Konferans Ligi'nde toplu sonuçlar",
@@ -1740,66 +1800,6 @@
       "slug": "ziraat-bankkart-tan-kusursuz-baslangic",
       "baslik": "Ziraat Bankkart’tan kusursuz başlangıç",
       "tarih": "2026-12-15T21:36:00+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "g20-zirvesi-nde-zengezur-koridoru-icin-imzalar-atildi-f-16-ve-f-35-ler",
-      "baslik": "G20 Zirvesi'nde Zengezur Koridoru için imzalar atıldı, F-16 ve F-35'ler teslime hazır",
-      "tarih": "2026-12-15T21:57:41+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "abd-baskani-donald-trump-erdogan-cok-buyuk-bir-insan",
-      "baslik": "ABD Başkanı Donald Trump: Erdoğan çok büyük bir insan",
-      "tarih": "2026-12-15T21:45:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "miami-de-liderlik-dersi",
-      "baslik": "Miami’de liderlik dersi",
-      "tarih": "2026-12-15T21:43:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "s-400-u-hemen-gommeyin",
-      "baslik": "S-400’ü hemen gömmeyin",
-      "tarih": "2026-12-15T19:20:41+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kampuste-fiskiran-petrole-sondaj-kuleleri-kuruldu",
-      "baslik": "Kampüste fışkıran petrole sondaj kuleleri kuruldu",
-      "tarih": "2026-12-15T19:18:05+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkuvaz-da-dev-bulusma",
-      "baslik": "Turkuvaz’da dev buluşma!",
-      "tarih": "2026-12-15T22:15:38+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kimsenin-sozune-inanmayin",
-      "baslik": "Kimsenin sözüne inanmayın",
-      "tarih": "2026-12-15T22:27:10+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "filistin-e-destegimiz-avrupa-da-rahatsizlik-yaratti",
-      "baslik": "Filistin’e desteğimiz Avrupa’da rahatsızlık yarattı",
-      "tarih": "2026-12-15T22:20:11+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "baris-alper-i-biz-okuttuk-bonservisten-pay-isteriz",
-      "baslik": "\"Barış Alper'i biz okuttuk, bonservisten pay isteriz!\"",
-      "tarih": "2026-12-15T22:06:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "f-bahce-de-sadece-hata-konusuluyor",
-      "baslik": "F.Bahçe’de sadece hata konuşuluyor",
-      "tarih": "2026-12-15T22:01:53+00:00",
       "kategori": "Spor"
     }
   ]
