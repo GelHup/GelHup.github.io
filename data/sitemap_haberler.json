@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-18T19:35:22.946742+00:00",
+  "guncelleme": "2026-12-18T21:24:18.764893+00:00",
   "toplam": 586,
   "haberler": [
+    {
+      "slug": "bakan-bolat-tan-made-in-eu-aciklamasi-avrupali-firmalara-buyuk-zarar-v",
+      "baslik": "Bakan Bolat’tan “Made in EU\" açıklaması: Avrupalı firmalara büyük zarar vereceğini anlattık",
+      "tarih": "2026-12-18T20:57:30+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-fidan-turkiye-sinamalar-karsisinda-yapici-ve-oncu-rolunu-surdure",
+      "baslik": "Bakan Fidan: Türkiye sınamalar karşısında yapıcı ve öncü rolünü sürdürecek",
+      "tarih": "2026-12-18T20:11:04+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "pablo-laso-hayal-kirikligi-yasiyoruz",
+      "baslik": "Pablo Laso: Hayal kırıklığı yaşıyoruz!",
+      "tarih": "2026-12-18T21:06:41+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "alfred-schreuder-den-emre-belozoglu-aciklamasi",
+      "baslik": "Alfred Schreuder'den Emre Belözoğlu açıklaması!",
+      "tarih": "2026-12-18T20:07:21+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "anadolu-efes-armani-olimpia-milan-a-kaybetti",
+      "baslik": "Anadolu Efes, Armani Olimpia Milan'a kaybetti!",
+      "tarih": "2026-12-18T20:03:23+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hull-city-den-sorusturma-sonrasi-ilk-aciklama",
+      "baslik": "Hull City'den soruşturma sonrası ilk açıklama!",
+      "tarih": "2026-12-18T21:05:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-de-emre-belozoglu-ndan-transfer-sozleri",
+      "baslik": "Fenerbahçe’de Emre Belözoğlu’ndan transfer sözleri!",
+      "tarih": "2026-12-18T19:49:39+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mustafa-er-bu-basari-bir-sehrin-basarisi",
+      "baslik": "Mustafa Er: Bu başarı bir şehrin başarısı!",
+      "tarih": "2026-12-18T20:04:58+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nathan-ake-sezonun-hikayesi-gibi-bu",
+      "baslik": "Nathan Ake: Sezonun hikayesi gibi bu!",
+      "tarih": "2026-12-18T19:35:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "goztepe-ceo-su-kerem-ertan-dan-istifa-karari",
+      "baslik": "Göztepe CEO'su Kerem Ertan'dan istifa kararı!",
+      "tarih": "2026-12-18T21:03:23+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "milan-skriniar-herkesin-kendine-bunu-sormasi-gerekiyor",
       "baslik": "Milan Skriniar: Herkesin kendine bunu sorması gerekiyor!",
@@ -1740,66 +1800,6 @@
       "slug": "ankara-nigde-otoyolu-ile-6-yilda-48-milyar-lira-tasarruf-saglandi",
       "baslik": "Ankara-Niğde Otoyolu ile 6 yılda 48 milyar lira tasarruf sağlandı",
       "tarih": "2026-12-16T12:11:23+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kuba-da-700-den-fazla-mahkum-icin-af-ilan-edildi",
-      "baslik": "Küba'da 700'den fazla mahkum için af ilan edildi",
-      "tarih": "2026-12-17T00:29:56+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "abd-tom-barrack-in-gorev-suresini-uzatti",
-      "baslik": "ABD, Tom Barrack’ın görev süresini uzattı!",
-      "tarih": "2026-12-16T18:27:42+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "pezeskiyan-abd-karsisinda-geri-adim-atmayacagiz",
-      "baslik": "Pezeşkiyan: ABD karşısında geri adım atmayacağız",
-      "tarih": "2026-12-16T18:25:32+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "tahran-duyurdu-hurmuz-de-pes-pese-patlamalar-4-tanker-isabet-aldi",
-      "baslik": "Tahran duyurdu: Hürmüz'de peş peşe patlamalar! 4 tanker isabet aldı",
-      "tarih": "2026-12-16T17:34:00+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "gazze-den-i-srail-in-kis-yardimi-iddialarina-yalanlama",
-      "baslik": "Gazze'den İsrail'in 'kış yardımı' iddialarına yalanlama",
-      "tarih": "2026-12-16T16:37:43+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-srail-den-gkry-de-savunma-sanayi-hamlesi-i-ha-sirketine-ortak-oldu",
-      "baslik": "İsrail'den GKRY'de savunma sanayi hamlesi: İHA şirketine ortak oldu",
-      "tarih": "2026-12-16T16:10:47+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "hirvatistan-da-hukumet-koalisyonu-dagildi",
-      "baslik": "Hırvatistan'da hükümet koalisyonu dağıldı",
-      "tarih": "2026-12-16T15:52:20+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "bm-genel-kurulu-ndan-filistin-karari-9-a-karsi-163-oyla-kabul-edildi-i",
-      "baslik": "BM Genel Kurulu'ndan Filistin kararı! 9'a karşı 163 oyla kabul edildi: İşte 'hayır' diyen o 9 ülke",
-      "tarih": "2026-12-16T22:39:54+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "irak-basbakani-zeydi-den-orduya-kritik-bolgeye-ilerleme-talimati",
-      "baslik": "Irak Başbakanı Zeydi'den orduya kritik bölgeye ilerleme talimatı",
-      "tarih": "2026-12-16T22:23:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-srail-suriye-de-bm-tesisini-vurdu-i-ste-i-srail-in-gecmisteki-bm-sal",
-      "baslik": "İsrail, Suriye'de BM tesisini vurdu! İşte İsrail'in geçmişteki BM saldırıları",
-      "tarih": "2026-12-16T18:16:50+00:00",
       "kategori": "Gündem"
     }
   ]
