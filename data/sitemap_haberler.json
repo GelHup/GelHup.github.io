@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-17T23:23:41.555487+00:00",
-  "toplam": 576,
+  "guncelleme": "2026-12-18T00:33:48.439465+00:00",
+  "toplam": 580,
   "haberler": [
+    {
+      "slug": "uefa-konferans-ligi-nde-toplu-sonuclar",
+      "baslik": "UEFA Konferans Ligi'nde toplu sonuçlar",
+      "tarih": "2026-12-17T23:38:00+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "albert-riera-bugun-oyuncularimizin-oz-guveni-sayesinde-kazandik",
+      "baslik": "Albert Riera: \"Bugün oyuncularımızın öz güveni sayesinde kazandık\"",
+      "tarih": "2026-12-17T23:36:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "amasya-da-tehdit-ve-santaj-operasyonu-3-tutuklama",
+      "baslik": "Amasya'da tehdit ve şantaj operasyonu: 3 tutuklama",
+      "tarih": "2026-12-18T00:22:59+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mugla-da-kamyonet-ile-otomobil-carpisti-1-olu-1-yarali",
+      "baslik": "Muğla’da kamyonet ile otomobil çarpıştı: 1 ölü, 1 yaralı",
+      "tarih": "2026-12-18T00:04:55+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "corum-da-5-katli-apartmanda-yangin",
+      "baslik": "Çorum’da 5 katlı apartmanda yangın",
+      "tarih": "2026-12-18T00:02:03+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "malatya-daki-konteyner-kentte-yagmaya-6-tutuklama",
+      "baslik": "Malatya'daki konteyner kentte yağmaya 6 tutuklama",
+      "tarih": "2026-12-17T23:56:34+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-ran-disisleri-bakani-abd-yaptirimlari-artirdigi-olcude-muzakere-sart",
+      "baslik": "İran Dışişleri Bakanı: ABD yaptırımları artırdığı ölçüde müzakere şartları ağırlaşacak",
+      "tarih": "2026-12-17T20:37:07+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-ngiltere-basbakani-burnham-dan-lordlar-kamarasi-ni-kaldirma-plani",
+      "baslik": "İngiltere Başbakanı Burnham'dan Lordlar Kamarası'nı kaldırma planı",
+      "tarih": "2026-12-17T19:38:11+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "pezeskiyan-dan-komsu-ulkelere-bolgesel-isbirligi-cagrisi-i-ran-i-belir",
+      "baslik": "Pezeşkiyan'dan komşu ülkelere bölgesel işbirliği çağrısı: İran'ı belirsizlik ortamından kurtaracağız",
+      "tarih": "2026-12-17T17:12:51+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "abd-kongresi-nde-tarihi-oylama-trump-in-epstein-vetosu-ezici-cogunlukl",
+      "baslik": "ABD Kongresi'nde tarihi oylama! Trump'ın \"Epstein vetosu\" ezici çoğunlukla aşıldı",
+      "tarih": "2026-12-17T16:47:28+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "thomas-reis-kirmizi-kart-gordu",
       "baslik": "Thomas Reis kırmızı kart gördü",
@@ -1741,66 +1801,6 @@
       "baslik": "F.Bahçe’de sadece hata konuşuluyor",
       "tarih": "2026-12-15T22:01:53+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "eskisehir-de-silahli-kavga-1-agir-yarali",
-      "baslik": "Eskişehir'de silahlı kavga: 1 ağır yaralı",
-      "tarih": "2026-12-16T03:04:41+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "donald-trump-ile-si-cinping-miami-de-gorustu",
-      "baslik": "Donald Trump ile Şi Cinping Miami'de görüştü",
-      "tarih": "2026-12-16T03:08:40+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "trump-cin-devlet-baskani-si-ile-miami-de-gorustu",
-      "baslik": "Trump, Çin Devlet Başkanı Şi ile Miami'de görüştü",
-      "tarih": "2026-12-16T02:52:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kadin-ogretmen-esini-bicaklayarak-oldurdu",
-      "baslik": "Kadın öğretmen, eşini bıçaklayarak öldürdü!",
-      "tarih": "2026-12-16T01:25:49+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "budo-nun-2-seferi-olumsuz-hava-kosullari-nedeniyle-iptal-edildi",
-      "baslik": "BUDO'nun 2 seferi olumsuz hava koşulları nedeniyle iptal edildi",
-      "tarih": "2026-12-16T00:28:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yer-konya-kafedeki-26-kiside-karbonmonoksit-zehirlenmesi-suphesi",
-      "baslik": "Yer: Konya! Kafedeki 26 kişide karbonmonoksit zehirlenmesi şüphesi",
-      "tarih": "2026-12-16T00:25:44+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "g-20-liderler-zirvesi-sona-erdi-cumhurbaskani-erdogan-dan-yogun-diplom",
-      "baslik": "G-20 Liderler Zirvesi sona erdi! Cumhurbaşkanı Erdoğan'dan yoğun diplomasi trafiği",
-      "tarih": "2026-12-15T23:29:47+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "cumhurbaskani-erdogan-g20-zirvesi-nin-sonunda-turkiye-levhasini-ani-ol",
-      "baslik": "Cumhurbaşkanı Erdoğan G20 Zirvesi'nin sonunda 'Türkiye' levhasını anı olarak yanına aldı",
-      "tarih": "2026-12-15T20:49:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sanayi-ve-teknoloji-bakanligi-teknoloji-gelistirme-bolgelerinde-hedef-",
-      "baslik": "Sanayi ve Teknoloji Bakanlığı teknoloji geliştirme bölgelerinde hedef büyüttü",
-      "tarih": "2026-12-15T08:27:40+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "atlas-in-ailesine-silahli-tehdit-evlat-acisi-bitmedi-simdi-de-ikiz-kar",
-      "baslik": "Atlas'ın ailesine silahlı tehdit! Evlat acısı bitmedi, şimdi de ikiz kardeşi hedefte",
-      "tarih": "2026-12-15T23:36:57+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
