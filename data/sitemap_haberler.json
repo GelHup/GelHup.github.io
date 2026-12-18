@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-18T09:36:16.309913+00:00",
+  "guncelleme": "2026-12-18T11:27:44.002342+00:00",
   "toplam": 582,
   "haberler": [
+    {
+      "slug": "tdt-aksakallar-konseyi-baskani-binali-yildirim-eylem-planlarini-cok-di",
+      "baslik": "TDT Aksakallar Konseyi Başkanı Binali Yıldırım: Eylem planlarını çok disiplinli bir şekilde uygulamaya geçirmeliyiz",
+      "tarih": "2026-12-18T11:08:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakanliktan-yeni-yil-oncesi-siki-denetim-marketlere-asgari-ucret-uyari",
+      "baslik": "Bakanlıktan yeni yıl öncesi sıkı denetim: Marketlere asgari ücret uyarısı! Haksız fiyat artışlarına geçit yok",
+      "tarih": "2026-12-18T11:09:14+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "doa-ile-vatandasa-840-milyon-tl-odendi-i-ade-noktalarinin-sayisi-5-kat",
+      "baslik": "DOA ile vatandaşa 840 milyon TL ödendi: İade noktalarının sayısı 5 katına çıkarılacak: İşte 2027 hedefleri...",
+      "tarih": "2026-12-18T10:46:06+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "milyonlarca-haneyi-ilgilendiriyor-bakan-bayraktar-acikladi-dogal-gaz-f",
+      "baslik": "Milyonlarca haneyi ilgilendiriyor! Bakan Bayraktar açıkladı: Doğal gaz faturalarında yüzde 69 destek! 605 milyar liralık kaynak ayrıldı",
+      "tarih": "2026-12-18T10:25:09+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kasimpasa-teknik-direktoru-schreuder-in-aci-kaybi",
+      "baslik": "Kasımpaşa teknik direktörü Schreuder'in acı kaybı!",
+      "tarih": "2026-12-18T09:52:43+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-den-alfred-schreuder-icin-bassagligi-mesaji",
+      "baslik": "Fenerbahçe'den Alfred Schreuder için başsağlığı mesajı!",
+      "tarih": "2026-12-18T11:12:54+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "samsunspor-gaziantep-fk-macinin-hazirliklarini-surdurdu",
+      "baslik": "Samsunspor, Gaziantep FK maçının hazırlıklarını sürdürdü",
+      "tarih": "2026-12-18T11:13:27+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kiyafetine-yag-dokulen-hemen-tuzluga-kosuyor-oysa-yapilan-deney-baska-",
+      "baslik": "Kıyafetine yağ dökülen hemen tuzluğa koşuyor: Oysa yapılan deney başka bir sonuç verdi",
+      "tarih": "2026-12-18T11:18:10+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "doa-sistemiyle-6-ayda-yaklasik-1-milyar-200-milyon-ambalaj-toplandi",
+      "baslik": "DOA sistemiyle 6 ayda yaklaşık 1 milyar 200 milyon ambalaj toplandı",
+      "tarih": "2026-12-18T10:49:27+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "milli-savunma-bakanligi-paylasti-turk-pilotu-eurofighter-ile-ikinci-uc",
+      "baslik": "Milli Savunma Bakanlığı paylaştı! Türk pilotu Eurofighter ile ikinci uçuşu tamamlandı",
+      "tarih": "2026-12-18T10:36:01+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "g20-mutfagi",
       "baslik": "G20 “MUTFAĞI”",
@@ -1741,66 +1801,6 @@
       "baslik": "Aydın’da 33 düzensiz göçmen yakalandı: 1 kişi tutuklandı!",
       "tarih": "2026-12-16T15:17:39+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-tekin-kuzey-makedonya-basbakan-yardimcisi-sali-ile-gorustu",
-      "baslik": "Bakan Tekin, Kuzey Makedonya Başbakan Yardımcısı Sali ile görüştü!",
-      "tarih": "2026-12-16T13:23:02+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakanlik-sahadaki-calismalari-hakkinda-kadin-gazetecileri-bilgilendird",
-      "baslik": "Bakanlık, sahadaki çalışmaları hakkında kadın gazetecileri bilgilendirdi!",
-      "tarih": "2026-12-16T12:30:05+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "saglik-bakanligi-binlerce-personel-alacak-i-ste-detaylar",
-      "baslik": "Sağlık Bakanlığı binlerce personel alacak! İşte detaylar...",
-      "tarih": "2026-12-16T13:31:00+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tcmb-baskani-karahan-dan-bankacilik-sektoruyle-2027-zirvesi",
-      "baslik": "TCMB Başkanı Karahan'dan bankacılık sektörüyle 2027 zirvesi",
-      "tarih": "2026-12-16T12:40:21+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "mhk-fifa-kokarti-takmaya-hak-kazanan-hakemleri-acikladi",
-      "baslik": "MHK FIFA kokartı takmaya hak kazanan hakemleri açıkladı",
-      "tarih": "2026-12-16T13:32:29+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "arsenal-hollandali-sag-bekinin-sozlesmesini-uzatti",
-      "baslik": "Arsenal, Hollandalı sağ bekinin sözleşmesini uzattı",
-      "tarih": "2026-12-16T13:02:51+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "burak-yilmaz-dan-ligde-9-macta-9-puan",
-      "baslik": "Burak Yılmaz'dan, ligde 9 maçta 9 puan",
-      "tarih": "2026-12-16T13:01:38+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bakan-bak-dunya-sampiyonu-milli-yuzucu-emre-sakci-yi-kabul-etti",
-      "baslik": "Bakan Bak, dünya şampiyonu milli yüzücü Emre Sakçı'yı kabul etti",
-      "tarih": "2026-12-16T12:59:39+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "burak-yilmaz-in-ardindan-2-veda-daha",
-      "baslik": "Burak Yılmaz'ın ardından 2 veda daha",
-      "tarih": "2026-12-16T12:55:56+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-tarfin-in-euroleague-de-rakibi-maccabi-tel-aviv",
-      "baslik": "Fenerbahçe Tarfin'in EuroLeague'de rakibi Maccabi Tel Aviv",
-      "tarih": "2026-12-16T13:16:51+00:00",
-      "kategori": "Spor"
     }
   ]
 }
