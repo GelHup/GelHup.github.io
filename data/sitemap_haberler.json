@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-19T01:44:19.579666+00:00",
+  "guncelleme": "2026-12-19T03:29:01.242362+00:00",
   "toplam": 590,
   "haberler": [
+    {
+      "slug": "cin-yaogan-sinifi-yer-gozlem-uydusunu-firlatti",
+      "baslik": "Çin, 'Yaogan' sınıfı yer gözlem uydusunu fırlattı",
+      "tarih": "2026-12-19T01:51:32+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "eskisehir-de-supheli-olum-evde-cansiz-bedeni-bulundu",
+      "baslik": "Eskişehir'de şüpheli ölüm: Evde cansız bedeni bulundu",
+      "tarih": "2026-12-19T03:01:20+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dorukhan-buyukisik-davasinda-gelisme-devam-eden-yargilamada-8-saniga-t",
+      "baslik": "Dorukhan Büyükışık davasında gelişme: Devam eden yargılamada 8 sanığa tahliye",
+      "tarih": "2026-12-19T02:08:57+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "sumeyye-erdogan-bayraktar-dan-kadin-girisimcilere-guclu-destek-mesaji",
+      "baslik": "Sümeyye Erdoğan Bayraktar'dan kadın girişimcilere güçlü destek mesajı",
+      "tarih": "2026-12-18T15:05:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-afyonkarahisar-belediye-baskani-burcu-koksal-i-kabul-et",
+      "baslik": "Başkan Erdoğan Afyonkarahisar Belediye Başkanı Burcu Köksal'ı kabul etti",
+      "tarih": "2026-12-18T14:33:47+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dolmabahce-de-i-zmir-masasi-baskan-erdogan-i-zmir-koordinasyon-toplant",
+      "baslik": "Dolmabahçe'de İzmir masası! Başkan Erdoğan İzmir Koordinasyon Toplantısı'na katıldı",
+      "tarih": "2026-12-18T13:10:24+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "msb-isci-alimi-kura-sonuclari-nereden-sorgulanir-i-ste-sonuc-ekrani",
+      "baslik": "MSB işçi alımı kura sonuçları nereden sorgulanır? İşte sonuç ekranı",
+      "tarih": "2026-12-18T12:56:09+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-ciftci-den-guvenlik-ve-goc-yonetimi-mesaji-yurt-disindan-getiril",
+      "baslik": "Bakan Çiftçi'den güvenlik ve göç yönetimi mesajı: Yurt dışından getirilen aranan kişi sayısı 895'e ulaştı",
+      "tarih": "2026-12-18T12:52:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ab-de-made-in-eu-cikmazi-ankara-nin-diplomasi-hamlesi-dengeleri-degist",
+      "baslik": "AB'de \"Made in EU\" çıkmazı! Ankara'nın diplomasi hamlesi dengeleri değiştirdi",
+      "tarih": "2026-12-18T12:47:19+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "feto-nun-sosyal-medya-agi-desifre-oldu-milliyetci-kimlikli-ve-magazin-",
+      "baslik": "FETÖ'nün sosyal medya ağı deşifre oldu! Milliyetçi kimlikli ve magazin temalı hesaplar kullanılmış",
+      "tarih": "2026-12-18T12:29:53+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "tokat-ta-yasa-disi-bahis-operasyonu-30-kisi-tutuklandi",
       "baslik": "Tokat’ta yasa dışı bahis operasyonu: 30 kişi tutuklandı!",
@@ -1741,66 +1801,6 @@
       "baslik": "Fenerbahçe ile Kasımpaşa ligde 47. randevuda!",
       "tarih": "2026-12-17T06:50:31+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "turkiye-nin-kredi-notu-icin-kritik-takvim-2027-de-gozler-bu-4-tarihte",
-      "baslik": "Türkiye'nin kredi notu için kritik takvim: 2027'de gözler bu 4 tarihte",
-      "tarih": "2026-12-17T06:36:44+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "teb-den-yapay-zek-destekli-akilli-yardimci-teb-ay",
-      "baslik": "TEB’den yapay zekâ destekli akıllı yardımcı TEB-AY",
-      "tarih": "2026-12-17T06:29:20+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "ecb-ve-boe-nin-faiz-kararlari-bekleniyor",
-      "baslik": "ECB ve BoE'nin faiz kararları bekleniyor",
-      "tarih": "2026-12-17T06:12:49+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "abd-petrol-stoklari-belli-oldu-2-1-milyon-varil-azaldi",
-      "baslik": "ABD petrol stokları belli oldu: 2,1 milyon varil azaldı",
-      "tarih": "2026-12-17T05:58:44+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "i-ndirim-kampanyalari-mercek-altinda-reklam-kurulu-ndan-47-milyon-tl-y",
-      "baslik": "İndirim kampanyaları mercek altında: Reklam Kurulu'ndan 47 milyon TL'yi aşan ceza",
-      "tarih": "2026-12-17T05:46:36+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "cicek-sogani-ihracatina-kota-ve-yasak-getirildi",
-      "baslik": "Çiçek soğanı ihracatına kota ve yasak getirildi",
-      "tarih": "2026-12-17T05:41:12+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "merkez-bankasi-iki-faiz-oranini-birden-dusurdu-reeskont-ve-avansta-yen",
-      "baslik": "Merkez Bankası iki faiz oranını birden düşürdü! Reeskont ve avansta yeni rakamlar belli oldu",
-      "tarih": "2026-12-17T05:23:32+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "fenerbahce-de-surpriz-isim-11-e-donebilir",
-      "baslik": "Fenerbahçe'de sürpriz isim 11'e dönebilir!",
-      "tarih": "2026-12-17T06:18:44+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-zmir-de-uyusturucu-operasyonu-kilolarca-esrar-ele-gecirildi",
-      "baslik": "İzmir'de uyuşturucu operasyonu! Kilolarca esrar ele geçirildi",
-      "tarih": "2026-12-17T06:28:05+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bolu-da-korkutan-yangin-ahir-alevlere-teslim-oldu-hayvanlar-telef-oldu",
-      "baslik": "Bolu’da korkutan yangın! Ahır alevlere teslim oldu: Hayvanlar telef oldu!",
-      "tarih": "2026-12-17T06:27:56+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
