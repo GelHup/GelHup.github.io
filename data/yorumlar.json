@@ -24819,6 +24819,226 @@
       "durum": "onaylandi",
       "begeni": 0,
       "sahte": true
+    },
+    {
+      "id": "1797693790448620",
+      "haber_slug": "antalya-da-diplomasi-zirvesi-bakan-fidan-buyukelcilere-hitap-etti",
+      "ad": "Elif S.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-19T15:04:35+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448672",
+      "haber_slug": "bakan-guler-terorsuz-turkiye-milli-birlik-ve-beraberligi-guclendirecek",
+      "ad": "Ömer F.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-19T15:11:11+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448416",
+      "haber_slug": "bakan-guler-terorsuz-turkiye-milli-birlik-ve-beraberligi-guclendirecek",
+      "ad": "Fatma K.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-19T16:20:11+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448111",
+      "haber_slug": "bakan-bayraktar-acikladi-enerji-verimliligi-destek-bedelleri-artirildi",
+      "ad": "Merve D.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-19T14:42:29+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448370",
+      "haber_slug": "bakan-bayraktar-acikladi-enerji-verimliligi-destek-bedelleri-artirildi",
+      "ad": "Hasan T.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-19T15:10:29+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448902",
+      "haber_slug": "bakan-bayraktar-acikladi-enerji-verimliligi-destek-bedelleri-artirildi",
+      "ad": "Emre K.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-19T14:02:29+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448435",
+      "haber_slug": "canli-super-lig-de-galatasaray-alanyaspor-maci-i-lk-11-ler-belli-oldu",
+      "ad": "Elif S.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-19T14:48:45+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448645",
+      "haber_slug": "canli-super-lig-de-galatasaray-alanyaspor-maci-i-lk-11-ler-belli-oldu",
+      "ad": "Cansu M.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-19T15:05:45+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448804",
+      "haber_slug": "canli-super-lig-de-galatasaray-alanyaspor-maci-i-lk-11-ler-belli-oldu",
+      "ad": "Hatice G.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-19T16:07:45+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448497",
+      "haber_slug": "basaksehir-ile-erzurumspor-fk-yenisemedi",
+      "ad": "Ayşe B.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-19T15:20:14+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448190",
+      "haber_slug": "basaksehir-ile-erzurumspor-fk-yenisemedi",
+      "ad": "Merve D.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-19T15:21:14+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448570",
+      "haber_slug": "basaksehir-ile-erzurumspor-fk-yenisemedi",
+      "ad": "Ömer F.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-19T15:30:14+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448420",
+      "haber_slug": "kayserispor-a-zirve-yarisinda-boluspor-celmesi",
+      "ad": "Murat E.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-19T17:01:30+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448742",
+      "haber_slug": "kayserispor-a-zirve-yarisinda-boluspor-celmesi",
+      "ad": "Murat E.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-19T16:42:30+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448460",
+      "haber_slug": "kayserispor-a-zirve-yarisinda-boluspor-celmesi",
+      "ad": "Ömer F.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-19T16:12:30+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448453",
+      "haber_slug": "esenler-erokspor-bandirmaspor-u-ezdi-gecti",
+      "ad": "Ömer F.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-19T15:36:51+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448624",
+      "haber_slug": "esenler-erokspor-bandirmaspor-u-ezdi-gecti",
+      "ad": "Merve D.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-19T16:06:51+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448165",
+      "haber_slug": "esenler-erokspor-bandirmaspor-u-ezdi-gecti",
+      "ad": "Emre K.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-19T15:41:51+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448113",
+      "haber_slug": "i-lhan-palut-boyle-uc-puanlarin-degeri-onumuzdeki-periyotlarda-anlasil",
+      "ad": "Büşra N.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-19T14:39:20+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448384",
+      "haber_slug": "mustafa-dalci-hic-hak-etmedigimiz-bir-maglubiyet",
+      "ad": "Ayşe B.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-19T14:46:54+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448330",
+      "haber_slug": "mustafa-dalci-hic-hak-etmedigimiz-bir-maglubiyet",
+      "ad": "Mustafa Ş.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-19T13:31:54+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797693790448217",
+      "haber_slug": "aliaga-petkimspor-karsiyaka-yi-maglup-etti",
+      "ad": "Ali R.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-19T16:53:32+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
     }
   ]
 }
