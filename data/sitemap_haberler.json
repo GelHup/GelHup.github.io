@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-19T16:24:37.969881+00:00",
-  "toplam": 597,
+  "guncelleme": "2026-12-19T18:23:56.873884+00:00",
+  "toplam": 598,
   "haberler": [
+    {
+      "slug": "i-zmir-de-baskan-erdogan-heyecani-ak-partili-i-nan-efelerin-efesi-geli",
+      "baslik": "İzmir'de Başkan Erdoğan heyecanı! AK Partili İnan: \"Efelerin Efesi geliyor\"",
+      "tarih": "2026-12-19T17:33:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bodrum-fk-fatih-karagumruk-deplasmaninda-geri-dondu",
+      "baslik": "Bodrum FK, Fatih Karagümrük deplasmanında geri döndü!",
+      "tarih": "2026-12-19T17:57:03+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-da-roland-sallai-soku-gaziantep-fk-macinda-yok",
+      "baslik": "Galatasaray’da Roland Sallai şoku! Gaziantep FK maçında yok",
+      "tarih": "2026-12-19T17:33:48+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hul-city-manchester-city-e-maglup",
+      "baslik": "Hul City, Manchester City’e mağlup!",
+      "tarih": "2026-12-19T17:17:34+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "yukatel-denizli-basket-pizzabulls-bordo-bandirma-yi-uzatmada-gecti",
+      "baslik": "Yukatel Denizli Basket, Pizzabulls Bordo Bandırma'yı uzatmada geçti!",
+      "tarih": "2026-12-19T17:43:03+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "son-dakika-galatasaray-evinde-galibiyeti-kacirdi-alanyaspor-89-da-puan",
+      "baslik": "Son dakika: Galatasaray evinde galibiyeti kaçırdı! Alanyaspor 89'da puanı kaptı",
+      "tarih": "2026-12-19T14:20:45+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ali-camli-kayserispor-allah-in-izniyle-sampiyon-olacak",
+      "baslik": "Ali Çamlı: Kayserispor, Allah'ın izniyle şampiyon olacak!",
+      "tarih": "2026-12-19T17:06:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "atila-gerin-buyuk-bir-kredi-kacirdik",
+      "baslik": "Atila Gerin: Büyük bir kredi kaçırdık!",
+      "tarih": "2026-12-19T16:23:03+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "zonguldak-ta-1-kisinin-oldugu-caddede-tehlike-suruyor-3-katli-bina-egi",
+      "baslik": "Zonguldak’ta 1 kişinin öldüğü caddede tehlike sürüyor: 3 katlı bina eğildi!",
+      "tarih": "2026-12-19T16:42:19+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-srail-basini-duyurdu-trump-ile-eisenkot-arasinda-gizli-orta-dogu-pla",
+      "baslik": "İsrail basını duyurdu! Trump ile Eisenkot arasında gizli Orta Doğu planı",
+      "tarih": "2026-12-19T16:18:27+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "bakan-goktas-aile-ve-nufus-10-yili-nda-da-guclu-aile-guclu-turkiye-diy",
       "baslik": "Bakan Göktaş: Aile ve Nüfus 10 Yılı'nda da 'güçlü aile, güçlü Türkiye' diyeceğiz",
@@ -1741,66 +1801,6 @@
       "baslik": "Ankara'da silahlı saldırı: 1'i ağır 2 yaralı!",
       "tarih": "2026-12-17T20:51:35+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "t-c-kastamonu-i-cra-dai-resi",
-      "baslik": "T.C. KASTAMONU İCRA DAİRESİ",
-      "tarih": "2026-12-17T21:19:59+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "emi-rdag-sulh-hukuk-mahkemesi-nden",
-      "baslik": "EMİRDAĞ SULH HUKUK MAHKEMESİNDEN",
-      "tarih": "2026-12-17T21:17:52+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "t-c-hopa-1-asli-ye-ceza-mahkemesi",
-      "baslik": "T.C. HOPA 1. ASLİYE CEZA MAHKEMESİ",
-      "tarih": "2026-12-17T21:15:46+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "t-c-i-zmi-r-50-asli-ye-ceza-mahkemesi-nden",
-      "baslik": "T.C. İZMİR 50. ASLİYE CEZA MAHKEMESİNDEN",
-      "tarih": "2026-12-17T21:14:06+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "endustri-yel-nem-alma-ci-hazi-alimi",
-      "baslik": "ENDÜSTRİYEL NEM ALMA CİHAZI ALIMI",
-      "tarih": "2026-12-17T21:12:32+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "t-c-ankara-bati-8-ai-le-mahkemesi-nden",
-      "baslik": "T.C. ANKARA BATI 8. AİLE MAHKEMESİNDEN",
-      "tarih": "2026-12-17T21:09:50+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "t-c-sakarya-2-i-cra-dai-resi",
-      "baslik": "T.C. SAKARYA 2. İCRA DAİRESİ",
-      "tarih": "2026-12-17T21:08:29+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "t-c-di-yarbakir-4-sulh-hukuk-mahkemesi-nden-baskanligindan",
-      "baslik": "T.C. DİYARBAKIR 4. SULH HUKUK MAHKEMESİNDEN / BAŞKANLIĞINDAN",
-      "tarih": "2026-12-17T21:06:13+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "t-c-antalya-18-sulh-hukuk-mahkemesi-nden",
-      "baslik": "T.C. ANTALYA 18. SULH HUKUK MAHKEMESİNDEN",
-      "tarih": "2026-12-17T21:04:48+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "t-c-geli-bolu-2-asli-ye-hukuk-mahkemesi",
-      "baslik": "T.C. GELİBOLU 2. ASLİYE HUKUK MAHKEMESİ",
-      "tarih": "2026-12-17T21:02:34+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
