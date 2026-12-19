@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-19T18:23:56.873884+00:00",
+  "guncelleme": "2026-12-19T19:26:52.462646+00:00",
   "toplam": 598,
   "haberler": [
+    {
+      "slug": "i-cisleri-bakanligi-vatandaslarimizin-guvenli-yuvalarina-erisimini-sag",
+      "baslik": "İçişleri Bakanlığı: Vatandaşlarımızın güvenli yuvalarına erişimini sağlıyoruz",
+      "tarih": "2026-12-19T18:57:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-guler-den-erzincan-3-uncu-ordu-komutanligi-na-ziyareti",
+      "baslik": "Bakan Güler'den Erzincan 3’üncü Ordu Komutanlığı'na ziyareti",
+      "tarih": "2026-12-19T18:46:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "okan-buruk-tan-elestirilere-cevap-sane-disinda-hucum-oyuncumuz-yoktu",
+      "baslik": "Okan Buruk’tan eleştirilere cevap! ‘Sane dışında hücum oyuncumuz yoktu’",
+      "tarih": "2026-12-19T18:52:49+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ismail-jakobs-tan-olay-sozler-sanssizlik-ve-aptallik",
+      "baslik": "Ismail Jakobs’tan olay sözler! ‘Şanssızlık ve aptallık’",
+      "tarih": "2026-12-19T18:42:44+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ugurcan-cakir-sampiyon-olmak-istiyoruz",
+      "baslik": "Uğurcan Çakır: Şampiyon olmak istiyoruz!",
+      "tarih": "2026-12-19T18:40:18+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "lucas-torreira-sinirle-soylemek-cok-guc",
+      "baslik": "Lucas Torreira: Sinirle söylemek çok güç!",
+      "tarih": "2026-12-19T18:35:43+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sefer-yilmaz-bodrum-fk-yi-super-lig-e-cikarmak-istiyoruz",
+      "baslik": "Sefer Yılmaz: Bodrum FK’yı Süper Lig’e çıkarmak istiyoruz!",
+      "tarih": "2026-12-19T19:09:38+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ugur-ucar-her-maca-ayri-bir-plan-belirliyoruz",
+      "baslik": "Uğur Uçar: Her maça ayrı bir plan belirliyoruz!",
+      "tarih": "2026-12-19T19:05:32+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nevsehir-de-1-ton-220-litre-kacak-icki-ele-gecirildi",
+      "baslik": "Nevşehir’de 1 ton 220 litre kaçak içki ele geçirildi!",
+      "tarih": "2026-12-19T18:34:47+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sayisal-loto-sonuclari-aciklandi-mp-ile-19-aralik-2026-cilgin-sayisal-",
+      "baslik": "Sayısal Loto sonuçları açıklandı! MP ile 19 Aralık 2026 Çılgın Sayısal Loto çekiliş sonuçları",
+      "tarih": "2026-12-19T18:30:16+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "i-zmir-de-baskan-erdogan-heyecani-ak-partili-i-nan-efelerin-efesi-geli",
       "baslik": "İzmir'de Başkan Erdoğan heyecanı! AK Partili İnan: \"Efelerin Efesi geliyor\"",
@@ -1741,66 +1801,6 @@
       "baslik": "ABD Kongresi'nde tarihi oylama! Trump'ın \"Epstein vetosu\" ezici çoğunlukla aşıldı",
       "tarih": "2026-12-17T16:47:28+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "thomas-reis-kirmizi-kart-gordu",
-      "baslik": "Thomas Reis kırmızı kart gördü",
-      "tarih": "2026-12-17T22:44:06+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "tim-jabol-folcarelli-7-sirada-bitirmeyi-basardik-mutluyuz",
-      "baslik": "Tim Jabol-Folcarelli: \"7. sırada bitirmeyi başardık, mutluyuz\"",
-      "tarih": "2026-12-17T22:41:51+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "thomas-reis-fenerbahce-macindaki-hatayi-yaptik",
-      "baslik": "Thomas Reis: \"Fenerbahçe maçındaki hatayı yaptık\"",
-      "tarih": "2026-12-17T22:38:28+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-tarfin-den-euroleague-de-dev-seri",
-      "baslik": "Fenerbahçe Tarfin'den EuroLeague'de dev seri",
-      "tarih": "2026-12-17T22:33:04+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "eczacibasi-2027-cev-sampiyonlar-ligi-nde-3-te-3-yapti",
-      "baslik": "Eczacıbaşı 2027 CEV Şampiyonlar Ligi'nde 3'te 3 yaptı",
-      "tarih": "2026-12-17T20:07:08+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-kizilyildiz-a-kaybetti-firtina-maglubiyete-ragmen-ilk-8-de",
-      "baslik": "Trabzonspor, Kızılyıldız’a kaybetti! Fırtına, mağlubiyete rağmen ilk 8’de bitirdi...",
-      "tarih": "2026-12-17T17:12:43+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kutahya-da-kontrolden-cikan-tir-devrildi-1-yarali",
-      "baslik": "Kütahya'da kontrolden çıkan tır devrildi: 1 yaralı",
-      "tarih": "2026-12-17T22:26:32+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kirikkale-de-bicakli-kavga-2-yarali",
-      "baslik": "Kırıkkale’de bıçaklı kavga: 2 yaralı!",
-      "tarih": "2026-12-17T22:08:50+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yol-coktu-kamyon-icine-dustu",
-      "baslik": "Yol çöktü, kamyon içine düştü",
-      "tarih": "2026-12-17T21:02:23+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ankara-da-silahli-saldiri-1-i-agir-2-yarali",
-      "baslik": "Ankara'da silahlı saldırı: 1'i ağır 2 yaralı!",
-      "tarih": "2026-12-17T20:51:35+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
