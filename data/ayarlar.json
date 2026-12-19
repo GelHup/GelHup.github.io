@@ -69,9 +69,9 @@
     "maks_toplam_haber": 1000,
     "kat_max_haber": 100,
     "sahte_yorum_aktif": true,
-    "son_cekme": "2026-12-19T11:21:36.015960+00:00",
+    "son_cekme": "2026-12-19T12:29:34.656883+00:00",
     "son_eklenen": 10,
-    "toplam_haber": 1255,
+    "toplam_haber": 1265,
     "groq_secrets_eklendi": true,
     "groq_api_keyler": [],
     "rss_kaynaklar": [
