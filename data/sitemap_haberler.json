@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-19T09:27:34.544902+00:00",
+  "guncelleme": "2026-12-19T11:21:36.016581+00:00",
   "toplam": 597,
   "haberler": [
+    {
+      "slug": "bakan-goktas-tan-mahmut-tanal-a-tepki-yurt-disinda-7-milyon-turk-vatan",
+      "baslik": "Bakan Göktaş’tan Mahmut Tanal’a tepki: Yurt dışında 7 milyon Türk vatandaşı bu ülkeyi sizin kadar seviyor",
+      "tarih": "2026-12-19T10:08:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "basortulu-hakimlerin-reddi-talebinde-bulunan-avukata-verilen-beraat-ka",
+      "baslik": "Başörtülü hakimlerin reddi talebinde bulunan avukata verilen beraat kararının gerekçesi açıklandı",
+      "tarih": "2026-12-19T09:45:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "cezaevlerinde-sigara-birakma-poliklinigi-donemi-hukumlu-ve-tutuklulara",
+      "baslik": "Cezaevlerinde sigara bırakma polikliniği dönemi: Hükümlü ve tutuklulara uzman hekim desteği",
+      "tarih": "2026-12-19T09:43:36+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-ciftci-i-stanbul-da-sivil-toplum-kuruluslari-goc-i-stisare-topla",
+      "baslik": "Bakan Çiftçi, İstanbul'da Sivil Toplum Kuruluşları Göç İstişare Toplantısında konuştu",
+      "tarih": "2026-12-19T09:42:01+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-mhp-lideri-devlet-bahceli-15-inci-olagan-buyuk-kongremiz-7",
+      "baslik": "SON DAKİKA... MHP lideri Devlet Bahçeli: 15'inci olağan büyük kongremiz 7 Şubat'ta yapılacak",
+      "tarih": "2026-12-19T09:39:58+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tijana-boskovic-belirledigimiz-tum-hedeflere-ulastigimizi-dusunuyorum",
+      "baslik": "Tijana Boskovic: Belirlediğimiz tüm hedeflere ulaştığımızı düşünüyorum",
+      "tarih": "2026-12-19T09:56:41+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-den-16-haftada-20-puan-kaybi",
+      "baslik": "Fenerbahçe'den 16 haftada 20 puan kaybı",
+      "tarih": "2026-12-19T09:52:37+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "bursaspor-41-atti-14-yedi",
+      "baslik": "Bursaspor \"41 attı, 14 yedi\"",
+      "tarih": "2026-12-19T09:50:42+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "goztepe-ligde-ilk-devreye-huzunlu-veda-etti",
+      "baslik": "Göztepe ligde ilk devreye hüzünlü veda etti",
+      "tarih": "2026-12-19T09:47:51+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-efsane-isimle-yollarini-ayirdi",
+      "baslik": "Galatasaray efsane isimle yollarını ayırdı",
+      "tarih": "2026-12-19T09:15:18+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "bakan-ersoy-duyurdu-555-yillik-sanat-hazinesi-dijital-dunyaya-acildi-f",
       "baslik": "Bakan Ersoy duyurdu! 555 yıllık sanat hazinesi dijital dünyaya açıldı: Fatih ve Kanuni'nin tuğraları da var!",
@@ -1741,66 +1801,6 @@
       "baslik": "Şırnak’ta uyuşturucu operasyonu: 20 gözaltı!",
       "tarih": "2026-12-17T14:54:42+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "tbmm-baskani-kurtulmus-gannusi-ye-muebbet-cezasinin-onanmasini-buyuk-b",
-      "baslik": "TBMM Başkanı Kurtulmuş: Gannuşi'ye müebbet cezasının onanmasını büyük bir üzüntüyle karşılıyorum",
-      "tarih": "2026-12-17T13:37:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ak-partili-mustafa-elitas-tan-secim-aciklamasi-secim-atmosferine-girmi",
-      "baslik": "AK Partili Mustafa Elitaş'tan seçim açıklaması: Seçim atmosferine girmiş durumdayız",
-      "tarih": "2026-12-17T13:32:58+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ak-parti-sozcusu-omer-celik-gannusi-ve-arkadaslarina-verilen-cezalar-h",
-      "baslik": "AK Parti Sözcüsü Ömer Çelik: Gannuşi ve arkadaşlarına verilen cezalar hukuk kavramlarıyla bağdaşmıyor",
-      "tarih": "2026-12-17T12:17:36+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-skandal-made-in-europe-duzenlemesi-icin-ap-den-karar-ankar",
-      "baslik": "SON DAKİKA | Skandal 'Made in Europe' düzenlemesi için AP'den karar: Ankara'dan misilleme hazırlığı",
-      "tarih": "2026-12-17T11:29:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-fidan-kuzey-makedonya-basbakan-yardimcisi-sali-ile-gorustu",
-      "baslik": "Bakan Fidan, Kuzey Makedonya Başbakan Yardımcısı Sali ile görüştü!",
-      "tarih": "2026-12-17T11:24:53+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turizm-ve-sinema-sektorunde-yeni-donem-filmler-dijital-platformlara-he",
-      "baslik": "Turizm ve sinema sektöründe yeni dönem: Filmler dijital platformlara hemen gelemeyecek! 5 ve 6 ay şartı",
-      "tarih": "2026-12-17T13:10:27+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "muhendis-avukat-mimar-ve-tekniker-alinacak-bakanliktan-498-kisilik-ali",
-      "baslik": "Mühendis, avukat, mimar ve tekniker alınacak! Bakanlıktan 498 kişilik alım",
-      "tarih": "2026-12-17T12:38:30+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "galatasaray-alanyaspor-macinin-hazirliklarini-surdurdu",
-      "baslik": "Galatasaray, Alanyaspor maçının hazırlıklarını sürdürdü",
-      "tarih": "2026-12-17T12:18:59+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-caykur-rizespor-mesaisinde",
-      "baslik": "Beşiktaş, Çaykur Rizespor mesaisinde!",
-      "tarih": "2026-12-17T12:03:02+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "cagdas-atan-i-lk-ic-saha-macini-kazanmak-istiyoruz",
-      "baslik": "Çağdaş Atan: İlk iç saha maçını kazanmak istiyoruz",
-      "tarih": "2026-12-17T12:25:03+00:00",
-      "kategori": "Spor"
     }
   ]
 }
