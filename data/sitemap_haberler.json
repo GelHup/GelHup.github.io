@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-19T19:26:52.462646+00:00",
+  "guncelleme": "2026-12-19T21:20:39.899102+00:00",
   "toplam": 598,
   "haberler": [
+    {
+      "slug": "trabzonspor-dan-danilo-surprizi",
+      "baslik": "Trabzonspor’dan Danilo sürprizi!",
+      "tarih": "2026-12-19T20:48:58+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ivan-cedric-galatasaray-a-attigi-golu-anlatti",
+      "baslik": "Ivan Cedric, Galatasaray'a attığı golü anlattı!",
+      "tarih": "2026-12-19T20:03:38+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "borussia-dortmund-rb-leipzig-e-maglup",
+      "baslik": "Borussia Dortmund, RB Leipzig’e mağlup!",
+      "tarih": "2026-12-19T19:29:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "liverpool-tottenham-i-83-te-yikti",
+      "baslik": "Liverpool, Tottenham’ı 83’te yıktı!",
+      "tarih": "2026-12-19T19:27:17+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mugla-deprem-son-dakika-mugla-da-deprem-mi-oldu-kac-siddetinde-afad-du",
+      "baslik": "Muğla deprem son dakika! Muğla'da deprem mi oldu, kaç şiddetinde? AFAD duyurdu!",
+      "tarih": "2026-12-19T20:55:14+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "arnavutkoy-de-akilalmaz-olay-silahli-saldirida-yaralandi-araciyla-kilo",
+      "baslik": "Arnavutköy’de akılalmaz olay: Silahlı saldırıda yaralandı, aracıyla kilometrelerce kaçtı!",
+      "tarih": "2026-12-19T20:46:43+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "batman-merkezli-12-ilde-yasa-disi-bahis-operasyonu-50-tutuklama",
+      "baslik": "Batman merkezli 12 ilde yasa dışı bahis operasyonu: 50 tutuklama!",
+      "tarih": "2026-12-19T19:45:11+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "hakkari-de-4-cuval-uyusturucu-ele-gecirildi",
+      "baslik": "Hakkari'de 4 çuval uyuşturucu ele geçirildi",
+      "tarih": "2026-12-19T18:16:27+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sanliurfa-da-tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-7-yarali",
+      "baslik": "Şanlıurfa’da tarım işçilerini taşıyan minibüs devrildi: 1 ölü 7 yaralı",
+      "tarih": "2026-12-19T18:19:36+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "nevsehir-de-feci-kaza-i-ki-aracin-carptigi-ali-osman-boldan-hayatini-k",
+      "baslik": "Nevşehir’de feci kaza! İki aracın çarptığı Ali Osman Boldan hayatını kaybetti",
+      "tarih": "2026-12-19T18:27:44+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "i-cisleri-bakanligi-vatandaslarimizin-guvenli-yuvalarina-erisimini-sag",
       "baslik": "İçişleri Bakanlığı: Vatandaşlarımızın güvenli yuvalarına erişimini sağlıyoruz",
@@ -1741,66 +1801,6 @@
       "baslik": "TBMM Genel Kurulu'nda 2027 Bütçe Kanunu Teklifi'nin 8. maddesi kabul edildi",
       "tarih": "2026-12-17T21:20:50+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "uefa-konferans-ligi-nde-toplu-sonuclar",
-      "baslik": "UEFA Konferans Ligi'nde toplu sonuçlar",
-      "tarih": "2026-12-17T23:38:00+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "albert-riera-bugun-oyuncularimizin-oz-guveni-sayesinde-kazandik",
-      "baslik": "Albert Riera: \"Bugün oyuncularımızın öz güveni sayesinde kazandık\"",
-      "tarih": "2026-12-17T23:36:07+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "amasya-da-tehdit-ve-santaj-operasyonu-3-tutuklama",
-      "baslik": "Amasya'da tehdit ve şantaj operasyonu: 3 tutuklama",
-      "tarih": "2026-12-18T00:22:59+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "mugla-da-kamyonet-ile-otomobil-carpisti-1-olu-1-yarali",
-      "baslik": "Muğla’da kamyonet ile otomobil çarpıştı: 1 ölü, 1 yaralı",
-      "tarih": "2026-12-18T00:04:55+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "corum-da-5-katli-apartmanda-yangin",
-      "baslik": "Çorum’da 5 katlı apartmanda yangın",
-      "tarih": "2026-12-18T00:02:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "malatya-daki-konteyner-kentte-yagmaya-6-tutuklama",
-      "baslik": "Malatya'daki konteyner kentte yağmaya 6 tutuklama",
-      "tarih": "2026-12-17T23:56:34+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-ran-disisleri-bakani-abd-yaptirimlari-artirdigi-olcude-muzakere-sart",
-      "baslik": "İran Dışişleri Bakanı: ABD yaptırımları artırdığı ölçüde müzakere şartları ağırlaşacak",
-      "tarih": "2026-12-17T20:37:07+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ngiltere-basbakani-burnham-dan-lordlar-kamarasi-ni-kaldirma-plani",
-      "baslik": "İngiltere Başbakanı Burnham'dan Lordlar Kamarası'nı kaldırma planı",
-      "tarih": "2026-12-17T19:38:11+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "pezeskiyan-dan-komsu-ulkelere-bolgesel-isbirligi-cagrisi-i-ran-i-belir",
-      "baslik": "Pezeşkiyan'dan komşu ülkelere bölgesel işbirliği çağrısı: İran'ı belirsizlik ortamından kurtaracağız",
-      "tarih": "2026-12-17T17:12:51+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "abd-kongresi-nde-tarihi-oylama-trump-in-epstein-vetosu-ezici-cogunlukl",
-      "baslik": "ABD Kongresi'nde tarihi oylama! Trump'ın \"Epstein vetosu\" ezici çoğunlukla aşıldı",
-      "tarih": "2026-12-17T16:47:28+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
