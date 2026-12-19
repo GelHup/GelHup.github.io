@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-19T07:39:05.911251+00:00",
+  "guncelleme": "2026-12-19T09:27:34.544902+00:00",
   "toplam": 597,
   "haberler": [
+    {
+      "slug": "bakan-ersoy-duyurdu-555-yillik-sanat-hazinesi-dijital-dunyaya-acildi-f",
+      "baslik": "Bakan Ersoy duyurdu! 555 yıllık sanat hazinesi dijital dünyaya açıldı: Fatih ve Kanuni'nin tuğraları da var!",
+      "tarih": "2026-12-19T08:38:13+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-zmir-buyuksehir-belediye-baskani-cemil-tugay-a-haber-de-mujdeleri-si",
+      "baslik": "İzmir Büyükşehir Belediye Başkanı Cemil Tugay A Haber'de! Müjdeleri sıraladı: Körfez'de 2 yıl içinde koku kalmayacak",
+      "tarih": "2026-12-19T08:03:59+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-duyurdu-turkiye-ye-250-milyon-dolarlik-yesil-sanayi-finans",
+      "baslik": "Bakan Kacır duyurdu! Türkiye'ye 250 milyon dolarlık yeşil sanayi finansmanı",
+      "tarih": "2026-12-19T08:50:19+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-yumakli-duyurdu-kirsal-kalkinmaya-52-milyon-avroluk-destek-ipard",
+      "baslik": "Bakan Yumaklı duyurdu: Kırsal kalkınmaya 52 milyon avroluk destek! IPARD 3 başvuruları başlıyor",
+      "tarih": "2026-12-19T08:27:54+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "i-malat-sanayisinde-teknolojik-donusum-yuksek-teknolojili-girisimlerin",
+      "baslik": "İmalat sanayisinde teknolojik dönüşüm! Yüksek teknolojili girişimlerin payı arttı",
+      "tarih": "2026-12-19T08:24:12+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "haftalik-yuzde-2-17-lik-artis-i-ste-haftanin-en-cok-kazandiran-yatirim",
+      "baslik": "Haftalık yüzde 2,17'lik artış! İşte haftanın en çok kazandıran yatırım araçları...",
+      "tarih": "2026-12-19T08:04:20+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "trump-tan-ticaret-acigini-kapatma-hamlesi-lee-jae-myung-ile-gorusecek",
+      "baslik": "Trump'tan ticaret açığını kapatma hamlesi! Lee Jae Myung ile görüşecek",
+      "tarih": "2026-12-19T08:01:02+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "epdk-dan-dogal-gaz-karari-konutlarda-serbest-tuketici-siniri-degismedi",
+      "baslik": "EPDK'dan doğal gaz kararı! Konutlarda serbest tüketici sınırı değişmedi",
+      "tarih": "2026-12-19T07:53:51+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "muteahhitlere-kademeli-belge-duzenlemesi-ciro-hesaplama-suresi-uzatild",
+      "baslik": "Müteahhitlere kademeli belge düzenlemesi! Ciro hesaplama süresi uzatıldı: İşte yeni şartlar...",
+      "tarih": "2026-12-19T07:46:30+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "demar-derozan-nba-de-en-cok-sayi-atan-oyuncular-listesinde-15-siraya-y",
+      "baslik": "DeMar DeRozan, NBA'de en çok sayı atan oyuncular listesinde 15. sıraya yükseldi",
+      "tarih": "2026-12-19T09:16:47+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "bakan-uraloglu-duyurdu-turistik-dogu-ekspresi-yeniden-yola-cikiyor-i-s",
       "baslik": "Bakan Uraloğlu duyurdu: Turistik Doğu Ekspresi yeniden yola çıkıyor! İşte sefer takvimi...",
@@ -1741,66 +1801,6 @@
       "baslik": "Çağdaş Atan: İlk iç saha maçını kazanmak istiyoruz",
       "tarih": "2026-12-17T12:25:03+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "bankacilik-sektorunun-mevduati-artti",
-      "baslik": "Bankacılık sektörünün mevduatı arttı",
-      "tarih": "2026-12-17T12:19:25+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "yabancilarin-hisse-senedi-alimi-298-milyon-dolari-asti",
-      "baslik": "Yabancıların hisse senedi alımı 298 milyon doları aştı",
-      "tarih": "2026-12-17T11:56:35+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "merkez-bankasi-rezervleri-144-3-milyar-dolara-yukseldi",
-      "baslik": "Merkez Bankası rezervleri 144,3 milyar dolara yükseldi",
-      "tarih": "2026-12-17T11:48:09+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bankacilik-sektorunun-kredi-hacmi-belli-oldu",
-      "baslik": "Bankacılık sektörünün kredi hacmi belli oldu",
-      "tarih": "2026-12-17T11:40:08+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-daki-ka-merkez-den-milyonlari-ilgilendiren-enflasyon-sinyali-tcmb-",
-      "baslik": "SON DAKİKA! Merkez'den milyonları ilgilendiren enflasyon sinyali! TCMB faiz kararı gerekçesini açıkladı",
-      "tarih": "2026-12-17T11:30:12+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "akkuyu-ngs-de-onemli-gelisme-sistem-montaji-tamamlandi",
-      "baslik": "Akkuyu NGS'de önemli gelişme: Sistem montajı tamamlandı",
-      "tarih": "2026-12-17T11:25:54+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "eisenkot-trump-la-gorusup-ayni-gun-donecek-toplantinin-tarihi-ve-saati",
-      "baslik": "Eisenkot Trump’la görüşüp aynı gün dönecek! Toplantının tarihi ve saati açıklandı",
-      "tarih": "2026-12-17T11:04:39+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "carney-nin-20-yillik-dostlugu-basina-dert-oldu-100-dolar-ceza-odedi",
-      "baslik": "Carney’nin 20 yıllık dostluğu başına dert oldu: 100 dolar ceza ödedi",
-      "tarih": "2026-12-17T09:52:56+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "dunya-i-srail-e-rest-cekti-filistin-in-bagimsizligi-icin-bm-de-tarihi-",
-      "baslik": "Dünya İsrail’e rest çekti: Filistin’in bağımsızlığı için BM’de tarihi karar! 163 ülke işgalin son bulmasını istedi",
-      "tarih": "2026-12-17T07:40:14+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "donald-trump-tan-amazon-ve-microsoft-karari-beyaz-saray-super-zeka-mut",
-      "baslik": "Donald Trump'tan Amazon ve Microsoft kararı: Beyaz Saray Süper Zeka Mutabakatı imzalamasına izin verdi",
-      "tarih": "2026-12-17T06:02:00+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
