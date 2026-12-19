@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-19T00:32:58.166344+00:00",
-  "toplam": 586,
+  "guncelleme": "2026-12-19T01:44:19.579666+00:00",
+  "toplam": 590,
   "haberler": [
+    {
+      "slug": "tokat-ta-yasa-disi-bahis-operasyonu-30-kisi-tutuklandi",
+      "baslik": "Tokat’ta yasa dışı bahis operasyonu: 30 kişi tutuklandı!",
+      "tarih": "2026-12-18T19:36:17+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "hindistan-daki-maden-faciasinda-bilanco-agirlasmaya-devam-ediyor-can-k",
+      "baslik": "Hindistan’daki maden faciasında bilanço ağırlaşmaya devam ediyor: Can kaybı 42’ye yükseldi",
+      "tarih": "2026-12-18T14:12:33+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "r4-disisleri-bakanlarindan-ortak-aciklama-diyalogun-surdurulmesinin-on",
+      "baslik": "R4 Dışişleri Bakanlarından ortak açıklama: Diyaloğun sürdürülmesinin önemi yeniden teyit edildi",
+      "tarih": "2026-12-18T14:01:43+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "japonya-aciklarinda-7-2-buyuklugunde-deprem-tsunami-uyarisi-verildi",
+      "baslik": "Japonya açıklarında 7,2 büyüklüğünde deprem: Tsunami uyarısı verildi",
+      "tarih": "2026-12-18T13:27:50+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "son-daki-ka-ab-de-made-in-eu-gorusmeleri-askiya-alindi-turkiye-nin-kar",
+      "baslik": "SON DAKİKA| AB’de ‘Made in EU’ görüşmeleri askıya alındı: Türkiye'nin karşı çıktığı düzenlemede uzlaşma sağlanamadı",
+      "tarih": "2026-12-18T12:22:35+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "eski-itc-baskani-hasan-turan-in-oglu-enes-turan-aracinda-olu-bulundu",
+      "baslik": "Eski ITC Başkanı Hasan Turan'ın oğlu Enes Turan aracında ölü bulundu",
+      "tarih": "2026-12-18T22:04:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "cagla-tugaltay-in-agabeyi-sessizligini-bozdu-26-yil-sonra-atv-haber-e-",
+      "baslik": "Çağla Tuğaltay'ın ağabeyi sessizliğini bozdu! 26 yıl sonra ATV Haber'e konuştu",
+      "tarih": "2026-12-18T20:16:40+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "seccadeyi-yaktigi-anlari-sosyal-medyada-paylasti-i-stanbul-daki-o-sahi",
+      "baslik": "Seccadeyi yaktığı anları sosyal medyada paylaştı! İstanbul'daki o şahıs gözaltında",
+      "tarih": "2026-12-18T18:55:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "milli-savunma-bakani-guler-den-s-400-aciklamasi-elimizden-cikarmak-ist",
+      "baslik": "Milli Savunma Bakanı Güler'den S-400 açıklaması: Elimizden çıkarmak istiyoruz",
+      "tarih": "2026-12-18T15:43:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bayraktar-tb2-si-ha-dan-tarihi-basari-1-5-milyon-saat-gokyuzunde",
+      "baslik": "Bayraktar TB2 SİHA'dan tarihi başarı! 1,5 milyon saat gökyüzünde",
+      "tarih": "2026-12-18T15:23:36+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "bakan-fidan-dan-berlin-de-ortak-diplomasi-vurgusu-avrupa-ve-orta-dogu-",
       "baslik": "Bakan Fidan’dan Berlin’de ortak diplomasi vurgusu: Avrupa ve Orta Doğu birbirinden ayrılamaz",
@@ -1741,66 +1801,6 @@
       "baslik": "Bolu’da korkutan yangın! Ahır alevlere teslim oldu: Hayvanlar telef oldu!",
       "tarih": "2026-12-17T06:27:56+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "turkiye-kuresel-siyasetin-merkezinde",
-      "baslik": "Türkiye küresel siyasetin merkezinde",
-      "tarih": "2026-12-16T22:29:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kaan-dan-asla-vazgecmeyiz",
-      "baslik": "Kaan’dan asla vazgeçmeyiz",
-      "tarih": "2026-12-16T22:23:13+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "trump-la-enerji-diplomasisi",
-      "baslik": "Trump’la ‘enerji diplomasisi’",
-      "tarih": "2026-12-16T21:24:39+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bir-alisveris-merkezinde-hayat",
-      "baslik": "Bir alışveriş merkezinde hayat",
-      "tarih": "2026-12-16T20:43:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "15-temmuz-da-tanka-cikan-o-avukat-bassavci-oldu",
-      "baslik": "15 Temmuz’da tanka çıkan o avukat başsavcı oldu",
-      "tarih": "2026-12-16T20:23:52+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "trump-si-erdogan-ve-uclu-fotografin-sirri",
-      "baslik": "Trump-Şi-Erdoğan ve üçlü fotoğrafın sırrı",
-      "tarih": "2026-12-16T20:17:31+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "meclis-te-terorsuz-turkiye-bulusmasi",
-      "baslik": "Meclis'te terörsüz Türkiye buluşması",
-      "tarih": "2026-12-16T20:14:28+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "devletin-gucu-kadinlar-icin-sahada",
-      "baslik": "Devletin gücü kadınlar için sahada",
-      "tarih": "2026-12-16T20:06:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "argela-dan-kurumsal-yapay-zek-ya-yerli-guvenlik-kalkani-pasban",
-      "baslik": "Argela’dan kurumsal yapay zekâya yerli güvenlik kalkanı: PASBAN",
-      "tarih": "2026-12-16T18:55:57+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "2-2-trilyon-lira-vergiyi-odememisler",
-      "baslik": "2.2 trilyon lira vergiyi ödememişler!",
-      "tarih": "2026-12-16T18:46:51+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
