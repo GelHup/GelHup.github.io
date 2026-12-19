@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-19T04:29:14.523309+00:00",
-  "toplam": 590,
+  "guncelleme": "2026-12-19T06:30:24.788006+00:00",
+  "toplam": 595,
   "haberler": [
+    {
+      "slug": "i-stanbul-da-helikopter-destekli-huzur-i-stanbul-denetimi-1160-gozalti",
+      "baslik": "İstanbul'da helikopter destekli 'Huzur İstanbul' denetimi: 1160 gözaltı",
+      "tarih": "2026-12-19T06:12:35+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bodrum-cumhuriyet-bassavciligi-koordinesinde-98-kisilik-uyusturucu-cet",
+      "baslik": "Bodrum Cumhuriyet Başsavcılığı koordinesinde 98 kişilik uyuşturucu çetesi çökertildi!",
+      "tarih": "2026-12-19T06:10:20+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "toki-kiralik-konut-kurasi-ne-zaman-cekilecek-belli-oldu-mu-i-stanbul-d",
+      "baslik": "TOKİ kiralık konut kurası ne zaman çekilecek, belli oldu mu? İstanbul'da ilk 1.071 konut hazır!",
+      "tarih": "2026-12-19T06:08:11+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bodrum-da-deniz-yoluyla-uyusturucu-sevkiyati-kamerada-3-u-yabanci-uyru",
+      "baslik": "Bodrum’da deniz yoluyla uyuşturucu sevkiyatı kamerada! 3’ü yabancı uyruklu 9 şüpheli tutuklandı",
+      "tarih": "2026-12-19T06:07:58+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "saglik-bakanligi-personel-alimi-ne-zaman-baslayacak-38-bin-kisilik-ali",
+      "baslik": "Sağlık Bakanlığı personel alımı ne zaman başlayacak? 38 bin kişilik alımda kadro dağılımı belli oldu!",
+      "tarih": "2026-12-19T05:51:24+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "cimde-yurumek-tansiyonu-dengeliyor",
+      "baslik": "Çimde yürümek tansiyonu dengeliyor",
+      "tarih": "2026-12-18T21:10:05+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "balik-tuketmek-depresyondan-koruyor",
+      "baslik": "Balık tüketmek depresyondan koruyor",
+      "tarih": "2026-12-18T21:09:28+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "yerli-kanser-testi-abd-yi-solladi",
+      "baslik": "Yerli kanser testi ABD’yi solladı",
+      "tarih": "2026-12-18T19:40:51+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "plastik-kemige-dayandi",
+      "baslik": "Plastik kemiğe dayandı",
+      "tarih": "2026-12-18T16:10:00+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "cin-seddi-nin-kayip-bolumleri-gun-yuzune-cikti",
+      "baslik": "Çin Seddi’nin kayıp bölümleri gün yüzüne çıktı",
+      "tarih": "2026-12-18T21:08:29+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "endonezya-ve-s-400-meselesi",
       "baslik": "Endonezya ve S-400 meselesi...",
@@ -1741,66 +1801,6 @@
       "baslik": "Aaron Gordon takasla Los Angeles Clippers'a gitti",
       "tarih": "2026-12-17T08:02:21+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "son-daki-ka-msb-den-f-35-ve-f-16-aciklamasi-teslimat-takvimi-icin-sure",
-      "baslik": "SON DAKİKA... MSB'den F-35 ve F-16 açıklaması: Teslimat takvimi için süreç işliyor",
-      "tarih": "2026-12-17T09:01:38+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-gurlek-i-stanbul-u-dunyanin-onde-gelen-tahkim-merkezlerinden-bir",
-      "baslik": "Bakan Gürlek: İstanbul'u, dünyanın önde gelen tahkim merkezlerinden biri haline getireceğiz",
-      "tarih": "2026-12-17T08:37:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "msb-turk-hava-kuvvetlerimiz-nato-hava-sahasinin-emniyetine-katki-sagla",
-      "baslik": "MSB: Türk Hava Kuvvetlerimiz NATO hava sahasının emniyetine katkı sağlamaya devam ediyor",
-      "tarih": "2026-12-17T08:29:23+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-cisleri-bakanligi-acikladi-406-kilo-uyusturucu-ele-gecirildi",
-      "baslik": "İçişleri Bakanlığı açıkladı! 406 kilo uyuşturucu ele geçirildi",
-      "tarih": "2026-12-17T08:25:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "burhanettin-duran-dan-i-srail-e-tepki-temsil-edilen-degerlere-yonelik-",
-      "baslik": "Burhanettin Duran'dan İsrail'e tepki! 'Temsil edilen değerlere yönelik açık bir saldırıdır'",
-      "tarih": "2026-12-17T08:07:54+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kapikule-de-kacakcilik-operasyonu-2-ton-kum-midyesi-ele-gecirildi",
-      "baslik": "Kapıkule'de kaçakçılık operasyonu! 2 ton kum midyesi ele geçirildi",
-      "tarih": "2026-12-17T09:08:56+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-daki-ka-ecb-de-christine-lagarde-donemi-bitiyor-yeni-baskan-belli-",
-      "baslik": "SON DAKİKA | ECB’de Christine Lagarde dönemi bitiyor! Yeni başkan belli oldu",
-      "tarih": "2026-12-17T08:49:13+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "hurmuz-de-167-teyit-edilmis-saldiri-guvenlik-endise-petrol-fiyatlarini",
-      "baslik": "Hürmüz'de 167 teyit edilmiş saldırı! Güvenlik endişe petrol fiyatlarını artırıyor",
-      "tarih": "2026-12-17T08:28:31+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "12-yilda-13-milyon-991-bin-yolcu-konya-i-stanbul-yht-hatti-12-yasinda",
-      "baslik": "12 yılda 13 milyon 991 bin yolcu! Konya-İstanbul YHT Hattı 12 yaşında",
-      "tarih": "2026-12-17T07:47:24+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-ersoy-dan-moskova-ya-2027-turizm-sezonu-cikarmasi-rusya-ile-ucus",
-      "baslik": "Bakan Ersoy'dan Moskova'ya 2027 turizm sezonu çıkarması: Rusya ile uçuş trafiği gündemde",
-      "tarih": "2026-12-17T07:46:23+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
