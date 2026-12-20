@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-20T11:20:39.761219+00:00",
+  "guncelleme": "2026-12-20T12:31:31.611470+00:00",
   "toplam": 605,
   "haberler": [
+    {
+      "slug": "bakan-kurum-dan-van-depremine-iliskin-aciklama",
+      "baslik": "Bakan Kurum'dan Van depremine ilişkin açıklama",
+      "tarih": "2026-12-20T11:56:05+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tcmb-den-finansal-okuryazarlik-videosu",
+      "baslik": "TCMB'den finansal okuryazarlık videosu",
+      "tarih": "2026-12-20T11:41:45+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "corum-fk-nin-galibiyet-hasreti-6-maca-cikti",
+      "baslik": "Çorum FK’nın galibiyet hasreti 6 maça çıktı",
+      "tarih": "2026-12-20T12:27:27+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "goztepe-de-transfer-hareketliligi",
+      "baslik": "Göztepe'de transfer hareketliliği",
+      "tarih": "2026-12-20T12:04:22+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-musspor-maci-hazirliklarina-basladi",
+      "baslik": "Galatasaray, Muşspor maçı hazırlıklarına başladı",
+      "tarih": "2026-12-20T12:01:54+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-de-abdullah-kigili-icin-mevlit-okutuldu",
+      "baslik": "Fenerbahçe'de Abdullah Kiğılı için mevlit okutuldu",
+      "tarih": "2026-12-20T11:59:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-reggie-perry-yi-kadrosuna-katti",
+      "baslik": "Beşiktaş, Reggie Perry’yi kadrosuna kattı",
+      "tarih": "2026-12-20T12:07:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "msb-paylasti-turk-savas-ucaklarindan-akdeniz-ve-kibris-semalarinda-egi",
+      "baslik": "MSB paylaştı! Türk savaş uçaklarından Akdeniz ve Kıbrıs semalarında eğitim uçuşu",
+      "tarih": "2026-12-20T12:19:37+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "taksi-duragini-20-kisiyle-bastilar-telsiz-konusmalari-soke-etti-sacina",
+      "baslik": "Taksi durağını 20 kişiyle bastılar! Telsiz konuşmaları şoke etti: “Saçına kadar adam öldürmüşüz”",
+      "tarih": "2026-12-20T12:14:11+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "arac-icinde-silahla-vuruldu-hastane-onune-birakarak-kactilar-2-gozalti",
+      "baslik": "Araç içinde silahla vuruldu! Hastane önüne bırakarak kaçtılar: 2 gözaltı",
+      "tarih": "2026-12-20T12:02:00+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "hizli-tren-hattinda-ekolojik-kopru",
       "baslik": "Hızlı tren hattında ekolojik köprü:",
@@ -1741,66 +1801,6 @@
       "baslik": "İstanbul'da hafta sonu hava durumu nasıl olacak? İstanbul'a yalancı bahar geliyor: Sıcaklıklar yükselecek!",
       "tarih": "2026-12-18T14:04:58+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "baskan-erdogan-afyonkarahisar-belediye-baskani-burcu-koksal-i-kabul-et",
-      "baslik": "Başkan Erdoğan, Afyonkarahisar Belediye Başkanı Burcu Köksal'ı kabul etti",
-      "tarih": "2026-12-18T14:29:44+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yuksekogretim-kurulu-baskani-erol-ozvar-ulkemizin-stratejik-alanlardak",
-      "baslik": "Yükseköğretim Kurulu Başkanı Erol Özvar: Ülkemizin stratejik alanlardaki araştırma kapasitesini güçlendireceğiz",
-      "tarih": "2026-12-18T13:40:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bankalar-icin-yeni-donem-basliyor-bakanlik-2027-kriterlerini-acikladi",
-      "baslik": "Bankalar için yeni dönem başlıyor! Bakanlık 2027 kriterlerini açıkladı",
-      "tarih": "2026-12-18T14:09:14+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "canli-super-lig-de-kasimpasa-fenerbahce-maci-ne-zaman-saat-kacta-hangi",
-      "baslik": "CANLI | Süper Lig’de Kasımpaşa - Fenerbahçe maçı! Ne zaman, saat kaçta, hangi kanalda?",
-      "tarih": "2026-12-18T14:54:26+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-mus-spor-macinin-stadi-degisti",
-      "baslik": "Galatasaray - Muş Spor maçının stadı değişti!",
-      "tarih": "2026-12-18T14:30:41+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "corum-fk-da-genclerbirligi-hazirliklari-surduruldu",
-      "baslik": "Çorum FK'da Gençlerbirliği hazırlıkları sürdürüldü!",
-      "tarih": "2026-12-18T13:59:30+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "samsunspor-da-veysel-bilen-den-galatasaray-ve-besiktas-maci-aciklamasi",
-      "baslik": "Samsunspor'da Veysel Bilen'den Galatasaray ve Beşiktaş maçı açıklaması!",
-      "tarih": "2026-12-18T14:57:19+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-ta-semih-kilicsoy-ehliyetini-aldi",
-      "baslik": "Beşiktaş'ta Semih Kılıçsoy ehliyetini aldı!",
-      "tarih": "2026-12-18T14:32:05+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "hasan-cavusoglu-ndan-i-brahim-haciosmanoglu-na-ziyaret",
-      "baslik": "Hasan Çavuşoğlu'ndan İbrahim Hacıosmanoğlu'na ziyaret!",
-      "tarih": "2026-12-18T14:27:34+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "samsunspor-teknik-direktoru-bjelica-dan-transfer-aciklamasi",
-      "baslik": "Samsunspor Teknik Direktörü Bjelica'dan transfer açıklaması!",
-      "tarih": "2026-12-18T13:42:56+00:00",
-      "kategori": "Spor"
     }
   ]
 }
