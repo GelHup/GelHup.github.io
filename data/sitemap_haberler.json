@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-20T20:33:46.464856+00:00",
-  "toplam": 613,
+  "guncelleme": "2026-12-20T21:34:31.849327+00:00",
+  "toplam": 615,
   "haberler": [
+    {
+      "slug": "enes-unal-getafe-ye-galibiyeti-uzatmalarda-getirdi",
+      "baslik": "Enes Ünal, Getafe'ye galibiyeti uzatmalarda getirdi!",
+      "tarih": "2026-12-20T21:16:37+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sararan-klozetler-icin-etkili-cozum-evlerde-bu-malzeme-kullaniliyor",
+      "baslik": "Sararan klozetler için etkili çözüm! Evlerde bu malzeme kullanılıyor",
+      "tarih": "2026-12-20T20:52:54+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "trabzon-da-feci-kaza-kontrolden-cikan-arac-refuje-cikti-1-i-agir-2-yar",
+      "baslik": "Trabzon'da feci kaza: Kontrolden çıkan araç refüje çıktı: 1'i ağır 2 yaralı",
+      "tarih": "2026-12-20T18:41:31+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "erzincan-da-park-halindeki-otomobil-yandi",
+      "baslik": "Erzincan’da park halindeki otomobil yandı",
+      "tarih": "2026-12-20T18:40:52+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "abd-senatosu-ndan-cin-e-karsi-cip-adimi-kisitlayici-ihracat-tasarisi-k",
+      "baslik": "ABD Senatosu'ndan Çin'e karşı çip adımı: Kısıtlayıcı ihracat tasarısı kabul edildi!",
+      "tarih": "2026-12-20T20:59:45+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "555-yillik-hat-sanati-dijital-erisime-acildi",
+      "baslik": "555 yıllık hat sanatı dijital erişime açıldı",
+      "tarih": "2026-12-19T19:09:53+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "hizbullah-destekcileri-beyrut-u-kilitledi-geri-adim-atmayacagiz-cikisi",
+      "baslik": "Hizbullah destekçileri Beyrut’u kilitledi: 'Geri adım atmayacağız' çıkışı!",
+      "tarih": "2026-12-20T14:49:38+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "korsanlar-devleti-hedef-aldi-20-bin-e-posta-ve-yuzlerce-polis-verisi-i",
+      "baslik": "Korsanlar devleti hedef aldı: 20 bin e-posta ve yüzlerce polis verisi internete düştü",
+      "tarih": "2026-12-20T13:48:01+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "petrol-zengini-ulkede-salterler-iniyor-tum-kamu-kurumlari-tatil-edildi",
+      "baslik": "Petrol zengini ülkede şalterler iniyor! Tüm kamu kurumları tatil edildi",
+      "tarih": "2026-12-20T13:40:59+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "disisleri-bakani-hakan-fidan-bolgesel-ve-tematik-oturumlara-katildi",
+      "baslik": "Dışişleri Bakanı Hakan Fidan bölgesel ve tematik oturumlara katıldı",
+      "tarih": "2026-12-20T20:19:58+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "vincenzo-italiano-i-lk-basta-icimde-korku-vardi-ama-su-an-cok-mutluyum",
       "baslik": "Vincenzo Italiano: \"İlk başta içimde korku vardı ama şu an çok mutluyum\"",
@@ -1671,18 +1731,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "ab-de-made-in-eu-cikmazi-ankara-nin-diplomasi-hamlesi-dengeleri-degist",
-      "baslik": "AB'de \"Made in EU\" çıkmazı! Ankara'nın diplomasi hamlesi dengeleri değiştirdi",
-      "tarih": "2026-12-18T12:47:19+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "feto-nun-sosyal-medya-agi-desifre-oldu-milliyetci-kimlikli-ve-magazin-",
-      "baslik": "FETÖ'nün sosyal medya ağı deşifre oldu! Milliyetçi kimlikli ve magazin temalı hesaplar kullanılmış",
-      "tarih": "2026-12-18T12:29:53+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "tokat-ta-yasa-disi-bahis-operasyonu-30-kisi-tutuklandi",
       "baslik": "Tokat’ta yasa dışı bahis operasyonu: 30 kişi tutuklandı!",
       "tarih": "2026-12-18T19:36:17+00:00",
@@ -1752,54 +1800,6 @@
       "slug": "lubnan-da-hizbullah-destekcilerinin-gosterilerinde-olaylar-cikti",
       "baslik": "Lübnan'da Hizbullah destekçilerinin gösterilerinde olaylar çıktı",
       "tarih": "2026-12-19T00:22:10+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "100-yili-askin-suredir-gorulmeyen-gri-balina-ve-atlantik-morsunun-bolg",
-      "baslik": "100 yılı aşkın süredir görülmeyen gri balina ve Atlantik morsunun bölgedeki nesli resmen tükendi",
-      "tarih": "2026-12-18T17:29:54+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sirbistan-da-muhimmat-fabrikasindaki-patlamada-olu-sayisi-yukseldi",
-      "baslik": "Sırbistan'da mühimmat fabrikasındaki patlamada ölü sayısı yükseldi",
-      "tarih": "2026-12-18T15:44:05+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "nigde-de-taziye-cadirina-kamyonet-carpti-7-yarali",
-      "baslik": "Niğde'de taziye çadırına kamyonet çarptı: 7 yaralı",
-      "tarih": "2026-12-18T23:02:57+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sirnak-ta-kan-donduran-cinayet-24-yasindaki-bahar-simsek-caddede-yurur",
-      "baslik": "Şırnak'ta kan donduran cinayet! 24 yaşındaki Bahar Şimşek caddede yürürken tabancayla öldürüldü",
-      "tarih": "2026-12-18T20:12:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "disisleri-bakani-hakan-fidan-dan-berlin-de-bolgesel-ve-kuresel-krizler",
-      "baslik": "Dışişleri Bakanı Hakan Fidan'dan Berlin'de bölgesel ve küresel krizlere karşı ortak diplomasi vurgusu",
-      "tarih": "2026-12-18T21:04:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-bolat-tan-ab-ye-made-in-eu-uyarisi-avrupa-da-250-bin-istihdam-ka",
-      "baslik": "Bakan Bolat'tan AB'ye 'Made in EU' uyarısı: Avrupa'da 250 bin istihdam kaybolur",
-      "tarih": "2026-12-18T21:49:01+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "venezuela-da-yuzer-elektrik-uretimi-anlasmasi",
-      "baslik": "Venezuela'da yüzer elektrik üretimi anlaşması",
-      "tarih": "2026-12-18T13:19:48+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-yumakli-duyurdu-ciftcilere-3-1-milyar-lira-tarimsal-destek-odeme",
-      "baslik": "Bakan Yumaklı duyurdu: Çiftçilere 3,1 milyar lira tarımsal destek ödemesi",
-      "tarih": "2026-12-18T12:33:09+00:00",
       "kategori": "Gündem"
     }
   ]
