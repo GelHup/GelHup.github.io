@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-20T09:26:01.641047+00:00",
+  "guncelleme": "2026-12-20T11:20:39.761219+00:00",
   "toplam": 605,
   "haberler": [
+    {
+      "slug": "hizli-tren-hattinda-ekolojik-kopru",
+      "baslik": "Hızlı tren hattında ekolojik köprü:",
+      "tarih": "2026-12-20T11:01:29+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "i-ran-dan-petrol-ihracati-aciklamasi",
+      "baslik": "İran'dan petrol ihracatı açıklaması",
+      "tarih": "2026-12-20T10:42:37+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "avrasya-tuneli-ile-10-yilda-339-bin-ton-yakit-tasarrufu-saglandi",
+      "baslik": "Avrasya Tüneli ile 10 yılda 339 bin ton yakıt tasarrufu sağlandı",
+      "tarih": "2026-12-20T09:32:08+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "besiktas-caykur-rizespor-macinin-var-i-aciklandi",
+      "baslik": "Beşiktaş - Çaykur Rizespor maçının VAR’ı açıklandı",
+      "tarih": "2026-12-20T09:28:52+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "yasa-disi-bahis-oynatan-cetede-38-tutuklama",
+      "baslik": "Yasa dışı bahis oynatan çetede: 38 tutuklama",
+      "tarih": "2026-12-20T10:51:05+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "van-da-5-7-lik-deprem-panigi-20-yasindaki-berfin-olumle-burun-buruna-g",
+      "baslik": "Van'da 5,7'lik deprem paniği: 20 yaşındaki Berfin ölümle burun buruna geldi! O anları anlatırken...",
+      "tarih": "2026-12-20T10:47:04+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "esenyurt-ta-intihar-etti-ihbari-yapti-ama-o-detaylar-ele-verdi-rahime-",
+      "baslik": "Esenyurt'ta \"intihar etti\" ihbarı yaptı ama o detaylar ele verdi! Rahime Eda Çangırılı'nın ölümünde şok gerçek",
+      "tarih": "2026-12-20T10:25:45+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "diyarbakir-da-kahreden-olay-cani-sevgili-19-yasindaki-i-rem-i-hayattan",
+      "baslik": "Diyarbakır'da kahreden olay: Cani sevgili 19 yaşındaki İrem'i hayattan kopardı! 22 gün önce evet demiş...",
+      "tarih": "2026-12-20T10:12:14+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bahar-i-sokak-ortasinda-vahsice-oldurdu-ardindan-arabayla-uzerinden-ge",
+      "baslik": "Bahar'ı sokak ortasında vahşice öldürdü! Ardından arabayla üzerinden geçerek ezdi: O cani tutuklandı",
+      "tarih": "2026-12-20T09:57:14+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "batman-da-iki-dakikada-dev-vurgun-2-milyonluk-hirsizlik-anbean-kamerad",
+      "baslik": "Batman'da iki dakikada dev vurgun: 2 milyonluk hırsızlık anbean kamerada!",
+      "tarih": "2026-12-20T09:54:33+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "disisleri-bakani-hakan-fidan-17-buyukelciler-konferansinda-konusuyor",
       "baslik": "Dışişleri Bakanı Hakan Fidan 17. Büyükelçiler Konferansında konuşuyor!",
@@ -1741,66 +1801,6 @@
       "baslik": "Samsunspor Teknik Direktörü Bjelica'dan transfer açıklaması!",
       "tarih": "2026-12-18T13:42:56+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "baskan-recep-tayyip-erdogan-i-zmir-koordinasyon-toplantisi-na-katildi",
-      "baslik": "Başkan Recep Tayyip Erdoğan İzmir Koordinasyon Toplantısı'na katıldı",
-      "tarih": "2026-12-18T13:27:18+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ciftcilerin-merakla-bekledigi-odeme-basliyor-3-milyar-93-milyon-lira-y",
-      "baslik": "Çiftçilerin merakla beklediği ödeme başlıyor! 3 milyar 93 milyon lira yatırılacak",
-      "tarih": "2026-12-18T12:42:34+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "besiktas-ta-caykur-rizespor-maci-hazirliklari-devam-etti",
-      "baslik": "Beşiktaş'ta Çaykur Rizespor maçı hazırlıkları devam etti",
-      "tarih": "2026-12-18T12:48:06+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sok-aktuel-19-22-aralik-2026-yilbasi-susleri-patlamis-misir-makinesi-b",
-      "baslik": "ŞOK aktüel 19-22 Aralık 2026: Yılbaşı süsleri, patlamış mısır makinesi... Bu hafta ŞOK'ta neler var?",
-      "tarih": "2026-12-18T13:38:07+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bi-k-genel-muduru-abdulkadir-cay-dan-dezenformasyon-uyarisi-guvenilir-",
-      "baslik": "BİK Genel Müdürü Abdulkadir Çay'dan 'dezenformasyon' uyarısı: Güvenilir habercilik her zamankinden daha kritik hale geldi",
-      "tarih": "2026-12-18T13:35:50+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "zeytinburnu-nda-yikim-sirasinda-facia-bina-kepcenin-uzerine-coktu",
-      "baslik": "Zeytinburnu'nda yıkım sırasında facia! Bina kepçenin üzerine çöktü",
-      "tarih": "2026-12-18T13:14:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "feto-nun-gizli-sosyal-medya-agi-desifre-oldu-magazin-hesaplarindan-pro",
-      "baslik": "FETÖ'nün gizli sosyal medya ağı deşifre oldu! Magazin hesaplarından propaganda yapmışlar",
-      "tarih": "2026-12-18T13:04:25+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "esi-yunus-kagan-eroglu-tarafindan-oldurulmustu-doktor-nazli-can-eroglu",
-      "baslik": "Eşi Yunus Kağan Eroğlu tarafından öldürülmüştü! Doktor Nazlı Can Eroğlu gözyaşları ile toprağa verildi",
-      "tarih": "2026-12-18T12:23:28+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "4-kisinin-oldugu-kazada-surucuden-kalbim-sikisti-savunmasi",
-      "baslik": "4 kişinin öldüğü kazada sürücüden “kalbim sıkıştı” savunması",
-      "tarih": "2026-12-18T12:21:02+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "devremulk-operasyonunda-42-tutuklama",
-      "baslik": "Devremülk operasyonunda 42 tutuklama",
-      "tarih": "2026-12-18T12:05:56+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
