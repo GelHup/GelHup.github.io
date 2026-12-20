@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-20T05:25:46.067736+00:00",
-  "toplam": 600,
+  "guncelleme": "2026-12-20T06:33:10.587065+00:00",
+  "toplam": 602,
   "haberler": [
+    {
+      "slug": "meb-den-aciklama-van-in-muradiye-ilcesinde-sinavlar-ertelendi",
+      "baslik": "MEB'den açıklama: Van'ın Muradiye ilçesinde sınavlar ertelendi",
+      "tarih": "2026-12-20T05:38:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ciftcinin-de-kamunun-da-zarari-yok",
+      "baslik": "Çiftçinin de kamunun da zararı yok",
+      "tarih": "2026-12-19T18:06:37+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-ye-250-milyon-dolarlik-yesil-finansman-destegi",
+      "baslik": "Türkiye’ye 250 milyon dolarlık yeşil finansman desteği",
+      "tarih": "2026-12-19T18:06:05+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "zincir-marketlerden-fiyat-istikrari-aciklamasi",
+      "baslik": "Zincir marketlerden fiyat istikrarı açıklaması",
+      "tarih": "2026-12-19T18:05:39+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "made-in-europe-gorunumlu-made-in-turkiye",
+      "baslik": "'Made in Europe' Görünümlü 'Made in Türkiye'",
+      "tarih": "2026-12-19T18:02:21+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "trabzonspor-da-salah-sevinci",
+      "baslik": "Trabzonspor’da Salah sevinci",
+      "tarih": "2026-12-20T06:28:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "yargitay-dan-emsal-karar-komsunun-mahremiyet-ifsasina-dur-dendi",
+      "baslik": "Yargıtay'dan emsal karar: Komşunun mahremiyet ifşasına ‘dur' dendi!",
+      "tarih": "2026-12-20T06:25:28+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "van-da-gorevi-basinda-rahatsizlanan-piyade-er-mehmet-emin-topuz-sehit-",
+      "baslik": "Van'da görevi başında rahatsızlanan Piyade Er Mehmet Emin TOPUZ şehit oldu",
+      "tarih": "2026-12-20T04:30:22+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kalp-tamircisi-aort-ve-mitral-kapaga-ameliyatsiz-onarim",
+      "baslik": "Kalp tamircisi aort ve mitral kapağa ameliyatsız onarım",
+      "tarih": "2026-12-19T16:05:54+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "asil-tehlike",
+      "baslik": "Asıl tehlike",
+      "tarih": "2026-12-19T20:10:27+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "cumhurbaskani-nin-arkasinda-simsiki-durmaliyiz",
       "baslik": "Cumhurbaşkanı’nın arkasında sımsıkı durmalıyız",
@@ -1741,66 +1801,6 @@
       "baslik": "Milli Savunma Bakanlığı paylaştı! Türk pilotu Eurofighter ile ikinci uçuşu tamamlandı",
       "tarih": "2026-12-18T10:36:01+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "g20-mutfagi",
-      "baslik": "G20 “MUTFAĞI”",
-      "tarih": "2026-12-18T08:14:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "petrolde-dengeler-degisiyor-goldman-sachs-2027-yi-isaret-etti",
-      "baslik": "Petrolde dengeler değişiyor! Goldman Sachs 2027'yi işaret etti",
-      "tarih": "2026-12-18T09:11:17+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-ersoy-dan-81-ile-talimat-her-sehrin-kendi-turizm-yol-haritasi-ol",
-      "baslik": "Bakan Ersoy'dan 81 ile talimat! Her şehrin kendi turizm yol haritası olacak: 2027 hazırlığı başladı",
-      "tarih": "2026-12-18T08:44:42+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-yumakli-duyurdu-atik-sular-yeniden-kullanilacak-2027-icin-tarih-",
-      "baslik": "Bakan Yumaklı duyurdu: Atık sular yeniden kullanılacak! 2027 için tarih verildi",
-      "tarih": "2026-12-18T08:37:24+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-isikhan-acikladi-sgk-hizmetlerinde-tiklanma-rekoru-e-devlet-te-e",
-      "baslik": "Bakan Işıkhan açıkladı: SGK hizmetlerinde tıklanma rekoru! e-Devlet'te en çok bu 3 hizmet arandı",
-      "tarih": "2026-12-18T07:55:46+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "besiktas-in-yildizina-i-talyan-kancasi",
-      "baslik": "Beşiktaş'ın yıldızına İtalyan kancası!",
-      "tarih": "2026-12-18T08:05:43+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "konyaspor-ile-eyupspor-5-randevuda",
-      "baslik": "Konyaspor ile Eyüpspor 5. randevuda",
-      "tarih": "2026-12-18T09:27:04+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "teknik-direktor-okan-buruk-super-lig-de-200-galibiyetinin-pesinde",
-      "baslik": "Teknik direktör Okan Buruk, Süper Lig'de 200. galibiyetinin peşinde",
-      "tarih": "2026-12-18T08:46:21+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kawhi-leonard-2-ay-daha-parkeden-uzak-kalacak",
-      "baslik": "Kawhi Leonard 2 ay daha parkeden uzak kalacak",
-      "tarih": "2026-12-18T08:47:41+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-da-kalacak-mi-aleksey-batrakov-acikladi",
-      "baslik": "Galatasaray'da kalacak mı? Aleksey Batrakov açıkladı...",
-      "tarih": "2026-12-18T07:51:37+00:00",
-      "kategori": "Spor"
     }
   ]
 }
