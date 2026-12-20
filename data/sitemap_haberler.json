@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-20T13:42:19.086475+00:00",
+  "guncelleme": "2026-12-20T15:27:28.258316+00:00",
   "toplam": 605,
   "haberler": [
+    {
+      "slug": "bakan-memisoglu-saglikta-dunyaya-yon-veren-turkiye-yi-hep-birlikte-ins",
+      "baslik": "Bakan Memişoğlu: Sağlıkta dünyaya yön veren Türkiye'yi hep birlikte inşa edeceğiz!",
+      "tarih": "2026-12-20T13:57:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "canli-besiktas-caykur-rizespor-maci-italiano-11-kararini-verdi",
+      "baslik": "CANLI | Beşiktaş-Çaykur Rizespor maçı! Italiano 11 kararını verdi...",
+      "tarih": "2026-12-20T14:56:12+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-da-muhammed-salah-takimla-calisti",
+      "baslik": "Trabzonspor'da Muhammed Salah takımla çalıştı",
+      "tarih": "2026-12-20T14:13:54+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "samsunspor-ile-gaziantep-fk-yenisemedi-volkan-demirel-bir-ilki-yasadi",
+      "baslik": "Samsunspor ile Gaziantep FK yenişemedi! Volkan Demirel bir ilki yaşadı...",
+      "tarih": "2026-12-20T15:13:28+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mardin-1969-spor-da-ivaylo-petev-donemi-sona-erdi",
+      "baslik": "Mardin 1969 Spor'da Ivaylo Petev dönemi sona erdi!",
+      "tarih": "2026-12-20T15:18:44+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "menderes-ozarslan-i-kinci-yarida-daha-iyi-corum-fk-gorecekler",
+      "baslik": "Menderes Özarslan: \"İkinci yarıda daha iyi Çorum FK görecekler\"",
+      "tarih": "2026-12-20T13:59:30+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-tarfin-evinde-galip",
+      "baslik": "Fenerbahçe Tarfin evinde galip!",
+      "tarih": "2026-12-20T15:04:13+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "cagdas-atan-macin-basindan-sonuna-kadar-dominant-bir-oyun-oynadik",
+      "baslik": "Çağdaş Atan: \"Maçın başından sonuna kadar dominant bir oyun oynadık\"",
+      "tarih": "2026-12-20T13:58:31+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "adiyaman-da-5-arac-zincirleme-kazaya-karisti-2-yarali",
+      "baslik": "Adıyaman'da 5 araç zincirleme kazaya karıştı: 2 yaralı",
+      "tarih": "2026-12-20T14:54:57+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "afad-dan-van-depremi-aciklamasi-bolgede-herhangi-bir-aksaklik-bulunmuy",
+      "baslik": "AFAD'dan Van depremi açıklaması: Bölgede herhangi bir aksaklık bulunmuyor",
+      "tarih": "2026-12-20T14:52:38+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "malatya-yesilyurtspor-56-golle-ilk-devreyi-lider-tamamladi",
       "baslik": "Malatya Yeşilyurtspor 56 golle ilk devreyi lider tamamladı",
@@ -1741,66 +1801,6 @@
       "baslik": "Muğla merkezli 11 ilde uyuşturucu operasyonu: 98 gözaltı!",
       "tarih": "2026-12-18T18:40:27+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "fenerbahce-de-mason-greenwood-soku-amedspor-macinda-yok",
-      "baslik": "Fenerbahçe’de Mason Greenwood şoku! Amedspor maçında yok",
-      "tarih": "2026-12-18T17:38:11+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "akwasi-yeboah-turk-telekom-a-imza-atti",
-      "baslik": "Akwasi Yeboah, Türk Telekom'a imza attı!",
-      "tarih": "2026-12-18T17:40:43+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "milyarlik-bahis-carki-desifre-edilmisti-25-supheli-tutuklandi",
-      "baslik": "Milyarlık bahis çarkı deşifre edilmişti! 25 şüpheli tutuklandı",
-      "tarih": "2026-12-18T18:11:09+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "mus-merkezli-yasa-disi-bahis-operasyonunda-32-supheli-tutuklandi",
-      "baslik": "Muş merkezli yasa dışı bahis operasyonunda 32 şüpheli tutuklandı",
-      "tarih": "2026-12-18T18:07:14+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "adana-merkezli-suc-orgutu-operasyonunda-56-supheli-tutuklandi",
-      "baslik": "Adana merkezli suç örgütü operasyonunda 56 şüpheli tutuklandı",
-      "tarih": "2026-12-18T17:41:35+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "tunceli-de-yolcu-otobusu-devrildi-13-yarali",
-      "baslik": "Tunceli'de yolcu otobüsü devrildi: 13 yaralı",
-      "tarih": "2026-12-18T17:32:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kanseri-dna-parcaciklarindan-yakaliyor",
-      "baslik": "Kanseri DNA parçacıklarından yakalıyor",
-      "tarih": "2026-12-17T15:51:15+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "husiler-suudi-arabistan-daki-petrol-vce-enerji-tesislerini-vurdu",
-      "baslik": "Husiler Suudi Arabistan'daki petrol vce enerji tesislerini vurdu",
-      "tarih": "2026-12-18T17:07:03+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "rihanna-nin-evine-saldirida-chatgpt-detayi-saldirgan-plani-boyle-yapmi",
-      "baslik": "Rihanna'nın evine saldırıda ChatGPT detayı! Saldırgan planı böyle yapmış",
-      "tarih": "2026-12-18T15:09:02+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "peru-da-heyelan-faciasi-19-olu",
-      "baslik": "Peru’da heyelan faciası: 19 ölü",
-      "tarih": "2026-12-18T14:16:12+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
