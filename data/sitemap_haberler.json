@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-20T18:37:14.605892+00:00",
+  "guncelleme": "2026-12-20T20:33:46.464856+00:00",
   "toplam": 613,
   "haberler": [
+    {
+      "slug": "vincenzo-italiano-i-lk-basta-icimde-korku-vardi-ama-su-an-cok-mutluyum",
+      "baslik": "Vincenzo Italiano: \"İlk başta içimde korku vardı ama şu an çok mutluyum\"",
+      "tarih": "2026-12-20T19:44:04+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "dusan-vlahovic-boyle-bir-taraftari-ilk-kez-gordum",
+      "baslik": "Dusan Vlahovic: Böyle bir taraftarı ilk kez gördüm",
+      "tarih": "2026-12-20T18:53:42+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "orkun-kokcu-den-dusan-vlahovic-sozleri",
+      "baslik": "Orkun Kökçü'den Dusan Vlahovic sözleri!",
+      "tarih": "2026-12-20T18:56:34+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "junior-olaitan-sampiyonluk-icin-savasacagiz",
+      "baslik": "Junior Olaitan: Şampiyonluk için savaşacağız",
+      "tarih": "2026-12-20T18:49:40+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "recep-ucar-besiktas-deplasmani-ulkenin-en-zor-deplasmanlarindan-birisi",
+      "baslik": "Recep Uçar: \"Beşiktaş deplasmanı, ülkenin en zor deplasmanlarından birisi\"",
+      "tarih": "2026-12-20T19:20:44+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "dev-macta-kazanan-arsenal-manchester-united-in-kabusu-suruyor",
+      "baslik": "Dev maçta kazanan Arsenal! Manchester United'ın kabusu sürüyor...",
+      "tarih": "2026-12-20T18:40:24+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "tane-tane-pilavin-sirri-burada-sakli-i-yi-pirincin-sirri-ortaya-cikti",
+      "baslik": "Tane tane pilavın sırrı burada saklı! İyi pirincin sırrı ortaya çıktı",
+      "tarih": "2026-12-20T19:54:01+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "afad-dan-van-daki-depreme-iliskin-aciklama-5-kisi-yaralandi-248-artci-",
+      "baslik": "AFAD'dan Van'daki depreme ilişkin açıklama: 5 kişi yaralandı, 248 artçı sarsıntı kaydedildi",
+      "tarih": "2026-12-20T19:38:01+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mugla-da-katliam-gibi-kaza-traktor-otomobille-carpisti-2-olu-2-yarali",
+      "baslik": "Muğla'da katliam gibi kaza: Traktör otomobille çarpıştı! 2 ölü, 2 yaralı",
+      "tarih": "2026-12-20T19:37:01+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "puf-puf-kabaran-hamurlarin-sirri-belli-oldu-mutfakta-bu-detaya-dikkat",
+      "baslik": "Puf puf kabaran hamurların sırrı belli oldu! Mutfakta bu detaya dikkat",
+      "tarih": "2026-12-20T19:21:09+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "turkiye-nin-diplomasisi-dunyaya-ornek-oldu-baskan-erdogan-in-hamleleri",
       "baslik": "Türkiye'nin diplomasisi dünyaya örnek oldu: Başkan Erdoğan'ın hamlelerine uluslararası övgü!",
@@ -1741,66 +1801,6 @@
       "baslik": "Bakan Yumaklı duyurdu: Çiftçilere 3,1 milyar lira tarımsal destek ödemesi",
       "tarih": "2026-12-18T12:33:09+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "inter-lecce-deplasmaninda-farkli-galip",
-      "baslik": "Inter, Lecce deplasmanında farklı galip!",
-      "tarih": "2026-12-18T21:53:45+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bayern-munih-werder-bremen-e-takilmadi",
-      "baslik": "Bayern Münih, Werder Bremen’e takılmadı!",
-      "tarih": "2026-12-18T21:50:26+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-fuzul-kizilyildiz-a-farkli-maglup",
-      "baslik": "Beşiktaş Fuzul, Kızılyıldız'a farklı mağlup!",
-      "tarih": "2026-12-18T21:37:18+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "elazig-da-tehdit-ve-harac-operasyonu-5-gozalti",
-      "baslik": "Elazığ’da tehdit ve haraç operasyonu: 5 gözaltı",
-      "tarih": "2026-12-18T21:25:10+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bagcilar-da-seyir-halindeki-otomobil-alev-aldi",
-      "baslik": "Bağcılar'da seyir halindeki otomobil alev aldı",
-      "tarih": "2026-12-18T21:17:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "hatay-da-apartman-dairesinde-yangin-2-kisi-dumandan-etkilendi",
-      "baslik": "Hatay'da apartman dairesinde yangın: 2 kişi dumandan etkilendi!",
-      "tarih": "2026-12-18T20:21:19+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bursa-da-devrilen-otomobilin-yayalara-carptigi-kazada-4-kisi-yaralandi",
-      "baslik": "Bursa'da devrilen otomobilin yayalara çarptığı kazada 4 kişi yaralandı",
-      "tarih": "2026-12-18T20:19:36+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "nigde-de-kamyonet-taziye-cadirina-carpti-7-yarali",
-      "baslik": "Niğde’de kamyonet taziye çadırına çarptı: 7 yaralı!",
-      "tarih": "2026-12-18T20:04:06+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kozan-da-cikan-yangin-cardagi-kule-cevirdi-i-nceleme-baslatildi",
-      "baslik": "Kozan’da çıkan yangın çardağı küle çevirdi! İnceleme başlatıldı",
-      "tarih": "2026-12-18T19:52:51+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "antrelerde-portmantolara-veda-ediliyor-ayakkabi-ve-montlar-icin-yeni-d",
-      "baslik": "Antrelerde portmantolara veda ediliyor! Ayakkabı ve montlar için yeni düzen",
-      "tarih": "2026-12-18T19:52:11+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
