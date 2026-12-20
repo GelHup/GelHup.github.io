@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-20T12:31:31.611470+00:00",
+  "guncelleme": "2026-12-20T13:42:19.086475+00:00",
   "toplam": 605,
   "haberler": [
+    {
+      "slug": "malatya-yesilyurtspor-56-golle-ilk-devreyi-lider-tamamladi",
+      "baslik": "Malatya Yeşilyurtspor 56 golle ilk devreyi lider tamamladı",
+      "tarih": "2026-12-20T13:33:01+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "i-stanbulspor-3-atti-3-puani-kapti",
+      "baslik": "İstanbulspor 3 attı 3 puanı kaptı",
+      "tarih": "2026-12-20T12:35:51+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-tarfin-deplasmanda-kazandi",
+      "baslik": "Fenerbahçe Tarfin deplasmanda kazandı",
+      "tarih": "2026-12-20T13:30:57+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "vakifbank-besiktas-i-karar-setinde-devirdi",
+      "baslik": "VakıfBank, Beşiktaş'ı karar setinde devirdi",
+      "tarih": "2026-12-20T13:22:21+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "aydin-da-aci-olay-kendi-evinde-ari-soktu-46-yasindaki-adam-hayatini-ka",
+      "baslik": "Aydın’da acı olay! Kendi evinde arı soktu: 46 yaşındaki adam hayatını kaybetti",
+      "tarih": "2026-12-20T13:25:36+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sosyal-medya-rezilligine-bir-yenisi-daha-eklendi-canli-yayinda-hediye-",
+      "baslik": "Sosyal medya rezilliğine bir yenisi daha eklendi: Canlı yayında ‘hediye’ karşılığı taciz skandalı!",
+      "tarih": "2026-12-20T13:22:48+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "son-dakika-malatya-da-deprem-20-aralik-afad-verileriyle-malatya-deprem",
+      "baslik": "Son dakika: Malatya'da deprem! 20 Aralık AFAD verileriyle Malatya deprem bilgisi",
+      "tarih": "2026-12-20T13:18:49+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "zonguldak-ta-donercide-mide-bulandiran-goruntuler-burasi-rezillik-icin",
+      "baslik": "Zonguldak'ta dönercide mide bulandıran görüntüler: \"Burası rezillik içinde!\"",
+      "tarih": "2026-12-20T13:18:21+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "afad-detaylari-duyurdu-malatya-da-korkutan-deprem",
+      "baslik": "AFAD detayları duyurdu: Malatya'da korkutan deprem",
+      "tarih": "2026-12-20T13:16:32+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "eskisehir-turkiye-nin-en-pahali-ulasimina-sahip-sehri-oldu-unluce-den-",
+      "baslik": "Eskişehir Türkiye'nin en pahalı ulaşımına sahip şehri oldu! Ünlüce'den yüzde 25 zam",
+      "tarih": "2026-12-20T13:11:37+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-kurum-dan-van-depremine-iliskin-aciklama",
       "baslik": "Bakan Kurum'dan Van depremine ilişkin açıklama",
@@ -1741,66 +1801,6 @@
       "baslik": "Peru’da heyelan faciası: 19 ölü",
       "tarih": "2026-12-18T14:16:12+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "bakan-fidan-r4-e4-disisleri-bakanlari-toplantisi-na-katildi-pakistanli",
-      "baslik": "Bakan Fidan, R4+E4 Dışişleri Bakanları Toplantısı'na katıldı: Pakistanlı mevkidaşı ile görüştü",
-      "tarih": "2026-12-18T16:39:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "milli-savunma-bakani-yasar-guler-den-s-400-aciklamasi-elimizden-cikarm",
-      "baslik": "Milli Savunma Bakanı Yaşar Güler'den 'S-400' açıklaması: Elimizden çıkarmak istiyoruz",
-      "tarih": "2026-12-18T15:47:36+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "gaziantep-fk-baskani-memik-yilmaz-istifa-etti",
-      "baslik": "Gaziantep FK Başkanı Memik Yılmaz istifa etti!",
-      "tarih": "2026-12-18T15:31:04+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-de-nelson-semedo-kasimpasa-macinda-yok",
-      "baslik": "Fenerbahçe'de Nelson Semedo, Kasımpaşa maçında yok!",
-      "tarih": "2026-12-18T15:58:57+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-alanyaspor-macina-hazir",
-      "baslik": "Galatasaray, Alanyaspor maçına hazır!",
-      "tarih": "2026-12-18T16:38:59+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-sponsorluk-sozlesmesinin-feshini-acikladi",
-      "baslik": "Trabzonspor, sponsorluk sözleşmesinin feshini açıkladı!",
-      "tarih": "2026-12-18T15:35:33+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "on-numara-cekilis-sonuclari-aciklandi-18-aralik-2026-on-numara-sonucla",
-      "baslik": "On Numara çekiliş sonuçları açıklandı! 18 Aralık 2026 On Numara sonuçları sorgulama",
-      "tarih": "2026-12-18T17:00:09+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "elazig-da-telefonla-tehdit-ve-gasp-cetesine-operasyon-5-supheli-tutukl",
-      "baslik": "Elazığ'da telefonla tehdit ve gasp çetesine operasyon! 5 şüpheli tutuklandı",
-      "tarih": "2026-12-18T15:37:10+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yaya-gecidinde-otomobilin-carptigi-yasli-kadin-agir-yaralandi",
-      "baslik": "Yaya geçidinde otomobilin çarptığı yaşlı kadın ağır yaralandı",
-      "tarih": "2026-12-18T15:06:41+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-stanbul-da-hafta-sonu-hava-durumu-nasil-olacak-i-stanbul-a-yalanci-b",
-      "baslik": "İstanbul'da hafta sonu hava durumu nasıl olacak? İstanbul'a yalancı bahar geliyor: Sıcaklıklar yükselecek!",
-      "tarih": "2026-12-18T14:04:58+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
