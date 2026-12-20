@@ -26189,6 +26189,186 @@
       "durum": "onaylandi",
       "begeni": 7,
       "sahte": true
+    },
+    {
+      "id": "1797730742349756",
+      "haber_slug": "van-valisi-balci-dan-depreme-iliskin-aciklama-herhangi-bir-can-kaybimi",
+      "ad": "Mustafa Ş.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-20T03:02:42+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349677",
+      "haber_slug": "corbacida-deprem-panigi-kulakligi-yuzunden-sarsintiyi-hissetmedi",
+      "ad": "Büşra N.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-20T02:27:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349735",
+      "haber_slug": "corbacida-deprem-panigi-kulakligi-yuzunden-sarsintiyi-hissetmedi",
+      "ad": "Emine C.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-20T01:22:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349221",
+      "haber_slug": "bolat-tan-zincir-marketlere-uyari",
+      "ad": "Emre K.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-19T05:45:33+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "179773074234954",
+      "haber_slug": "bolat-tan-zincir-marketlere-uyari",
+      "ad": "Elif S.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-19T05:50:33+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349282",
+      "haber_slug": "canli-van-da-5-7-buyuklugunde-deprem-cevre-illerden-de-hissedildi-uzma",
+      "ad": "Ayşe B.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-19T22:59:13+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349221",
+      "haber_slug": "canli-van-da-5-7-buyuklugunde-deprem-cevre-illerden-de-hissedildi-uzma",
+      "ad": "Hatice G.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-19T22:52:13+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349331",
+      "haber_slug": "gok-vatan-kaan-a-kavusuyor-yeni-ucuslar-icin-geri-sayim-basladi",
+      "ad": "Merve D.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-19T22:04:16+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349277",
+      "haber_slug": "gok-vatan-kaan-a-kavusuyor-yeni-ucuslar-icin-geri-sayim-basladi",
+      "ad": "İbrahim Ö.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-19T22:26:16+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349191",
+      "haber_slug": "akdeniz-de-korkutan-sarsinti-depremin-buyuklugu-belli-oldu",
+      "ad": "Zeynep A.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-19T22:24:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349545",
+      "haber_slug": "akdeniz-de-korkutan-sarsinti-depremin-buyuklugu-belli-oldu",
+      "ad": "Fatma K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-19T22:07:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349598",
+      "haber_slug": "akdeniz-de-korkutan-sarsinti-depremin-buyuklugu-belli-oldu",
+      "ad": "Ömer F.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-19T22:21:22+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349609",
+      "haber_slug": "eyyup-kadir-i-nan-dan-baskan-erdogan-in-ziyareti-oncesi-ozel-video-efe",
+      "ad": "Hatice G.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-19T18:32:36+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349640",
+      "haber_slug": "i-stanbul-da-hafta-sonu-yogunlugu-gunesi-goren-eminonu-ne-kostu",
+      "ad": "Hasan T.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-19T15:55:44+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "179773074234975",
+      "haber_slug": "i-stanbul-da-hafta-sonu-yogunlugu-gunesi-goren-eminonu-ne-kostu",
+      "ad": "Murat E.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-19T16:59:44+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797730742349806",
+      "haber_slug": "i-stanbul-da-hafta-sonu-yogunlugu-gunesi-goren-eminonu-ne-kostu",
+      "ad": "Merve D.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-19T16:18:44+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "179773074234964",
+      "haber_slug": "ekrem-i-mamoglu-nun-belcika-diplomasina-muhalefetten-elestiri-alinmami",
+      "ad": "Zeynep A.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-19T15:43:29+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "179773074234960",
+      "haber_slug": "bakan-yumakli-lisansli-depo-tartismalarina-son-noktayi-koydu-ciftcinin",
+      "ad": "Büşra N.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-19T13:12:53+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
     }
   ]
 }

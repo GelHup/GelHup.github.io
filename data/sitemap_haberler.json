@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-20T00:24:23.126313+00:00",
+  "guncelleme": "2026-12-20T01:39:02.368631+00:00",
   "toplam": 600,
   "haberler": [
+    {
+      "slug": "van-valisi-balci-dan-depreme-iliskin-aciklama-herhangi-bir-can-kaybimi",
+      "baslik": "Van Valisi Balcı'dan depreme ilişkin açıklama: Herhangi bir can kaybımız yok",
+      "tarih": "2026-12-20T01:12:42+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "corbacida-deprem-panigi-kulakligi-yuzunden-sarsintiyi-hissetmedi",
+      "baslik": "Çorbacıda deprem paniği! Kulaklığı yüzünden sarsıntıyı hissetmedi",
+      "tarih": "2026-12-20T01:01:26+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bolat-tan-zincir-marketlere-uyari",
+      "baslik": "Bolat'tan zincir marketlere uyarı",
+      "tarih": "2026-12-19T04:01:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "canli-van-da-5-7-buyuklugunde-deprem-cevre-illerden-de-hissedildi-uzma",
+      "baslik": "CANLI Van'da 5,7 büyüklüğünde deprem: Çevre illerden de hissedildi! Uzman isimlerden A Haber'de uyarı",
+      "tarih": "2026-12-19T21:46:13+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "gok-vatan-kaan-a-kavusuyor-yeni-ucuslar-icin-geri-sayim-basladi",
+      "baslik": "Gök Vatan KAAN'a kavuşuyor! Yeni uçuşlar için geri sayım başladı",
+      "tarih": "2026-12-19T21:31:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "akdeniz-de-korkutan-sarsinti-depremin-buyuklugu-belli-oldu",
+      "baslik": "Akdeniz'de korkutan sarsıntı! Depremin büyüklüğü belli oldu",
+      "tarih": "2026-12-19T20:59:22+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "eyyup-kadir-i-nan-dan-baskan-erdogan-in-ziyareti-oncesi-ozel-video-efe",
+      "baslik": "Eyyüp Kadir İnan'dan Başkan Erdoğan'ın ziyareti öncesi özel video: \"Efelerin Efesi İzmir'e geliyor\"",
+      "tarih": "2026-12-19T18:26:36+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-stanbul-da-hafta-sonu-yogunlugu-gunesi-goren-eminonu-ne-kostu",
+      "baslik": "İstanbul'da hafta sonu yoğunluğu! Güneşi gören Eminönü'ne koştu",
+      "tarih": "2026-12-19T15:45:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ekrem-i-mamoglu-nun-belcika-diplomasina-muhalefetten-elestiri-alinmami",
+      "baslik": "Ekrem İmamoğlu'nun Belçika diplomasına muhalefetten eleştiri: \"Alınmamış, verilmiş\"",
+      "tarih": "2026-12-19T15:29:29+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-yumakli-lisansli-depo-tartismalarina-son-noktayi-koydu-ciftcinin",
+      "baslik": "Bakan Yumaklı lisanslı depo tartışmalarına son noktayı koydu: \"Çiftçinin ve kamunun zararı yok\"",
+      "tarih": "2026-12-19T12:18:53+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "dur-ihtarina-uymadi-alkolmetreyi-uflemedi-350-bin-tl-ceza-uygulandi",
       "baslik": "'Dur’ ihtarına uymadı, alkolmetreyi üflemedi! 350 bin TL ceza uygulandı",
@@ -1741,66 +1801,6 @@
       "baslik": "BİM aktüel 18-20-22-25-27 Aralık kataloğu! Bu hafta raflarda: Wok tava, kahve makinesi, yemek takımı...",
       "tarih": "2026-12-18T05:48:26+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "doktorluktan-basbakanlik-koltuguna",
-      "baslik": "Doktorluktan başbakanlık koltuğuna",
-      "tarih": "2026-12-17T22:40:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-mamoglu-nun-durdurdugu-tunel-nihayet-akillarina-geldi",
-      "baslik": "İmamoğlu’nun durdurduğu tünel nihayet akıllarına geldi",
-      "tarih": "2026-12-17T22:22:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "suc-orgutu-uyesi-akarsu-turkiye-ye-iade-edildi",
-      "baslik": "Suç örgütü üyesi Akarsu Türkiye’ye iade edildi",
-      "tarih": "2026-12-17T21:25:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "uluslararasi-uyusmazliklarda-soz-sahibi-olacagiz",
-      "baslik": "Uluslararası uyuşmazlıklarda söz sahibi olacağız",
-      "tarih": "2026-12-17T20:36:12+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "siparis-diplomada-19-soru-belcika-ya-ulasti",
-      "baslik": "Sipariş diplomada 19 soru Belçika'ya ulaştı",
-      "tarih": "2026-12-17T20:26:38+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "eisenkot-geri-adim-atmaya-mecbur",
-      "baslik": "Eisenkot geri adım atmaya mecbur",
-      "tarih": "2026-12-17T19:49:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "g-20-protokolunden-daha-onemli-olan",
-      "baslik": "G-20 protokolünden daha önemli olan",
-      "tarih": "2026-12-17T19:32:29+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "binlerce-mevlana-dostu-konya-da-bulustu",
-      "baslik": "Binlerce Mevlana dostu Konya’da buluştu",
-      "tarih": "2026-12-17T19:30:28+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "alman-medyasi-made-in-europe-u-elestirdi-avrupa-bu-hatadan-donmeli",
-      "baslik": "Alman medyası Made in Europe'u eleştirdi: Avrupa bu hatadan dönmeli",
-      "tarih": "2026-12-17T19:03:55+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "enerji-faturalarina-605-milyar-liralik-destek",
-      "baslik": "Enerji faturalarına 605 milyar liralık destek",
-      "tarih": "2026-12-17T21:16:16+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
