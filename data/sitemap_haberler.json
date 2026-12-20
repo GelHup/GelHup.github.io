@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-20T01:39:02.368631+00:00",
+  "guncelleme": "2026-12-20T03:29:30.400370+00:00",
   "toplam": 600,
   "haberler": [
+    {
+      "slug": "van-da-deprem-sonrasi-vatandaslarin-bekleyisi-suruyor",
+      "baslik": "Van'da deprem sonrası vatandaşların bekleyişi sürüyor",
+      "tarih": "2026-12-20T02:17:25+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "usak-ta-iki-otomobil-carpisti-2-si-agir-3-yarali",
+      "baslik": "Uşak'ta iki otomobil çarpıştı: 2'si ağır 3 yaralı",
+      "tarih": "2026-12-20T01:41:22+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "manisa-da-borc-kavgasi-olumle-bitti-amca-yegen-katili-oldu",
+      "baslik": "Manisa’da 'borç' kavgası ölümle bitti: Amca, yeğen katili oldu",
+      "tarih": "2026-12-20T01:53:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dur-ihtarina-uymayip-alkolmetreyi-uflemeyen-surucuye-350-bin-tl-ceza",
+      "baslik": "'Dur’ ihtarına uymayıp alkolmetreyi üflemeyen sürücüye 350 bin TL ceza",
+      "tarih": "2026-12-20T01:47:32+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kilicdaroglu-yillar-sonra-anlatti-i-mamoglu-na-kayak-uyarisi-sakin-git",
+      "baslik": "Kılıçdaroğlu yıllar sonra anlattı! İmamoğlu'na kayak uyarısı: \"Sakın gitme dedim\"",
+      "tarih": "2026-12-20T02:34:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "23-yildir-firariydi-cinayet-ve-368-kucukbas-hayvanin-yagmalanmasi-suph",
+      "baslik": "23 yıldır firariydi! Cinayet ve 368 küçükbaş hayvanın yağmalanması şüphelisi Şanlıurfa’da yakalandı",
+      "tarih": "2026-12-19T11:59:55+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yargitay-dan-calisan-anne-ve-babalari-ilgilendiren-kres-karari-kidem-t",
+      "baslik": "Yargıtay'dan çalışan anne ve babaları ilgilendiren kreş kararı! Kıdem tazminatında talep şartı",
+      "tarih": "2026-12-19T11:44:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "suruculer-dikkat-i-stanbul-un-en-islek-guzergahinda-1-ay-boyunca-serit",
+      "baslik": "Sürücüler dikkat! İstanbul'un en işlek güzergahında 1 ay boyunca şerit daraltılacak",
+      "tarih": "2026-12-19T11:28:55+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "taksi-minibus-ve-otobuslerde-kamera-zorunlulugu-ertelendi-i-ste-yeni-t",
+      "baslik": "Taksi, minibüs ve otobüslerde kamera zorunluluğu ertelendi: İşte yeni tarihler!",
+      "tarih": "2026-12-19T09:47:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "mhp-de-buyuk-kongre-tarihi-belli-oldu-7-subat-2027",
+      "baslik": "MHP'de büyük kongre tarihi belli oldu: 7 Şubat 2027",
+      "tarih": "2026-12-19T09:43:28+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "van-valisi-balci-dan-depreme-iliskin-aciklama-herhangi-bir-can-kaybimi",
       "baslik": "Van Valisi Balcı'dan depreme ilişkin açıklama: Herhangi bir can kaybımız yok",
@@ -1740,66 +1800,6 @@
       "slug": "parkelerin-devri-kapaniyor-2027-nin-yeni-zemin-dekorasyonu-trendi-bell",
       "baslik": "Parkelerin devri kapanıyor! 2027'nin yeni zemin dekorasyonu trendi belli oldu",
       "tarih": "2026-12-18T07:23:53+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "nukleer-tesislerde-kurallara-uymayanlara-ceza-2027-yili-tarifesi-belli",
-      "baslik": "Nükleer tesislerde kurallara uymayanlara ceza! 2027 yılı tarifesi belli oldu",
-      "tarih": "2026-12-18T06:12:44+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "yaslilar-icin-2070-te-borc-alarmi-s-p-den-92-hukumete-risk-uyarisi",
-      "baslik": "Yaşlılar için 2070'te borç alarmı! S&P'den 92 hükümete risk uyarısı",
-      "tarih": "2026-12-18T05:51:40+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "brezilyali-danilo-tercihini-yapti-fenerbahce-ve-besiktas-istiyordu",
-      "baslik": "Brezilyalı Danilo tercihini yaptı! Fenerbahçe ve Beşiktaş istiyordu...",
-      "tarih": "2026-12-18T05:33:18+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "yer-kayseri-10-dan-fazla-defa-ayni-sekilde-yakalandi-yine-de-ayni-hata",
-      "baslik": "Yer Kayseri! 10’dan fazla defa aynı şekilde yakalandı! Yine de aynı hatayı yaptı: Ehliyetine 50 yıl sonra kavuşacak!",
-      "tarih": "2026-12-18T06:26:01+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-cisleri-bakanligi-duyurdu-sanliurfa-merkezli-14-ilde-yasa-disi-bahis",
-      "baslik": "İçişleri Bakanlığı duyurdu! Şanlıurfa merkezli 14 ilde yasa dışı bahis operasyonu: 91 şüpheli yakalandı",
-      "tarih": "2026-12-18T06:11:10+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "harac-cetesi-ne-26-gozalti",
-      "baslik": "Haraç Çetesi’ne 26 gözaltı",
-      "tarih": "2026-12-18T06:20:57+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "oyuncak-silahla-marketi-soydu-kasiyeri-tehdit-edip-kasayi-bosaltti",
-      "baslik": "Oyuncak silahla marketi soydu: Kasiyeri tehdit edip kasayı boşalttı",
-      "tarih": "2026-12-18T05:54:43+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sanliurfa-merkezli-14-ilde-yasa-disi-bahis-sucuna-yonelik-operasyon-91",
-      "baslik": "Şanlıurfa merkezli 14 ilde yasa dışı bahis suçuna yönelik operasyon: 91 şüpheli yakalandı",
-      "tarih": "2026-12-18T06:14:26+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "hayirli-cumalar-mesajlari-2026-en-guzel-kisa-anlamli-ve-duali-hayirli-",
-      "baslik": "Hayırlı cumalar mesajları 2026: En güzel, kısa, anlamlı ve dualı hayırlı cumalar sözleri",
-      "tarih": "2026-12-18T05:52:00+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bi-m-aktuel-18-20-22-25-27-aralik-katalogu-bu-hafta-raflarda-wok-tava-",
-      "baslik": "BİM aktüel 18-20-22-25-27 Aralık kataloğu! Bu hafta raflarda: Wok tava, kahve makinesi, yemek takımı...",
-      "tarih": "2026-12-18T05:48:26+00:00",
       "kategori": "Yaşam"
     }
   ]
