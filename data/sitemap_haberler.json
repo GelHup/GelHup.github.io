@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-21T03:44:30.784770+00:00",
+  "guncelleme": "2026-12-21T04:51:10.345612+00:00",
   "toplam": 615,
   "haberler": [
+    {
+      "slug": "turkiye-nin-f1-gururu",
+      "baslik": "Türkiye’nin F1 gururu",
+      "tarih": "2026-12-21T00:48:24+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "guclu-olmazsak-yine-yaparlar-kibris-turk-halki-kanli-noel-i-unutmayaca",
+      "baslik": "Güçlü olmazsak yine yaparlar! Kıbrıs Türk halkı Kanlı Noel'i unutmayacak",
+      "tarih": "2026-12-21T00:03:30+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yilin-son-kabinesinde-yogun-gundem",
+      "baslik": "Yılın son kabinesinde yoğun gündem",
+      "tarih": "2026-12-20T23:54:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "erdogan-talimat-verdi-i-zmir-de-donusum-hizlandi",
+      "baslik": "Erdoğan talimat verdi İzmir’de dönüşüm hızlandı",
+      "tarih": "2026-12-20T22:56:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dogumundan-olumune-akif-in-mirasi-unutulmayacak",
+      "baslik": "Doğumundan ölümüne Akif’in mirası unutulmayacak",
+      "tarih": "2026-12-20T22:00:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "gunluk-siyaset-duskunu-komisyona-uye-vermez",
+      "baslik": "Günlük siyaset düşkünü komisyona üye vermez",
+      "tarih": "2026-12-20T21:55:38+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "eisenkot-u-netanyahu-ya-dogru-iteklemek",
+      "baslik": "Eisenkot’u Netanyahu’ya doğru iteklemek",
+      "tarih": "2026-12-20T21:54:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "anayasa-haftasi",
+      "baslik": "Anayasa haftası",
+      "tarih": "2026-12-20T21:52:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "gumus-fiyatlari-toparlaniyor-gram-gumus-kac-tl-den-islem-goruyor",
+      "baslik": "Gümüş fiyatları toparlanıyor! Gram gümüş kaç TL'den işlem görüyor",
+      "tarih": "2026-12-21T04:18:47+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "emekli-icin-ek-kaynak-bulundu",
+      "baslik": "Emekli için ek kaynak bulundu",
+      "tarih": "2026-12-21T01:42:41+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "kirmizi-isik-ihlali-faciaya-neden-oldu-2-olu-6-yarali",
       "baslik": "Kırmızı ışık ihlali faciaya neden oldu: 2 ölü, 6 yaralı",
@@ -1035,12 +1095,6 @@
       "kategori": "Yaşam"
     },
     {
-      "slug": "bolat-tan-zincir-marketlere-uyari",
-      "baslik": "Bolat'tan zincir marketlere uyarı",
-      "tarih": "2026-12-19T04:01:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "canli-van-da-5-7-buyuklugunde-deprem-cevre-illerden-de-hissedildi-uzma",
       "baslik": "CANLI Van'da 5,7 büyüklüğünde deprem: Çevre illerden de hissedildi! Uzman isimlerden A Haber'de uyarı",
       "tarih": "2026-12-19T21:46:13+00:00",
@@ -1689,12 +1743,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "i-zmir-buyuksehir-belediye-baskani-cemil-tugay-a-haber-de-mujdeleri-si",
-      "baslik": "İzmir Büyükşehir Belediye Başkanı Cemil Tugay A Haber'de! Müjdeleri sıraladı: Körfez'de 2 yıl içinde koku kalmayacak",
-      "tarih": "2026-12-19T08:03:59+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bakan-kacir-duyurdu-turkiye-ye-250-milyon-dolarlik-yesil-sanayi-finans",
       "baslik": "Bakan Kacır duyurdu! Türkiye'ye 250 milyon dolarlık yeşil sanayi finansmanı",
       "tarih": "2026-12-19T08:50:19+00:00",
@@ -1753,54 +1801,6 @@
       "baslik": "Gençlerbirliği, Süper Lig'de Çorum FK'yi konuk edecek",
       "tarih": "2026-12-19T06:40:27+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "son-daki-ka-kaya-bali-hayatinin-sonu-oldu-300-metreden-dusen-yakup-sed",
-      "baslik": "SON DAKİKA... Kaya balı hayatının sonu oldu! 300 metreden düşen Yakup Şedal kurtarılamadı",
-      "tarih": "2026-12-19T07:34:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yer-erzurum-otobuste-suphe-uzerine-durduruldular-midelerinden-cikanlar",
-      "baslik": "Yer Erzurum! Otobüste şüphe üzerine durduruldular! Midelerinden çıkanlar pes dedirtti: 3 şüpheli tutuklandı!",
-      "tarih": "2026-12-19T07:17:24+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "2027-emekli-zammi-ne-kadar-olacak-ek-zam-icin-yeni-formuller-masada",
-      "baslik": "2027 emekli zammı ne kadar olacak? Ek zam için yeni formüller masada!",
-      "tarih": "2026-12-19T06:53:13+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "hakkari-de-yurek-burkan-mucadele-yakup-sedal-icin-herkes-seferber-oldu",
-      "baslik": "Hakkari'de yürek burkan mücadele! Yakup Şedal için herkes seferber oldu: Cansız bedenini 10 kilometre taşıdılar!",
-      "tarih": "2026-12-19T06:50:28+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ege-denizi-nde-deprem-datca-aciklarinda-deprem-kac-buyuklugunde-oldu-a",
-      "baslik": "Ege Denizi'nde deprem! Datça açıklarında deprem kaç büyüklüğünde oldu? AFAD ve Kandilli son depremler",
-      "tarih": "2026-12-19T06:31:08+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "maltepe-de-kuyumcularin-kabusu-oldu-ayni-yontemle-yuzukleri-caldi-suph",
-      "baslik": "Maltepe’de kuyumcuların kabusu oldu! Aynı yöntemle yüzükleri çaldı: Şüpheli yakalandı!",
-      "tarih": "2026-12-19T06:40:13+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yunan-medyasi-f-35-haberi-atina-icin-diplomatik-fiyasko",
-      "baslik": "Yunan medyası: F-35 haberi, Atina için diplomatik fiyasko",
-      "tarih": "2026-12-18T20:48:33+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ngiltere-den-tarihi-itiraf-avrupa-cokuyor",
-      "baslik": "İngiltere'den tarihi itiraf: Avrupa çöküyor",
-      "tarih": "2026-12-18T19:13:29+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
