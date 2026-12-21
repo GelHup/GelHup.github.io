@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-21T02:08:11.855492+00:00",
+  "guncelleme": "2026-12-21T03:44:30.784770+00:00",
   "toplam": 615,
   "haberler": [
+    {
+      "slug": "kirmizi-isik-ihlali-faciaya-neden-oldu-2-olu-6-yarali",
+      "baslik": "Kırmızı ışık ihlali faciaya neden oldu: 2 ölü, 6 yaralı",
+      "tarih": "2026-12-21T02:04:53+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kabine-bu-yil-son-kez-toplaniyor",
+      "baslik": "Kabine bu yıl son kez toplanıyor",
+      "tarih": "2026-12-21T03:42:38+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "buyukcekmece-de-alkollu-ve-ehliyetsiz-surucu-zincirleme-kazaya-yol-act",
+      "baslik": "Büyükçekmece'de alkollü ve ehliyetsiz sürücü zincirleme kazaya yol açtı: 3 yaralı!",
+      "tarih": "2026-12-20T07:42:24+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "avrasya-tuneli-10-uncu-yilini-geride-birakti-ekonomiye-3-1-milyar-dola",
+      "baslik": "Avrasya Tüneli 10'uncu yılını geride bıraktı: Ekonomiye 3,1 milyar dolar katkı!",
+      "tarih": "2026-12-20T10:13:03+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "milyonlar-merakla-bekliyor-2027-asgari-ucrette-gozler-3-toplantida-i-s",
+      "baslik": "Milyonlar merakla bekliyor: 2027 asgari ücrette gözler 3. toplantıda! İşte masadaki 4 zam hesabı",
+      "tarih": "2026-12-20T07:57:13+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-nin-kritik-karti-masada-i-ste-made-in-eu-kozumuz",
+      "baslik": "Türkiye'nin kritik kartı masada! İşte Made in EU kozumuz",
+      "tarih": "2026-12-20T05:57:50+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "evini-satacaklar-dikkat-ayakci-emlakcilara-nester-tek-yetkili-ilan-ve-",
+      "baslik": "Evini satacaklar dikkat! Ayakçı emlakçılara neşter: Tek yetkili ilan ve 3 ay sınırı",
+      "tarih": "2026-12-20T04:10:36+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "dugun-yapacaklar-ve-altin-borcu-olanlar-dikkat-altinda-duragan-seyir-f",
+      "baslik": "Düğün yapacaklar ve altın borcu olanlar dikkat! Altında durağan seyir fırsat mı? A Haber'de ilk çeyrek uyarısı",
+      "tarih": "2026-12-19T10:27:49+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "eft-fast-ve-havale-ucretlerinde-yuzde-21-zam-i-ste-2027-nin-para-trans",
+      "baslik": "EFT, FAST ve havale ücretlerinde yüzde 21 zam! İşte 2027'nin para transferi tarifesi",
+      "tarih": "2026-12-19T06:03:21+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ciftcilere-3-1-milyar-liralik-tarimsal-destek-bakan-yumakli-odeme-takv",
+      "baslik": "Çiftçilere 3,1 milyar liralık tarımsal destek: Bakan Yumaklı ödeme takvimini açıkladı",
+      "tarih": "2026-12-18T13:49:32+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "i-srail-de-asiri-sagci-gostericiler-filistinli-surucunun-otobusune-sal",
       "baslik": "İsrail'de aşırı sağcı göstericiler Filistinli sürücünün otobüsüne saldırdı",
@@ -1740,66 +1800,6 @@
       "slug": "i-ngiltere-den-tarihi-itiraf-avrupa-cokuyor",
       "baslik": "İngiltere'den tarihi itiraf: Avrupa çöküyor",
       "tarih": "2026-12-18T19:13:29+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-stanbul-da-helikopter-destekli-huzur-i-stanbul-denetimi-1160-gozalti",
-      "baslik": "İstanbul'da helikopter destekli 'Huzur İstanbul' denetimi: 1160 gözaltı",
-      "tarih": "2026-12-19T06:12:35+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bodrum-cumhuriyet-bassavciligi-koordinesinde-98-kisilik-uyusturucu-cet",
-      "baslik": "Bodrum Cumhuriyet Başsavcılığı koordinesinde 98 kişilik uyuşturucu çetesi çökertildi!",
-      "tarih": "2026-12-19T06:10:20+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "toki-kiralik-konut-kurasi-ne-zaman-cekilecek-belli-oldu-mu-i-stanbul-d",
-      "baslik": "TOKİ kiralık konut kurası ne zaman çekilecek, belli oldu mu? İstanbul'da ilk 1.071 konut hazır!",
-      "tarih": "2026-12-19T06:08:11+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bodrum-da-deniz-yoluyla-uyusturucu-sevkiyati-kamerada-3-u-yabanci-uyru",
-      "baslik": "Bodrum’da deniz yoluyla uyuşturucu sevkiyatı kamerada! 3’ü yabancı uyruklu 9 şüpheli tutuklandı",
-      "tarih": "2026-12-19T06:07:58+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "saglik-bakanligi-personel-alimi-ne-zaman-baslayacak-38-bin-kisilik-ali",
-      "baslik": "Sağlık Bakanlığı personel alımı ne zaman başlayacak? 38 bin kişilik alımda kadro dağılımı belli oldu!",
-      "tarih": "2026-12-19T05:51:24+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "cimde-yurumek-tansiyonu-dengeliyor",
-      "baslik": "Çimde yürümek tansiyonu dengeliyor",
-      "tarih": "2026-12-18T21:10:05+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "balik-tuketmek-depresyondan-koruyor",
-      "baslik": "Balık tüketmek depresyondan koruyor",
-      "tarih": "2026-12-18T21:09:28+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "yerli-kanser-testi-abd-yi-solladi",
-      "baslik": "Yerli kanser testi ABD’yi solladı",
-      "tarih": "2026-12-18T19:40:51+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "plastik-kemige-dayandi",
-      "baslik": "Plastik kemiğe dayandı",
-      "tarih": "2026-12-18T16:10:00+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "cin-seddi-nin-kayip-bolumleri-gun-yuzune-cikti",
-      "baslik": "Çin Seddi’nin kayıp bölümleri gün yüzüne çıktı",
-      "tarih": "2026-12-18T21:08:29+00:00",
       "kategori": "Dünya"
     }
   ]
