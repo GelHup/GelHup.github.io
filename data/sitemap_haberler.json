@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-21T04:51:10.345612+00:00",
+  "guncelleme": "2026-12-21T06:58:43.063928+00:00",
   "toplam": 615,
   "haberler": [
+    {
+      "slug": "i-zmir-de-kentsel-donusum-seferberligi-baskan-erdogan-a-iletilen-detay",
+      "baslik": "İzmir’de kentsel dönüşüm seferberliği: Başkan Erdoğan'a iletilen detaylara SABAH ulaştı!",
+      "tarih": "2026-12-21T06:35:17+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "limonataya-yuzde-10-limon-suyu-sarti",
+      "baslik": "Limonataya yüzde 10 limon suyu şartı",
+      "tarih": "2026-12-21T01:32:44+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "hafif-celik-bina-sektorune-1-yil-daha-ek-sure",
+      "baslik": "Hafif çelik bina sektörüne 1 yıl daha ek süre",
+      "tarih": "2026-12-21T01:25:33+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-yi-dislayan-avrupa-kaybeder",
+      "baslik": "Türkiye’yi dışlayan Avrupa kaybeder",
+      "tarih": "2026-12-20T22:17:02+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "2027-de-elektrikli-oto-pazarinda-rekabet-artacak-11-yeni-elektrikli-ot",
+      "baslik": "2027’de elektrikli oto pazarında rekabet artacak: 11 yeni elektrikli oto geliyor",
+      "tarih": "2026-12-20T22:14:25+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "avrasya-tuneli-nden-3-1-milyar-katki",
+      "baslik": "Avrasya Tüneli’nden 3.1 milyar $ katkı",
+      "tarih": "2026-12-21T01:41:37+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kabine-toplantisi-ne-zaman-saat-kacta-21-aralik-2026-bestepe-kabine-gu",
+      "baslik": "Kabine Toplantısı ne zaman, saat kaçta? 21 Aralık 2026 Beştepe Kabine gündemi ve kararları",
+      "tarih": "2026-12-21T06:47:34+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-stanbul-da-uluslararasi-filistin-filmleri-festivali-bugun-basliyor",
+      "baslik": "İstanbul’da Uluslararası Filistin Filmleri Festivali bugün başlıyor",
+      "tarih": "2026-12-21T06:44:26+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bursa-da-akilalmaz-olay-polis-ekiplerini-tehdit-eden-alkollu-surucu-oz",
+      "baslik": "Bursa'da akılalmaz olay: Polis ekiplerini tehdit eden alkollü sürücü özür dilese de cezadan kaçamadı!",
+      "tarih": "2026-12-21T06:41:42+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "saglik-bakanligi-38-bin-personel-alimi-basvurulari-ne-zaman-2026-kadro",
+      "baslik": "Sağlık Bakanlığı 38 bin personel alımı başvuruları ne zaman? 2026 kadro ve şartlar belli oldu",
+      "tarih": "2026-12-21T06:13:39+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "turkiye-nin-f1-gururu",
       "baslik": "Türkiye’nin F1 gururu",
@@ -1191,12 +1251,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "bakan-kacir-dan-suudi-arabistan-mesaji-250-milyon-dolarlik-finansman-a",
-      "baslik": "Bakan Kacır'dan Suudi Arabistan mesajı! 250 milyon dolarlık finansman anlaşması",
-      "tarih": "2026-12-19T08:23:05+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "paris-saint-germain-surprize-izin-vermedi",
       "baslik": "Paris Saint Germain sürprize izin vermedi!",
       "tarih": "2026-12-19T21:45:35+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "Bakan Kacır duyurdu! Türkiye'ye 250 milyon dolarlık yeşil sanayi finansmanı",
       "tarih": "2026-12-19T08:50:19+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-yumakli-duyurdu-kirsal-kalkinmaya-52-milyon-avroluk-destek-ipard",
-      "baslik": "Bakan Yumaklı duyurdu: Kırsal kalkınmaya 52 milyon avroluk destek! IPARD 3 başvuruları başlıyor",
-      "tarih": "2026-12-19T08:27:54+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "i-malat-sanayisinde-teknolojik-donusum-yuksek-teknolojili-girisimlerin",
-      "baslik": "İmalat sanayisinde teknolojik dönüşüm! Yüksek teknolojili girişimlerin payı arttı",
-      "tarih": "2026-12-19T08:24:12+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "haftalik-yuzde-2-17-lik-artis-i-ste-haftanin-en-cok-kazandiran-yatirim",
-      "baslik": "Haftalık yüzde 2,17'lik artış! İşte haftanın en çok kazandıran yatırım araçları...",
-      "tarih": "2026-12-19T08:04:20+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "trump-tan-ticaret-acigini-kapatma-hamlesi-lee-jae-myung-ile-gorusecek",
-      "baslik": "Trump'tan ticaret açığını kapatma hamlesi! Lee Jae Myung ile görüşecek",
-      "tarih": "2026-12-19T08:01:02+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "epdk-dan-dogal-gaz-karari-konutlarda-serbest-tuketici-siniri-degismedi",
-      "baslik": "EPDK'dan doğal gaz kararı! Konutlarda serbest tüketici sınırı değişmedi",
-      "tarih": "2026-12-19T07:53:51+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "muteahhitlere-kademeli-belge-duzenlemesi-ciro-hesaplama-suresi-uzatild",
-      "baslik": "Müteahhitlere kademeli belge düzenlemesi! Ciro hesaplama süresi uzatıldı: İşte yeni şartlar...",
-      "tarih": "2026-12-19T07:46:30+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "demar-derozan-nba-de-en-cok-sayi-atan-oyuncular-listesinde-15-siraya-y",
-      "baslik": "DeMar DeRozan, NBA'de en çok sayı atan oyuncular listesinde 15. sıraya yükseldi",
-      "tarih": "2026-12-19T09:16:47+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bakan-uraloglu-duyurdu-turistik-dogu-ekspresi-yeniden-yola-cikiyor-i-s",
-      "baslik": "Bakan Uraloğlu duyurdu: Turistik Doğu Ekspresi yeniden yola çıkıyor! İşte sefer takvimi...",
-      "tarih": "2026-12-19T07:29:01+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "genclerbirligi-super-lig-de-corum-fk-yi-konuk-edecek",
-      "baslik": "Gençlerbirliği, Süper Lig'de Çorum FK'yi konuk edecek",
-      "tarih": "2026-12-19T06:40:27+00:00",
-      "kategori": "Spor"
     }
   ]
 }
