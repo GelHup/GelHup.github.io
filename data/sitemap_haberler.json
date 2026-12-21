@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-21T21:30:07.887703+00:00",
-  "toplam": 617,
+  "guncelleme": "2026-12-21T23:25:18.488791+00:00",
+  "toplam": 618,
   "haberler": [
+    {
+      "slug": "chelsea-10-kisilik-aston-villa-ya-yikildi",
+      "baslik": "Chelsea, 10 kişilik Aston Villa’ya yıkıldı!",
+      "tarih": "2026-12-21T22:07:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "umraniye-de-binanin-catisi-coktu-molozlar-sokaga-savruldu",
+      "baslik": "Ümraniye'de binanın çatısı çöktü: Molozlar sokağa savruldu!",
+      "tarih": "2026-12-21T23:14:43+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kirikkale-de-yasa-disi-bahis-operasyonunda-9-supheli-tutuklandi",
+      "baslik": "Kırıkkale’de yasa dışı bahis operasyonunda 9 şüpheli tutuklandı",
+      "tarih": "2026-12-21T20:59:01+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "irak-ta-seyir-halindeki-araca-i-ha-saldirisi-4-kisi-hayatini-kaybetti",
+      "baslik": "Irak'ta seyir halindeki araca İHA saldırısı: 4 kişi hayatını kaybetti",
+      "tarih": "2026-12-21T20:03:44+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "sudan-da-altin-madeni-goctu-35-kisi-hayatini-kaybetti",
+      "baslik": "Sudan'da altın madeni göçtü: 35 kişi hayatını kaybetti!",
+      "tarih": "2026-12-21T15:11:55+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "dso-den-cin-deki-mers-vakalarina-inceleme",
+      "baslik": "DSÖ'den Çin'deki MERS vakalarına inceleme",
+      "tarih": "2026-12-21T15:04:55+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "fatih-in-sarayi-150-yil-sonra-geri-dondu",
+      "baslik": "Fatih’in sarayı 150 yıl sonra geri döndü",
+      "tarih": "2026-12-21T00:26:33+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "irak-ta-4-i-ranlinin-oldugu-arac-patladi-saldirinin-arkasinda-abd-var-",
+      "baslik": "Irak'ta 4 İranlının olduğu araç patladı! Saldırının arkasında ABD var iddiası",
+      "tarih": "2026-12-21T20:11:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bilim-uskup-merkezi-acildi-selcuk-bayraktar-i-nsanliga-milletimize-ve-",
+      "baslik": "Bilim Üsküp Merkezi açıldı! Selçuk Bayraktar: İnsanlığa, milletimize ve ortak geleceğimize hayırlı ve uğurlu olması dileğiyle",
+      "tarih": "2026-12-21T16:31:20+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "evlerinizden-cikmayin-ulkenin-baskent-yakinlarinda-kutup-ayisi-dehseti",
+      "baslik": "'Evlerinizden çıkmayın!' Ülkenin başkent yakınlarında kutup ayısı dehşeti: İkisi de vuruldu",
+      "tarih": "2026-12-21T13:58:05+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "son-daki-ka-i-i-bb-davasinda-flas-gelisme-ekrem-i-mamoglu-icin-istenen",
       "baslik": "SON DAKİKA I İBB davasında flaş gelişme: Ekrem İmamoğlu için istenen ceza belli oldu!",
@@ -1740,66 +1800,6 @@
       "slug": "akdeniz-de-korkutan-sarsinti-depremin-buyuklugu-belli-oldu",
       "baslik": "Akdeniz'de korkutan sarsıntı! Depremin büyüklüğü belli oldu",
       "tarih": "2026-12-19T20:59:22+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "eyyup-kadir-i-nan-dan-baskan-erdogan-in-ziyareti-oncesi-ozel-video-efe",
-      "baslik": "Eyyüp Kadir İnan'dan Başkan Erdoğan'ın ziyareti öncesi özel video: \"Efelerin Efesi İzmir'e geliyor\"",
-      "tarih": "2026-12-19T18:26:36+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-stanbul-da-hafta-sonu-yogunlugu-gunesi-goren-eminonu-ne-kostu",
-      "baslik": "İstanbul'da hafta sonu yoğunluğu! Güneşi gören Eminönü'ne koştu",
-      "tarih": "2026-12-19T15:45:44+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ekrem-i-mamoglu-nun-belcika-diplomasina-muhalefetten-elestiri-alinmami",
-      "baslik": "Ekrem İmamoğlu'nun Belçika diplomasına muhalefetten eleştiri: \"Alınmamış, verilmiş\"",
-      "tarih": "2026-12-19T15:29:29+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "dur-ihtarina-uymadi-alkolmetreyi-uflemedi-350-bin-tl-ceza-uygulandi",
-      "baslik": "'Dur’ ihtarına uymadı, alkolmetreyi üflemedi! 350 bin TL ceza uygulandı",
-      "tarih": "2026-12-20T00:03:52+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "afad-dan-van-daki-depreme-iliskin-aciklama-27-ihbar-alindi-39-artci-sa",
-      "baslik": "AFAD'dan Van'daki depreme ilişkin açıklama: 27 ihbar alındı, 39 artçı sarsıntı kaydedildi",
-      "tarih": "2026-12-19T23:40:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "van-da-5-7-buyuklugundeki-deprem-ani-kamerada",
-      "baslik": "Van'da 5.7 büyüklüğündeki deprem anı kamerada",
-      "tarih": "2026-12-19T23:09:51+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sirbistan-daki-korkunc-muhimmat-fabrikasi-patlamasi-abd-istihbaratinda",
-      "baslik": "Sırbistan'daki korkunç mühimmat fabrikası patlaması: ABD istihbaratından 'Rusya' iddiası",
-      "tarih": "2026-12-19T19:43:24+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "van-in-muradiye-ilcesinde-5-7-lik-deprem-siyasilerden-pes-pese-van-dep",
-      "baslik": "Van'ın Muradiye ilçesinde 5,7'lik deprem! Siyasilerden peş peşe Van depremi mesajı",
-      "tarih": "2026-12-19T23:32:26+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "van-daki-5-7-buyuklugundeki-deprem-ani-guvenlik-kamerasinda",
-      "baslik": "Van'daki 5.7 büyüklüğündeki deprem anı güvenlik kamerasında",
-      "tarih": "2026-12-19T23:06:05+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "van-da-meydana-gelen-deprem-ne-anlama-geliyor-prof-dr-sener-usumezsoy-",
-      "baslik": "Van’da meydana gelen deprem ne anlama geliyor? Prof. Dr. Şener Üşümezsoy CNN Türk’te değerlendirdi",
-      "tarih": "2026-12-19T22:43:41+00:00",
       "kategori": "Gündem"
     }
   ]
