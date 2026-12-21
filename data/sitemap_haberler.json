@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-21T11:37:05.873143+00:00",
+  "guncelleme": "2026-12-21T12:43:25.515399+00:00",
   "toplam": 616,
   "haberler": [
+    {
+      "slug": "son-daki-ka-numan-kurtulmus-gelin-yeni-anayasa-yolunu-acalim",
+      "baslik": "SON DAKİKA! Numan Kurtulmuş: Gelin yeni anayasa yolunu açalım",
+      "tarih": "2026-12-21T11:56:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-son-iki-anayasa-darbelerin-urunudur",
+      "baslik": "Başkan Erdoğan: Son iki anayasa darbelerin ürünüdür",
+      "tarih": "2026-12-21T11:43:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "sinirda-zehir-tacirlerine-agir-darbe-supheli-aracta-1-27-milyar-tl-deg",
+      "baslik": "Sınırda zehir tacirlerine ağır darbe! Şüpheli araçta 1,27 milyar TL değerinde uyuşturucu yakalandı",
+      "tarih": "2026-12-21T12:00:28+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fitch-ve-s-p-den-turkiye-icin-2027-tahminleri-enflasyon-ve-faiz-beklen",
+      "baslik": "Fitch ve S&P'den Türkiye için 2027 tahminleri! Enflasyon ve faiz beklentileri belli oldu",
+      "tarih": "2026-12-21T11:47:14+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "super-lig-de-transfer-aciklandi",
+      "baslik": "Süper Lig'de transfer açıklandı",
+      "tarih": "2026-12-21T12:11:02+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "son-daki-ka-eyupsultan-da-zincirleme-kaza-yaralilar-var",
+      "baslik": "SON DAKİKA | Eyüpsultan'da zincirleme kaza! Yaralılar var",
+      "tarih": "2026-12-21T12:30:49+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "emlakciya-dehseti-yasatan-saldirgana-nokta-operasyon-supheli-tutukland",
+      "baslik": "Emlakçıya dehşeti yaşatan saldırgana nokta operasyon! Şüpheli tutuklandı",
+      "tarih": "2026-12-21T12:25:45+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "baskent-te-zehir-tacirlerine-nefes-aldirilmadi-37-supheli-tutuklandi",
+      "baslik": "Başkent’te zehir tacirlerine nefes aldırılmadı! 37 şüpheli tutuklandı",
+      "tarih": "2026-12-21T12:07:14+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "fatih-teki-aci-kayip-kucuk-hafiz-mahmut-elektrik-akimi-degil-ihmal-old",
+      "baslik": "Fatih’teki acı kayıp küçük hafız Mahmut: Elektrik akımı değil ihmal öldürdü! Şüpheliler için hapis talebi...",
+      "tarih": "2026-12-21T12:04:31+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "yasa-disi-bahisten-gozaltina-alinan-tff-yoneticisi-tahir-ediz-kiray-ad",
+      "baslik": "Yasa dışı bahisten gözaltına alınan TFF yöneticisi Tahir Ediz Kıray adliyede",
+      "tarih": "2026-12-21T12:00:38+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "esini-hamilelik-doneminde-yalniz-birakmisti-yargitay-dan-erkege-manevi",
       "baslik": "Eşini hamilelik döneminde yalnız bırakmıştı! Yargıtay'dan erkeğe manevi tazminat kararı",
@@ -1741,66 +1801,6 @@
       "baslik": "Bakan Bayraktar açıkladı: Enerji verimliliği destek bedelleri artırıldı: İşte destek tutarları...",
       "tarih": "2026-12-19T13:27:29+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "canli-super-lig-de-galatasaray-alanyaspor-maci-i-lk-11-ler-belli-oldu",
-      "baslik": "CANLI | Süper Lig’de Galatasaray - Alanyaspor maçı! İlk 11'ler belli oldu",
-      "tarih": "2026-12-19T14:20:45+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "basaksehir-ile-erzurumspor-fk-yenisemedi",
-      "baslik": "Başakşehir ile Erzurumspor FK yenişemedi!",
-      "tarih": "2026-12-19T14:55:14+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kayserispor-a-zirve-yarisinda-boluspor-celmesi",
-      "baslik": "Kayserispor’a zirve yarışında Boluspor çelmesi!",
-      "tarih": "2026-12-19T15:04:30+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "esenler-erokspor-bandirmaspor-u-ezdi-gecti",
-      "baslik": "Esenler Erokspor, Bandırmaspor’u ezdi geçti!",
-      "tarih": "2026-12-19T14:50:51+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-lhan-palut-boyle-uc-puanlarin-degeri-onumuzdeki-periyotlarda-anlasil",
-      "baslik": "İlhan Palut: \"Böyle üç puanların değeri önümüzdeki periyotlarda anlaşılacaktır\"",
-      "tarih": "2026-12-19T13:27:20+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mustafa-dalci-hic-hak-etmedigimiz-bir-maglubiyet",
-      "baslik": "Mustafa Dalcı: \"Hiç hak etmediğimiz bir mağlubiyet\"",
-      "tarih": "2026-12-19T13:25:54+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "aliaga-petkimspor-karsiyaka-yi-maglup-etti",
-      "baslik": "Aliağa Petkimspor, Karşıyaka'yı mağlup etti!",
-      "tarih": "2026-12-19T15:08:32+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "son-daki-ka-ekrem-i-mamoglu-nun-diplomasina-muhalefetten-tepki-chp-li-",
-      "baslik": "SON DAKİKA… Ekrem İmamoğlu’nun diplomasına muhalefetten tepki! CHP’li Kuşoğlu: Diploma alınmamış verilmiş!",
-      "tarih": "2026-12-19T13:18:49+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "prof-dr-levent-eraslan-dijital-donusum-kadar-dijital-dayanikliliga-da-",
-      "baslik": "Prof. Dr. Levent Eraslan: Dijital dönüşüm kadar dijital dayanıklılığa da yatırım yapmalıyız",
-      "tarih": "2026-12-19T13:07:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "milli-savunma-bakani-yasar-guler-bayburt-u-ziyaret-etti",
-      "baslik": "Milli Savunma Bakanı Yaşar Güler Bayburt'u ziyaret etti",
-      "tarih": "2026-12-19T12:39:30+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
