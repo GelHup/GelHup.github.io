@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-20T23:29:25.553473+00:00",
+  "guncelleme": "2026-12-21T00:41:53.792384+00:00",
   "toplam": 615,
   "haberler": [
+    {
+      "slug": "cevdet-yilmaz-dan-fiyat-artislarina-karsi-yeni-donem-mesaji-arz-talep-",
+      "baslik": "Cevdet Yılmaz'dan fiyat artışlarına karşı yeni dönem mesajı: \"Arz-talep dengesini güçlendireceğiz\"",
+      "tarih": "2026-12-20T20:41:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-ciftci-den-suc-cetelerine-net-mesaj-finans-kaynaklari-kurutulaca",
+      "baslik": "Bakan Çiftçi'den suç çetelerine net mesaj: \"Finans kaynakları kurutulacak\"",
+      "tarih": "2026-12-20T20:28:32+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "15-inci-komando-tugayi-nda-tatbikat-hazirligi-hiz-kesmiyor",
+      "baslik": "15’inci Komando Tugayı’nda tatbikat hazırlığı hız kesmiyor",
+      "tarih": "2026-12-20T20:08:09+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-ngiliz-enstitusunden-carpici-turkiye-raporu-kuresel-krizlerin-cozumu",
+      "baslik": "İngiliz enstitüsünden çarpıcı Türkiye raporu! Küresel krizlerin çözümünde kilit aktör olarak öne çıktı",
+      "tarih": "2026-12-20T18:11:02+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-dan-sehit-mehmet-emin-topuz-un-ailesine-taziye-mesaji",
+      "baslik": "Başkan Erdoğan'dan şehit Mehmet Emin Topuz'un ailesine taziye mesajı",
+      "tarih": "2026-12-20T16:39:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-yi-hedef-alan-ihanet-zincirinin-perde-arkasi-a-haber-den-17-25",
+      "baslik": "Türkiye'yi hedef alan ihanet zincirinin perde arkası: A Haber'den 17-25 Aralık Kumpası Belgeseli",
+      "tarih": "2026-12-20T16:02:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "sosyal-medya-coplugunde-bir-skandal-daha-sanal-hediye-ugruna-kadinlari",
+      "baslik": "Sosyal medya çöplüğünde bir skandal daha! Sanal hediye uğruna kadınları taciz etti: Şüpheli yakalandı",
+      "tarih": "2026-12-20T15:07:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kasim-ayinda-en-yuksek-sicakligin-olculdugu-il-sasirtti",
+      "baslik": "Kasım ayında en yüksek sıcaklığın ölçüldüğü il şaşırttı",
+      "tarih": "2026-12-20T13:59:37+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "malatya-da-korkutan-deprem-afad-acikladi-4-2-buyuklugunde",
+      "baslik": "Malatya'da korkutan deprem! AFAD açıkladı: 4,2 büyüklüğünde",
+      "tarih": "2026-12-20T13:19:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dunyanin-ilk-hibrit-itkili-fuze-sistemi-f1-in-ucuslu-testleri-suruyor",
+      "baslik": "Dünyanın ilk hibrit itkili füze sistemi F1'in uçuşlu testleri sürüyor!",
+      "tarih": "2026-12-20T13:06:19+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "bakan-isikhan-dan-emeklilere-refah-payi-aciklamasi-en-kisa-surede-hazi",
       "baslik": "Bakan Işıkhan'dan emeklilere refah payı açıklaması: En kısa sürede hazırlayıp sunacağız",
@@ -1719,12 +1779,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "egitim-ordusuna-10-bin-takviye",
-      "baslik": "Eğitim ordusuna 10 bin takviye",
-      "tarih": "2026-12-18T20:11:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "halkbank-tan-girisimcilere-yeni-inovasyon-ussu",
       "baslik": "Halkbank'tan girişimcilere yeni inovasyon üssü",
       "tarih": "2026-12-18T18:39:02+00:00",
@@ -1746,60 +1800,6 @@
       "slug": "cin-yaogan-sinifi-yer-gozlem-uydusunu-firlatti",
       "baslik": "Çin, 'Yaogan' sınıfı yer gözlem uydusunu fırlattı",
       "tarih": "2026-12-19T01:51:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "eskisehir-de-supheli-olum-evde-cansiz-bedeni-bulundu",
-      "baslik": "Eskişehir'de şüpheli ölüm: Evde cansız bedeni bulundu",
-      "tarih": "2026-12-19T03:01:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "dorukhan-buyukisik-davasinda-gelisme-devam-eden-yargilamada-8-saniga-t",
-      "baslik": "Dorukhan Büyükışık davasında gelişme: Devam eden yargılamada 8 sanığa tahliye",
-      "tarih": "2026-12-19T02:08:57+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sumeyye-erdogan-bayraktar-dan-kadin-girisimcilere-guclu-destek-mesaji",
-      "baslik": "Sümeyye Erdoğan Bayraktar'dan kadın girişimcilere güçlü destek mesajı",
-      "tarih": "2026-12-18T15:05:18+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "tokat-ta-yasa-disi-bahis-operasyonu-30-kisi-tutuklandi",
-      "baslik": "Tokat’ta yasa dışı bahis operasyonu: 30 kişi tutuklandı!",
-      "tarih": "2026-12-18T19:36:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "hindistan-daki-maden-faciasinda-bilanco-agirlasmaya-devam-ediyor-can-k",
-      "baslik": "Hindistan’daki maden faciasında bilanço ağırlaşmaya devam ediyor: Can kaybı 42’ye yükseldi",
-      "tarih": "2026-12-18T14:12:33+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "r4-disisleri-bakanlarindan-ortak-aciklama-diyalogun-surdurulmesinin-on",
-      "baslik": "R4 Dışişleri Bakanlarından ortak açıklama: Diyaloğun sürdürülmesinin önemi yeniden teyit edildi",
-      "tarih": "2026-12-18T14:01:43+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "japonya-aciklarinda-7-2-buyuklugunde-deprem-tsunami-uyarisi-verildi",
-      "baslik": "Japonya açıklarında 7,2 büyüklüğünde deprem: Tsunami uyarısı verildi",
-      "tarih": "2026-12-18T13:27:50+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "son-daki-ka-ab-de-made-in-eu-gorusmeleri-askiya-alindi-turkiye-nin-kar",
-      "baslik": "SON DAKİKA| AB’de ‘Made in EU’ görüşmeleri askıya alındı: Türkiye'nin karşı çıktığı düzenlemede uzlaşma sağlanamadı",
-      "tarih": "2026-12-18T12:22:35+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "eski-itc-baskani-hasan-turan-in-oglu-enes-turan-aracinda-olu-bulundu",
-      "baslik": "Eski ITC Başkanı Hasan Turan'ın oğlu Enes Turan aracında ölü bulundu",
-      "tarih": "2026-12-18T22:04:35+00:00",
       "kategori": "Gündem"
     }
   ]
