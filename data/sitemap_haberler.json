@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-21T08:21:26.567406+00:00",
+  "guncelleme": "2026-12-21T09:47:02.392537+00:00",
   "toplam": 615,
   "haberler": [
+    {
+      "slug": "msb-den-kanli-noel-paylasimi-unutmadik-unutmayacagiz-unutturmayacagiz",
+      "baslik": "MSB'den 'Kanlı Noel' paylaşımı! 'Unutmadık, unutmayacağız, unutturmayacağız!'",
+      "tarih": "2026-12-21T09:23:58+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkcell-in-yazilim-gelistirme-gucune-yapay-zek-destegi-saka",
+      "baslik": "Turkcell’in yazılım geliştirme gücüne yapay zekâ desteği: Saka",
+      "tarih": "2026-12-21T09:40:50+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-kupasi-maclarini-yontecek-hakemler-belli-oldu",
+      "baslik": "Türkiye Kupası maçlarını yöntecek hakemler belli oldu",
+      "tarih": "2026-12-21T09:30:02+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "laliga-da-ust-uste-8-macini-kazanan-barcelona-durdurulamiyor",
+      "baslik": "LaLiga'da üst üste 8. maçını kazanan Barcelona durdurulamıyor",
+      "tarih": "2026-12-21T09:07:49+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "goztepe-gecen-sezonun-gerisinde-kaldi",
+      "baslik": "Göztepe, geçen sezonun gerisinde kaldı",
+      "tarih": "2026-12-21T07:36:11+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-turkiye-kupasi-nda-sahne-aliyor",
+      "baslik": "Fenerbahçe, Türkiye Kupası'nda sahne alıyor",
+      "tarih": "2026-12-21T07:23:54+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kirmizi-kart-goren-futbolcu-hakeme-yumruk-atti-mac-tatil-edildi",
+      "baslik": "Kırmızı kart gören futbolcu hakeme yumruk attı, maç tatil edildi",
+      "tarih": "2026-12-21T07:30:33+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ziraat-turkiye-kupasi-nda-5-eleme-turu-heyecani-yarin-basliyor",
+      "baslik": "Ziraat Türkiye Kupası'nda 5. eleme turu heyecanı yarın başlıyor",
+      "tarih": "2026-12-21T07:29:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "i-cisleri-bakanligi-duyurdu-15-ilde-siber-suclara-darbe-196-tutuklama",
+      "baslik": "İçişleri Bakanlığı duyurdu: 15 ilde siber suçlara darbe! 196 tutuklama",
+      "tarih": "2026-12-21T09:44:51+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "tekirdag-da-karton-fabrikasinda-patlama-yaralilar-var",
+      "baslik": "Tekirdağ'da karton fabrikasında patlama! Yaralılar var",
+      "tarih": "2026-12-21T09:38:57+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "turk-demokrasi-tarihinde-bir-rekor-ak-parti-genel-baskan-yardimcisi-ya",
       "baslik": "Türk demokrasi tarihinde bir rekor! AK Parti Genel Başkan Yardımcısı Yayman: Üst üste 25. kez...",
@@ -1741,66 +1801,6 @@
       "baslik": "Bakan Yumaklı'dan lisanslı depo açıklaması: Çiftçinin tek kuruş kaybı yok!",
       "tarih": "2026-12-19T11:32:45+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "fenerbahce-erzincan-futbol-yatirimlari-maci-hazirliklarina-basladi",
-      "baslik": "Fenerbahçe, Erzincan Futbol Yatırımları maçı hazırlıklarına başladı",
-      "tarih": "2026-12-19T11:56:52+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-in-borcu-33-milyar-lira-ya-yaklasti",
-      "baslik": "Beşiktaş'ın borcu 33 milyar Lira'ya yaklaştı",
-      "tarih": "2026-12-19T08:45:51+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "marina-markova-2026-hayatimi-degistiren-yil-oldu",
-      "baslik": "Marina Markova: 2026 hayatımı değiştiren yıl oldu",
-      "tarih": "2026-12-19T09:54:51+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-ki-otomobil-kafa-kafaya-carpisti-1-olu-1-i-agir-4-yarali",
-      "baslik": "İki otomobil kafa kafaya çarpıştı; 1 ölü, 1’i ağır 4 yaralı",
-      "tarih": "2026-12-19T12:09:59+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ogretmeni-uzlasma-mesajiyla-dolandirdilar",
-      "baslik": "Öğretmeni ‘uzlaşma’ mesajıyla dolandırdılar",
-      "tarih": "2026-12-19T11:56:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "mutfaklarda-fayans-modasi-bastan-asagi-degisiyor-2027-de-yeniden-moda-",
-      "baslik": "Mutfaklarda fayans modası baştan aşağı değişiyor! 2027'de yeniden moda olacak",
-      "tarih": "2026-12-19T11:55:02+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "12-ilde-yasa-disi-bahis-operasyonu-17-milyarlik-kirli-para-agi-desifre",
-      "baslik": "12 ilde yasa dışı bahis operasyonu! 17 milyarlık kirli para ağı deşifre oldu: 33 şüpheli tutuklandı!",
-      "tarih": "2026-12-19T11:36:25+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "fondas-birgun-un-algi-operasyonu-bosa-dustu-teklif-kendi-baskanlarinda",
-      "baslik": "Fondaş Birgün’ün algı operasyonu boşa düştü: Teklif kendi başkanlarından, ret oyu AK Parti’den!",
-      "tarih": "2026-12-19T11:31:44+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-goktas-tan-mahmut-tanal-a-tepki-yurt-disinda-7-milyon-turk-vatan",
-      "baslik": "Bakan Göktaş’tan Mahmut Tanal’a tepki: Yurt dışında 7 milyon Türk vatandaşı bu ülkeyi sizin kadar seviyor",
-      "tarih": "2026-12-19T10:08:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "basortulu-hakimlerin-reddi-talebinde-bulunan-avukata-verilen-beraat-ka",
-      "baslik": "Başörtülü hakimlerin reddi talebinde bulunan avukata verilen beraat kararının gerekçesi açıklandı",
-      "tarih": "2026-12-19T09:45:33+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
