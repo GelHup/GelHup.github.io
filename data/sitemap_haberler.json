@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-21T12:43:25.515399+00:00",
+  "guncelleme": "2026-12-21T13:51:44.471588+00:00",
   "toplam": 616,
   "haberler": [
+    {
+      "slug": "baskan-erdogan-liderliginde-kabine-toplantisi-basladi",
+      "baslik": "Başkan Erdoğan liderliğinde kabine toplantısı başladı",
+      "tarih": "2026-12-21T13:42:04+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "33-saatlik-kis-yolculugu-basladi-turistik-dogu-ekspresi-yeniden-raylar",
+      "baslik": "33 saatlik kış yolculuğu başladı! Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
+      "tarih": "2026-12-21T13:43:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "mete-gazoz-ulkeme-iki-altin-madalyayla-donmek-istiyorum",
+      "baslik": "Mete Gazoz: Ülkeme iki altın madalyayla dönmek istiyorum",
+      "tarih": "2026-12-21T13:49:42+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "tbf-baskani-turkoglu-dunya-basketbol-gunu-nu-kutladi",
+      "baslik": "TBF Başkanı Türkoğlu, Dünya Basketbol Günü'nü kutladı",
+      "tarih": "2026-12-21T13:31:25+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "goztepe-den-rekor-talep-fenerbahce-besiktas-ve-trabzonspor-istiyordu",
+      "baslik": "Göztepe'den rekor talep! Fenerbahçe, Beşiktaş ve Trabzonspor istiyordu",
+      "tarih": "2026-12-21T12:53:22+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "tarim-kredi-18-31-aralik-aktuel-katalogu-bu-hafta-koop-indirimlerinde-",
+      "baslik": "Tarım Kredi 18-31 Aralık aktüel kataloğu! Bu hafta KOOP indirimlerinde kavurma, sucuk, saklama kapları...",
+      "tarih": "2026-12-21T13:34:00+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "universiteli-firat-in-olumunden-1-yil-gecti-acili-kardes-sabah-a-konus",
+      "baslik": "Üniversiteli Fırat'ın ölümünden 1 yıl geçti! Acılı kardeş SABAH’a konuştu: “Katiller halen firari canice pusu kurarak abimi bizden aldılar”",
+      "tarih": "2026-12-21T13:33:44+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "gaziantep-te-kuyu-faciasi-12-yasindaki-harun-efe-hayatini-kaybetti-3-t",
+      "baslik": "Gaziantep'te kuyu faciası: 12 yaşındaki Harun Efe hayatını kaybetti! 3 tutuklama",
+      "tarih": "2026-12-21T13:31:09+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "son-daki-ka-silivri-de-panik-anlari-binanin-uzerine-vinc-devrildi",
+      "baslik": "SON DAKİKA | Silivri’de panik anları: Binanın üzerine vinç devrildi!",
+      "tarih": "2026-12-21T13:21:13+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "van-da-39-saat-sonra-ikinci-deprem",
+      "baslik": "Van'da 39 saat sonra ikinci deprem",
+      "tarih": "2026-12-21T13:18:51+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "son-daki-ka-numan-kurtulmus-gelin-yeni-anayasa-yolunu-acalim",
       "baslik": "SON DAKİKA! Numan Kurtulmuş: Gelin yeni anayasa yolunu açalım",
@@ -1371,12 +1431,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "taksi-minibus-ve-otobuslerde-kamera-zorunlulugu-ertelendi-i-ste-yeni-t",
-      "baslik": "Taksi, minibüs ve otobüslerde kamera zorunluluğu ertelendi: İşte yeni tarihler!",
-      "tarih": "2026-12-19T09:47:45+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "van-valisi-balci-dan-depreme-iliskin-aciklama-herhangi-bir-can-kaybimi",
       "baslik": "Van Valisi Balcı'dan depreme ilişkin açıklama: Herhangi bir can kaybımız yok",
       "tarih": "2026-12-20T01:12:42+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "Serkan Özbalta: VAR'daki arkadaşımız bugün formsuzdu!",
       "tarih": "2026-12-19T16:02:54+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "sirnak-ta-uyusturucu-operasyonu-tam-109-kilo-345-gram",
-      "baslik": "Şırnak’ta uyuşturucu operasyonu: Tam 109 kilo 345 gram!",
-      "tarih": "2026-12-19T14:59:49+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "mersin-de-18-yasindaki-genc-kafasindan-vurulmus-halde-bulundu",
-      "baslik": "Mersin’de 18 yaşındaki genç kafasından vurulmuş halde bulundu!",
-      "tarih": "2026-12-19T14:57:12+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yumurtalik-hucrelerini-satan-44-kisi-yakalandi-suphelilerden-3-u-tutuk",
-      "baslik": "Yumurtalık hücrelerini satan 44 kişi yakalandı! Şüphelilerden 3’ü tutuklandı",
-      "tarih": "2026-12-19T14:55:05+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "avcilar-da-4-otomobilin-yanmisti-oto-galeride-kundaklama-suphesi",
-      "baslik": "Avcılar’da 4 otomobilin yanmıştı: Oto galeride kundaklama şüphesi!",
-      "tarih": "2026-12-19T14:50:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "eyupsultan-da-supheli-olum-babaannesini-evde-olu-buldu",
-      "baslik": "Eyüpsultan’da şüpheli ölüm: Babaannesini evde ölü buldu!",
-      "tarih": "2026-12-19T14:36:30+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "evlat-acisiyla-8-5-yildir-adalet-ariyor-dorukan-in-olumunde-8-kisi-tah",
-      "baslik": "Evlat acısıyla 8,5 yıldır adalet arıyor! Dorukan’ın ölümünde 8 kişi tahliye edildi",
-      "tarih": "2026-12-19T13:34:58+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "antalya-da-diplomasi-zirvesi-bakan-fidan-buyukelcilere-hitap-etti",
-      "baslik": "Antalya'da diplomasi zirvesi: Bakan Fidan büyükelçilere hitap etti",
-      "tarih": "2026-12-19T14:34:35+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-guler-terorsuz-turkiye-milli-birlik-ve-beraberligi-guclendirecek",
-      "baslik": "Bakan Güler: Terörsüz Türkiye milli birlik ve beraberliği güçlendirecek",
-      "tarih": "2026-12-19T14:24:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-bayraktar-acikladi-enerji-verimliligi-destek-bedelleri-artirildi",
-      "baslik": "Bakan Bayraktar açıkladı: Enerji verimliliği destek bedelleri artırıldı: İşte destek tutarları...",
-      "tarih": "2026-12-19T13:27:29+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
