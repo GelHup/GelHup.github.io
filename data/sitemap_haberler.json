@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-21T00:41:53.792384+00:00",
+  "guncelleme": "2026-12-21T02:08:11.855492+00:00",
   "toplam": 615,
   "haberler": [
+    {
+      "slug": "i-srail-de-asiri-sagci-gostericiler-filistinli-surucunun-otobusune-sal",
+      "baslik": "İsrail'de aşırı sağcı göstericiler Filistinli sürücünün otobüsüne saldırdı",
+      "tarih": "2026-12-21T01:35:42+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "denizli-de-korkunc-kaza-i-ki-otomobil-carpisti-2-olu-5-yarali",
+      "baslik": "Denizli’de korkunç kaza! İki otomobil çarpıştı: 2 ölü, 5 yaralı",
+      "tarih": "2026-12-21T01:06:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-fidan-dan-mekke-savunma-i-ttifaki-ve-bolgesel-guvenlik-mesaji",
+      "baslik": "Bakan Fidan'dan Mekke Savunma İttifakı ve bölgesel güvenlik mesajı",
+      "tarih": "2026-12-20T12:27:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ankara-eskisehir-yht-hatti-nda-ikinci-ekolojik-kopru-tamamlandi",
+      "baslik": "Ankara-Eskişehir YHT Hattı'nda ikinci ekolojik köprü tamamlandı",
+      "tarih": "2026-12-20T11:08:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "askeri-bolgede-kacak-alarmi-tatil-yolunda-fotograf-molasi-baslarina-is",
+      "baslik": "Askeri bölgede kaçak alarmı! Tatil yolunda fotoğraf molası başlarına iş açtı",
+      "tarih": "2026-12-20T11:01:19+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bu-fotograftan-3-hafta-sonra-vahset-bilmeden-olume-evet-demis",
+      "baslik": "Bu fotoğraftan 3 hafta sonra vahşet! Bilmeden ölüme 'evet' demiş",
+      "tarih": "2026-12-20T10:15:01+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "rize-de-heyelan-karadeniz-sahil-yolu-nu-kapatti",
+      "baslik": "Rize'de heyelan Karadeniz Sahil Yolu'nu kapattı",
+      "tarih": "2026-12-20T10:02:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ogrenci-affiyla-443-bin-869-kisi-yeniden-universiteli-oldu",
+      "baslik": "Öğrenci affıyla 443 bin 869 kişi yeniden üniversiteli oldu",
+      "tarih": "2026-12-20T09:53:48+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "van-depremi-sonrasi-uzman-isimlerden-kritik-uyari-o-faylara-dikkat",
+      "baslik": "Van depremi sonrası uzman isimlerden kritik uyarı: O faylara dikkat",
+      "tarih": "2026-12-20T09:23:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-stanbul-da-kirmizi-bulten-operasyonu-4-ulkenin-aradigi-5-firari-yaka",
+      "baslik": "İstanbul'da kırmızı bülten operasyonu: 4 ülkenin aradığı 5 firari yakalandı!",
+      "tarih": "2026-12-20T08:46:08+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "cevdet-yilmaz-dan-fiyat-artislarina-karsi-yeni-donem-mesaji-arz-talep-",
       "baslik": "Cevdet Yılmaz'dan fiyat artışlarına karşı yeni dönem mesajı: \"Arz-talep dengesini güçlendireceğiz\"",
@@ -1741,66 +1801,6 @@
       "baslik": "Çin Seddi’nin kayıp bölümleri gün yüzüne çıktı",
       "tarih": "2026-12-18T21:08:29+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "endonezya-ve-s-400-meselesi",
-      "baslik": "Endonezya ve S-400 meselesi...",
-      "tarih": "2026-12-18T21:33:14+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "simdiye-kadar-nicin-beklediniz",
-      "baslik": "Şimdiye kadar niçin beklediniz?",
-      "tarih": "2026-12-18T21:18:31+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-den-kesmir-e-egitim-koprusu",
-      "baslik": "Türkiye’den Keşmir’e eğitim köprüsü",
-      "tarih": "2026-12-18T21:11:13+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "dolmabahce-de-i-zmir-masasi",
-      "baslik": "Dolmabahçe’de İzmir masası",
-      "tarih": "2026-12-18T20:56:14+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "eurofighter-la-gurur-ucusu",
-      "baslik": "Eurofighter’la gurur uçuşu",
-      "tarih": "2026-12-18T20:51:00+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-nin-baskisi-geri-adim-attirdi-made-in-eu-dayatmasi-askida",
-      "baslik": "Türkiye'nin baskısı geri adım attırdı: 'Made in EU' dayatması askıda",
-      "tarih": "2026-12-18T20:47:40+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "halkbank-tan-girisimcilere-yeni-inovasyon-ussu",
-      "baslik": "Halkbank'tan girişimcilere yeni inovasyon üssü",
-      "tarih": "2026-12-18T18:39:02+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "turkcell-den-2-bin-calisana-yapay-zek-egitimi",
-      "baslik": "Turkcell’den 2 bin çalışana yapay zekâ eğitimi",
-      "tarih": "2026-12-18T18:38:20+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bir-varmis-bir-yokmus",
-      "baslik": "Bir varmış bir yokmuş",
-      "tarih": "2026-12-18T21:55:58+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "cin-yaogan-sinifi-yer-gozlem-uydusunu-firlatti",
-      "baslik": "Çin, 'Yaogan' sınıfı yer gözlem uydusunu fırlattı",
-      "tarih": "2026-12-19T01:51:32+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
