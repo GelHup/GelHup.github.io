@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-21T13:51:44.471588+00:00",
+  "guncelleme": "2026-12-21T15:38:15.943135+00:00",
   "toplam": 616,
   "haberler": [
+    {
+      "slug": "terorsuz-turkiye-surecinde-kritik-gorusme-tbmm-baskani-kurtulmus-pervi",
+      "baslik": "Terörsüz Türkiye sürecinde kritik görüşme: TBMM Başkanı Kurtulmuş, Pervin Buldan ve Mithat Sancar'ı kabul etti",
+      "tarih": "2026-12-21T15:14:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-omer-halis-demir-in-kizi-ve-damadini-kabul-etti",
+      "baslik": "Başkan Erdoğan, Ömer Halis Demir'in kızı ve damadını kabul etti",
+      "tarih": "2026-12-21T14:24:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-gurlek-acikladi-aydinlatilmayi-bekleyen-7-dosyayi-ele-aldik",
+      "baslik": "Bakan Gürlek açıkladı: Aydınlatılmayı bekleyen 7 dosyayı ele aldık!",
+      "tarih": "2026-12-21T14:09:09+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ak-parti-sozcusu-omer-celik-kibris-turk-davasini-tum-kararliligimizla-",
+      "baslik": "AK Parti Sözcüsü Ömer Çelik: Kıbrıs Türk davasını tüm kararlılığımızla desteklemeye devam edeceğiz!",
+      "tarih": "2026-12-21T14:02:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-eski-aym-baskani-ozkaya-yi-kabul-etti",
+      "baslik": "Başkan Erdoğan eski AYM Başkanı Özkaya’yı kabul etti",
+      "tarih": "2026-12-21T13:51:29+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "iea-baskani-birol-dan-2027-icin-enerji-uyarisi-siber-saldirilar-yuzde-",
+      "baslik": "IEA Başkanı Birol'dan 2027 için enerji uyarısı! Siber saldırılar yüzde 400 arttı",
+      "tarih": "2026-12-21T14:00:32+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "abd-milli-takimi-nda-roberto-martinez-donemi",
+      "baslik": "ABD Milli Takımı'nda Roberto Martinez dönemi!",
+      "tarih": "2026-12-21T14:57:01+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "corum-fk-da-goztepe-maci-mesaisi-basladi",
+      "baslik": "Çorum FK'da Göztepe maçı mesaisi başladı!",
+      "tarih": "2026-12-21T14:59:50+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "son-daki-ka-van-in-muradiye-ilcesinde-bu-hafta-egitime-ara-verildi",
+      "baslik": "SON DAKİKA | Van'ın Muradiye ilçesinde bu hafta eğitime ara verildi",
+      "tarih": "2026-12-21T14:57:45+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "89-yilla-aranan-sahis-antalya-da-yakalandi",
+      "baslik": "89 yılla aranan şahıs Antalya'da yakalandı!",
+      "tarih": "2026-12-21T14:54:38+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "baskan-erdogan-liderliginde-kabine-toplantisi-basladi",
       "baslik": "Başkan Erdoğan liderliğinde kabine toplantısı başladı",
@@ -1413,24 +1473,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "23-yildir-firariydi-cinayet-ve-368-kucukbas-hayvanin-yagmalanmasi-suph",
-      "baslik": "23 yıldır firariydi! Cinayet ve 368 küçükbaş hayvanın yağmalanması şüphelisi Şanlıurfa’da yakalandı",
-      "tarih": "2026-12-19T11:59:55+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yargitay-dan-calisan-anne-ve-babalari-ilgilendiren-kres-karari-kidem-t",
-      "baslik": "Yargıtay'dan çalışan anne ve babaları ilgilendiren kreş kararı! Kıdem tazminatında talep şartı",
-      "tarih": "2026-12-19T11:44:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "suruculer-dikkat-i-stanbul-un-en-islek-guzergahinda-1-ay-boyunca-serit",
-      "baslik": "Sürücüler dikkat! İstanbul'un en işlek güzergahında 1 ay boyunca şerit daraltılacak",
-      "tarih": "2026-12-19T11:28:55+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "van-valisi-balci-dan-depreme-iliskin-aciklama-herhangi-bir-can-kaybimi",
       "baslik": "Van Valisi Balcı'dan depreme ilişkin açıklama: Herhangi bir can kaybımız yok",
       "tarih": "2026-12-20T01:12:42+00:00",
@@ -1758,48 +1800,6 @@
       "slug": "ali-camli-kayserispor-allah-in-izniyle-sampiyon-olacak",
       "baslik": "Ali Çamlı: Kayserispor, Allah'ın izniyle şampiyon olacak!",
       "tarih": "2026-12-19T17:06:56+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "atila-gerin-buyuk-bir-kredi-kacirdik",
-      "baslik": "Atila Gerin: Büyük bir kredi kaçırdık!",
-      "tarih": "2026-12-19T16:23:03+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "zonguldak-ta-1-kisinin-oldugu-caddede-tehlike-suruyor-3-katli-bina-egi",
-      "baslik": "Zonguldak’ta 1 kişinin öldüğü caddede tehlike sürüyor: 3 katlı bina eğildi!",
-      "tarih": "2026-12-19T16:42:19+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-srail-basini-duyurdu-trump-ile-eisenkot-arasinda-gizli-orta-dogu-pla",
-      "baslik": "İsrail basını duyurdu! Trump ile Eisenkot arasında gizli Orta Doğu planı",
-      "tarih": "2026-12-19T16:18:27+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "bakan-goktas-aile-ve-nufus-10-yili-nda-da-guclu-aile-guclu-turkiye-diy",
-      "baslik": "Bakan Göktaş: Aile ve Nüfus 10 Yılı'nda da 'güçlü aile, güçlü Türkiye' diyeceğiz",
-      "tarih": "2026-12-19T15:21:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "corum-fk-genclerbirligi-macina-hazir",
-      "baslik": "Çorum FK, Gençlerbirliği maçına hazır!",
-      "tarih": "2026-12-19T16:05:43+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "nuri-sahin-bizim-icin-buyuk-hayal-kirikligi-oldu",
-      "baslik": "Nuri Şahin: Bizim için büyük hayal kırıklığı oldu!",
-      "tarih": "2026-12-19T16:04:03+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "serkan-ozbalta-var-daki-arkadasimiz-bugun-formsuzdu",
-      "baslik": "Serkan Özbalta: VAR'daki arkadaşımız bugün formsuzdu!",
-      "tarih": "2026-12-19T16:02:54+00:00",
       "kategori": "Spor"
     }
   ]
