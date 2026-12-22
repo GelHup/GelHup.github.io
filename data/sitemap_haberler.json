@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-21T23:25:18.488791+00:00",
+  "guncelleme": "2026-12-22T00:34:57.723761+00:00",
   "toplam": 618,
   "haberler": [
+    {
+      "slug": "abd-den-belcika-ya-f-35-ultimatomu-sozunuzu-tutun-gecikmenin-sonuclari",
+      "baslik": "ABD’den Belçika’ya F-35 ültimatomu: ‘Sözünüzü tutun, gecikmenin sonuçları olur!’",
+      "tarih": "2026-12-21T13:25:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "arnavutkoy-de-korkunc-olay-otomobilde-cakmak-cakildigi-sirada-patlama-",
+      "baslik": "Arnavutköy'de korkunç olay! Otomobilde çakmak çakıldığı sırada patlama yaşandı",
+      "tarih": "2026-12-21T23:53:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "umraniye-de-binanin-catisi-buyuk-bir-gurultuyle-coktu",
+      "baslik": "Ümraniye'de binanın çatısı büyük bir gürültüyle çöktü",
+      "tarih": "2026-12-21T23:41:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-sosyal-medyadan-paylasti-goksur-dan-gece-atisi",
+      "baslik": "Bakan Kacır sosyal medyadan paylaştı! 'GÖKSUR'dan gece atışı",
+      "tarih": "2026-12-21T22:48:52+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "cukurova-belediyesi-ne-operasyon-2-kisi-tutuklandi",
+      "baslik": "Çukurova Belediyesi’ne operasyon! 2 kişi tutuklandı",
+      "tarih": "2026-12-21T21:20:21+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "konya-da-6-katli-binada-cokme-1-kisi-hayatini-kaybetti",
+      "baslik": "Konya'da 6 katlı binada çökme: 1 kişi hayatını kaybetti",
+      "tarih": "2026-12-21T23:55:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tarim-ve-orman-bakanligi-tek-tek-ifsa-etti-esenyurt-ta-gida-skandali",
+      "baslik": "Tarım ve Orman Bakanlığı tek tek ifşa etti! Esenyurt'ta gıda skandalı",
+      "tarih": "2026-12-21T10:00:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-duyurdu-tubi-tak-burslari-artirildi",
+      "baslik": "Bakan Kacır duyurdu: TÜBİTAK bursları artırıldı",
+      "tarih": "2026-12-21T10:20:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "avrupa-da-bankacilik-sistemleri-tehdit-altinda-vatandaslara-nakit-para",
+      "baslik": "Avrupa'da bankacılık sistemleri tehdit altında: Vatandaşlara nakit para çağrısı",
+      "tarih": "2026-12-21T20:21:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yasa-disi-bahis-sorusturmasinda-sicak-gelisme-tff-yoneticisi-tahir-edi",
+      "baslik": "Yasa dışı bahis soruşturmasında sıcak gelişme! TFF yöneticisi Tahir Ediz Kıray tutuklandı",
+      "tarih": "2026-12-21T20:18:08+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "chelsea-10-kisilik-aston-villa-ya-yikildi",
       "baslik": "Chelsea, 10 kişilik Aston Villa’ya yıkıldı!",
@@ -1719,24 +1779,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "firari-elebasina-operasyon",
-      "baslik": "Firari elebaşına operasyon",
-      "tarih": "2026-12-19T20:34:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "daltonlar-cetesine-56-tutuklama",
-      "baslik": "Daltonlar çetesine 56 tutuklama",
-      "tarih": "2026-12-19T20:31:12+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sakin-gitme-dedim-beni-dinlemedi",
-      "baslik": "'Sakın gitme' dedim, beni dinlemedi",
-      "tarih": "2026-12-19T20:21:00+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "ayakci-emlakciya-kokten-nester-vurulacak",
       "baslik": "Ayakçı emlakçıya kökten neşter vurulacak",
       "tarih": "2026-12-19T18:12:05+00:00",
@@ -1758,48 +1800,6 @@
       "slug": "manisa-da-borc-kavgasi-olumle-bitti-amca-yegen-katili-oldu",
       "baslik": "Manisa’da 'borç' kavgası ölümle bitti: Amca, yeğen katili oldu",
       "tarih": "2026-12-20T01:53:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "dur-ihtarina-uymayip-alkolmetreyi-uflemeyen-surucuye-350-bin-tl-ceza",
-      "baslik": "'Dur’ ihtarına uymayıp alkolmetreyi üflemeyen sürücüye 350 bin TL ceza",
-      "tarih": "2026-12-20T01:47:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kilicdaroglu-yillar-sonra-anlatti-i-mamoglu-na-kayak-uyarisi-sakin-git",
-      "baslik": "Kılıçdaroğlu yıllar sonra anlattı! İmamoğlu'na kayak uyarısı: \"Sakın gitme dedim\"",
-      "tarih": "2026-12-20T02:34:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "van-valisi-balci-dan-depreme-iliskin-aciklama-herhangi-bir-can-kaybimi",
-      "baslik": "Van Valisi Balcı'dan depreme ilişkin açıklama: Herhangi bir can kaybımız yok",
-      "tarih": "2026-12-20T01:12:42+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "corbacida-deprem-panigi-kulakligi-yuzunden-sarsintiyi-hissetmedi",
-      "baslik": "Çorbacıda deprem paniği! Kulaklığı yüzünden sarsıntıyı hissetmedi",
-      "tarih": "2026-12-20T01:01:26+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "canli-van-da-5-7-buyuklugunde-deprem-cevre-illerden-de-hissedildi-uzma",
-      "baslik": "CANLI Van'da 5,7 büyüklüğünde deprem: Çevre illerden de hissedildi! Uzman isimlerden A Haber'de uyarı",
-      "tarih": "2026-12-19T21:46:13+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "gok-vatan-kaan-a-kavusuyor-yeni-ucuslar-icin-geri-sayim-basladi",
-      "baslik": "Gök Vatan KAAN'a kavuşuyor! Yeni uçuşlar için geri sayım başladı",
-      "tarih": "2026-12-19T21:31:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "akdeniz-de-korkutan-sarsinti-depremin-buyuklugu-belli-oldu",
-      "baslik": "Akdeniz'de korkutan sarsıntı! Depremin büyüklüğü belli oldu",
-      "tarih": "2026-12-19T20:59:22+00:00",
       "kategori": "Gündem"
     }
   ]
