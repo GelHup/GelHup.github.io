@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-22T18:33:48.002430+00:00",
+  "guncelleme": "2026-12-22T19:40:08.529349+00:00",
   "toplam": 620,
   "haberler": [
+    {
+      "slug": "euroleague-deki-derbide-fenerbahce-besiktas-i-maglup-etti",
+      "baslik": "EuroLeague'deki derbide Fenerbahçe, Beşiktaş'ı mağlup etti!",
+      "tarih": "2026-12-22T19:17:25+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mustafa-er-bundan-sonra-tamamen-1-lig-e-odaklanacagiz",
+      "baslik": "Mustafa Er: Bundan sonra tamamen 1. Lig'e odaklanacağız!",
+      "tarih": "2026-12-22T18:32:15+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mac-ozeti-i-zle-fenerbahce-surprize-izin-vermedi-erzincanspor-u-eledi-",
+      "baslik": "Maç Özeti İzle | Fenerbahçe sürprize izin vermedi! Erzincanspor’u eledi, Türkiye Kupası’nda turladı",
+      "tarih": "2026-12-22T15:37:46+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "turkiye-gok-vatan-da-tarih-yazmaya-devam-ediyor-2-kizilelma-daha-envan",
+      "baslik": "Türkiye Gök Vatan'da tarih yazmaya devam ediyor: 2 KIZILELMA daha envantere girdi!",
+      "tarih": "2026-12-22T19:30:24+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "adiyaman-da-bicakli-kavga-2-yarali",
+      "baslik": "Adıyaman’da bıçaklı kavga: 2 yaralı!",
+      "tarih": "2026-12-22T19:26:58+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aydin-da-cop-konteyneri-kavgasi-buyudu-silah-cekildi-3-kisi-yaralandi",
+      "baslik": "Aydın'da çöp konteyneri kavgası büyüdü: Silah çekildi 3 kişi yaralandı!",
+      "tarih": "2026-12-22T19:17:58+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ates-alan-tufek-kucuk-sumeyye-yi-hayattan-koparmisti-2-tutuklama",
+      "baslik": "Ateş alan tüfek küçük Sümeyye'yi hayattan koparmıştı: 2 tutuklama",
+      "tarih": "2026-12-22T19:15:16+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "2027-stajyer-maaslari-aciklandi-lise-mesem-ve-universite-staj-ucreti-n",
+      "baslik": "2027 stajyer maaşları açıklandı! Lise, MESEM ve üniversite staj ücreti ne kadar oldu?",
+      "tarih": "2026-12-22T18:44:02+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "19-yilla-araniyordu-firari-hukumlu-bakin-nerede-yakalandi",
+      "baslik": "19 yılla aranıyordu: Firari hükümlü bakın nerede yakalandı!",
+      "tarih": "2026-12-22T18:01:54+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bosanma-asamasindaki-esini-gogsunden-vurdu",
+      "baslik": "Boşanma aşamasındaki eşini göğsünden vurdu!",
+      "tarih": "2026-12-22T17:46:13+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "son-daki-ka-i-baskan-erdogan-turk-kimligi-dar-bir-alana-sikistirilamaz",
       "baslik": "SON DAKİKA I Başkan Erdoğan: Türk kimliği dar bir alana sıkıştırılamaz",
@@ -1741,66 +1801,6 @@
       "baslik": "ABD Senatosu'ndan Çin'e karşı çip adımı: Kısıtlayıcı ihracat tasarısı kabul edildi!",
       "tarih": "2026-12-20T20:59:45+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "555-yillik-hat-sanati-dijital-erisime-acildi",
-      "baslik": "555 yıllık hat sanatı dijital erişime açıldı",
-      "tarih": "2026-12-19T19:09:53+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "hizbullah-destekcileri-beyrut-u-kilitledi-geri-adim-atmayacagiz-cikisi",
-      "baslik": "Hizbullah destekçileri Beyrut’u kilitledi: 'Geri adım atmayacağız' çıkışı!",
-      "tarih": "2026-12-20T14:49:38+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "disisleri-bakani-hakan-fidan-bolgesel-ve-tematik-oturumlara-katildi",
-      "baslik": "Dışişleri Bakanı Hakan Fidan bölgesel ve tematik oturumlara katıldı",
-      "tarih": "2026-12-20T20:19:58+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "vincenzo-italiano-i-lk-basta-icimde-korku-vardi-ama-su-an-cok-mutluyum",
-      "baslik": "Vincenzo Italiano: \"İlk başta içimde korku vardı ama şu an çok mutluyum\"",
-      "tarih": "2026-12-20T19:44:04+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "dusan-vlahovic-boyle-bir-taraftari-ilk-kez-gordum",
-      "baslik": "Dusan Vlahovic: Böyle bir taraftarı ilk kez gördüm",
-      "tarih": "2026-12-20T18:53:42+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "orkun-kokcu-den-dusan-vlahovic-sozleri",
-      "baslik": "Orkun Kökçü'den Dusan Vlahovic sözleri!",
-      "tarih": "2026-12-20T18:56:34+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "junior-olaitan-sampiyonluk-icin-savasacagiz",
-      "baslik": "Junior Olaitan: Şampiyonluk için savaşacağız",
-      "tarih": "2026-12-20T18:49:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "recep-ucar-besiktas-deplasmani-ulkenin-en-zor-deplasmanlarindan-birisi",
-      "baslik": "Recep Uçar: \"Beşiktaş deplasmanı, ülkenin en zor deplasmanlarından birisi\"",
-      "tarih": "2026-12-20T19:20:44+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "dev-macta-kazanan-arsenal-manchester-united-in-kabusu-suruyor",
-      "baslik": "Dev maçta kazanan Arsenal! Manchester United'ın kabusu sürüyor...",
-      "tarih": "2026-12-20T18:40:24+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "tane-tane-pilavin-sirri-burada-sakli-i-yi-pirincin-sirri-ortaya-cikti",
-      "baslik": "Tane tane pilavın sırrı burada saklı! İyi pirincin sırrı ortaya çıktı",
-      "tarih": "2026-12-20T19:54:01+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
