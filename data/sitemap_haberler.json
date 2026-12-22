@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-22T06:45:03.800410+00:00",
+  "guncelleme": "2026-12-22T07:55:39.843724+00:00",
   "toplam": 618,
   "haberler": [
+    {
+      "slug": "son-daki-ka-ekrem-i-mamoglu-suc-orgutu-davasi-mutalaasinda-orgut-semas",
+      "baslik": "SON DAKİKA… Ekrem İmamoğlu Suç Örgütü davası mütalaasında örgüt şeması çıkarıldı! urat Ongun, Fatih Keleş, Ertan Yıldız, Murat Gülibrahimoğlu ile Adem Soytekin örgüt yöneticisi!",
+      "tarih": "2026-12-22T07:33:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kemal-kilicdaroglu-ndan-ekrem-i-mamoglu-sozleri-bruksel-den-siparis-di",
+      "baslik": "Kemal Kılıçdaroğlu'ndan 'Ekrem İmamoğlu' sözleri! Brüksel'den sipariş diploma için dikkat çeken çıkış",
+      "tarih": "2026-12-22T07:14:21+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "finans-sektorunde-dikkat-ceken-yukselis-sigorta-ve-emeklilikte-guven-a",
+      "baslik": "Finans sektöründe dikkat çeken yükseliş! Sigorta ve emeklilikte güven arttı",
+      "tarih": "2026-12-22T07:34:52+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "sanayicinin-enflasyon-beklentisinde-dusus-tcmb-2026-aralik-verilerini-",
+      "baslik": "Sanayicinin enflasyon beklentisinde düşüş! TCMB 2026 Aralık verilerini açıkladı",
+      "tarih": "2026-12-22T07:28:48+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tui-k-ilk-kez-hesapladi-genclik-endeksi-verileri-belli-oldu",
+      "baslik": "TÜİK ilk kez hesapladı: Gençlik endeksi verileri belli oldu",
+      "tarih": "2026-12-22T07:20:55+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tui-k-acikladi-ekim-ayi-tarim-gfe-belli-oldu",
+      "baslik": "TÜİK açıkladı: Ekim ayı Tarım-GFE belli oldu",
+      "tarih": "2026-12-22T07:04:26+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "trabzonspor-transferde-durmuyor-aksel-baran-potur-harekati",
+      "baslik": "Trabzonspor transferde durmuyor! Aksel Baran Potur harekatı...",
+      "tarih": "2026-12-22T07:01:32+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "neymar-santos-ile-nikah-tazeledi",
+      "baslik": "Neymar, Santos ile nikah tazeledi!",
+      "tarih": "2026-12-22T07:34:05+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nba-de-klay-thompson-kariyerinde-3-bin-uc-sayi-isabetine-ulasti",
+      "baslik": "NBA'de Klay Thompson, kariyerinde 3 bin üç sayı isabetine ulaştı",
+      "tarih": "2026-12-22T07:40:34+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-super-lig-in-ilk-yarisinda-evinde-kaybetmedi",
+      "baslik": "Beşiktaş, Süper Lig'in ilk yarısında evinde kaybetmedi!",
+      "tarih": "2026-12-22T07:33:58+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "son-daki-ka-i-mamoglu-suc-orgutu-ne-yonelik-operasyon-murat-gulibrahim",
       "baslik": "SON DAKİKA... İmamoğlu Suç Örgütü'ne yönelik operasyon! Murat Gülibrahimoğlu üzerinden suç geliri aktarıldığı tespit edildi: 26 şüpheli gözaltında",
@@ -1095,12 +1155,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "buyukcekmece-de-alkollu-ve-ehliyetsiz-surucu-zincirleme-kazaya-yol-act",
-      "baslik": "Büyükçekmece'de alkollü ve ehliyetsiz sürücü zincirleme kazaya yol açtı: 3 yaralı!",
-      "tarih": "2026-12-20T07:42:24+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "avrasya-tuneli-10-uncu-yilini-geride-birakti-ekonomiye-3-1-milyar-dola",
       "baslik": "Avrasya Tüneli 10'uncu yılını geride bıraktı: Ekonomiye 3,1 milyar dolar katkı!",
       "tarih": "2026-12-20T10:13:03+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "İran'dan petrol ihracatı açıklaması",
       "tarih": "2026-12-20T10:42:37+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "avrasya-tuneli-ile-10-yilda-339-bin-ton-yakit-tasarrufu-saglandi",
-      "baslik": "Avrasya Tüneli ile 10 yılda 339 bin ton yakıt tasarrufu sağlandı",
-      "tarih": "2026-12-20T09:32:08+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "besiktas-caykur-rizespor-macinin-var-i-aciklandi",
-      "baslik": "Beşiktaş - Çaykur Rizespor maçının VAR’ı açıklandı",
-      "tarih": "2026-12-20T09:28:52+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "yasa-disi-bahis-oynatan-cetede-38-tutuklama",
-      "baslik": "Yasa dışı bahis oynatan çetede: 38 tutuklama",
-      "tarih": "2026-12-20T10:51:05+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "van-da-5-7-lik-deprem-panigi-20-yasindaki-berfin-olumle-burun-buruna-g",
-      "baslik": "Van'da 5,7'lik deprem paniği: 20 yaşındaki Berfin ölümle burun buruna geldi! O anları anlatırken...",
-      "tarih": "2026-12-20T10:47:04+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "esenyurt-ta-intihar-etti-ihbari-yapti-ama-o-detaylar-ele-verdi-rahime-",
-      "baslik": "Esenyurt'ta \"intihar etti\" ihbarı yaptı ama o detaylar ele verdi! Rahime Eda Çangırılı'nın ölümünde şok gerçek",
-      "tarih": "2026-12-20T10:25:45+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "diyarbakir-da-kahreden-olay-cani-sevgili-19-yasindaki-i-rem-i-hayattan",
-      "baslik": "Diyarbakır'da kahreden olay: Cani sevgili 19 yaşındaki İrem'i hayattan kopardı! 22 gün önce evet demiş...",
-      "tarih": "2026-12-20T10:12:14+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bahar-i-sokak-ortasinda-vahsice-oldurdu-ardindan-arabayla-uzerinden-ge",
-      "baslik": "Bahar'ı sokak ortasında vahşice öldürdü! Ardından arabayla üzerinden geçerek ezdi: O cani tutuklandı",
-      "tarih": "2026-12-20T09:57:14+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "batman-da-iki-dakikada-dev-vurgun-2-milyonluk-hirsizlik-anbean-kamerad",
-      "baslik": "Batman'da iki dakikada dev vurgun: 2 milyonluk hırsızlık anbean kamerada!",
-      "tarih": "2026-12-20T09:54:33+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "disisleri-bakani-hakan-fidan-17-buyukelciler-konferansinda-konusuyor",
-      "baslik": "Dışişleri Bakanı Hakan Fidan 17. Büyükelçiler Konferansında konuşuyor!",
-      "tarih": "2026-12-20T09:11:18+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
