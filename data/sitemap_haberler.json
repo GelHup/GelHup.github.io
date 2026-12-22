@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-22T09:39:55.378459+00:00",
+  "guncelleme": "2026-12-22T11:31:24.532846+00:00",
   "toplam": 618,
   "haberler": [
+    {
+      "slug": "suudi-arabistan-ve-yemen-i-hedef-alan-saldirilar-ak-parti-sozcusu-celi",
+      "baslik": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama!",
+      "tarih": "2026-12-22T10:42:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-letisim-baskani-duran-sarikamis-sehitlerini-andi",
+      "baslik": "İletişim Başkanı Duran Sarıkamış şehitlerini andı!",
+      "tarih": "2026-12-22T10:21:17+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "disisleri-bakanligi-ndan-husilerin-saldirilarina-kinama",
+      "baslik": "Dışişleri Bakanlığı'ndan Husilerin saldırılarına kınama!",
+      "tarih": "2026-12-22T10:19:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kunyesiz-ve-merkezi-bilinmeyen-hesaplar-milli-guvenlige-tehdit-haber-u",
+      "baslik": "Künyesiz ve merkezi bilinmeyen hesaplar milli güvenliğe tehdit: Haber üretimi değil algı operasyonu yapıyorlar!",
+      "tarih": "2026-12-22T10:14:13+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kartli-odemelerde-rekor-kasim-ayinda-3-trilyon-tl-yi-asti",
+      "baslik": "Kartlı ödemelerde rekor! Kasım ayında 3 trilyon TL'yi aştı",
+      "tarih": "2026-12-22T11:19:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kuresel-ham-celik-uretimi-kasimda-azaldi",
+      "baslik": "Küresel ham çelik üretimi kasımda azaldı",
+      "tarih": "2026-12-22T10:55:34+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-ersoy-acikladi-antalya-turizmi-icin-yeni-hedef-12-aya-yayilacak-",
+      "baslik": "Bakan Ersoy açıkladı: Antalya turizmi için yeni hedef! 12 aya yayılacak, kongre ve fuar turizmi öne çıkacak",
+      "tarih": "2026-12-22T10:43:47+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-bayraktar-acikladi-ruzgar-ve-gunes-enerjisinde-kritik-esik-asild",
+      "baslik": "Bakan Bayraktar açıkladı: Rüzgar ve güneş enerjisinde kritik eşik aşıldı! Hedef 175 bin megavat",
+      "tarih": "2026-12-22T10:12:04+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "nestle-de-buyuk-veri-skandali-yuz-binin-ustunde-kisinin-kisisel-bilgil",
+      "baslik": "Nestle’de büyük veri skandalı! Yüz binin üstünde kişinin kişisel bilgileri sızdı",
+      "tarih": "2026-12-22T09:51:50+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "musspor-galatasaray-karsilasmasinin-hazirliklarini-tamamladi",
+      "baslik": "Muşspor, Galatasaray karşılaşmasının hazırlıklarını tamamladı",
+      "tarih": "2026-12-22T11:24:20+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "son-dakika-cem-kucuk-ve-tahir-sarikaya-hakkinda-tahliye-karari",
       "baslik": "Son dakika | Cem Küçük ve Tahir Sarıkaya hakkında tahliye kararı",
@@ -1299,18 +1359,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "ogrenci-affiyla-443-bin-869-kisi-yeniden-universiteli-oldu",
-      "baslik": "Öğrenci affıyla 443 bin 869 kişi yeniden üniversiteli oldu",
-      "tarih": "2026-12-20T09:53:48+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "van-depremi-sonrasi-uzman-isimlerden-kritik-uyari-o-faylara-dikkat",
-      "baslik": "Van depremi sonrası uzman isimlerden kritik uyarı: O faylara dikkat",
-      "tarih": "2026-12-20T09:23:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "cevdet-yilmaz-dan-fiyat-artislarina-karsi-yeni-donem-mesaji-arz-talep-",
       "baslik": "Cevdet Yılmaz'dan fiyat artışlarına karşı yeni dönem mesajı: \"Arz-talep dengesini güçlendireceğiz\"",
       "tarih": "2026-12-20T20:41:07+00:00",
@@ -1404,12 +1452,6 @@
       "slug": "ticaret-bakanligindan-gundem-olan-van-fotografina-iliskin-aciklama",
       "baslik": "Ticaret Bakanlığından gündem olan Van fotoğrafına ilişkin açıklama",
       "tarih": "2026-12-20T11:38:09+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "avrasya-tuneli-10-yasinda",
-      "baslik": "Avrasya Tüneli 10 yaşında",
-      "tarih": "2026-12-20T09:26:22+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1759,48 +1801,6 @@
       "baslik": "Son dakika: Malatya'da deprem! 20 Aralık AFAD verileriyle Malatya deprem bilgisi",
       "tarih": "2026-12-20T13:18:49+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "zonguldak-ta-donercide-mide-bulandiran-goruntuler-burasi-rezillik-icin",
-      "baslik": "Zonguldak'ta dönercide mide bulandıran görüntüler: \"Burası rezillik içinde!\"",
-      "tarih": "2026-12-20T13:18:21+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "afad-detaylari-duyurdu-malatya-da-korkutan-deprem",
-      "baslik": "AFAD detayları duyurdu: Malatya'da korkutan deprem",
-      "tarih": "2026-12-20T13:16:32+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "eskisehir-turkiye-nin-en-pahali-ulasimina-sahip-sehri-oldu-unluce-den-",
-      "baslik": "Eskişehir Türkiye'nin en pahalı ulaşımına sahip şehri oldu! Ünlüce'den yüzde 25 zam",
-      "tarih": "2026-12-20T13:11:37+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-kurum-dan-van-depremine-iliskin-aciklama",
-      "baslik": "Bakan Kurum'dan Van depremine ilişkin açıklama",
-      "tarih": "2026-12-20T11:56:05+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tcmb-den-finansal-okuryazarlik-videosu",
-      "baslik": "TCMB'den finansal okuryazarlık videosu",
-      "tarih": "2026-12-20T11:41:45+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "corum-fk-nin-galibiyet-hasreti-6-maca-cikti",
-      "baslik": "Çorum FK’nın galibiyet hasreti 6 maça çıktı",
-      "tarih": "2026-12-20T12:27:27+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "goztepe-de-transfer-hareketliligi",
-      "baslik": "Göztepe'de transfer hareketliliği",
-      "tarih": "2026-12-20T12:04:22+00:00",
-      "kategori": "Spor"
     }
   ]
 }
