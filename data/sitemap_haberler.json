@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-22T21:25:31.280669+00:00",
+  "guncelleme": "2026-12-22T22:28:49.996192+00:00",
   "toplam": 620,
   "haberler": [
+    {
+      "slug": "yok-uyeliklerine-secme-karari-resmi-gazete-de",
+      "baslik": "YÖK Üyeliklerine Seçme Kararı Resmi Gazete’de",
+      "tarih": "2026-12-22T21:41:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-talya-super-kupasi-nda-sampiyon-lazio",
+      "baslik": "İtalya Süper Kupası’nda şampiyon Lazio!",
+      "tarih": "2026-12-22T22:01:21+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hamdi-ulukaya-hayatimin-en-guzel-gunu",
+      "baslik": "Hamdi Ulukaya: Hayatımın en güzel günü!",
+      "tarih": "2026-12-22T21:43:27+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-den-kojo-oppong-aciklamasi",
+      "baslik": "Fenerbahçe’den Kojo Oppong açıklaması!",
+      "tarih": "2026-12-22T21:19:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "emre-belozoglu-ndan-super-kupa-ve-transfer-cevabi",
+      "baslik": "Emre Belözoğlu’ndan Süper Kupa ve transfer cevabı!",
+      "tarih": "2026-12-22T20:13:41+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "yigit-efe-demir-kendimizi-hazir-tutmak-zorundayiz",
+      "baslik": "Yiğit Efe Demir: Kendimizi hazır tutmak zorundayız!",
+      "tarih": "2026-12-22T20:06:30+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "bartug-elmaz-genc-oyuncular-adina-mutluyum",
+      "baslik": "Bartuğ Elmaz: Genç oyuncular adına mutluyum!",
+      "tarih": "2026-12-22T20:03:32+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "umit-ozat-emre-belozoglu-ile-konusmasini-anlatti",
+      "baslik": "Ümit Özat, Emre Belözoğlu ile konuşmasını anlattı!",
+      "tarih": "2026-12-22T20:00:10+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "atabey-cicek-bize-yakismayan-skor-oldu",
+      "baslik": "Atabey Çiçek: Bize yakışmayan skor oldu!",
+      "tarih": "2026-12-22T19:57:03+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "dorgeles-nene-hayatimin-en-iyi-dogum-gunu-olabilir",
+      "baslik": "Dorgeles Nene: Hayatımın en iyi doğum günü olabilir!",
+      "tarih": "2026-12-22T19:44:26+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "i-letisim-baskani-duran-duyurdu-gazeteciler-icin-turkce-yapay-zeka-mod",
       "baslik": "İletişim Başkanı Duran duyurdu! Gazeteciler için Türkçe yapay zeka modeli geliyor",
@@ -1740,66 +1800,6 @@
       "slug": "i-srail-de-asiri-sagci-gostericiler-filistinli-surucunun-otobusune-sal",
       "baslik": "İsrail'de aşırı sağcı göstericiler Filistinli sürücünün otobüsüne saldırdı",
       "tarih": "2026-12-21T01:35:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "denizli-de-korkunc-kaza-i-ki-otomobil-carpisti-2-olu-5-yarali",
-      "baslik": "Denizli’de korkunç kaza! İki otomobil çarpıştı: 2 ölü, 5 yaralı",
-      "tarih": "2026-12-21T01:06:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "cevdet-yilmaz-dan-fiyat-artislarina-karsi-yeni-donem-mesaji-arz-talep-",
-      "baslik": "Cevdet Yılmaz'dan fiyat artışlarına karşı yeni dönem mesajı: \"Arz-talep dengesini güçlendireceğiz\"",
-      "tarih": "2026-12-20T20:41:07+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-ciftci-den-suc-cetelerine-net-mesaj-finans-kaynaklari-kurutulaca",
-      "baslik": "Bakan Çiftçi'den suç çetelerine net mesaj: \"Finans kaynakları kurutulacak\"",
-      "tarih": "2026-12-20T20:28:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "15-inci-komando-tugayi-nda-tatbikat-hazirligi-hiz-kesmiyor",
-      "baslik": "15’inci Komando Tugayı’nda tatbikat hazırlığı hız kesmiyor",
-      "tarih": "2026-12-20T20:08:09+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-ngiliz-enstitusunden-carpici-turkiye-raporu-kuresel-krizlerin-cozumu",
-      "baslik": "İngiliz enstitüsünden çarpıcı Türkiye raporu! Küresel krizlerin çözümünde kilit aktör olarak öne çıktı",
-      "tarih": "2026-12-20T18:11:02+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-dan-sehit-mehmet-emin-topuz-un-ailesine-taziye-mesaji",
-      "baslik": "Başkan Erdoğan'dan şehit Mehmet Emin Topuz'un ailesine taziye mesajı",
-      "tarih": "2026-12-20T16:39:41+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-yi-hedef-alan-ihanet-zincirinin-perde-arkasi-a-haber-den-17-25",
-      "baslik": "Türkiye'yi hedef alan ihanet zincirinin perde arkası: A Haber'den 17-25 Aralık Kumpası Belgeseli",
-      "tarih": "2026-12-20T16:02:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sosyal-medya-coplugunde-bir-skandal-daha-sanal-hediye-ugruna-kadinlari",
-      "baslik": "Sosyal medya çöplüğünde bir skandal daha! Sanal hediye uğruna kadınları taciz etti: Şüpheli yakalandı",
-      "tarih": "2026-12-20T15:07:35+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-isikhan-dan-emeklilere-refah-payi-aciklamasi-en-kisa-surede-hazi",
-      "baslik": "Bakan Işıkhan'dan emeklilere refah payı açıklaması: En kısa sürede hazırlayıp sunacağız",
-      "tarih": "2026-12-20T22:52:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "2027-yili-butcesi-tbmm-genel-kurulu-nda-kabul-edildi",
-      "baslik": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
-      "tarih": "2026-12-20T21:31:21+00:00",
       "kategori": "Gündem"
     }
   ]
