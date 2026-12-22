@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-22T15:37:20.493002+00:00",
+  "guncelleme": "2026-12-22T16:38:32.093733+00:00",
   "toplam": 620,
   "haberler": [
+    {
+      "slug": "savunma-sanayii-baskani-gorgun-i-s-birliklerini-gelistirmeyi-onemsiyor",
+      "baslik": "Savunma Sanayii Başkanı Görgün: İş birliklerini geliştirmeyi önemsiyoruz",
+      "tarih": "2026-12-22T15:41:13+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "atv-canli-i-zle-fenerbahce-erzincanspor-maci",
+      "baslik": "ATV Canlı İzle | Fenerbahçe - Erzincanspor maçı!",
+      "tarih": "2026-12-22T15:37:46+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mac-ozeti-i-zle-turkiye-kupasi-nda-gol-yagmuru-kasimpasa-5-atarak-turl",
+      "baslik": "Maç Özeti İzle | Türkiye Kupası’nda gol yağmuru! Kasımpaşa 5 atarak turladı",
+      "tarih": "2026-12-22T15:27:19+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "super-lig-den-6-kulup-pfdk-ya-sevk-edildi",
+      "baslik": "Süper Lig'den 6 kulüp PFDK'ya sevk edildi!",
+      "tarih": "2026-12-22T16:08:01+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-da-sebat-spor-mesaisi-basladi",
+      "baslik": "Trabzonspor'da Sebat Spor mesaisi başladı!",
+      "tarih": "2026-12-22T14:48:16+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "gaziantep-teki-yangin-faciasinda-3-kisinin-hayatini-kaybetmisti-i-slet",
+      "baslik": "Gaziantep’teki yangın faciasında 3 kişinin hayatını kaybetmişti: İşletme ile ilgili şok iddialar!",
+      "tarih": "2026-12-22T16:28:43+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "parke-devri-kapaniyor-evlerde-yeni-zemin-trendi-hizla-yayiliyor",
+      "baslik": "Parke devri kapanıyor! Evlerde yeni zemin trendi hızla yayılıyor",
+      "tarih": "2026-12-22T16:02:10+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bursa-da-ehliyetsiz-surucu-ortaligi-birbirine-katti-246-bin-tl-ceza-ke",
+      "baslik": "Bursa'da ehliyetsiz sürücü ortalığı birbirine kattı: 246 bin TL ceza kesildi!",
+      "tarih": "2026-12-22T15:08:06+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "afyonkarahisar-da-feci-kaza-1-olu-2-yarali",
+      "baslik": "Afyonkarahisar’da feci kaza: 1 ölü, 2 yaralı!",
+      "tarih": "2026-12-22T15:05:51+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "atasehir-de-hurda-yuklu-kamyon-viraji-alamayip-boyle-devrildi",
+      "baslik": "Ataşehir’de hurda yüklü kamyon virajı alamayıp böyle devrildi",
+      "tarih": "2026-12-22T14:57:54+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-guler-eski-kktc-basbakani-ile-bir-araya-geldi",
       "baslik": "Bakan Güler, eski KKTC Başbakanı ile bir araya geldi!",
@@ -1641,12 +1701,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "petrol-zengini-ulkede-salterler-iniyor-tum-kamu-kurumlari-tatil-edildi",
-      "baslik": "Petrol zengini ülkede şalterler iniyor! Tüm kamu kurumları tatil edildi",
-      "tarih": "2026-12-20T13:40:59+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "disisleri-bakani-hakan-fidan-bolgesel-ve-tematik-oturumlara-katildi",
       "baslik": "Dışişleri Bakanı Hakan Fidan bölgesel ve tematik oturumlara katıldı",
       "tarih": "2026-12-20T20:19:58+00:00",
@@ -1746,60 +1800,6 @@
       "slug": "konya-da-feci-kaza-otomobil-evin-duvarina-carpti-5-yarali",
       "baslik": "Konya’da feci kaza! Otomobil evin duvarına çarptı: 5 yaralı",
       "tarih": "2026-12-20T17:56:37+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "canli-yayin-acip-kizlari-taciz-eden-supheli-yakalandi",
-      "baslik": "Canlı yayın açıp kızları taciz eden şüpheli yakalandı",
-      "tarih": "2026-12-20T16:58:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "lubnan-ile-suriye-arasindaki-son-sinir-kapisi-da-acildi",
-      "baslik": "Lübnan ile Suriye arasındaki son sınır kapısı da açıldı",
-      "tarih": "2026-12-20T17:07:34+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "hamas-tan-katil-i-srail-in-saldirilarina-yazili-aciklama-eisenkot-neta",
-      "baslik": "Hamas'tan katil İsrail'in saldırılarına yazılı açıklama: Eisenkot, Netanyahu'nun saldırgan politikasını sürdürüyor",
-      "tarih": "2026-12-20T17:03:36+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "dunya-capinda-fenomen-muzikal-wicked-i-stanbul-ve-ankara-ya-geliyor",
-      "baslik": "Dünya çapında fenomen müzikal Wicked, İstanbul ve Ankara'ya geliyor",
-      "tarih": "2026-12-20T06:54:05+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "baskan-erdogan-dan-piyade-er-mehmet-emin-topuz-un-ailesine-bassagligi-",
-      "baslik": "Başkan Erdoğan'dan Piyade Er Mehmet Emin Topuz'un ailesine başsağlığı mesajı",
-      "tarih": "2026-12-20T16:03:58+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "van-5-7-ile-sallanmisti-egitime-2-gun-ara-verildi",
-      "baslik": "Van 5,7 ile sallanmıştı: Eğitime 2 gün ara verildi",
-      "tarih": "2026-12-20T16:29:42+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bayrampasa-da-tramvay-hattinda-ilginc-anlar-i-ki-vagon-arasinda-tehlik",
-      "baslik": "Bayrampaşa'da tramvay hattında ilginç anlar: İki vagon arasında tehlikeli yolculuk! Yolcular gözlerine inanamadı",
-      "tarih": "2026-12-20T16:16:20+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-letisim-baskanligi-o-iddialari-yalanladi-tamamen-asilsiz",
-      "baslik": "İletişim Başkanlığı o iddiaları yalanladı: Tamamen asılsız!",
-      "tarih": "2026-12-20T16:08:26+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kayseri-de-silahli-yagma-sucundan-aranan-supheli-yakalandi",
-      "baslik": "Kayseri’de 'silahlı yağma' suçundan aranan şüpheli yakalandı",
-      "tarih": "2026-12-20T15:54:29+00:00",
       "kategori": "Yaşam"
     }
   ]
