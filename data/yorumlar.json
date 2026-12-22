@@ -34729,6 +34729,186 @@
       "durum": "onaylandi",
       "begeni": 4,
       "sahte": true
+    },
+    {
+      "id": "1797964427980415",
+      "haber_slug": "son-daki-ka-i-baskan-erdogan-turk-kimligi-dar-bir-alana-sikistirilamaz",
+      "ad": "Ahmet Y.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-22T18:47:43+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980447",
+      "haber_slug": "nuri-sahin-bursaspor-bence-super-lig-seviyesinde",
+      "ad": "Mustafa Ş.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-22T18:49:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "179796442798080",
+      "haber_slug": "mac-ozeti-i-zle-amedspor-adana-01-fk-deplasmaninda-geri-donerek-turlad",
+      "ad": "Ömer F.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-22T19:02:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980457",
+      "haber_slug": "mac-ozeti-i-zle-amedspor-adana-01-fk-deplasmaninda-geri-donerek-turlad",
+      "ad": "Büşra N.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-22T17:14:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "179796442798089",
+      "haber_slug": "mac-ozeti-i-zle-amedspor-adana-01-fk-deplasmaninda-geri-donerek-turlad",
+      "ad": "Murat E.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-22T18:52:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980109",
+      "haber_slug": "mac-ozeti-i-zle-basaksehir-bursaspor-u-kupada-saf-disi-birakti",
+      "ad": "Mustafa Ş.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-22T18:47:38+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980269",
+      "haber_slug": "mac-ozeti-i-zle-basaksehir-bursaspor-u-kupada-saf-disi-birakti",
+      "ad": "Hasan T.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-22T17:37:38+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980681",
+      "haber_slug": "mac-ozeti-i-zle-basaksehir-bursaspor-u-kupada-saf-disi-birakti",
+      "ad": "Emine C.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-22T19:08:38+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980921",
+      "haber_slug": "galatasaray-mus-spor-macina-hazir",
+      "ad": "Hatice G.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-22T17:45:58+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "179796442798051",
+      "haber_slug": "galatasaray-mus-spor-macina-hazir",
+      "ad": "Ömer F.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-22T17:47:58+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980256",
+      "haber_slug": "galatasaray-mus-spor-macina-hazir",
+      "ad": "Cansu M.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-22T17:29:58+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980624",
+      "haber_slug": "besnik-hasi-mutlu-oldugumu-soyleyebilirim",
+      "ad": "Zeynep A.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-22T19:17:52+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980196",
+      "haber_slug": "besnik-hasi-mutlu-oldugumu-soyleyebilirim",
+      "ad": "Elif S.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-22T19:07:52+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980754",
+      "haber_slug": "besnik-hasi-mutlu-oldugumu-soyleyebilirim",
+      "ad": "Ayşe B.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-22T19:02:52+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980488",
+      "haber_slug": "mehmet-ak-bizim-gercek-hedefimiz-lig",
+      "ad": "Mustafa Ş.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-22T18:25:32+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980778",
+      "haber_slug": "sinan-pasali-butun-oyuncularimla-gurur-duyuyorum",
+      "ad": "Mustafa Ş.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-22T18:58:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980827",
+      "haber_slug": "luis-rubiales-in-mahkumiyet-karari-onaylandi",
+      "ad": "Hasan T.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-22T18:11:57+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797964427980753",
+      "haber_slug": "balikesir-de-kahreden-olay-yasli-cift-sobadan-sizan-gazdan-zehirlenere",
+      "ad": "Mustafa Ş.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-22T19:29:21+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
     }
   ]
 }
