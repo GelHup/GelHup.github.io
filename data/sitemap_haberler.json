@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-22T07:55:39.843724+00:00",
+  "guncelleme": "2026-12-22T09:39:55.378459+00:00",
   "toplam": 618,
   "haberler": [
+    {
+      "slug": "son-dakika-cem-kucuk-ve-tahir-sarikaya-hakkinda-tahliye-karari",
+      "baslik": "Son dakika | Cem Küçük ve Tahir Sarıkaya hakkında tahliye kararı",
+      "tarih": "2026-12-22T09:24:58+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-ekrem-i-mamoglu-suc-orgutu-davasi-mutalaasinda-3-asamali-h",
+      "baslik": "SON DAKİKA… Ekrem İmamoğlu Suç Örgütü davası mütalaasında 3 aşamalı hedef detayı! Amaç suç gelirleri ile CHP yönetimini ele geçirmek!",
+      "tarih": "2026-12-22T07:33:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-dan-made-in-europe-aciklamasi",
+      "baslik": "Bakan Kacır'dan ‘Made in Europe’ açıklaması",
+      "tarih": "2026-12-22T09:01:07+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ajet-ten-11-avroya-yurt-disi-bilet-kampanyasi",
+      "baslik": "AJet’ten 11 avroya yurt dışı bilet kampanyası",
+      "tarih": "2026-12-22T08:54:11+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "elektrikli-arac-ve-pil-ticaretinde-yeni-duzenleme-turkiye-i-ngiltere-s",
+      "baslik": "Elektrikli araç ve pil ticaretinde yeni düzenleme! Türkiye-İngiltere STA'sında kurallar güncellendi",
+      "tarih": "2026-12-22T08:51:55+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kanal-i-stanbul-guzargahindaki-koprude-son-30-metre-i-ki-yakayi-birles",
+      "baslik": "Kanal İstanbul güzargahındaki köprüde son 30 metre! İki yakayı birleştirecek çalışmalar hızlandı",
+      "tarih": "2026-12-22T08:24:21+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincan-a-ulasti",
+      "baslik": "Sezonun ilk seferine çıkan Turistik Doğu Ekspresi Erzincan'a ulaştı",
+      "tarih": "2026-12-22T08:00:46+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ajet-in-filosu-buyuyor-4-yeni-ucak-teslim-alindi",
+      "baslik": "AJet'in filosu büyüyor: 4 yeni uçak teslim alındı",
+      "tarih": "2026-12-22T07:59:17+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "gift-orban-fenerbahce-ye-transfer-olacak-mi-menajeri-resmen-acikladi",
+      "baslik": "Gift Orban, Fenerbahçe'ye transfer olacak mı? Menajeri resmen açıkladı...",
+      "tarih": "2026-12-22T09:26:57+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "goztepe-den-kiralik-gidenler-formayi-unuttu",
+      "baslik": "Göztepe'den kiralık gidenler formayı unuttu",
+      "tarih": "2026-12-22T09:20:56+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "son-daki-ka-ekrem-i-mamoglu-suc-orgutu-davasi-mutalaasinda-orgut-semas",
       "baslik": "SON DAKİKA… Ekrem İmamoğlu Suç Örgütü davası mütalaasında örgüt şeması çıkarıldı! urat Ongun, Fatih Keleş, Ertan Yıldız, Murat Gülibrahimoğlu ile Adem Soytekin örgüt yöneticisi!",
@@ -1251,12 +1311,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "i-stanbul-da-kirmizi-bulten-operasyonu-4-ulkenin-aradigi-5-firari-yaka",
-      "baslik": "İstanbul'da kırmızı bülten operasyonu: 4 ülkenin aradığı 5 firari yakalandı!",
-      "tarih": "2026-12-20T08:46:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "cevdet-yilmaz-dan-fiyat-artislarina-karsi-yeni-donem-mesaji-arz-talep-",
       "baslik": "Cevdet Yılmaz'dan fiyat artışlarına karşı yeni dönem mesajı: \"Arz-talep dengesini güçlendireceğiz\"",
       "tarih": "2026-12-20T20:41:07+00:00",
@@ -1356,12 +1410,6 @@
       "slug": "avrasya-tuneli-10-yasinda",
       "baslik": "Avrasya Tüneli 10 yaşında",
       "tarih": "2026-12-20T09:26:22+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-uraloglu-havalimani-sayisini-60-a-cikaracagiz",
-      "baslik": "Bakan Uraloğlu: Havalimanı sayısını 60'a çıkaracağız",
-      "tarih": "2026-12-20T08:17:47+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1753,54 +1801,6 @@
       "baslik": "Göztepe'de transfer hareketliliği",
       "tarih": "2026-12-20T12:04:22+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-musspor-maci-hazirliklarina-basladi",
-      "baslik": "Galatasaray, Muşspor maçı hazırlıklarına başladı",
-      "tarih": "2026-12-20T12:01:54+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-de-abdullah-kigili-icin-mevlit-okutuldu",
-      "baslik": "Fenerbahçe'de Abdullah Kiğılı için mevlit okutuldu",
-      "tarih": "2026-12-20T11:59:56+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-reggie-perry-yi-kadrosuna-katti",
-      "baslik": "Beşiktaş, Reggie Perry’yi kadrosuna kattı",
-      "tarih": "2026-12-20T12:07:07+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "msb-paylasti-turk-savas-ucaklarindan-akdeniz-ve-kibris-semalarinda-egi",
-      "baslik": "MSB paylaştı! Türk savaş uçaklarından Akdeniz ve Kıbrıs semalarında eğitim uçuşu",
-      "tarih": "2026-12-20T12:19:37+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "taksi-duragini-20-kisiyle-bastilar-telsiz-konusmalari-soke-etti-sacina",
-      "baslik": "Taksi durağını 20 kişiyle bastılar! Telsiz konuşmaları şoke etti: “Saçına kadar adam öldürmüşüz”",
-      "tarih": "2026-12-20T12:14:11+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "arac-icinde-silahla-vuruldu-hastane-onune-birakarak-kactilar-2-gozalti",
-      "baslik": "Araç içinde silahla vuruldu! Hastane önüne bırakarak kaçtılar: 2 gözaltı",
-      "tarih": "2026-12-20T12:02:00+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "hizli-tren-hattinda-ekolojik-kopru",
-      "baslik": "Hızlı tren hattında ekolojik köprü:",
-      "tarih": "2026-12-20T11:01:29+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "i-ran-dan-petrol-ihracati-aciklamasi",
-      "baslik": "İran'dan petrol ihracatı açıklaması",
-      "tarih": "2026-12-20T10:42:37+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
