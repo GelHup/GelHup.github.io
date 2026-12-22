@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-22T13:50:48.784770+00:00",
-  "toplam": 618,
+  "guncelleme": "2026-12-22T15:37:20.493002+00:00",
+  "toplam": 620,
   "haberler": [
+    {
+      "slug": "bakan-guler-eski-kktc-basbakani-ile-bir-araya-geldi",
+      "baslik": "Bakan Güler, eski KKTC Başbakanı ile bir araya geldi!",
+      "tarih": "2026-12-22T15:12:42+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-eski-kktc-basbakani-unal-ustel-i-kabul-etti",
+      "baslik": "Başkan Erdoğan, eski KKTC Başbakanı Ünal Üstel'i kabul etti",
+      "tarih": "2026-12-22T14:56:25+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-memisoglu-turkiye-saglikla-ilgili-her-alanda-baskasinin-ornek-al",
+      "baslik": "Bakan Memişoğlu: Türkiye sağlıkla ilgili her alanda başkasının örnek aldığı ülke",
+      "tarih": "2026-12-22T14:35:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-i-ozgur-ozel-ve-sarigul-de-aralarinda-4-ismin-fezlekesi-tb",
+      "baslik": "SON DAKİKA I Özgür Özel ve Sarıgül de aralarında: 4 ismin fezlekesi TBMM'ye sunuldu",
+      "tarih": "2026-12-22T14:22:06+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ak-parti-sozcusu-celik-ten-ozgur-ozel-e-sert-tepki-sozunun-hicbir-hukm",
+      "baslik": "AK Parti Sözcüsü Çelik'ten Özgür Özel'e sert tepki: Sözünün hiçbir hükmü yok",
+      "tarih": "2026-12-22T14:19:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "koruyucu-igne-bebeklerinizi-rsv-den-uzak-tutar",
+      "baslik": "Koruyucu iğne bebeklerinizi RSV’den uzak tutar",
+      "tarih": "2026-12-22T06:39:42+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "tek-bir-igne-tip-1-diyabet-icin-kokten-bir-tedavi-olabilir",
+      "baslik": "Tek bir iğne, Tip 1 diyabet için kökten bir tedavi olabilir",
+      "tarih": "2026-12-21T16:06:24+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "abd-cin-teknoloji-savasinda-yeni-perde-nvidia-ceo-sunun-adi-skandala-k",
+      "baslik": "ABD-Çin teknoloji savaşında yeni perde! Nvidia CEO'sunun adı skandala karıştı: AB devreye girdi!",
+      "tarih": "2026-12-22T14:05:30+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-svicre-de-kizamik-salgini-73-kisi-karantinaya-alindi",
+      "baslik": "İsviçre'de kızamık salgını: 73 kişi karantinaya alındı",
+      "tarih": "2026-12-22T13:53:22+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "ab-den-made-in-eu-ikiyuzlulugu-abd-yi-elestirdiler-ankara-icin-adil-re",
+      "baslik": "AB'den ‘Made in EU’ ikiyüzlülüğü: ABD'yi eleştirdiler, Ankara için 'adil rekabet' dediler!",
+      "tarih": "2026-12-22T13:40:35+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "ak-parti-genel-baskanvekili-efkan-ala-dan-ozgur-ozel-e-tepki-partimizi",
       "baslik": "AK Parti Genel Başkanvekili Efkan Ala'dan Özgür Özel'e tepki: Partimizi ve liderimizi seviyesizce hedef alan sözleri şiddetle kınıyoruz",
@@ -1449,18 +1509,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "bakan-fidan-dan-mekke-savunma-i-ttifaki-ve-bolgesel-guvenlik-mesaji",
-      "baslik": "Bakan Fidan'dan Mekke Savunma İttifakı ve bölgesel güvenlik mesajı",
-      "tarih": "2026-12-20T12:27:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ankara-eskisehir-yht-hatti-nda-ikinci-ekolojik-kopru-tamamlandi",
-      "baslik": "Ankara-Eskişehir YHT Hattı'nda ikinci ekolojik köprü tamamlandı",
-      "tarih": "2026-12-20T11:08:35+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "cevdet-yilmaz-dan-fiyat-artislarina-karsi-yeni-donem-mesaji-arz-talep-",
       "baslik": "Cevdet Yılmaz'dan fiyat artışlarına karşı yeni dönem mesajı: \"Arz-talep dengesini güçlendireceğiz\"",
       "tarih": "2026-12-20T20:41:07+00:00",
@@ -1509,18 +1557,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "malatya-da-korkutan-deprem-afad-acikladi-4-2-buyuklugunde",
-      "baslik": "Malatya'da korkutan deprem! AFAD açıkladı: 4,2 büyüklüğünde",
-      "tarih": "2026-12-20T13:19:45+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "dunyanin-ilk-hibrit-itkili-fuze-sistemi-f1-in-ucuslu-testleri-suruyor",
-      "baslik": "Dünyanın ilk hibrit itkili füze sistemi F1'in uçuşlu testleri sürüyor!",
-      "tarih": "2026-12-20T13:06:19+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bakan-isikhan-dan-emeklilere-refah-payi-aciklamasi-en-kisa-surede-hazi",
       "baslik": "Bakan Işıkhan'dan emeklilere refah payı açıklaması: En kısa sürede hazırlayıp sunacağız",
       "tarih": "2026-12-20T22:52:30+00:00",
@@ -1548,12 +1584,6 @@
       "slug": "mugla-da-feci-kaza-traktor-ile-otomobil-carpisti-olu-ve-yaralilar-var",
       "baslik": "Muğla’da feci kaza! Traktör ile otomobil çarpıştı: Ölü ve yaralılar var",
       "tarih": "2026-12-20T19:40:21+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ticaret-bakanligindan-gundem-olan-van-fotografina-iliskin-aciklama",
-      "baslik": "Ticaret Bakanlığından gündem olan Van fotoğrafına ilişkin açıklama",
-      "tarih": "2026-12-20T11:38:09+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1771,36 +1801,6 @@
       "baslik": "Kayseri’de 'silahlı yağma' suçundan aranan şüpheli yakalandı",
       "tarih": "2026-12-20T15:54:29+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "irak-aciklarinda-petrol-tankerine-i-ha-saldirisi-yapildi",
-      "baslik": "Irak açıklarında petrol tankerine İHA saldırısı yapıldı",
-      "tarih": "2026-12-20T14:35:51+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "polonya-nin-sam-buyukelciligi-14-yil-sonra-yeniden-acildi",
-      "baslik": "Polonya'nın Şam Büyükelçiliği 14 yıl sonra yeniden açıldı",
-      "tarih": "2026-12-20T13:05:16+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "tahran-da-siddetli-patlama-olu-ve-yaralilar-var",
-      "baslik": "Tahran'da şiddetli patlama: Ölü ve yaralılar var",
-      "tarih": "2026-12-20T11:32:46+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "son-dakika-yunan-basini-f-35-ler-icin-abd-turkiye-hattinda-gizlenen-de",
-      "baslik": "Son dakika... Yunan basını F-35'ler için ABD-Türkiye hattında 'gizlenen detayı' yazdı! 'Eşi benzeri görülmedi'",
-      "tarih": "2026-12-20T10:50:12+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ran-gta-6-oyununun-satisina-yasak-getirdi",
-      "baslik": "İran \"GTA 6\" oyununun satışına yasak getirdi",
-      "tarih": "2026-12-20T08:42:39+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
