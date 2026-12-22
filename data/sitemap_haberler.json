@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-22T19:40:08.529349+00:00",
+  "guncelleme": "2026-12-22T21:25:31.280669+00:00",
   "toplam": 620,
   "haberler": [
+    {
+      "slug": "i-letisim-baskani-duran-duyurdu-gazeteciler-icin-turkce-yapay-zeka-mod",
+      "baslik": "İletişim Başkanı Duran duyurdu! Gazeteciler için Türkçe yapay zeka modeli geliyor",
+      "tarih": "2026-12-22T20:28:39+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "disisleri-bakanligi-ndan-sudan-daki-maden-kazasinda-hayatini-kaybedenl",
+      "baslik": "Dışişleri Bakanlığı’ndan Sudan’daki maden kazasında hayatını kaybedenler için taziye mesajı!",
+      "tarih": "2026-12-22T19:50:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "t-c-elazig-1-ai-le-mahkemesi",
+      "baslik": "T.C. ELAZIĞ 1. AİLE MAHKEMESİ",
+      "tarih": "2026-12-22T21:10:19+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-palu-asli-ye-hukuk-mahkemesi",
+      "baslik": "T.C PALU ASLİYE HUKUK MAHKEMESİ",
+      "tarih": "2026-12-22T21:07:42+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-bakirkoy-3-sulh-hukuk-mahkemesi-nden",
+      "baslik": "T.C. BAKIRKÖY 3. SULH HUKUK MAHKEMESİ'nden",
+      "tarih": "2026-12-22T21:04:04+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-catalca-1-asli-ye-hukuk-mahkemesi-nden",
+      "baslik": "T.C. ÇATALCA 1. ASLİYE HUKUK MAHKEMESİNDEN",
+      "tarih": "2026-12-22T21:00:46+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-buldan-2-asli-ye-hukuk-mahkemesi-nden",
+      "baslik": "T.C. BULDAN 2. ASLİYE HUKUK MAHKEMESİNDEN",
+      "tarih": "2026-12-22T21:00:40+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-catalca-3-asli-ye-hukuk-mahkemesi-nden",
+      "baslik": "T.C. ÇATALCA 3. ASLİYE HUKUK MAHKEMESİNDEN",
+      "tarih": "2026-12-22T21:00:34+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-kahramanmaras-8-asli-ye-hukuk-mahkemesi",
+      "baslik": "T.C. KAHRAMANMARAŞ 8. ASLİYE HUKUK MAHKEMESİ",
+      "tarih": "2026-12-22T21:00:25+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tff-tahkim-kurulu-ndan-447-kisiye-bahis-cezasi",
+      "baslik": "TFF Tahkim Kurulu'ndan 447 kişiye bahis cezası!",
+      "tarih": "2026-12-22T21:12:48+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "euroleague-deki-derbide-fenerbahce-besiktas-i-maglup-etti",
       "baslik": "EuroLeague'deki derbide Fenerbahçe, Beşiktaş'ı mağlup etti!",
@@ -1731,12 +1791,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "kasim-ayinda-en-yuksek-sicakligin-olculdugu-il-sasirtti",
-      "baslik": "Kasım ayında en yüksek sıcaklığın ölçüldüğü il şaşırttı",
-      "tarih": "2026-12-20T13:59:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bakan-isikhan-dan-emeklilere-refah-payi-aciklamasi-en-kisa-surede-hazi",
       "baslik": "Bakan Işıkhan'dan emeklilere refah payı açıklaması: En kısa sürede hazırlayıp sunacağız",
       "tarih": "2026-12-20T22:52:30+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
       "tarih": "2026-12-20T21:31:21+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "arda-guler-yildizlasti-real-madrid-kazandi",
-      "baslik": "Arda Güler yıldızlaştı, Real Madrid kazandı!",
-      "tarih": "2026-12-20T21:55:37+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-zmir-de-baraka-yangini-1-erkek-cesedi-bulundu",
-      "baslik": "İzmir'de baraka yangını: 1 erkek cesedi bulundu!",
-      "tarih": "2026-12-20T21:39:35+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "mugla-da-feci-kaza-traktor-ile-otomobil-carpisti-olu-ve-yaralilar-var",
-      "baslik": "Muğla’da feci kaza! Traktör ile otomobil çarpıştı: Ölü ve yaralılar var",
-      "tarih": "2026-12-20T19:40:21+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "2027-yili-butcesi-tbmm-genel-kurulu-nda-kabul-edildi",
-      "baslik": "2027 yılı bütçesi TBMM Genel Kurulu'nda kabul edildi",
-      "tarih": "2026-12-20T21:31:35+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "enes-unal-getafe-ye-galibiyeti-uzatmalarda-getirdi",
-      "baslik": "Enes Ünal, Getafe'ye galibiyeti uzatmalarda getirdi!",
-      "tarih": "2026-12-20T21:16:37+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sararan-klozetler-icin-etkili-cozum-evlerde-bu-malzeme-kullaniliyor",
-      "baslik": "Sararan klozetler için etkili çözüm! Evlerde bu malzeme kullanılıyor",
-      "tarih": "2026-12-20T20:52:54+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "trabzon-da-feci-kaza-kontrolden-cikan-arac-refuje-cikti-1-i-agir-2-yar",
-      "baslik": "Trabzon'da feci kaza: Kontrolden çıkan araç refüje çıktı: 1'i ağır 2 yaralı",
-      "tarih": "2026-12-20T18:41:31+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "erzincan-da-park-halindeki-otomobil-yandi",
-      "baslik": "Erzincan’da park halindeki otomobil yandı",
-      "tarih": "2026-12-20T18:40:52+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "abd-senatosu-ndan-cin-e-karsi-cip-adimi-kisitlayici-ihracat-tasarisi-k",
-      "baslik": "ABD Senatosu'ndan Çin'e karşı çip adımı: Kısıtlayıcı ihracat tasarısı kabul edildi!",
-      "tarih": "2026-12-20T20:59:45+00:00",
-      "kategori": "Dünya"
     }
   ]
 }

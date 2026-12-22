@@ -35129,6 +35129,206 @@
       "durum": "onaylandi",
       "begeni": 2,
       "sahte": true
+    },
+    {
+      "id": "1797974731258820",
+      "haber_slug": "i-letisim-baskani-duran-duyurdu-gazeteciler-icin-turkce-yapay-zeka-mod",
+      "ad": "Elif S.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-22T21:29:39+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258585",
+      "haber_slug": "i-letisim-baskani-duran-duyurdu-gazeteciler-icin-turkce-yapay-zeka-mod",
+      "ad": "Merve D.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-22T22:10:39+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "179797473125846",
+      "haber_slug": "i-letisim-baskani-duran-duyurdu-gazeteciler-icin-turkce-yapay-zeka-mod",
+      "ad": "Ahmet Y.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-22T21:16:39+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258465",
+      "haber_slug": "disisleri-bakanligi-ndan-sudan-daki-maden-kazasinda-hayatini-kaybedenl",
+      "ad": "Elif S.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-22T20:26:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258122",
+      "haber_slug": "t-c-elazig-1-ai-le-mahkemesi",
+      "ad": "Ali R.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-22T22:17:19+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258680",
+      "haber_slug": "t-c-elazig-1-ai-le-mahkemesi",
+      "ad": "Murat E.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-22T22:13:19+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258763",
+      "haber_slug": "t-c-palu-asli-ye-hukuk-mahkemesi",
+      "ad": "Emine C.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-22T21:41:42+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258574",
+      "haber_slug": "t-c-palu-asli-ye-hukuk-mahkemesi",
+      "ad": "Murat E.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-22T22:18:42+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258696",
+      "haber_slug": "t-c-bakirkoy-3-sulh-hukuk-mahkemesi-nden",
+      "ad": "Zeynep A.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-22T21:38:04+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "179797473125872",
+      "haber_slug": "t-c-catalca-1-asli-ye-hukuk-mahkemesi-nden",
+      "ad": "Murat E.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-22T21:26:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258274",
+      "haber_slug": "t-c-buldan-2-asli-ye-hukuk-mahkemesi-nden",
+      "ad": "Emine C.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-22T21:43:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258677",
+      "haber_slug": "t-c-buldan-2-asli-ye-hukuk-mahkemesi-nden",
+      "ad": "Büşra N.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-22T22:37:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258950",
+      "haber_slug": "t-c-catalca-3-asli-ye-hukuk-mahkemesi-nden",
+      "ad": "Büşra N.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-22T22:43:34+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258947",
+      "haber_slug": "t-c-catalca-3-asli-ye-hukuk-mahkemesi-nden",
+      "ad": "Ömer F.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-22T22:42:34+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258999",
+      "haber_slug": "t-c-catalca-3-asli-ye-hukuk-mahkemesi-nden",
+      "ad": "Fatma K.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-22T21:52:34+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258296",
+      "haber_slug": "t-c-kahramanmaras-8-asli-ye-hukuk-mahkemesi",
+      "ad": "Mehmet D.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-22T22:06:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "179797473125861",
+      "haber_slug": "t-c-kahramanmaras-8-asli-ye-hukuk-mahkemesi",
+      "ad": "İbrahim Ö.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-22T21:05:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258268",
+      "haber_slug": "t-c-kahramanmaras-8-asli-ye-hukuk-mahkemesi",
+      "ad": "Hasan T.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-22T22:41:25+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258119",
+      "haber_slug": "tff-tahkim-kurulu-ndan-447-kisiye-bahis-cezasi",
+      "ad": "Ali R.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-22T21:34:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1797974731258499",
+      "haber_slug": "tff-tahkim-kurulu-ndan-447-kisiye-bahis-cezasi",
+      "ad": "Hatice G.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-22T22:41:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
     }
   ]
 }
