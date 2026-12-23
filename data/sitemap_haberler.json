@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-23T01:52:00.034595+00:00",
+  "guncelleme": "2026-12-23T03:39:23.903430+00:00",
   "toplam": 622,
   "haberler": [
+    {
+      "slug": "abd-baskani-trump-erdogan-cok-guclu-bir-lider",
+      "baslik": "ABD Başkanı Trump: Erdoğan çok güçlü bir lider",
+      "tarih": "2026-12-23T01:45:31+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "turk-sanayisinde-81-yillik-yolculuk",
+      "baslik": "Türk sanayisinde 81 yıllık yolculuk",
+      "tarih": "2026-12-22T10:25:24+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yok-uyeliklerine-4-yeni-isim-karar-resmi-gazete-de",
+      "baslik": "YÖK üyeliklerine 4 yeni isim! Karar Resmi Gazete'de",
+      "tarih": "2026-12-22T21:59:40+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-dan-ankara-da-surpriz-kafe-ziyareti-vatandaslarla-sohbe",
+      "baslik": "Başkan Erdoğan'dan Ankara'da sürpriz kafe ziyareti: Vatandaşlarla sohbet etti",
+      "tarih": "2026-12-22T19:26:53+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-dan-turkiye-sinemasi-tartismalarina-net-mesaj-turk-kiml",
+      "baslik": "Başkan Erdoğan'dan \"Türkiye sineması\" tartışmalarına net mesaj: Türk kimliği dar alana sıkıştırılamaz",
+      "tarih": "2026-12-22T16:55:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "van-da-deprem-sonrasi-son-durum-10-milyon-liralik-acil-yardim",
+      "baslik": "Van'da deprem sonrası son durum! 10 milyon liralık acil yardım",
+      "tarih": "2026-12-22T16:51:20+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-guler-eski-kktc-basbakani-ustel-ile-gorustu",
+      "baslik": "Bakan Güler eski KKTC Başbakanı Üstel ile görüştü",
+      "tarih": "2026-12-22T15:22:30+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "selcuksportshd-sitesinin-sahibi-selcuk-yilmaz-bilgisayardan-anlamam",
+      "baslik": "SelçukSportsHD sitesinin sahibi Selçuk Yılmaz: Bilgisayardan anlamam",
+      "tarih": "2026-12-22T14:54:57+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "meclis-kulisinde-tepki-ceken-anlar-chp-li-i-nan-akgun-alp-eski-ak-part",
+      "baslik": "Meclis kulisinde tepki çeken anlar! CHP'li İnan Akgün Alp, eski AK Partili vekil Aziz Akgül'e yumruk attı",
+      "tarih": "2026-12-22T14:43:30+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ozgur-ozel-dahil-4-milletvekilinin-dokunulmazlik-dosyasi-meclis-te",
+      "baslik": "Özgür Özel dahil 4 milletvekilinin dokunulmazlık dosyası Meclis'te",
+      "tarih": "2026-12-22T14:14:13+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "kayip-yasli-adam-tarlada-donmak-uzereyken-bulundu",
       "baslik": "Kayıp yaşlı adam tarlada donmak üzereyken bulundu",
@@ -1741,66 +1801,6 @@
       "baslik": "Gaziantep FK, 10 maç sonra puan aldı",
       "tarih": "2026-12-21T07:27:15+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "i-zmir-de-kentsel-donusum-seferberligi-baskan-erdogan-a-iletilen-detay",
-      "baslik": "İzmir’de kentsel dönüşüm seferberliği: Başkan Erdoğan'a iletilen detaylara SABAH ulaştı!",
-      "tarih": "2026-12-21T06:35:17+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "limonataya-yuzde-10-limon-suyu-sarti",
-      "baslik": "Limonataya yüzde 10 limon suyu şartı",
-      "tarih": "2026-12-21T01:32:44+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "hafif-celik-bina-sektorune-1-yil-daha-ek-sure",
-      "baslik": "Hafif çelik bina sektörüne 1 yıl daha ek süre",
-      "tarih": "2026-12-21T01:25:33+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "turkiye-yi-dislayan-avrupa-kaybeder",
-      "baslik": "Türkiye’yi dışlayan Avrupa kaybeder",
-      "tarih": "2026-12-20T22:17:02+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "2027-de-elektrikli-oto-pazarinda-rekabet-artacak-11-yeni-elektrikli-ot",
-      "baslik": "2027’de elektrikli oto pazarında rekabet artacak: 11 yeni elektrikli oto geliyor",
-      "tarih": "2026-12-20T22:14:25+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "avrasya-tuneli-nden-3-1-milyar-katki",
-      "baslik": "Avrasya Tüneli’nden 3.1 milyar $ katkı",
-      "tarih": "2026-12-21T01:41:37+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kabine-toplantisi-ne-zaman-saat-kacta-21-aralik-2026-bestepe-kabine-gu",
-      "baslik": "Kabine Toplantısı ne zaman, saat kaçta? 21 Aralık 2026 Beştepe Kabine gündemi ve kararları",
-      "tarih": "2026-12-21T06:47:34+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-stanbul-da-uluslararasi-filistin-filmleri-festivali-bugun-basliyor",
-      "baslik": "İstanbul’da Uluslararası Filistin Filmleri Festivali bugün başlıyor",
-      "tarih": "2026-12-21T06:44:26+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bursa-da-akilalmaz-olay-polis-ekiplerini-tehdit-eden-alkollu-surucu-oz",
-      "baslik": "Bursa'da akılalmaz olay: Polis ekiplerini tehdit eden alkollü sürücü özür dilese de cezadan kaçamadı!",
-      "tarih": "2026-12-21T06:41:42+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "saglik-bakanligi-38-bin-personel-alimi-basvurulari-ne-zaman-2026-kadro",
-      "baslik": "Sağlık Bakanlığı 38 bin personel alımı başvuruları ne zaman? 2026 kadro ve şartlar belli oldu",
-      "tarih": "2026-12-21T06:13:39+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
