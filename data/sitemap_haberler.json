@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-23T21:28:12.615276+00:00",
-  "toplam": 622,
+  "guncelleme": "2026-12-23T22:28:44.689369+00:00",
+  "toplam": 624,
   "haberler": [
+    {
+      "slug": "resmi-gazete-de-yayimlandi-hazine-ve-maliye-bakanligi-nda-onemli-atama",
+      "baslik": "Resmi Gazete'de yayımlandı! Hazine ve Maliye Bakanlığı'nda önemli atamalar",
+      "tarih": "2026-12-23T21:39:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "koridorlarin-bos-duvarlari-tarih-oluyor-evlerde-yeni-kullanim-alani",
+      "baslik": "Koridorların boş duvarları tarih oluyor! Evlerde yeni kullanım alanı",
+      "tarih": "2026-12-23T20:42:14+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "maltepe-de-zincirleme-kaza-1-yarali",
+      "baslik": "Maltepe’de zincirleme kaza: 1 yaralı",
+      "tarih": "2026-12-23T20:22:46+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kahve-makineleri-artik-tezg-hta-durmuyor-mutfaklarda-yeni-tasarim-one-",
+      "baslik": "Kahve makineleri artık tezgâhta durmuyor! Mutfaklarda yeni tasarım öne çıkıyor",
+      "tarih": "2026-12-23T20:06:42+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "benlerdeki-degisime-dikkat",
+      "baslik": "Benlerdeki değişime dikkat",
+      "tarih": "2026-12-22T15:56:16+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "kas-kaybi-yasayanlarda-demans-riski-yuksek",
+      "baslik": "Kas kaybı yaşayanlarda demans riski yüksek",
+      "tarih": "2026-12-22T15:52:33+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "trump-araya-girmisti-rusya-ile-ukrayna-arasinda-noel-ateskesi-basladi",
+      "baslik": "Trump araya girmişti: Rusya ile Ukrayna arasında Noel ateşkesi başladı",
+      "tarih": "2026-12-23T21:37:00+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "maduro-nun-oglundan-yeni-venezuela-yonetimine-ihanet-tepkisi-her-seyi-",
+      "baslik": "Maduro’nun oğlundan yeni Venezuela yönetimine ‘ihanet’ tepkisi! “Her şeyi biliyorlardı”",
+      "tarih": "2026-12-23T21:30:21+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "son-daki-ka-i-bm-de-tarihi-gorev-degisikligi-guterres-in-yerine-yeni-i",
+      "baslik": "SON DAKİKA I BM'de tarihi görev değişikliği: Guterres'in yerine yeni isim atandı!",
+      "tarih": "2026-12-23T20:49:58+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "abd-nin-bae-buyukelciliginden-orta-dogu-daki-vatandaslarina-uyari",
+      "baslik": "ABD’nin BAE Büyükelçiliğinden Orta Doğu’daki vatandaşlarına uyarı!",
+      "tarih": "2026-12-23T17:52:09+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "disisleri-nden-peru-halkina-taziye-mesaji",
       "baslik": "Dışişleri’nden Peru halkına taziye mesajı",
@@ -1740,66 +1800,6 @@
       "slug": "kirikkale-de-yasa-disi-bahis-operasyonunda-9-supheli-tutuklandi",
       "baslik": "Kırıkkale’de yasa dışı bahis operasyonunda 9 şüpheli tutuklandı",
       "tarih": "2026-12-21T20:59:01+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "irak-ta-seyir-halindeki-araca-i-ha-saldirisi-4-kisi-hayatini-kaybetti",
-      "baslik": "Irak'ta seyir halindeki araca İHA saldırısı: 4 kişi hayatını kaybetti",
-      "tarih": "2026-12-21T20:03:44+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "sudan-da-altin-madeni-goctu-35-kisi-hayatini-kaybetti",
-      "baslik": "Sudan'da altın madeni göçtü: 35 kişi hayatını kaybetti!",
-      "tarih": "2026-12-21T15:11:55+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "dso-den-cin-deki-mers-vakalarina-inceleme",
-      "baslik": "DSÖ'den Çin'deki MERS vakalarına inceleme",
-      "tarih": "2026-12-21T15:04:55+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "fatih-in-sarayi-150-yil-sonra-geri-dondu",
-      "baslik": "Fatih’in sarayı 150 yıl sonra geri döndü",
-      "tarih": "2026-12-21T00:26:33+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "irak-ta-4-i-ranlinin-oldugu-arac-patladi-saldirinin-arkasinda-abd-var-",
-      "baslik": "Irak'ta 4 İranlının olduğu araç patladı! Saldırının arkasında ABD var iddiası",
-      "tarih": "2026-12-21T20:11:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bilim-uskup-merkezi-acildi-selcuk-bayraktar-i-nsanliga-milletimize-ve-",
-      "baslik": "Bilim Üsküp Merkezi açıldı! Selçuk Bayraktar: İnsanlığa, milletimize ve ortak geleceğimize hayırlı ve uğurlu olması dileğiyle",
-      "tarih": "2026-12-21T16:31:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-i-i-bb-davasinda-flas-gelisme-ekrem-i-mamoglu-icin-istenen",
-      "baslik": "SON DAKİKA I İBB davasında flaş gelişme: Ekrem İmamoğlu için istenen ceza belli oldu!",
-      "tarih": "2026-12-21T18:55:07+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "besiktas-fuzul-a-fenerbahce-tarfin-derbisi-oncesi-3-mujde",
-      "baslik": "Beşiktaş Fuzul'a Fenerbahçe Tarfin derbisi öncesi 3 müjde!",
-      "tarih": "2026-12-21T20:10:51+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fifa-dan-kayserispor-karari-1-8-milyon-euro-odenecek",
-      "baslik": "FIFA'dan Kayserispor kararı! 1.8 milyon Euro ödenecek",
-      "tarih": "2026-12-21T20:50:10+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "masterchef-ilk-ceketi-kim-kazandi-21-aralik-2026-masterchef-sef-ceketi",
-      "baslik": "MasterChef ilk ceketi kim kazandı? 21 Aralık 2026 MasterChef şef ceketi sahibini buldu!",
-      "tarih": "2026-12-21T21:15:08+00:00",
       "kategori": "Yaşam"
     }
   ]
