@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-23T17:35:51.210572+00:00",
+  "guncelleme": "2026-12-23T19:39:07.516644+00:00",
   "toplam": 622,
   "haberler": [
+    {
+      "slug": "yeniden-refah-partisi-nde-milletvekili-ali-yuksel-istifa-etti",
+      "baslik": "Yeniden Refah Partisi'nde milletvekili Ali Yüksel istifa etti",
+      "tarih": "2026-12-23T19:08:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "made-in-eu-skandalina-karsi-yeni-adim-bakan-kacir-tarih-verdi",
+      "baslik": "Made in EU skandalına karşı yeni adım: Bakan Kacır tarih verdi!",
+      "tarih": "2026-12-23T18:39:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yeni-parti-nin-imza-yalanini-chp-tutanaklarla-desifre-etti-i-mamoglu-k",
+      "baslik": "Yeni Parti'nin imza yalanını CHP tutanaklarla deşifre etti! İmamoğlu kampanyasında usulsüzlükler zinciri...",
+      "tarih": "2026-12-23T18:36:40+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-ersoy-dan-bir-haftada-ikinci-moskova-cikarmasi-rusya-ya-vize-mua",
+      "baslik": "Bakan Ersoy'dan bir haftada ikinci Moskova çıkarması: Rusya'ya vize muafiyeti çağrısı! Yeni uçuş hatları ve  kapasite artışı masada",
+      "tarih": "2026-12-23T18:28:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "galatasaray-basketbol-sampiyonlar-ligi-nde-son-16-da",
+      "baslik": "Galatasaray, Basketbol Şampiyonlar Ligi'nde son 16'da!",
+      "tarih": "2026-12-23T19:29:27+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "alanyaspor-kupada-son-16-ya-kaldi",
+      "baslik": "Alanyaspor kupada son 16'ya kaldı!",
+      "tarih": "2026-12-23T18:18:21+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "patikayi-yol-sanan-surucu-kanala-uctu-2-62-promil-alkollu-cikti",
+      "baslik": "Patikayı yol sanan sürücü kanala uçtu: 2.62 promil alkollü çıktı!",
+      "tarih": "2026-12-23T19:30:15+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "afad-duyurdu-van-muradiye-ye-205-yasam-konteyneri-sevk-edildi",
+      "baslik": "AFAD duyurdu: Van Muradiye'ye 205 yaşam konteyneri sevk edildi",
+      "tarih": "2026-12-23T19:19:38+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "umraniye-de-alisveris-merkezinde-yangin-vatandaslar-tahliye-edildi",
+      "baslik": "Ümraniye'de alışveriş merkezinde yangın: Vatandaşlar tahliye edildi!",
+      "tarih": "2026-12-23T19:09:04+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "edirne-havsa-yolunda-feci-kaza-14-yarali",
+      "baslik": "Edirne-Havsa yolunda feci kaza: 14 yaralı!",
+      "tarih": "2026-12-23T16:31:33+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-ciftci-sanliurfa-da-ziyaretlerde-bulundu",
       "baslik": "Bakan Çiftçi, Şanlıurfa'da ziyaretlerde bulundu",
@@ -1563,18 +1623,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "dem-parti-i-mrali-heyetinden-tbmm-baskani-kurtulmus-ve-ak-parti-ile-go",
-      "baslik": "DEM Parti İmralı heyetinden TBMM Başkanı Kurtulmuş ve AK Parti ile görüşme",
-      "tarih": "2026-12-21T15:10:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "14-yasindaki-mahmut-isildak-in-olumunde-kan-donduran-ihmaller-ortaya-c",
-      "baslik": "14 yaşındaki Mahmut Işıldak'ın ölümünde kan donduran ihmaller ortaya çıktı! Hayat kurtaracak röleyi sökmüşler",
-      "tarih": "2026-12-21T15:02:31+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "arnavutkoy-de-korkunc-olay-otomobilde-cakmak-cakildigi-sirada-patlama-",
       "baslik": "Arnavutköy'de korkunç olay! Otomobilde çakmak çakıldığı sırada patlama yaşandı",
       "tarih": "2026-12-21T23:53:34+00:00",
@@ -1753,54 +1801,6 @@
       "baslik": "Bandırmaspor'da Mustafa İzgi ile yollar ayrıldı!",
       "tarih": "2026-12-21T19:07:01+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "futbolda-bahis-sorusturmasinda-yeni-gelisme-tff-yoneticisi-ve-4-isme-t",
-      "baslik": "Futbolda bahis soruşturmasında yeni gelişme: TFF yöneticisi ve 4 isme tutuklama talebi",
-      "tarih": "2026-12-21T18:34:41+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "15-yillik-sir-perdesinde-sicak-gelisme-canli-yayinda-gozaltina-alinmis",
-      "baslik": "15 yıllık sır perdesinde sıcak gelişme! Canlı yayında gözaltına alınmışlardı: Jandarmaya sevk edildiler",
-      "tarih": "2026-12-21T18:31:14+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bedenimizde-baskalarinin-hucrelerini-mi-tasiyoruz",
-      "baslik": "Bedenimizde başkalarının hücrelerini mi taşıyoruz?",
-      "tarih": "2026-12-20T19:03:52+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "sirbistan-da-yeni-acilan-mescide-cirkin-saldiri-vatandaslar-tepki-gost",
-      "baslik": "Sırbistan'da yeni açılan mescide çirkin saldırı: Vatandaşlar tepki gösterdi",
-      "tarih": "2026-12-21T17:02:26+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "almanya-da-bir-okulda-bicakli-saldiri-2-si-ogrenci-3-kisi-yaralandi",
-      "baslik": "Almanya'da bir okulda bıçaklı saldırı! 2'si öğrenci 3 kişi yaralandı",
-      "tarih": "2026-12-21T16:24:14+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "trump-tan-demokratlarin-cephesine-sert-cikis-savunma-yasasi-nin-engell",
-      "baslik": "Trump'tan Demokratların cephesine sert çıkış: \"Savunma Yasası'nın engellenmesi İran'a umut oldu\"",
-      "tarih": "2026-12-21T15:47:01+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "baskan-erdogan-dan-genclere-mujde-yeni-zamli-rakamlar-aciklandi-i-ste-",
-      "baslik": "Başkan Erdoğan'dan gençlere müjde: Yeni zamlı rakamlar açıklandı! İşte desteğin detayları ve başvuru şartları...",
-      "tarih": "2026-12-21T17:34:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "terorsuz-turkiye-surecinde-kritik-surec-dem-heyeti-kurtulmus-ve-ak-par",
-      "baslik": "Terörsüz Türkiye sürecinde kritik süreç: DEM Heyeti, Kurtulmuş ve AK Parti ile görüştü!",
-      "tarih": "2026-12-21T15:14:43+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
