@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-23T11:31:38.437335+00:00",
+  "guncelleme": "2026-12-23T12:40:01.251494+00:00",
   "toplam": 622,
   "haberler": [
+    {
+      "slug": "bakan-fidan-eski-kktc-basbakani-ustel-ile-gorustu",
+      "baslik": "Bakan Fidan, eski KKTC Başbakanı Üstel ile görüştü!",
+      "tarih": "2026-12-23T12:12:20+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-gurlek-marmara-bolgesi-milletvekilleri-ile-bir-araya-geldi",
+      "baslik": "Bakan Gürlek Marmara Bölgesi milletvekilleri ile bir araya geldi",
+      "tarih": "2026-12-23T11:59:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-dakika-ekrem-i-mamoglu-nun-kurdugu-baski-ortaya-cikti-bir-sey-verm",
+      "baslik": "Son dakika | Ekrem İmamoğlu'nun kurduğu baskı ortaya çıktı: Bir şey vermeden bu imarı alamazlar",
+      "tarih": "2026-12-23T11:50:26+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-ulkemizin-tuzaga-cekilmesine-izin-vermedik",
+      "baslik": "Başkan Erdoğan: Ülkemizin tuzağa çekilmesine izin vermedik",
+      "tarih": "2026-12-23T11:47:48+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "fenerbahce-de-baris-gokturk-istifa-ettigini-acikladi",
+      "baslik": "Fenerbahçe’de Barış Göktürk istifa ettiğini açıkladı",
+      "tarih": "2026-12-23T12:29:11+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "genclerbirligi-kupada-surprize-izin-vermedi",
+      "baslik": "Gençlerbirliği kupada sürprize izin vermedi",
+      "tarih": "2026-12-23T11:52:27+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "goztepe-eduardo-nun-pesinde",
+      "baslik": "Göztepe Eduardo'nun peşinde",
+      "tarih": "2026-12-23T11:31:27+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "amasya-da-tunelde-feci-kaza-hiz-yapan-surucu-karsi-seride-gecerek-bask",
+      "baslik": "Amasya'da tünelde feci kaza! Hız yapan sürücü karşı şeride geçerek başka araca çarptı: O anlar kamerada",
+      "tarih": "2026-12-23T12:19:07+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "yer-kayseri-lisede-akran-dehseti-i-ki-erkek-ogrenci-genc-kizi-darp-ett",
+      "baslik": "Yer Kayseri! Lisede akran dehşeti! İki erkek öğrenci genç kızı darp etti: Şah damarına basıp…",
+      "tarih": "2026-12-23T11:55:57+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bakan-ciftci-silah-birakma-ve-orgutsel-tasfiyeye-iliskin-taahhutlerin-",
+      "baslik": "Bakan Çiftçi: \"Silah bırakma ve örgütsel tasfiyeye ilişkin taahhütlerin yerine getirilip getirilmediğini titizlikle takip edeceğiz\"",
+      "tarih": "2026-12-23T11:50:19+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "galatasaray-cagdas-faktoring-ayriligi-acikladi",
       "baslik": "Galatasaray Çağdaş Faktoring ayrılığı açıkladı",
@@ -1353,24 +1413,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "van-muradiye-de-korkutan-2-deprem-5-4-ile-sallandi-baskan-erdogan-dan-",
-      "baslik": "Van Muradiye'de korkutan 2. deprem! 5,4 ile sallandı: Başkan Erdoğan'dan geçmiş olsun mesajı",
-      "tarih": "2026-12-21T12:48:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-dan-sivil-anayasa-vurgusu-turkiye-darbe-anayasasindan-k",
-      "baslik": "Başkan Erdoğan'dan sivil anayasa vurgusu: \"Türkiye darbe anayasasından kurtulmalı\"",
-      "tarih": "2026-12-21T11:44:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "abd-den-belcika-ya-f-35-ultimatomu-sozunuzu-tutun-gecikmenin-sonuclari",
-      "baslik": "ABD’den Belçika’ya F-35 ültimatomu: ‘Sözünüzü tutun, gecikmenin sonuçları olur!’",
-      "tarih": "2026-12-21T13:25:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "arnavutkoy-de-korkunc-olay-otomobilde-cakmak-cakildigi-sirada-patlama-",
       "baslik": "Arnavutköy'de korkunç olay! Otomobilde çakmak çakıldığı sırada patlama yaşandı",
       "tarih": "2026-12-21T23:53:34+00:00",
@@ -1758,48 +1800,6 @@
       "slug": "corum-fk-da-goztepe-maci-mesaisi-basladi",
       "baslik": "Çorum FK'da Göztepe maçı mesaisi başladı!",
       "tarih": "2026-12-21T14:59:50+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "son-daki-ka-van-in-muradiye-ilcesinde-bu-hafta-egitime-ara-verildi",
-      "baslik": "SON DAKİKA | Van'ın Muradiye ilçesinde bu hafta eğitime ara verildi",
-      "tarih": "2026-12-21T14:57:45+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "89-yilla-aranan-sahis-antalya-da-yakalandi",
-      "baslik": "89 yılla aranan şahıs Antalya'da yakalandı!",
-      "tarih": "2026-12-21T14:54:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "baskan-erdogan-liderliginde-kabine-toplantisi-basladi",
-      "baslik": "Başkan Erdoğan liderliğinde kabine toplantısı başladı",
-      "tarih": "2026-12-21T13:42:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "33-saatlik-kis-yolculugu-basladi-turistik-dogu-ekspresi-yeniden-raylar",
-      "baslik": "33 saatlik kış yolculuğu başladı! Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
-      "tarih": "2026-12-21T13:43:18+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "mete-gazoz-ulkeme-iki-altin-madalyayla-donmek-istiyorum",
-      "baslik": "Mete Gazoz: Ülkeme iki altın madalyayla dönmek istiyorum",
-      "tarih": "2026-12-21T13:49:42+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "tbf-baskani-turkoglu-dunya-basketbol-gunu-nu-kutladi",
-      "baslik": "TBF Başkanı Türkoğlu, Dünya Basketbol Günü'nü kutladı",
-      "tarih": "2026-12-21T13:31:25+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "goztepe-den-rekor-talep-fenerbahce-besiktas-ve-trabzonspor-istiyordu",
-      "baslik": "Göztepe'den rekor talep! Fenerbahçe, Beşiktaş ve Trabzonspor istiyordu",
-      "tarih": "2026-12-21T12:53:22+00:00",
       "kategori": "Spor"
     }
   ]
