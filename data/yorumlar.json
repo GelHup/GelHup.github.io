@@ -36919,6 +36919,206 @@
       "durum": "onaylandi",
       "begeni": 7,
       "sahte": true
+    },
+    {
+      "id": "1798025498408416",
+      "haber_slug": "galatasaray-cagdas-faktoring-ayriligi-acikladi",
+      "ad": "Ömer F.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-23T11:11:12+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408464",
+      "haber_slug": "kerem-akturkoglu-ve-dorgeles-nene-nin-performansi-portekiz-basininda",
+      "ad": "Ahmet Y.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-23T10:29:36+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408929",
+      "haber_slug": "kerem-akturkoglu-ve-dorgeles-nene-nin-performansi-portekiz-basininda",
+      "ad": "Elif S.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-23T11:38:36+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408600",
+      "haber_slug": "kerem-akturkoglu-ve-dorgeles-nene-nin-performansi-portekiz-basininda",
+      "ad": "Elif S.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-23T11:14:36+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408742",
+      "haber_slug": "milli-guresci-riza-kayaalp-kirilmasi-daha-zor-bir-rekora-imza-atmak-is",
+      "ad": "Ayşe B.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-23T12:51:18+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408252",
+      "haber_slug": "milli-guresci-riza-kayaalp-kirilmasi-daha-zor-bir-rekora-imza-atmak-is",
+      "ad": "Hatice G.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-23T12:15:18+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "179802549840895",
+      "haber_slug": "trabzonspor-dan-gecen-sezona-benzer-grafik",
+      "ad": "Büşra N.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-23T08:38:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408786",
+      "haber_slug": "trabzonspor-dan-gecen-sezona-benzer-grafik",
+      "ad": "Ali R.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-23T09:30:37+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408669",
+      "haber_slug": "hamdi-ulukaya-fenerbahce-ye-desteginin-surecegini-acikladi",
+      "ad": "Ömer F.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-23T10:49:57+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408414",
+      "haber_slug": "hamdi-ulukaya-fenerbahce-ye-desteginin-surecegini-acikladi",
+      "ad": "Hasan T.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-23T09:43:57+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408524",
+      "haber_slug": "hamdi-ulukaya-fenerbahce-ye-desteginin-surecegini-acikladi",
+      "ad": "Fatma K.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-23T09:15:57+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408542",
+      "haber_slug": "super-lig-de-altin-yedeklerden-79-gol",
+      "ad": "Ali R.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-23T10:02:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408341",
+      "haber_slug": "super-lig-de-altin-yedeklerden-79-gol",
+      "ad": "Mehmet D.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-23T09:30:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408839",
+      "haber_slug": "bakirkoy-deki-cifte-cinayette-yeni-gelisme-5-supheli-tutuklandi",
+      "ad": "Elif S.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-23T12:25:47+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408474",
+      "haber_slug": "bakirkoy-deki-cifte-cinayette-yeni-gelisme-5-supheli-tutuklandi",
+      "ad": "Cansu M.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-23T12:08:47+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408270",
+      "haber_slug": "kiremit-catilara-guclu-rakip-kisin-evleri-sicak-tutan-sistem-dikkat-ce",
+      "ad": "Emine C.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-23T12:40:38+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408457",
+      "haber_slug": "kiremit-catilara-guclu-rakip-kisin-evleri-sicak-tutan-sistem-dikkat-ce",
+      "ad": "Emre K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-23T12:27:38+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408832",
+      "haber_slug": "turkiye-nin-60-inci-havalimani-yozgat-ta-hizmete-acilmaya-hazirlaniyor",
+      "ad": "Elif S.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-23T12:16:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408153",
+      "haber_slug": "turkiye-nin-60-inci-havalimani-yozgat-ta-hizmete-acilmaya-hazirlaniyor",
+      "ad": "Ayşe B.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-23T12:04:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1798025498408268",
+      "haber_slug": "i-ntihar-denilmisti-jasat-cinayet-suphesini-ortaya-cikardi",
+      "ad": "Mustafa Ş.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-23T12:34:45+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
     }
   ]
 }
