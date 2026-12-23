@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-23T07:55:46.610395+00:00",
+  "guncelleme": "2026-12-23T09:40:04.979550+00:00",
   "toplam": 622,
   "haberler": [
+    {
+      "slug": "son-daki-ka-baskan-erdogan-dan-ak-parti-grup-toplantisi-nda-onemli-mes",
+      "baslik": "SON DAKİKA | Başkan Erdoğan'dan AK Parti Grup Toplantısı'nda önemli mesajlar",
+      "tarih": "2026-12-23T09:18:37+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ekrem-i-mamoglu-suc-orgutu-davasi-mutalaasinda-rusvet-eylemleri-tek-te",
+      "baslik": "Ekrem İmamoğlu Suç Örgütü davası mütalaasında rüşvet eylemleri tek tek anlatıldı: Kreş bağışı adı altında 1 milyon 250 bin dolar cebe indirilmiş!",
+      "tarih": "2026-12-23T08:59:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-stanbul-da-ramazan-ayi-icin-ilk-adimlar-atildi-ramazan-kulturunu-gel",
+      "baslik": "İstanbul’da ramazan ayı için ilk adımlar atıldı: “Ramazan kültürünü gelecek nesillere aktaracağız”",
+      "tarih": "2026-12-23T08:29:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ekrem-i-mamoglu-ile-3-sanigin-yargilandigi-casusluk-davasinin-altinci-",
+      "baslik": "Ekrem İmamoğlu ile 3 sanığın yargılandığı \"casusluk\" davasının altıncı duruşması başladı",
+      "tarih": "2026-12-23T07:57:31+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "asgari-ucret-zammi-sonrasi-marketlerde-denetimler-siklasti-ankara-i-st",
+      "baslik": "Asgari ücret zammı sonrası marketlerde denetimler sıklaştı! Ankara, İstanbul, İzmir ve Antalya'da ekipler sahada",
+      "tarih": "2026-12-23T09:15:02+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "son-daki-ka-bakan-bolat-tan-made-in-eu-sunumu",
+      "baslik": "SON DAKİKA! Bakan Bolat'tan \"Made in EU\" sunumu",
+      "tarih": "2026-12-23T09:04:48+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "avrupa-nin-zorlu-sinavi-ekonomik-ve-siyasi-belirsizlik",
+      "baslik": "Avrupa'nın zorlu sınavı: Ekonomik ve siyasi belirsizlik",
+      "tarih": "2026-12-23T08:36:02+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "manchester-united-ligde-kumeye-borsada-tepeye-oynuyor",
+      "baslik": "Manchester United ligde kümeye borsada tepeye oynuyor",
+      "tarih": "2026-12-23T08:27:24+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "nba-de-quickley-nin-40-sayisi-raptors-a-wizards-karsisinda-galibiyet-g",
+      "baslik": "NBA'de Quickley'nin 40 sayısı Raptors'a Wizards karşısında galibiyet getirmedi",
+      "tarih": "2026-12-23T08:32:16+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-turkiye-kupasi-nda-sebatspor-ile-karsilasacak",
+      "baslik": "Trabzonspor, Türkiye Kupası'nda Sebatspor ile karşılaşacak",
+      "tarih": "2026-12-23T08:30:53+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "ekrem-i-mamoglu-ve-merdan-yanardag-in-da-yargilandigi-casusluk-davasin",
       "baslik": "Ekrem İmamoğlu ve Merdan Yanardağ'ın da yargılandığı casusluk davasında yeni gelişme!",
@@ -1281,18 +1341,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "tarim-ve-orman-bakanligi-tek-tek-ifsa-etti-esenyurt-ta-gida-skandali",
-      "baslik": "Tarım ve Orman Bakanlığı tek tek ifşa etti! Esenyurt'ta gıda skandalı",
-      "tarih": "2026-12-21T10:00:45+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kacir-duyurdu-tubi-tak-burslari-artirildi",
-      "baslik": "Bakan Kacır duyurdu: TÜBİTAK bursları artırıldı",
-      "tarih": "2026-12-21T10:20:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "avrupa-da-bankacilik-sistemleri-tehdit-altinda-vatandaslara-nakit-para",
       "baslik": "Avrupa'da bankacılık sistemleri tehdit altında: Vatandaşlara nakit para çağrısı",
       "tarih": "2026-12-21T20:21:08+00:00",
@@ -1731,12 +1779,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "baskan-erdogan-son-iki-anayasa-darbelerin-urunudur",
-      "baslik": "Başkan Erdoğan: Son iki anayasa darbelerin ürünüdür",
-      "tarih": "2026-12-21T11:43:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "sinirda-zehir-tacirlerine-agir-darbe-supheli-aracta-1-27-milyar-tl-deg",
       "baslik": "Sınırda zehir tacirlerine ağır darbe! Şüpheli araçta 1,27 milyar TL değerinde uyuşturucu yakalandı",
       "tarih": "2026-12-21T12:00:28+00:00",
@@ -1759,48 +1801,6 @@
       "baslik": "SON DAKİKA | Eyüpsultan'da zincirleme kaza! Yaralılar var",
       "tarih": "2026-12-21T12:30:49+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "emlakciya-dehseti-yasatan-saldirgana-nokta-operasyon-supheli-tutukland",
-      "baslik": "Emlakçıya dehşeti yaşatan saldırgana nokta operasyon! Şüpheli tutuklandı",
-      "tarih": "2026-12-21T12:25:45+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "baskent-te-zehir-tacirlerine-nefes-aldirilmadi-37-supheli-tutuklandi",
-      "baslik": "Başkent’te zehir tacirlerine nefes aldırılmadı! 37 şüpheli tutuklandı",
-      "tarih": "2026-12-21T12:07:14+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "fatih-teki-aci-kayip-kucuk-hafiz-mahmut-elektrik-akimi-degil-ihmal-old",
-      "baslik": "Fatih’teki acı kayıp küçük hafız Mahmut: Elektrik akımı değil ihmal öldürdü! Şüpheliler için hapis talebi...",
-      "tarih": "2026-12-21T12:04:31+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yasa-disi-bahisten-gozaltina-alinan-tff-yoneticisi-tahir-ediz-kiray-ad",
-      "baslik": "Yasa dışı bahisten gözaltına alınan TFF yöneticisi Tahir Ediz Kıray adliyede",
-      "tarih": "2026-12-21T12:00:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "esini-hamilelik-doneminde-yalniz-birakmisti-yargitay-dan-erkege-manevi",
-      "baslik": "Eşini hamilelik döneminde yalnız bırakmıştı! Yargıtay'dan erkeğe manevi tazminat kararı",
-      "tarih": "2026-12-21T10:21:05+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "menude-yoksa-kuver-ve-servis-ucreti-alinamayacak-bakanliktan-restoranl",
-      "baslik": "Menüde yoksa kuver ve servis ücreti alınamayacak! Bakanlıktan restoranlarda zorunlu ek ücret açıklaması",
-      "tarih": "2026-12-21T11:29:01+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "giovanni-guidetti-nin-babasi-vefat-etti",
-      "baslik": "Giovanni Guidetti'nin babası vefat etti",
-      "tarih": "2026-12-21T11:21:57+00:00",
-      "kategori": "Spor"
     }
   ]
 }
