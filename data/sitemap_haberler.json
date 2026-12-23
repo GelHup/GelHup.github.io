@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-23T03:39:23.903430+00:00",
+  "guncelleme": "2026-12-23T04:41:58.698326+00:00",
   "toplam": 622,
   "haberler": [
+    {
+      "slug": "kahramanlarimizi-unutmayacagiz",
+      "baslik": "Kahramanlarımızı unutmayacağız",
+      "tarih": "2026-12-22T22:41:29+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-ki-kizilelma-daha-envantere-girdi",
+      "baslik": "İki Kızılelma daha envantere girdi",
+      "tarih": "2026-12-22T22:27:25+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ak-parti-den-ozgur-ozel-e-tepki-siyasi-acizlik-icinde",
+      "baslik": "AK Parti’den Özgür Özel’e tepki: Siyasi acizlik içinde",
+      "tarih": "2026-12-22T23:34:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "cumhurbaskanimiz-i-zmir-e-guzel-haberler-verecek",
+      "baslik": "‘Cumhurbaşkanımız İzmir’e güzel haberler verecek’",
+      "tarih": "2026-12-22T23:32:04+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "alihan-kuris-sorusturmasinda-38-gozalti-karari",
+      "baslik": "Alihan Kuriş soruşturmasında 38 gözaltı kararı",
+      "tarih": "2026-12-22T23:30:04+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ozel-ve-3-milletvekiline-ait-dokunulmazlik-fezlekeleri-meclis-te",
+      "baslik": "Özel ve 3 milletvekiline ait dokunulmazlık fezlekeleri Meclis’te",
+      "tarih": "2026-12-22T23:19:14+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-bb-nin-kripto-vurgununda-yeni-operasyon-26-gozalti",
+      "baslik": "İBB’nin kripto vurgununda yeni operasyon: 26 gözaltı",
+      "tarih": "2026-12-22T23:18:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turk-ismi-dar-alana-sikistirilamaz",
+      "baslik": "Türk ismi dar alana sıkıştırılamaz",
+      "tarih": "2026-12-22T23:15:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "rize-arastirmalari-vakfi-kapilarini-acti",
+      "baslik": "Rize araştırmaları vakfı kapılarını açtı",
+      "tarih": "2026-12-22T23:01:31+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "erdogan-kafede-vatandaslarla-sohbet-etti",
+      "baslik": "Erdoğan, kafede vatandaşlarla sohbet etti",
+      "tarih": "2026-12-22T22:53:00+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "abd-baskani-trump-erdogan-cok-guclu-bir-lider",
       "baslik": "ABD Başkanı Trump: Erdoğan çok güçlü bir lider",
@@ -1741,66 +1801,6 @@
       "baslik": "Tekirdağ'da karton fabrikasında patlama! Yaralılar var",
       "tarih": "2026-12-21T09:38:57+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "turk-demokrasi-tarihinde-bir-rekor-ak-parti-genel-baskan-yardimcisi-ya",
-      "baslik": "Türk demokrasi tarihinde bir rekor! AK Parti Genel Başkan Yardımcısı Yayman: Üst üste 25. kez...",
-      "tarih": "2026-12-21T07:34:41+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "gazeteci-hrant-dink-in-oldurulmesine-iliskin-yeni-sorusturma",
-      "baslik": "Gazeteci Hrant Dink'in öldürülmesine ilişkin yeni soruşturma!",
-      "tarih": "2026-12-21T07:18:23+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "dunyanin-tahil-ambari-turkiye-abd-den-carpici-rapor-rekor-bugday-ureti",
-      "baslik": "Dünyanın tahıl ambarı Türkiye! ABD'den çarpıcı rapor: Rekor buğday üretimi küresel hasadı dengeledi",
-      "tarih": "2026-12-21T07:36:24+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-daki-ka-tcmb-sanayide-yil-sonu-tablosunu-acikladi-i-ste-kapasite-k",
-      "baslik": "SON DAKİKA! TCMB sanayide yıl sonu tablosunu açıkladı: İşte kapasite kullanımında son durum",
-      "tarih": "2026-12-21T07:14:31+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-daki-ka-merkez-bankasi-acikladi-reel-kesim-guven-endeksi-100-puani",
-      "baslik": "SON DAKİKA! Merkez Bankası açıkladı: Reel Kesim Güven Endeksi 100 puanın altına indi",
-      "tarih": "2026-12-21T07:08:35+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tui-k-acikladi-yd-ufe-yillik-31-32-artti",
-      "baslik": "TÜİK açıkladı: YD-ÜFE yıllık %31,32 arttı",
-      "tarih": "2026-12-21T07:07:48+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tuketici-guven-endeksi-belli-oldu",
-      "baslik": "Tüketici Güven Endeksi belli oldu",
-      "tarih": "2026-12-21T07:04:03+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "euroleague-de-turk-derbisi-oynanacak",
-      "baslik": "EuroLeague'de Türk derbisi oynanacak",
-      "tarih": "2026-12-21T07:33:12+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sivasspor-un-galibiyet-hasreti-10-maca-cikti",
-      "baslik": "Sivasspor'un galibiyet hasreti 10 maça çıktı",
-      "tarih": "2026-12-21T07:28:06+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "gaziantep-fk-10-mac-sonra-puan-aldi",
-      "baslik": "Gaziantep FK, 10 maç sonra puan aldı",
-      "tarih": "2026-12-21T07:27:15+00:00",
-      "kategori": "Spor"
     }
   ]
 }
