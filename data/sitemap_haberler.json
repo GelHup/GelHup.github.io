@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-23T15:37:48.699224+00:00",
+  "guncelleme": "2026-12-23T17:35:51.210572+00:00",
   "toplam": 622,
   "haberler": [
+    {
+      "slug": "bakan-ciftci-sanliurfa-da-ziyaretlerde-bulundu",
+      "baslik": "Bakan Çiftçi, Şanlıurfa'da ziyaretlerde bulundu",
+      "tarih": "2026-12-23T17:17:10+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti",
+      "baslik": "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
+      "tarih": "2026-12-23T17:14:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-dan-made-in-eu-elestirisi-bu-mesele-avrupa-nin-zayiflamasi",
+      "baslik": "Bakan Kacır'dan 'Made in EU' eleştirisi: Bu mesele Avrupa'nın zayıflamasıyla ilgilidir",
+      "tarih": "2026-12-23T17:11:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-uraloglu-dan-kalkinma-yolu-projesi-aciklamasi-i-mzalari-atip-sur",
+      "baslik": "Bakan Uraloğlu'dan 'Kalkınma Yolu Projesi' açıklaması: \"İmzaları atıp sürece başlıyoruz\"",
+      "tarih": "2026-12-23T15:32:47+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkcell-seninle-burasi-turkcell-isveren-markasini-duyurdu",
+      "baslik": "Turkcell \"Seninle Burası Turkcell\" işveren markasını duyurdu",
+      "tarih": "2026-12-23T16:16:25+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "canli-i-zle-galatasaray-mus-spor-ziraat-turkiye-kupasi-maci",
+      "baslik": "CANLI İZLE | Galatasaray-Muş Spor Ziraat Türkiye Kupası maçı!",
+      "tarih": "2026-12-23T16:20:39+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "6-gollu-macta-turu-gecen-caykur-rizespor",
+      "baslik": "6 gollü maçta turu geçen Çaykur Rizespor!",
+      "tarih": "2026-12-23T16:01:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "goztepe-corum-fk-macina-hazir",
+      "baslik": "Göztepe, Çorum FK maçına hazır!",
+      "tarih": "2026-12-23T17:09:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "van-daki-5-4-luk-depremden-yeni-goruntu-yikilan-ev-saniye-saniye-kayde",
+      "baslik": "Van'daki 5.4'lük depremden yeni görüntü! Yıkılan ev saniye saniye kaydedildi",
+      "tarih": "2026-12-23T17:12:02+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "merdan-yanardag-tahliye-edildi",
+      "baslik": "Merdan Yanardağ tahliye edildi",
+      "tarih": "2026-12-23T16:36:03+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "saat-saat-ten-ikinci-dev-hamle-yarim-asirlik-i-svicreli-saat-markasi-m",
       "baslik": "Saat&Saat'ten ikinci dev hamle: Yarım asırlık İsviçreli saat markası Maurice Lacroix'yı satın alıyor",
@@ -1515,18 +1575,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "turk-sat-timleri-pakistan-da-ayyildiz-2026-tatbikati-nefes-kesiyor",
-      "baslik": "Türk SAT Timleri Pakistan'da: Ayyıldız-2026 Tatbikatı nefes kesiyor!",
-      "tarih": "2026-12-21T14:05:39+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kulliye-de-anlamli-kabul-baskan-erdogan-sehit-omer-halisdemir-in-kizi-",
-      "baslik": "Külliye'de anlamlı kabul: Başkan Erdoğan, şehit Ömer Halisdemir'in kızı ve damadını kabul etti",
-      "tarih": "2026-12-21T13:54:17+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "arnavutkoy-de-korkunc-olay-otomobilde-cakmak-cakildigi-sirada-patlama-",
       "baslik": "Arnavutköy'de korkunç olay! Otomobilde çakmak çakıldığı sırada patlama yaşandı",
       "tarih": "2026-12-21T23:53:34+00:00",
@@ -1620,12 +1668,6 @@
       "slug": "bilim-uskup-merkezi-acildi-selcuk-bayraktar-i-nsanliga-milletimize-ve-",
       "baslik": "Bilim Üsküp Merkezi açıldı! Selçuk Bayraktar: İnsanlığa, milletimize ve ortak geleceğimize hayırlı ve uğurlu olması dileğiyle",
       "tarih": "2026-12-21T16:31:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "evlerinizden-cikmayin-ulkenin-baskent-yakinlarinda-kutup-ayisi-dehseti",
-      "baslik": "'Evlerinizden çıkmayın!' Ülkenin başkent yakınlarında kutup ayısı dehşeti: İkisi de vuruldu",
-      "tarih": "2026-12-21T13:58:05+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1759,48 +1801,6 @@
       "baslik": "Terörsüz Türkiye sürecinde kritik süreç: DEM Heyeti, Kurtulmuş ve AK Parti ile görüştü!",
       "tarih": "2026-12-21T15:14:43+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "fenerbahce-erzincanspor-macina-hazir",
-      "baslik": "Fenerbahçe, Erzincanspor maçına hazır!",
-      "tarih": "2026-12-21T17:44:21+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "pendikspor-da-murat-sahin-den-transfer-sozleri",
-      "baslik": "Pendikspor'da Murat Şahin'den transfer sözleri!",
-      "tarih": "2026-12-21T17:53:34+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sayisal-loto-sonuclari-aciklandi-mp-ile-21-aralik-2026-cilgin-sayisal-",
-      "baslik": "Sayısal Loto sonuçları açıklandı! MP ile 21 Aralık 2026 Çılgın Sayısal Loto çekiliş sonuçları",
-      "tarih": "2026-12-21T18:29:36+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sanliurfa-da-silah-kacakciligi-operasyonunda-2-supheli-yakalandi",
-      "baslik": "Şanlıurfa’da silah kaçakçılığı operasyonunda 2 şüpheli yakalandı",
-      "tarih": "2026-12-21T18:05:08+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "mersin-de-feci-kaza-hafif-ticari-aracin-carptigi-kadin-oldu",
-      "baslik": "Mersin'de feci kaza! Hafif ticari aracın çarptığı kadın öldü",
-      "tarih": "2026-12-21T18:05:20+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "hamal-dizisi-yayin-tarihi-aciklandi-hamal-ilk-bolum-ne-zaman-konusu-ne",
-      "baslik": "Hamal dizisi yayın tarihi açıklandı! Hamal ilk bölüm ne zaman, konusu ne, oyuncuları kimler?",
-      "tarih": "2026-12-21T17:59:13+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "cukurova-belediyesi-ne-ikinci-dalga-rusvet-operasyonu-2-tutuklama",
-      "baslik": "Çukurova Belediyesi'ne ikinci dalga rüşvet operasyonu! 2 tutuklama",
-      "tarih": "2026-12-21T17:51:09+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
