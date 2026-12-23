@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-23T13:49:43.520016+00:00",
+  "guncelleme": "2026-12-23T15:37:48.699224+00:00",
   "toplam": 622,
   "haberler": [
+    {
+      "slug": "saat-saat-ten-ikinci-dev-hamle-yarim-asirlik-i-svicreli-saat-markasi-m",
+      "baslik": "Saat&Saat'ten ikinci dev hamle: Yarım asırlık İsviçreli saat markası Maurice Lacroix'yı satın alıyor",
+      "tarih": "2026-12-23T14:32:43+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "din-i-sleri-yuksek-kurulu-uzman-yardimcisi-alacak",
+      "baslik": "Din İşleri Yüksek Kurulu uzman yardımcısı alacak",
+      "tarih": "2026-12-23T14:09:52+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "erzurumspor-fk-kupada-rahat-turladi-antalyaspor-u-6-golle-gecti",
+      "baslik": "Erzurumspor FK kupada rahat turladı! Antalyaspor'u 6 golle geçti",
+      "tarih": "2026-12-23T14:55:38+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "samsunspor-kupada-zorlanmadan-turladi-i-ste-goller",
+      "baslik": "Samsunspor kupada zorlanmadan turladı! İşte goller",
+      "tarih": "2026-12-23T13:49:54+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nenad-bjelica-turu-gecmeyi-hak-ettik",
+      "baslik": "Nenad Bjelica: \"Turu geçmeyi hak ettik\"",
+      "tarih": "2026-12-23T14:21:21+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-cagdas-faktoring-de-ekrem-memnun-donemi",
+      "baslik": "Galatasaray Çağdaş Faktoring'de Ekrem Memnun dönemi",
+      "tarih": "2026-12-23T13:46:10+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "i-stanbul-da-trafik-cilesi-yogunluk-yuzde-81-e-ulasti",
+      "baslik": "İstanbul’da trafik çilesi! Yoğunluk yüzde 81’e ulaştı!",
+      "tarih": "2026-12-23T15:35:58+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "tekirdag-da-sagliksiz-kosullardaki-35-cuval-kaz-eti-imha-edildi",
+      "baslik": "Tekirdağ’da sağlıksız koşullardaki 35 çuval kaz eti imha edildi!",
+      "tarih": "2026-12-23T15:20:15+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "yeni-nesil-suc-orgutlerine-5-ilde-operasyon-eylem-hazirligindaki-4-sup",
+      "baslik": "Yeni nesil suç örgütlerine 5 ilde operasyon: Eylem hazırlığındaki 4 şüpheli yakalandı!",
+      "tarih": "2026-12-23T15:19:14+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mutfaklarda-bulasik-makinesi-ustu-bos-kalmiyor-yeni-kullanim-fikri-dik",
+      "baslik": "Mutfaklarda bulaşık makinesi üstü boş kalmıyor! Yeni kullanım fikri dikkat çekti",
+      "tarih": "2026-12-23T15:12:37+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "ak-parti-yalova-teskilati-kurucularindan-resat-sozen-son-yolculuguna-u",
       "baslik": "AK Parti Yalova teşkilatı kurucularından Reşat Sözen, son yolculuğuna uğurlandı",
@@ -1740,66 +1800,6 @@
       "slug": "cukurova-belediyesi-ne-ikinci-dalga-rusvet-operasyonu-2-tutuklama",
       "baslik": "Çukurova Belediyesi'ne ikinci dalga rüşvet operasyonu! 2 tutuklama",
       "tarih": "2026-12-21T17:51:09+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "taksim-de-taciz-sovu-cezaevinde-bitti-biri-saldirdi-oteki-kameraya-cek",
-      "baslik": "Taksim'de taciz şovu cezaevinde bitti! Biri saldırdı, öteki kameraya çekti",
-      "tarih": "2026-12-21T15:01:10+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "son-daki-ka-baskan-erdogan-dan-made-in-eu-tepkisi-ab-yanlista-israr-ed",
-      "baslik": "SON DAKİKA: Başkan Erdoğan’dan \"Made in EU\" tepkisi: AB yanlışta ısrar ederse yeni rota çizeriz",
-      "tarih": "2026-12-21T16:20:45+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "aym-baskani-kadir-ozkaya-gorevini-muhterem-i-nce-ye-devretti",
-      "baslik": "AYM Başkanı Kadir Özkaya, görevini Muhterem İnce'ye devretti",
-      "tarih": "2026-12-21T15:49:28+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-dakika-tff-den-olaganustu-toplanti-karari",
-      "baslik": "Son dakika: TFF'den olağanüstü toplantı kararı!",
-      "tarih": "2026-12-21T16:58:12+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fiba-2027-hall-of-fame-listesini-yayinladi",
-      "baslik": "FIBA, 2027 Hall of Fame listesini yayınladı!",
-      "tarih": "2026-12-21T17:04:30+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "genclerbirligi-nde-bandirmaspor-mesaisi-basladi",
-      "baslik": "Gençlerbirliği'nde Bandırmaspor mesaisi başladı!",
-      "tarih": "2026-12-21T16:22:38+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mardin-1969-spor-ile-pendikspor-yenisemedi",
-      "baslik": "Mardin 1969 Spor ile Pendikspor yenişemedi!",
-      "tarih": "2026-12-21T16:08:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "adana-01-fk-amedspor-macina-hazir",
-      "baslik": "Adana 01 FK, Amedspor maçına hazır!",
-      "tarih": "2026-12-21T16:20:04+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "silopi-de-iscileri-tasiyan-arac-refuje-cikti-3-yarali",
-      "baslik": "Silopi’de işçileri taşıyan araç refüje çıktı: 3 yaralı",
-      "tarih": "2026-12-21T17:08:52+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-srail-disisleri-bakani-gazze-baris-kurulu-uyeleriyle-gorustu",
-      "baslik": "İsrail Dışişleri Bakanı, Gazze Barış Kurulu üyeleriyle görüştü",
-      "tarih": "2026-12-21T16:37:06+00:00",
       "kategori": "Yaşam"
     }
   ]
