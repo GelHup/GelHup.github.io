@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-24T04:42:43.639459+00:00",
+  "guncelleme": "2026-12-24T06:45:09.668133+00:00",
   "toplam": 624,
   "haberler": [
+    {
+      "slug": "elektrik-sayaclarinda-10-yilini-dolduranlar-dikkat-son-tarih-31-aralik",
+      "baslik": "Elektrik sayaçlarında 10 yılını dolduranlar dikkat! Son tarih 31 Aralık 2027",
+      "tarih": "2026-12-24T06:34:12+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "taksi-isletmecilerine-vergi-kolayligi-kdv-de-yuzde-1-5-donemi-basliyor",
+      "baslik": "Taksi işletmecilerine vergi kolaylığı! KDV'de yüzde 1,5 dönemi başlıyor",
+      "tarih": "2026-12-24T05:55:47+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "gumus-fiyatlari-yeni-gune-deger-kaybederek-basladi",
+      "baslik": "Gümüş fiyatları yeni güne değer kaybederek başladı",
+      "tarih": "2026-12-24T04:49:06+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "sosyal-medya-kara-para-aklamanin-yeni-adresi-oldu-i-ste-fenomenlerin-l",
+      "baslik": "Sosyal medya kara para aklamanın yeni adresi oldu! İşte fenomenlerin lüks hayatının perde arkası",
+      "tarih": "2026-12-24T06:41:54+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sicakliklar-yukseliyor-3-tehlikeye-dikkat",
+      "baslik": "Sıcaklıklar yükseliyor, 3 tehlikeye dikkat!",
+      "tarih": "2026-12-24T06:35:42+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "suyunu-kendi-icine-cekiyor-turkiye-deki-golun-altinda-onlarca-dogal-ku",
+      "baslik": "Suyunu kendi içine çekiyor! Türkiye'deki gölün altında onlarca doğal kuyu bulundu",
+      "tarih": "2026-12-24T06:32:13+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "oyss-1-donem-2-yazili-sinavlari-ne-zaman-yapilacak-meb-ortak-sinav-tak",
+      "baslik": "OYSS 1. dönem 2. yazılı sınavları ne zaman yapılacak? MEB ortak sınav takvimi belli oldu!",
+      "tarih": "2026-12-24T06:24:38+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "van-da-yolcu-otobusu-sarampole-yuvarlandi-1-i-agir-12-kisi-yaralandi",
+      "baslik": "Van'da yolcu otobüsü şarampole yuvarlandı: 1'i ağır 12 kişi yaralandı",
+      "tarih": "2026-12-24T06:16:32+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "banyo-ve-mutfaklarda-duvar-devri-kapaniyor-karanlik-evleri-aydinlatan-",
+      "baslik": "Banyo ve mutfaklarda duvar devri kapanıyor: Karanlık evleri aydınlatan malzeme geri döndü",
+      "tarih": "2026-12-24T06:11:33+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "toki-kiralik-konut-kurasi-ne-zaman-cekilecek-1-071-konut-yeni-kiracila",
+      "baslik": "TOKİ kiralık konut kurası ne zaman çekilecek? 1.071 konut yeni kiracılarını bekliyor!",
+      "tarih": "2026-12-24T06:10:07+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "jet-dosya-da-son-perde-moskova-dan-evet-geldi",
       "baslik": "“Jet dosya”da son perde Moskova’dan “evet” geldi",
@@ -1741,66 +1801,6 @@
       "baslik": "Sanayicinin enflasyon beklentisinde düşüş! TCMB 2026 Aralık verilerini açıkladı",
       "tarih": "2026-12-22T07:28:48+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tui-k-ilk-kez-hesapladi-genclik-endeksi-verileri-belli-oldu",
-      "baslik": "TÜİK ilk kez hesapladı: Gençlik endeksi verileri belli oldu",
-      "tarih": "2026-12-22T07:20:55+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tui-k-acikladi-ekim-ayi-tarim-gfe-belli-oldu",
-      "baslik": "TÜİK açıkladı: Ekim ayı Tarım-GFE belli oldu",
-      "tarih": "2026-12-22T07:04:26+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "trabzonspor-transferde-durmuyor-aksel-baran-potur-harekati",
-      "baslik": "Trabzonspor transferde durmuyor! Aksel Baran Potur harekatı...",
-      "tarih": "2026-12-22T07:01:32+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "neymar-santos-ile-nikah-tazeledi",
-      "baslik": "Neymar, Santos ile nikah tazeledi!",
-      "tarih": "2026-12-22T07:34:05+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "nba-de-klay-thompson-kariyerinde-3-bin-uc-sayi-isabetine-ulasti",
-      "baslik": "NBA'de Klay Thompson, kariyerinde 3 bin üç sayı isabetine ulaştı",
-      "tarih": "2026-12-22T07:40:34+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-super-lig-in-ilk-yarisinda-evinde-kaybetmedi",
-      "baslik": "Beşiktaş, Süper Lig'in ilk yarısında evinde kaybetmedi!",
-      "tarih": "2026-12-22T07:33:58+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bakan-kacir-dan-goksur-paylasimi-gece-karanlik-hedef-yuksek",
-      "baslik": "Bakan Kacır'dan GÖKSUR paylaşımı: Gece karanlık, hedef yüksek",
-      "tarih": "2026-12-22T06:04:34+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "saglik-bakanligi-isci-alimi-basvuru-tarihleri-belli-oldu",
-      "baslik": "Sağlık Bakanlığı işçi alımı: Başvuru tarihleri belli oldu",
-      "tarih": "2026-12-22T05:58:16+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kapasite-kullanim-orani-6-5-yilin-dibinde",
-      "baslik": "Kapasite kullanım oranı 6,5 yılın dibinde",
-      "tarih": "2026-12-21T18:11:55+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "mustafa-kamil-abitoglu-mhk-dan-istifa-etti",
-      "baslik": "Mustafa Kamil Abitoğlu, MHK'dan istifa etti!",
-      "tarih": "2026-12-22T06:22:35+00:00",
-      "kategori": "Spor"
     }
   ]
 }
