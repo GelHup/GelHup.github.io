@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-24T00:34:11.123821+00:00",
+  "guncelleme": "2026-12-24T01:52:20.076158+00:00",
   "toplam": 624,
   "haberler": [
+    {
+      "slug": "tokat-ta-gocmen-kacakciligi-operasyonu-87-kisi-yakalandi",
+      "baslik": "Tokat’ta göçmen kaçakçılığı operasyonu: 87 kişi yakalandı",
+      "tarih": "2026-12-24T01:42:20+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "maduro-nun-oglundan-venezuela-yonetimine-tepki",
+      "baslik": "Maduro'nun oğlundan Venezuela yönetimine tepki",
+      "tarih": "2026-12-24T01:47:23+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "turkiye-den-peru-ya-taziye-derin-uzuntu-duyuyoruz",
+      "baslik": "Türkiye’den Peru’ya taziye: Derin üzüntü duyuyoruz",
+      "tarih": "2026-12-23T20:11:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "resmi-gazete-de-yayimlandi-hazine-ve-maliye-bakanligi-nda-5-ust-duzey-",
+      "baslik": "Resmi Gazete'de yayımlandı: Hazine ve Maliye Bakanlığı'nda 5 üst düzey atama",
+      "tarih": "2026-12-23T22:40:48+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "chp-sozcusu-muslim-sari-dan-made-in-europe-tepkisi-gumruk-birligi-nin-",
+      "baslik": "CHP Sözcüsü Müslim Sarı'dan 'Made in Europe' tepkisi: Gümrük Birliği'nin ruhuna aykırı",
+      "tarih": "2026-12-23T21:15:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "saglik-bakani-kemal-memisoglu-kuveyt-in-ankara-buyukelcisi-al-shabo-il",
+      "baslik": "Sağlık Bakanı Kemal Memişoğlu Kuveyt'in Ankara Büyükelçisi Al-Shabo ile görüştü",
+      "tarih": "2026-12-23T19:47:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "adalet-bakani-akin-gurlek-dogu-bati-ayrimini-kaldirdik-atamalar-tamame",
+      "baslik": "Adalet Bakanı Akın Gürlek: Doğu-batı ayrımını kaldırdık, atamalar tamamen yargının etkinliğine göre yapılacak",
+      "tarih": "2026-12-23T19:43:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "5g-abone-sayisi-turkiye-nufusunun-yarisini-asti",
+      "baslik": "5G abone sayısı Türkiye nüfusunun yarısını aştı",
+      "tarih": "2026-12-23T07:18:59+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "finansal-sistemde-teknoloji-hamlesi",
+      "baslik": "Finansal sistemde teknoloji hamlesi",
+      "tarih": "2026-12-23T04:01:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "enerji-arz-guvenligi-pekisiyor",
+      "baslik": "Enerji arz güvenliği pekişiyor",
+      "tarih": "2026-12-23T04:01:48+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi",
       "baslik": "ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı",
@@ -1713,18 +1773,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "teknofest-ruzg-ri-balkanlar-da-esecek",
-      "baslik": "Teknofest rüzgârı Balkanlar’da esecek",
-      "tarih": "2026-12-21T19:22:25+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "milletin-evinde-anayasa-notlari",
-      "baslik": "Milletin evinde Anayasa notları",
-      "tarih": "2026-12-21T19:08:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "dar-ve-sabit-gelirlilerle-reel-sektor-icin-recete",
       "baslik": "Dar ve sabit gelirlilerle, reel sektör için reçete!",
       "tarih": "2026-12-21T20:44:57+00:00",
@@ -1753,54 +1801,6 @@
       "baslik": "BMGK, Catherine Pollard'ı \"Geçici Genel Sekreter\" olarak önerdi",
       "tarih": "2026-12-22T01:49:26+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "van-daki-5-7-lik-depremin-ardindan-10-milyon-liralik-destek-bakan-gokt",
-      "baslik": "Van'daki 5,7'lik depremin ardından 10 milyon liralık destek! Bakan Göktaş duyurdu",
-      "tarih": "2026-12-21T12:19:12+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "2027-asgari-ucret-ne-kadar-olacak-3-toplanti-oncesi-bakan-isikhan-dan-",
-      "baslik": "2027 asgari ücret ne kadar olacak? 3. toplantı öncesi Bakan Işıkhan'dan TÜRK-İŞ ve HAK-İŞ ziyareti!",
-      "tarih": "2026-12-21T10:17:47+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "ab-ulkeleri-made-in-eu-icin-yine-anlasamadi",
-      "baslik": "AB ülkeleri Made in EU için yine anlaşamadı",
-      "tarih": "2026-12-21T09:49:40+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "2027-de-altin-yukselir-mi-i-ste-uzman-isimden-canli-yayinda-kritik-tah",
-      "baslik": "2027'de altın yükselir mi? İşte uzman isimden canlı yayında kritik tahmin",
-      "tarih": "2026-12-21T09:25:06+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "osd-den-made-in-europe-tepkisi-gumruk-birligi-ne-aykiri",
-      "baslik": "OSD'den Made in Europe tepkisi: Gümrük Birliği'ne aykırı!",
-      "tarih": "2026-12-21T06:38:35+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "karadeniz-de-atis-takvimi-belli-oldu-roketsan-dan-manidar-paylasim-baz",
-      "baslik": "Karadeniz'de atış takvimi belli oldu! ROKETSAN'dan manidar paylaşım: \"Bazı geceler uzundur, bazı hikayeler asırlık\"",
-      "tarih": "2026-12-21T19:19:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-bb-ye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi-i-mamoglu-hakkin",
-      "baslik": "İBB'ye yönelik yolsuzluk davasında mütalaa açıklandı! İmamoğlu hakkında 136 ayrı eylemden hapis talebi",
-      "tarih": "2026-12-21T18:55:46+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "cukurova-belediyesine-ikinci-dalga-operasyon-baskan-yardimcisi-ve-eski",
-      "baslik": "Çukurova Belediyesine ikinci dalga operasyon! Başkan yardımcısı ve eski imar müdürü tutuklandı",
-      "tarih": "2026-12-21T18:23:41+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
