@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-24T07:56:05.418705+00:00",
+  "guncelleme": "2026-12-24T09:41:02.559364+00:00",
   "toplam": 624,
   "haberler": [
+    {
+      "slug": "son-daki-ka-msb-acikladi-s-400-lerin-sahipliginden-cikilma-sureci-basl",
+      "baslik": "SON DAKİKA | MSB açıkladı: S-400'lerin sahipliğinden çıkılma süreci başladı! F-35 tedariği süreci nasıl işleyecek?",
+      "tarih": "2026-12-24T08:59:06+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kadinlara-turizm-sektorunde-yeni-is-firsati-uc-onemli-protokolde-imzal",
+      "baslik": "Kadınlara turizm sektöründe yeni iş fırsatı! Üç önemli protokolde imzalar atıldı",
+      "tarih": "2026-12-24T09:26:20+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ruzgar-enerjisi-sektorunde-is-gucu-ihtiyaci-artiyor-682-bin-teknisyen-",
+      "baslik": "Rüzgar enerjisi sektöründe iş gücü ihtiyacı artıyor: 682 bin teknisyen gerekecek",
+      "tarih": "2026-12-24T09:02:30+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "avrupa-da-dogal-gaz-fiyatlari-4-ayin-en-dusuk-seviyesinde",
+      "baslik": "Avrupa'da doğal gaz fiyatları 4 ayın en düşük seviyesinde!",
+      "tarih": "2026-12-24T08:51:02+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "makine-ve-techizata-yapilan-yatirim-harcamalari-3-5-trilyon-lirayi-gec",
+      "baslik": "Makine ve teçhizata yapılan yatırım harcamaları 3,5 trilyon lirayı geçti",
+      "tarih": "2026-12-24T08:17:45+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "son-daki-ka-gida-firsatcilarina-2-milyar-370-milyon-ceza-bakan-yumakli",
+      "baslik": "SON DAKİKA! Gıda fırsatçılarına 2 milyar 370 milyon ceza! Bakan Yumaklı'dan taklit ve tağşiş listesi açıklaması",
+      "tarih": "2026-12-24T08:15:36+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fenerbahce-kulubumuzden-turk-futbolu-icin-koklu-reform-cagrisi",
+      "baslik": "Fenerbahçe: \"Kulübümüzden Türk futbolu için köklü reform çağrısı\"",
+      "tarih": "2026-12-24T09:17:57+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-in-16-haftalik-super-lig-karnesi",
+      "baslik": "Galatasaray'ın 16 haftalık Süper Lig karnesi",
+      "tarih": "2026-12-24T08:36:53+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "turk-kuluplerinin-fiba-organizasyonlarindaki-rakipleri-belli-oldu",
+      "baslik": "Türk kulüplerinin FIBA organizasyonlarındaki rakipleri belli oldu",
+      "tarih": "2026-12-24T07:56:13+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "figen-coban-in-oldurulmesine-iliskin-davada-yeni-gelisme-17-yil-hapis-",
+      "baslik": "Figen Çoban'ın öldürülmesine ilişkin davada yeni gelişme: 17 yıl hapis cezası almıştı: Kayınbirader hakkında şoke eden karar",
+      "tarih": "2026-12-24T09:36:19+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "ekrem-i-mamoglu-hakkinda-yeni-iddianame-yok-uyelerini-hedef-gostermist",
       "baslik": "Ekrem İmamoğlu hakkında yeni iddianame! YÖK üyelerini hedef göstermişti: Yarın hakim karşısına çıkacak",
@@ -1737,69 +1797,9 @@
       "kategori": "Yaşam"
     },
     {
-      "slug": "suudi-arabistan-ve-yemen-i-hedef-alan-saldirilar-ak-parti-sozcusu-celi",
-      "baslik": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama!",
-      "tarih": "2026-12-22T10:42:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "kartli-odemelerde-rekor-kasim-ayinda-3-trilyon-tl-yi-asti",
       "baslik": "Kartlı ödemelerde rekor! Kasım ayında 3 trilyon TL'yi aştı",
       "tarih": "2026-12-22T11:19:18+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kuresel-ham-celik-uretimi-kasimda-azaldi",
-      "baslik": "Küresel ham çelik üretimi kasımda azaldı",
-      "tarih": "2026-12-22T10:55:34+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-ersoy-acikladi-antalya-turizmi-icin-yeni-hedef-12-aya-yayilacak-",
-      "baslik": "Bakan Ersoy açıkladı: Antalya turizmi için yeni hedef! 12 aya yayılacak, kongre ve fuar turizmi öne çıkacak",
-      "tarih": "2026-12-22T10:43:47+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-bayraktar-acikladi-ruzgar-ve-gunes-enerjisinde-kritik-esik-asild",
-      "baslik": "Bakan Bayraktar açıkladı: Rüzgar ve güneş enerjisinde kritik eşik aşıldı! Hedef 175 bin megavat",
-      "tarih": "2026-12-22T10:12:04+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "nestle-de-buyuk-veri-skandali-yuz-binin-ustunde-kisinin-kisisel-bilgil",
-      "baslik": "Nestle’de büyük veri skandalı! Yüz binin üstünde kişinin kişisel bilgileri sızdı",
-      "tarih": "2026-12-22T09:51:50+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "musspor-galatasaray-karsilasmasinin-hazirliklarini-tamamladi",
-      "baslik": "Muşspor, Galatasaray karşılaşmasının hazırlıklarını tamamladı",
-      "tarih": "2026-12-22T11:24:20+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bakan-kacir-dan-made-in-europe-aciklamasi",
-      "baslik": "Bakan Kacır'dan ‘Made in Europe’ açıklaması",
-      "tarih": "2026-12-22T09:01:07+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "ajet-ten-11-avroya-yurt-disi-bilet-kampanyasi",
-      "baslik": "AJet’ten 11 avroya yurt dışı bilet kampanyası",
-      "tarih": "2026-12-22T08:54:11+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "elektrikli-arac-ve-pil-ticaretinde-yeni-duzenleme-turkiye-i-ngiltere-s",
-      "baslik": "Elektrikli araç ve pil ticaretinde yeni düzenleme! Türkiye-İngiltere STA'sında kurallar güncellendi",
-      "tarih": "2026-12-22T08:51:55+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kanal-i-stanbul-guzargahindaki-koprude-son-30-metre-i-ki-yakayi-birles",
-      "baslik": "Kanal İstanbul güzargahındaki köprüde son 30 metre! İki yakayı birleştirecek çalışmalar hızlandı",
-      "tarih": "2026-12-22T08:24:21+00:00",
       "kategori": "Ekonomi"
     }
   ]
