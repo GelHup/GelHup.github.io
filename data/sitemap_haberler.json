@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-24T10:42:49.811567+00:00",
+  "guncelleme": "2026-12-24T12:40:37.522916+00:00",
   "toplam": 624,
   "haberler": [
+    {
+      "slug": "bankalardaki-mevduat-34-6-trilyon-liraya-cikti-kredi-karti-ve-tuketici",
+      "baslik": "Bankalardaki mevduat 34,6 trilyon liraya çıktı! Kredi kartı ve tüketici kredileri geriledi",
+      "tarih": "2026-12-24T12:23:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "akkuyu-ngs-de-tarihi-adim-fiziksel-baslatma-basliyor",
+      "baslik": "Akkuyu NGS'de tarihi adım: Fiziksel başlatma başlıyor",
+      "tarih": "2026-12-24T12:09:01+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "yurt-disinda-yerlesikler-68-milyon-dolarlik-hisse-senedi-aldi",
+      "baslik": "Yurt dışında yerleşikler 68 milyon dolarlık hisse senedi aldı",
+      "tarih": "2026-12-24T11:49:28+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "merkez-bankasi-rezervleri-belli-oldu",
+      "baslik": "Merkez Bankası rezervleri belli oldu",
+      "tarih": "2026-12-24T11:47:16+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-bayraktar-tarih-verdi-osman-gazi-de-ilk-dogal-gaz-icin-geri-sayi",
+      "baslik": "Bakan Bayraktar tarih verdi! Osman Gazi'de ilk doğal gaz için geri sayım başladı: 17 milyon haneye ulaşacak",
+      "tarih": "2026-12-24T11:34:02+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bankacilik-sektorunun-kredi-hacmi-29-trilyonu-asti",
+      "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyonu aştı",
+      "tarih": "2026-12-24T11:27:07+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ozbekistan-ile-83-maddelik-yeni-eylem-plani-ticarette-hedef-10-milyar-",
+      "baslik": "Özbekistan ile 83 maddelik yeni eylem planı! Ticarette hedef 10 milyar dolar",
+      "tarih": "2026-12-24T10:48:43+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "golleri-izle-gaziantep-kupada-farkli-turladi",
+      "baslik": "Golleri izle: Gaziantep kupada farklı turladı",
+      "tarih": "2026-12-24T11:50:44+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "super-lig-in-ilk-yarisinda-kaleyi-sasiranlar",
+      "baslik": "Süper Lig'in ilk yarısında \"kaleyi şaşıranlar\"",
+      "tarih": "2026-12-24T09:57:55+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-nin-ligde-16-haftalik-performansi",
+      "baslik": "Fenerbahçe’nin ligde 16 haftalık performansı",
+      "tarih": "2026-12-24T09:37:31+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "i-letisim-baskani-duran-dan-turkey-kelimesinin-israrla-kullanilmasina-",
       "baslik": "İletişim Başkanı Duran'dan 'Turkey' kelimesinin ısrarla kullanılmasına tepki! 'Sömürgeci zihniyetin izi'",
@@ -1741,66 +1801,6 @@
       "baslik": "Rusya'dan Google'a para cezası",
       "tarih": "2026-12-22T13:00:10+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "trabzonspor-richarlison-a-kavusuyor",
-      "baslik": "Trabzonspor, Richarlison'a kavuşuyor!",
-      "tarih": "2026-12-22T13:34:20+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "konyaspor-kupada-umraniyespor-u-saf-disi-birakti",
-      "baslik": "Konyaspor kupada Ümraniyespor'u saf dışı bıraktı!",
-      "tarih": "2026-12-22T13:21:05+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-da-kupa-mesaisi",
-      "baslik": "Trabzonspor'da kupa mesaisi!",
-      "tarih": "2026-12-22T13:06:11+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-set-vermeden-galip-geldi",
-      "baslik": "Fenerbahçe set vermeden galip geldi!",
-      "tarih": "2026-12-22T12:46:38+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "son-daki-ka-i-stanbul-da-teror-orgutu-dhkp-c-ye-operasyon-2-lav-silahi",
-      "baslik": "SON DAKİKA... İstanbul'da terör örgütü DHKP/C'ye operasyon! 2 LAV silahı ve 10 el bombası ele geçirildi",
-      "tarih": "2026-12-22T13:33:51+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yok-baskani-ozvar-acikladi-2026-turkiye-universite-deneyim-arastirmasi",
-      "baslik": "YÖK Başkanı Özvar açıkladı: 2026 Türkiye Üniversite Deneyim Araştırması sonuçları!",
-      "tarih": "2026-12-22T13:23:05+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "dezenflasyon-sureci-hizlanacak-bakan-simsek-acikladi-umut-vadeden-bir-",
-      "baslik": "\"Dezenflasyon süreci hızlanacak\" Bakan Şimşek açıkladı: Umut vadeden bir çerçeve var",
-      "tarih": "2026-12-22T11:32:39+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-daki-ka-tff-baskani-i-brahim-haciosmanoglu-secim-tarihini-acikladi",
-      "baslik": "SON DAKİKA | TFF Başkanı İbrahim Hacıosmanoğlu seçim tarihini açıkladı! \"Göreve devam ediyoruz\"",
-      "tarih": "2026-12-22T12:09:22+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-de-7-oyuncuya-izin-verildi-erzincanspor-macinda-yoklar",
-      "baslik": "Fenerbahçe'de 7 oyuncuya izin verildi! Erzincanspor maçında yoklar...",
-      "tarih": "2026-12-22T11:31:53+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-eskisehirspor-maci-mesaisinde",
-      "baslik": "Beşiktaş, Eskişehirspor maçı mesaisinde!",
-      "tarih": "2026-12-22T11:39:22+00:00",
-      "kategori": "Spor"
     }
   ]
 }
