@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-24T15:37:11.309999+00:00",
+  "guncelleme": "2026-12-24T17:30:41.775559+00:00",
   "toplam": 624,
   "haberler": [
+    {
+      "slug": "baskan-erdogan-aym-baskani-i-nce-yi-kabul-etti",
+      "baslik": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti",
+      "tarih": "2026-12-24T17:02:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-ulkemizin-uretim-ve-ihracat-gucunu-daha-da-ileriye-tasiyac",
+      "baslik": "Bakan Kacır: Ülkemizin üretim ve ihracat gücünü daha da ileriye taşıyacağız",
+      "tarih": "2026-12-24T16:35:58+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ticaret-bakanligi-nda-made-in-eu-toplantisi-2027-yol-haritasi-masada",
+      "baslik": "Ticaret Bakanlığı'nda \"Made in EU\" toplantısı: 2027 yol haritası masada",
+      "tarih": "2026-12-24T16:35:25+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "gaziantep-fk-de-olaganustu-genel-kurul-karari",
+      "baslik": "Gaziantep FK'de olağanüstü genel kurul kararı",
+      "tarih": "2026-12-24T17:04:59+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mac-ozeti-i-zle-corum-fk-goztepe-yi-uzatmada-eledi",
+      "baslik": "Maç Özeti İzle | Çorum FK, Göztepe’yi uzatmada eledi!",
+      "tarih": "2026-12-24T16:42:29+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-da-ayrilik-anlasma-tamam",
+      "baslik": "Trabzonspor'da ayrılık! Anlaşma tamam...",
+      "tarih": "2026-12-24T16:18:06+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sivasspor-da-olaganustu-genel-kurul-ertelendi",
+      "baslik": "Sivasspor'da olağanüstü genel kurul ertelendi!",
+      "tarih": "2026-12-24T14:07:59+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sariyer-de-efecan-karaca-ile-yollar-ayrildi",
+      "baslik": "Sarıyer'de Efecan Karaca ile yollar ayrıldı!",
+      "tarih": "2026-12-24T14:06:14+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzon-un-besikduzu-ilcesinde-kavsakta-kaza-4-yarali",
+      "baslik": "Trabzon'un Beşikdüzü ilçesinde kavşakta kaza: 4 yaralı",
+      "tarih": "2026-12-24T16:58:06+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "hopa-da-park-halindeki-otobus-alev-alev-yandi",
+      "baslik": "Hopa’da park halindeki otobüs alev alev yandı",
+      "tarih": "2026-12-24T16:52:17+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "tbmm-baskani-kurtulmus-tan-dijital-platformlara-reklam-geliri-tepkisi-",
       "baslik": "TBMM Başkanı Kurtulmuş'tan dijital platformlara \"reklam geliri\" tepkisi: \"Bu bir milli güvenlik sorunudur\"",
@@ -1407,12 +1467,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "van-da-deprem-sonrasi-son-durum-10-milyon-liralik-acil-yardim",
-      "baslik": "Van'da deprem sonrası son durum! 10 milyon liralık acil yardım",
-      "tarih": "2026-12-22T16:51:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "kayip-yasli-adam-tarlada-donmak-uzereyken-bulundu",
       "baslik": "Kayıp yaşlı adam tarlada donmak üzereyken bulundu",
       "tarih": "2026-12-23T00:57:43+00:00",
@@ -1695,12 +1749,6 @@
       "kategori": "Yaşam"
     },
     {
-      "slug": "son-daki-ka-i-baskan-erdogan-turk-kimligi-dar-bir-alana-sikistirilamaz",
-      "baslik": "SON DAKİKA I Başkan Erdoğan: Türk kimliği dar bir alana sıkıştırılamaz",
-      "tarih": "2026-12-22T16:54:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "nuri-sahin-bursaspor-bence-super-lig-seviyesinde",
       "baslik": "Nuri Şahin: Bursaspor bence Süper Lig seviyesinde!",
       "tarih": "2026-12-22T18:30:48+00:00",
@@ -1752,54 +1800,6 @@
       "slug": "balikesir-de-kahreden-olay-yasli-cift-sobadan-sizan-gazdan-zehirlenere",
       "baslik": "Balıkesir’de kahreden olay: Yaşlı çift sobadan sızan gazdan zehirlenerek can verdi!",
       "tarih": "2026-12-22T18:17:21+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "atv-canli-i-zle-fenerbahce-erzincanspor-maci",
-      "baslik": "ATV Canlı İzle | Fenerbahçe - Erzincanspor maçı!",
-      "tarih": "2026-12-22T15:37:46+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mac-ozeti-i-zle-turkiye-kupasi-nda-gol-yagmuru-kasimpasa-5-atarak-turl",
-      "baslik": "Maç Özeti İzle | Türkiye Kupası’nda gol yağmuru! Kasımpaşa 5 atarak turladı",
-      "tarih": "2026-12-22T15:27:19+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "super-lig-den-6-kulup-pfdk-ya-sevk-edildi",
-      "baslik": "Süper Lig'den 6 kulüp PFDK'ya sevk edildi!",
-      "tarih": "2026-12-22T16:08:01+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-da-sebat-spor-mesaisi-basladi",
-      "baslik": "Trabzonspor'da Sebat Spor mesaisi başladı!",
-      "tarih": "2026-12-22T14:48:16+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "gaziantep-teki-yangin-faciasinda-3-kisinin-hayatini-kaybetmisti-i-slet",
-      "baslik": "Gaziantep’teki yangın faciasında 3 kişinin hayatını kaybetmişti: İşletme ile ilgili şok iddialar!",
-      "tarih": "2026-12-22T16:28:43+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "parke-devri-kapaniyor-evlerde-yeni-zemin-trendi-hizla-yayiliyor",
-      "baslik": "Parke devri kapanıyor! Evlerde yeni zemin trendi hızla yayılıyor",
-      "tarih": "2026-12-22T16:02:10+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bursa-da-ehliyetsiz-surucu-ortaligi-birbirine-katti-246-bin-tl-ceza-ke",
-      "baslik": "Bursa'da ehliyetsiz sürücü ortalığı birbirine kattı: 246 bin TL ceza kesildi!",
-      "tarih": "2026-12-22T15:08:06+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "afyonkarahisar-da-feci-kaza-1-olu-2-yarali",
-      "baslik": "Afyonkarahisar’da feci kaza: 1 ölü, 2 yaralı!",
-      "tarih": "2026-12-22T15:05:51+00:00",
       "kategori": "Yaşam"
     }
   ]
