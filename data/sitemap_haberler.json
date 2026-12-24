@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-24T17:30:41.775559+00:00",
+  "guncelleme": "2026-12-24T19:35:35.713279+00:00",
   "toplam": 624,
   "haberler": [
+    {
+      "slug": "omer-celik-ten-pakistan-daki-teror-saldirisi-icin-taziye-mesaji",
+      "baslik": "Ömer Çelik'ten Pakistan'daki terör saldırısı için taziye mesajı",
+      "tarih": "2026-12-24T19:04:53+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yeniden-refah-partisi-nde-istifa-depremi-suat-kilic-gorevinden-ve-part",
+      "baslik": "Yeniden Refah Partisi'nde istifa depremi! Suat Kılıç görevinden ve parti üyeliğinden ayrıldığını duyurdu",
+      "tarih": "2026-12-24T18:22:47+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "disisleri-nden-pakistan-daki-teror-saldirisina-kinama",
+      "baslik": "Dışişleri’nden Pakistan’daki terör saldırısına kınama!",
+      "tarih": "2026-12-24T17:59:30+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-letisim-baskani-duran-dan-kaan-paylasimi-gok-vatanimizin-guvenligini",
+      "baslik": "İletişim Başkanı Duran’dan KAAN paylaşımı: “Gök vatanımızın güvenliğini tahkim edecek”",
+      "tarih": "2026-12-24T17:57:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-i-hazine-maliye-bakani-simsek-ten-emekli-zammi-aciklamasi-",
+      "baslik": "SON DAKİKA I Hazine Maliye Bakanı Şimşek’ten emekli zammı açıklaması: “En önemli kriter prim gün sayısı”",
+      "tarih": "2026-12-24T19:10:22+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bddk-dan-kredi-kartlarinda-limit-adimi-bazi-hukumler-yururlukten-kaldi",
+      "baslik": "BDDK'dan kredi kartlarında limit adımı: Bazı hükümler yürürlükten kaldırıldı",
+      "tarih": "2026-12-24T19:07:55+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "son-daki-ka-galatasaray-dan-victor-osimhen-ve-leao-aciklamasi",
+      "baslik": "SON DAKİKA | Galatasaray'dan Victor Osimhen ve Leao açıklaması!",
+      "tarih": "2026-12-24T18:59:47+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "dursun-ozbek-yeni-sampiyonluklari-kulubumuze-kazandirmaliyiz",
+      "baslik": "Dursun Özbek: Yeni şampiyonlukları kulübümüze kazandırmalıyız",
+      "tarih": "2026-12-24T18:57:55+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "arseniy-batagov-geri-dondugum-icin-cok-mutluyum",
+      "baslik": "Arseniy Batagov: Geri döndüğüm için çok mutluyum",
+      "tarih": "2026-12-24T18:50:29+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-tan-filistin-mesaji",
+      "baslik": "Beşiktaş'tan Filistin mesajı!",
+      "tarih": "2026-12-24T18:33:57+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "baskan-erdogan-aym-baskani-i-nce-yi-kabul-etti",
       "baslik": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti",
@@ -1455,18 +1515,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "baskan-erdogan-dan-ankara-da-surpriz-kafe-ziyareti-vatandaslarla-sohbe",
-      "baslik": "Başkan Erdoğan'dan Ankara'da sürpriz kafe ziyareti: Vatandaşlarla sohbet etti",
-      "tarih": "2026-12-22T19:26:53+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-dan-turkiye-sinemasi-tartismalarina-net-mesaj-turk-kiml",
-      "baslik": "Başkan Erdoğan'dan \"Türkiye sineması\" tartışmalarına net mesaj: Türk kimliği dar alana sıkıştırılamaz",
-      "tarih": "2026-12-22T16:55:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "kayip-yasli-adam-tarlada-donmak-uzereyken-bulundu",
       "baslik": "Kayıp yaşlı adam tarlada donmak üzereyken bulundu",
       "tarih": "2026-12-23T00:57:43+00:00",
@@ -1500,12 +1548,6 @@
       "slug": "savunma-sanayii-baskani-haluk-gorgun-den-kizilelma-mesaji-gok-vatanimi",
       "baslik": "Savunma Sanayii Başkanı Haluk Görgün'den KIZILELMA mesajı: Gök vatanımıza hayırlı olsun",
       "tarih": "2026-12-22T20:10:12+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yer-ankara-firari-hukumlu-gizli-bolmede-yakalandi",
-      "baslik": "Yer: Ankara! Firari hükümlü gizli bölmede yakalandı",
-      "tarih": "2026-12-22T19:22:18+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1635,12 +1677,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "disisleri-bakanligi-ndan-sudan-daki-maden-kazasinda-hayatini-kaybedenl",
-      "baslik": "Dışişleri Bakanlığı’ndan Sudan’daki maden kazasında hayatını kaybedenler için taziye mesajı!",
-      "tarih": "2026-12-22T19:50:46+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "t-c-elazig-1-ai-le-mahkemesi",
       "baslik": "T.C. ELAZIĞ 1. AİLE MAHKEMESİ",
       "tarih": "2026-12-22T21:10:19+00:00",
@@ -1765,42 +1801,6 @@
       "baslik": "Maç Özeti İzle | Başakşehir, Bursaspor’u kupada saf dışı bıraktı!",
       "tarih": "2026-12-22T17:20:38+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-mus-spor-macina-hazir",
-      "baslik": "Galatasaray, Muş Spor maçına hazır!",
-      "tarih": "2026-12-22T16:56:58+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besnik-hasi-mutlu-oldugumu-soyleyebilirim",
-      "baslik": "Besnik Hasi: Mutlu olduğumu söyleyebilirim!",
-      "tarih": "2026-12-22T17:35:52+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mehmet-ak-bizim-gercek-hedefimiz-lig",
-      "baslik": "Mehmet Ak: Bizim gerçek hedefimiz lig!",
-      "tarih": "2026-12-22T16:45:32+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sinan-pasali-butun-oyuncularimla-gurur-duyuyorum",
-      "baslik": "Sinan Paşalı: Bütün oyuncularımla gurur duyuyorum!",
-      "tarih": "2026-12-22T17:34:03+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "luis-rubiales-in-mahkumiyet-karari-onaylandi",
-      "baslik": "Luis Rubiales'in mahkumiyet kararı onaylandı!",
-      "tarih": "2026-12-22T16:48:57+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "balikesir-de-kahreden-olay-yasli-cift-sobadan-sizan-gazdan-zehirlenere",
-      "baslik": "Balıkesir’de kahreden olay: Yaşlı çift sobadan sızan gazdan zehirlenerek can verdi!",
-      "tarih": "2026-12-22T18:17:21+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
