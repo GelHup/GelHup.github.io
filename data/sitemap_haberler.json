@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-24T22:28:21.403197+00:00",
-  "toplam": 626,
+  "guncelleme": "2026-12-24T23:29:31.778470+00:00",
+  "toplam": 628,
   "haberler": [
+    {
+      "slug": "g20-zirvesi-ne-damga-vurmustu-bakan-bayraktar-trump-ile-gorusmesinin-p",
+      "baslik": "G20 Zirvesi'ne damga vurmuştu: Bakan Bayraktar, Trump ile görüşmesinin perde arkasını anlattı!",
+      "tarih": "2026-12-24T23:19:02+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yeni-arastirma-anne-karni-zifiri-karanlik-degil",
+      "baslik": "Yeni araştırma: Anne karnı zifiri karanlık değil!",
+      "tarih": "2026-12-23T15:47:01+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "belcika-nin-en-buyuk-telekomunikasyon-sirketine-siber-saldiri",
+      "baslik": "Belçika’nın en büyük telekomünikasyon şirketine siber saldırı!",
+      "tarih": "2026-12-24T20:16:52+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "belcika-10-f-16-nin-ukrayna-ya-devrine-yonelik-anlasmayi-imzaladi",
+      "baslik": "Belçika, 10 F-16’nın Ukrayna’ya devrine yönelik anlaşmayı imzaladı!",
+      "tarih": "2026-12-24T16:48:29+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-ran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz",
+      "baslik": "İran: Egemenliğimize yönelik her türlü saldırıya karşılık vereceğiz",
+      "tarih": "2026-12-24T16:03:49+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "abd-kuba-ya-askeri-guc-mu-kullanacak-wsj-den-dikkat-ceken-iddia",
+      "baslik": "ABD, Küba'ya 'askeri güç' mü kullanacak? WSJ'den dikkat çeken iddia",
+      "tarih": "2026-12-24T08:29:40+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "abd-baskani-trump-tan-i-ran-a-yeni-tehdit-yolun-sonuna-geldiler",
+      "baslik": "ABD Başkanı Trump’tan İran’a yeni tehdit: Yolun sonuna geldiler!",
+      "tarih": "2026-12-24T07:44:35+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "bolivya-da-sel-felaketi-madenciler-yer-altinda-mahsur-kaldi-6-olu",
+      "baslik": "Bolivya'da sel felaketi: Madenciler yer altında mahsur kaldı! 6 ölü",
+      "tarih": "2026-12-24T07:42:08+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "trump-en-buyuk-sorunumuz-cin-degil-fed",
+      "baslik": "Trump: En büyük sorunumuz Çin değil, Fed",
+      "tarih": "2026-12-24T07:39:34+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "abd-deki-muzayededen-7-eser-kurtarildi",
+      "baslik": "ABD’deki müzayededen 7 eser kurtarıldı",
+      "tarih": "2026-12-23T19:20:42+00:00",
+      "kategori": "Kültür-Sanat"
+    },
     {
       "slug": "resmi-gazete-de-yayimlandi-baskan-erdogan-in-imzasiyla-96-yeni-kaymaka",
       "baslik": "Resmi Gazete'de yayımlandı: Başkan Erdoğan'ın imzasıyla 96 yeni kaymakam atandı!",
@@ -1741,66 +1801,6 @@
       "baslik": "Fenerbahçe’den Kojo Oppong açıklaması!",
       "tarih": "2026-12-22T21:19:07+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "emre-belozoglu-ndan-super-kupa-ve-transfer-cevabi",
-      "baslik": "Emre Belözoğlu’ndan Süper Kupa ve transfer cevabı!",
-      "tarih": "2026-12-22T20:13:41+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "yigit-efe-demir-kendimizi-hazir-tutmak-zorundayiz",
-      "baslik": "Yiğit Efe Demir: Kendimizi hazır tutmak zorundayız!",
-      "tarih": "2026-12-22T20:06:30+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bartug-elmaz-genc-oyuncular-adina-mutluyum",
-      "baslik": "Bartuğ Elmaz: Genç oyuncular adına mutluyum!",
-      "tarih": "2026-12-22T20:03:32+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "umit-ozat-emre-belozoglu-ile-konusmasini-anlatti",
-      "baslik": "Ümit Özat, Emre Belözoğlu ile konuşmasını anlattı!",
-      "tarih": "2026-12-22T20:00:10+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "atabey-cicek-bize-yakismayan-skor-oldu",
-      "baslik": "Atabey Çiçek: Bize yakışmayan skor oldu!",
-      "tarih": "2026-12-22T19:57:03+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "dorgeles-nene-hayatimin-en-iyi-dogum-gunu-olabilir",
-      "baslik": "Dorgeles Nene: Hayatımın en iyi doğum günü olabilir!",
-      "tarih": "2026-12-22T19:44:26+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-letisim-baskani-duran-duyurdu-gazeteciler-icin-turkce-yapay-zeka-mod",
-      "baslik": "İletişim Başkanı Duran duyurdu! Gazeteciler için Türkçe yapay zeka modeli geliyor",
-      "tarih": "2026-12-22T20:28:39+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "t-c-elazig-1-ai-le-mahkemesi",
-      "baslik": "T.C. ELAZIĞ 1. AİLE MAHKEMESİ",
-      "tarih": "2026-12-22T21:10:19+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "t-c-palu-asli-ye-hukuk-mahkemesi",
-      "baslik": "T.C PALU ASLİYE HUKUK MAHKEMESİ",
-      "tarih": "2026-12-22T21:07:42+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "t-c-bakirkoy-3-sulh-hukuk-mahkemesi-nden",
-      "baslik": "T.C. BAKIRKÖY 3. SULH HUKUK MAHKEMESİ'nden",
-      "tarih": "2026-12-22T21:04:04+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
