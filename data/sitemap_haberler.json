@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-24T19:35:35.713279+00:00",
+  "guncelleme": "2026-12-24T21:26:02.478748+00:00",
   "toplam": 624,
   "haberler": [
+    {
+      "slug": "i-letisim-baskani-duran-dan-pakistan-daki-teror-saldirisina-kinama",
+      "baslik": "İletişim Başkanı Duran’dan Pakistan’daki terör saldırısına kınama",
+      "tarih": "2026-12-24T21:15:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ertugrul-dogan-bu-transferle-yetinmeyecegiz",
+      "baslik": "Ertuğrul Doğan: Bu transferle yetinmeyeceğiz!",
+      "tarih": "2026-12-24T21:12:11+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "rafael-leao-nun-avukatindan-sok-sozler",
+      "baslik": "Rafael Leao’nun avukatından şok sözler!",
+      "tarih": "2026-12-24T21:06:52+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "vincenzo-italiano-herkes-isini-cok-ciddi-yapiyor",
+      "baslik": "Vincenzo Italiano: Herkes işini çok ciddi yapıyor!",
+      "tarih": "2026-12-24T19:56:35+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "dogan-alemdar-besiktas-formasi-giymek-gurur-verici",
+      "baslik": "Doğan Alemdar: Beşiktaş forması giymek gurur verici!",
+      "tarih": "2026-12-24T19:49:01+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-ta-milot-rashica-dan-itiraf-oynamamak-zor",
+      "baslik": "Beşiktaş'ta Milot Rashica'dan itiraf! 'Oynamamak zor'",
+      "tarih": "2026-12-24T19:43:55+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kartal-kayra-yilmaz-kulube-ait-olmaya-calisiyorum",
+      "baslik": "Kartal Kayra Yılmaz: Kulübe ait olmaya çalışıyorum!",
+      "tarih": "2026-12-24T19:40:43+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hakan-sapci-sampiyon-olmak-istiyoruz",
+      "baslik": "Hakan Şapçı: Şampiyon olmak istiyoruz!",
+      "tarih": "2026-12-24T19:59:16+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "masterchef-3-ceketi-kim-kazandi-i-ste-kazanan-yarismaci",
+      "baslik": "MasterChef 3. ceketi kim kazandı? İşte kazanan yarışmacı",
+      "tarih": "2026-12-24T21:21:17+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "canakkale-de-denize-dusen-alzheimer-hastasi-kurtarildi",
+      "baslik": "Çanakkale’de denize düşen alzheimer hastası kurtarıldı",
+      "tarih": "2026-12-24T20:59:16+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "omer-celik-ten-pakistan-daki-teror-saldirisi-icin-taziye-mesaji",
       "baslik": "Ömer Çelik'ten Pakistan'daki terör saldırısı için taziye mesajı",
@@ -1533,12 +1593,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "turkiye-den-sudan-a-taziye-mesaji",
-      "baslik": "Türkiye’den Sudan’a taziye mesajı",
-      "tarih": "2026-12-22T19:51:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "resmi-gazete-de-yayimlandi-yok-uyeliklerine-4-yeni-isim-secildi",
       "baslik": "Resmi Gazete'de yayımlandı: YÖK üyeliklerine 4 yeni isim seçildi",
       "tarih": "2026-12-22T21:41:31+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "Türkiye Gök Vatan'da tarih yazmaya devam ediyor: 2 KIZILELMA daha envantere girdi!",
       "tarih": "2026-12-22T19:30:24+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "adiyaman-da-bicakli-kavga-2-yarali",
-      "baslik": "Adıyaman’da bıçaklı kavga: 2 yaralı!",
-      "tarih": "2026-12-22T19:26:58+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "aydin-da-cop-konteyneri-kavgasi-buyudu-silah-cekildi-3-kisi-yaralandi",
-      "baslik": "Aydın'da çöp konteyneri kavgası büyüdü: Silah çekildi 3 kişi yaralandı!",
-      "tarih": "2026-12-22T19:17:58+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ates-alan-tufek-kucuk-sumeyye-yi-hayattan-koparmisti-2-tutuklama",
-      "baslik": "Ateş alan tüfek küçük Sümeyye'yi hayattan koparmıştı: 2 tutuklama",
-      "tarih": "2026-12-22T19:15:16+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "2027-stajyer-maaslari-aciklandi-lise-mesem-ve-universite-staj-ucreti-n",
-      "baslik": "2027 stajyer maaşları açıklandı! Lise, MESEM ve üniversite staj ücreti ne kadar oldu?",
-      "tarih": "2026-12-22T18:44:02+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "19-yilla-araniyordu-firari-hukumlu-bakin-nerede-yakalandi",
-      "baslik": "19 yılla aranıyordu: Firari hükümlü bakın nerede yakalandı!",
-      "tarih": "2026-12-22T18:01:54+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bosanma-asamasindaki-esini-gogsunden-vurdu",
-      "baslik": "Boşanma aşamasındaki eşini göğsünden vurdu!",
-      "tarih": "2026-12-22T17:46:13+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "nuri-sahin-bursaspor-bence-super-lig-seviyesinde",
-      "baslik": "Nuri Şahin: Bursaspor bence Süper Lig seviyesinde!",
-      "tarih": "2026-12-22T18:30:48+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mac-ozeti-i-zle-amedspor-adana-01-fk-deplasmaninda-geri-donerek-turlad",
-      "baslik": "Maç Özeti İzle | Amedspor, Adana 01 FK deplasmanında geri dönerek turladı!",
-      "tarih": "2026-12-22T17:07:50+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mac-ozeti-i-zle-basaksehir-bursaspor-u-kupada-saf-disi-birakti",
-      "baslik": "Maç Özeti İzle | Başakşehir, Bursaspor’u kupada saf dışı bıraktı!",
-      "tarih": "2026-12-22T17:20:38+00:00",
-      "kategori": "Spor"
     }
   ]
 }
