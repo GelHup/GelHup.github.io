@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-24T03:40:15.954766+00:00",
+  "guncelleme": "2026-12-24T04:42:43.639459+00:00",
   "toplam": 624,
   "haberler": [
+    {
+      "slug": "jet-dosya-da-son-perde-moskova-dan-evet-geldi",
+      "baslik": "“Jet dosya”da son perde Moskova’dan “evet” geldi",
+      "tarih": "2026-12-24T04:03:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dis-destekli-zehirli-projenin-onune-gecildi",
+      "baslik": "Dış destekli zehirli projenin önüne geçildi",
+      "tarih": "2026-12-23T22:35:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "resat-sozen-e-veda",
+      "baslik": "Reşat Sözen’e veda",
+      "tarih": "2026-12-23T22:09:02+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-yi-dislayan-hicbir-girisim-basarili-olamaz",
+      "baslik": "Türkiye’yi dışlayan hiçbir girişim başarılı olamaz",
+      "tarih": "2026-12-23T21:47:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yeni-parti-nin-imza-yalani",
+      "baslik": "Yeni Parti'nin imza yalanı",
+      "tarih": "2026-12-23T21:29:17+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-bb-yonetimi-cemevini-karanlikta-birakti",
+      "baslik": "İBB yönetimi cemevini karanlıkta bıraktı!",
+      "tarih": "2026-12-23T21:24:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "belediye-baskanindan-skandal-talimat-yikilan-binanin-molozlarini-sahil",
+      "baslik": "Belediye başkanından skandal talimat! Yıkılan binanın molozlarını sahile döktüler",
+      "tarih": "2026-12-23T19:57:37+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "casusluk-davasinda-tutukluluga-devam-karari",
+      "baslik": "Casusluk davasında tutukluluğa devam kararı",
+      "tarih": "2026-12-23T20:01:12+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakim-ve-onarim-hi-zmeti-alinacaktir",
+      "baslik": "BAKIM VE ONARIM HİZMETİ ALINACAKTIR",
+      "tarih": "2026-12-23T21:04:40+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "made-in-europe-degil-made-with-europe",
+      "baslik": "‘Made in Europe’ değil ‘Made with Europe!’",
+      "tarih": "2026-12-23T20:10:17+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "corum-da-feci-kaza-luks-otomobil-tira-ok-gibi-saplandi",
       "baslik": "Çorum'da feci kaza! Lüks otomobil, tıra ok gibi saplandı",
@@ -1623,18 +1683,6 @@
       "kategori": "Spor"
     },
     {
-      "slug": "son-dakika-cem-kucuk-ve-tahir-sarikaya-hakkinda-tahliye-karari",
-      "baslik": "Son dakika | Cem Küçük ve Tahir Sarıkaya hakkında tahliye kararı",
-      "tarih": "2026-12-22T09:24:58+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-ekrem-i-mamoglu-suc-orgutu-davasi-mutalaasinda-3-asamali-h",
-      "baslik": "SON DAKİKA… Ekrem İmamoğlu Suç Örgütü davası mütalaasında 3 aşamalı hedef detayı! Amaç suç gelirleri ile CHP yönetimini ele geçirmek!",
-      "tarih": "2026-12-22T07:33:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bakan-kacir-dan-made-in-europe-aciklamasi",
       "baslik": "Bakan Kacır'dan ‘Made in Europe’ açıklaması",
       "tarih": "2026-12-22T09:01:07+00:00",
@@ -1681,18 +1729,6 @@
       "baslik": "Göztepe'den kiralık gidenler formayı unuttu",
       "tarih": "2026-12-22T09:20:56+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "son-daki-ka-ekrem-i-mamoglu-suc-orgutu-davasi-mutalaasinda-orgut-semas",
-      "baslik": "SON DAKİKA… Ekrem İmamoğlu Suç Örgütü davası mütalaasında örgüt şeması çıkarıldı! urat Ongun, Fatih Keleş, Ertan Yıldız, Murat Gülibrahimoğlu ile Adem Soytekin örgüt yöneticisi!",
-      "tarih": "2026-12-22T07:33:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kemal-kilicdaroglu-ndan-ekrem-i-mamoglu-sozleri-bruksel-den-siparis-di",
-      "baslik": "Kemal Kılıçdaroğlu'ndan 'Ekrem İmamoğlu' sözleri! Brüksel'den sipariş diploma için dikkat çeken çıkış",
-      "tarih": "2026-12-22T07:14:21+00:00",
-      "kategori": "Gündem"
     },
     {
       "slug": "finans-sektorunde-dikkat-ceken-yukselis-sigorta-ve-emeklilikte-guven-a",
@@ -1743,12 +1779,6 @@
       "kategori": "Spor"
     },
     {
-      "slug": "son-daki-ka-i-mamoglu-suc-orgutu-ne-yonelik-operasyon-murat-gulibrahim",
-      "baslik": "SON DAKİKA... İmamoğlu Suç Örgütü'ne yönelik operasyon! Murat Gülibrahimoğlu üzerinden suç geliri aktarıldığı tespit edildi: 26 şüpheli gözaltında",
-      "tarih": "2026-12-22T05:42:49+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bakan-kacir-dan-goksur-paylasimi-gece-karanlik-hedef-yuksek",
       "baslik": "Bakan Kacır'dan GÖKSUR paylaşımı: Gece karanlık, hedef yüksek",
       "tarih": "2026-12-22T06:04:34+00:00",
@@ -1770,36 +1800,6 @@
       "slug": "mustafa-kamil-abitoglu-mhk-dan-istifa-etti",
       "baslik": "Mustafa Kamil Abitoğlu, MHK'dan istifa etti!",
       "tarih": "2026-12-22T06:22:35+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-turkiye-kupasi-nda-musspor-u-agirlayacak",
-      "baslik": "Galatasaray, Türkiye Kupası'nda Muşspor'u ağırlayacak",
-      "tarih": "2026-12-22T06:25:11+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "gozler-tff-deki-olaganustu-toplantida",
-      "baslik": "Gözler TFF'deki olağanüstü toplantıda!",
-      "tarih": "2026-12-22T05:33:45+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-un-yeni-golcusu-icin-olay-benzetme-super-lig-in-ronaldo-su",
-      "baslik": "Trabzonspor'un yeni golcüsü için olay benzetme! \"Süper Lig'in Ronaldo'su olur\"",
-      "tarih": "2026-12-22T05:50:20+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-da-transfer-zirvesi",
-      "baslik": "Galatasaray'da transfer zirvesi!",
-      "tarih": "2026-12-22T05:43:49+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-de-baris-gokturk-ten-adaylik-karari",
-      "baslik": "Fenerbahçe'de Barış Göktürk'ten adaylık kararı!",
-      "tarih": "2026-12-22T05:36:08+00:00",
       "kategori": "Spor"
     }
   ]
