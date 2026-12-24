@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-23T22:28:44.689369+00:00",
+  "guncelleme": "2026-12-24T00:34:11.123821+00:00",
   "toplam": 624,
   "haberler": [
+    {
+      "slug": "abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi",
+      "baslik": "ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı",
+      "tarih": "2026-12-24T00:02:43+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "abd-ve-cin-busan-mutabakatini-uzatma-karari-aldi",
+      "baslik": "ABD ve Çin, Busan mutabakatını uzatma kararı aldı",
+      "tarih": "2026-12-23T23:49:29+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "i-ranli-ekonomist-savasin-bilancosunu-acikladi-petrol-gelirlerinde-dud",
+      "baslik": "İranlı ekonomist savaşın bilançosunu açıkladı: Petrol gelirlerinde dudak uçuklatan kayıp!",
+      "tarih": "2026-12-23T17:22:10+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "polonya-da-vatandaslara-siber-saldiri-uyarisi-yakit-ve-nakit-para-bulu",
+      "baslik": "Polonya’da vatandaşlara siber saldırı uyarısı! “Yakıt ve nakit para bulundurun”",
+      "tarih": "2026-12-23T16:15:36+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "fransa-da-cumhurbaskani-seciminin-yeni-tarihleri-belirlendi",
+      "baslik": "Fransa’da, cumhurbaşkanı seçiminin yeni tarihleri belirlendi!",
+      "tarih": "2026-12-23T15:45:43+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "rusya-dan-suriye-ye-anlasma-cagrisi-askeri-usler-egitim-kampina-donuse",
+      "baslik": "Rusya'dan Suriye'ye anlaşma çağrısı: Askeri üsler eğitim kampına dönüşecek!",
+      "tarih": "2026-12-23T15:16:29+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-talya-da-influenza-ve-kovid-alarmi-vakalar-hizla-artiyor",
+      "baslik": "İtalya'da \"Influenza\" ve \"Kovid\" alarmı! Vakalar hızla artıyor",
+      "tarih": "2026-12-23T14:38:33+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "hurmuz-de-tansiyon-dusmuyor-bir-gemi-daha-mayina-carpti",
+      "baslik": "Hürmüz'de tansiyon düşmüyor: Bir gemi daha mayına çarptı!",
+      "tarih": "2026-12-23T14:38:04+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "trump-5-yillik-tarim-yasasini-imzaladi-1-4-trilyon-dolarlik-paket-yuru",
+      "baslik": "Trump, 5 yıllık tarım yasasını imzaladı! 1,4 trilyon dolarlık paket yürürlükte",
+      "tarih": "2026-12-23T22:48:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "rusya-ile-ukrayna-arasinda-noel-ateskesi-yururluge-girdi",
+      "baslik": "Rusya ile Ukrayna arasında Noel ateşkesi yürürlüğe girdi",
+      "tarih": "2026-12-23T21:31:59+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "resmi-gazete-de-yayimlandi-hazine-ve-maliye-bakanligi-nda-onemli-atama",
       "baslik": "Resmi Gazete'de yayımlandı! Hazine ve Maliye Bakanlığı'nda önemli atamalar",
@@ -1741,66 +1801,6 @@
       "baslik": "Çukurova Belediyesine ikinci dalga operasyon! Başkan yardımcısı ve eski imar müdürü tutuklandı",
       "tarih": "2026-12-21T18:23:41+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "arnavutkoy-de-korkunc-olay-otomobilde-cakmak-cakildigi-sirada-patlama-",
-      "baslik": "Arnavutköy'de korkunç olay! Otomobilde çakmak çakıldığı sırada patlama yaşandı",
-      "tarih": "2026-12-21T23:53:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "umraniye-de-binanin-catisi-buyuk-bir-gurultuyle-coktu",
-      "baslik": "Ümraniye'de binanın çatısı büyük bir gürültüyle çöktü",
-      "tarih": "2026-12-21T23:41:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kacir-sosyal-medyadan-paylasti-goksur-dan-gece-atisi",
-      "baslik": "Bakan Kacır sosyal medyadan paylaştı! 'GÖKSUR'dan gece atışı",
-      "tarih": "2026-12-21T22:48:52+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "cukurova-belediyesi-ne-operasyon-2-kisi-tutuklandi",
-      "baslik": "Çukurova Belediyesi’ne operasyon! 2 kişi tutuklandı",
-      "tarih": "2026-12-21T21:20:21+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "konya-da-6-katli-binada-cokme-1-kisi-hayatini-kaybetti",
-      "baslik": "Konya'da 6 katlı binada çökme: 1 kişi hayatını kaybetti",
-      "tarih": "2026-12-21T23:55:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "avrupa-da-bankacilik-sistemleri-tehdit-altinda-vatandaslara-nakit-para",
-      "baslik": "Avrupa'da bankacılık sistemleri tehdit altında: Vatandaşlara nakit para çağrısı",
-      "tarih": "2026-12-21T20:21:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yasa-disi-bahis-sorusturmasinda-sicak-gelisme-tff-yoneticisi-tahir-edi",
-      "baslik": "Yasa dışı bahis soruşturmasında sıcak gelişme! TFF yöneticisi Tahir Ediz Kıray tutuklandı",
-      "tarih": "2026-12-21T20:18:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "chelsea-10-kisilik-aston-villa-ya-yikildi",
-      "baslik": "Chelsea, 10 kişilik Aston Villa’ya yıkıldı!",
-      "tarih": "2026-12-21T22:07:56+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "umraniye-de-binanin-catisi-coktu-molozlar-sokaga-savruldu",
-      "baslik": "Ümraniye'de binanın çatısı çöktü: Molozlar sokağa savruldu!",
-      "tarih": "2026-12-21T23:14:43+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kirikkale-de-yasa-disi-bahis-operasyonunda-9-supheli-tutuklandi",
-      "baslik": "Kırıkkale’de yasa dışı bahis operasyonunda 9 şüpheli tutuklandı",
-      "tarih": "2026-12-21T20:59:01+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
