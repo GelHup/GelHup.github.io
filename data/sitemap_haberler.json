@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-24T01:52:20.076158+00:00",
+  "guncelleme": "2026-12-24T03:40:15.954766+00:00",
   "toplam": 624,
   "haberler": [
+    {
+      "slug": "corum-da-feci-kaza-luks-otomobil-tira-ok-gibi-saplandi",
+      "baslik": "Çorum'da feci kaza! Lüks otomobil, tıra ok gibi saplandı",
+      "tarih": "2026-12-24T02:04:14+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "cumhurbaskani-erdogan-in-imzasiyla-yayimlandi-bu-alanlar-turkiye-sagli",
+      "baslik": "Cumhurbaşkanı Erdoğan’ın imzasıyla yayımlandı! Bu alanlar Türkiye Sağlık Vadisi Endüstri Bölgesi ilan edildi",
+      "tarih": "2026-12-24T01:59:32+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "odullu-yazar-sibel-eraslan-baskan-erdogan-la-gorusmesini-a-haber-e-anl",
+      "baslik": "Ödüllü yazar Sibel Eraslan Başkan Erdoğan'la görüşmesini A Haber'e anlattı",
+      "tarih": "2026-12-24T02:47:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "karar-resmi-gazete-de-kizilcahamam-da-6-bin-466-hektarlik-alan-saglik-",
+      "baslik": "Karar Resmi Gazete'de! Kızılcahamam'da 6 bin 466 hektarlık alan sağlık vadisi ilan edildi",
+      "tarih": "2026-12-23T21:34:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "atama-kararlari-resmi-gazete-de-hazine-ve-maliye-bakanliginda-5-isme-y",
+      "baslik": "Atama kararları Resmi Gazete'de! Hazine ve Maliye Bakanlığında 5 isme yeni görev verildi",
+      "tarih": "2026-12-23T21:11:52+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bm-de-guterres-in-yerine-catherine-pollard-gecici-genel-sekreter-oldu",
+      "baslik": "BM'de Guterres'in yerine Catherine Pollard geçici genel sekreter oldu",
+      "tarih": "2026-12-23T20:53:27+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turk-dunyasi-icin-tarihi-adim-kritik-anlasma-meclis-ten-gecti",
+      "baslik": "Türk dünyası için tarihi adım! Kritik anlaşma Meclis'ten geçti",
+      "tarih": "2026-12-23T19:54:28+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-dan-avrupa-ya-made-in-eu-tepkisi-otomotivde-turkiye-nin-ye",
+      "baslik": "Bakan Kacır'dan Avrupa'ya Made in EU tepkisi! Otomotivde Türkiye'nin yeni yol haritası belli oldu",
+      "tarih": "2026-12-23T19:44:57+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-ersoy-dan-moskova-da-kritik-temas-turk-vatandaslari-icin-vize-mu",
+      "baslik": "Bakan Ersoy'dan Moskova'da kritik temas! Türk vatandaşları için vize muafiyeti masada",
+      "tarih": "2026-12-23T18:00:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "merdan-yanardag-a-siyasal-casusluk-davasinda-tahliye-ev-hapsi-karari-v",
+      "baslik": "Merdan Yanardağ'a siyasal casusluk davasında tahliye! Ev hapsi kararı verildi",
+      "tarih": "2026-12-23T17:21:07+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "tokat-ta-gocmen-kacakciligi-operasyonu-87-kisi-yakalandi",
       "baslik": "Tokat’ta göçmen kaçakçılığı operasyonu: 87 kişi yakalandı",
@@ -1741,66 +1801,6 @@
       "baslik": "Fenerbahçe'de Barış Göktürk'ten adaylık kararı!",
       "tarih": "2026-12-22T05:36:08+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "i-mamoglu-na-377-yil-9-aya-kadar-hapis-talebi",
-      "baslik": "İmamoğlu’na 377 yıl 9 aya kadar hapis talebi",
-      "tarih": "2026-12-21T22:40:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ab-yanlista-israr-ederse-kendimize-yeni-rota-cizeriz",
-      "baslik": "AB yanlışta ısrar ederse kendimize yeni rota çizeriz",
-      "tarih": "2026-12-21T21:49:26+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "anayasamizi-darbe-hukukundan-arindirmaliyiz",
-      "baslik": "Anayasamızı darbe hukukundan arındırmalıyız",
-      "tarih": "2026-12-21T21:41:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "millet-kutuphanesi-dunyada-ilk-ucte",
-      "baslik": "Millet Kütüphanesi dünyada ilk üçte",
-      "tarih": "2026-12-21T21:33:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "emekli-maasi-katlansa-olmaz-mi",
-      "baslik": "Emekli maaşı katlansa olmaz mı?",
-      "tarih": "2026-12-21T19:23:00+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "dar-ve-sabit-gelirlilerle-reel-sektor-icin-recete",
-      "baslik": "Dar ve sabit gelirlilerle, reel sektör için reçete!",
-      "tarih": "2026-12-21T20:44:57+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "yerli-hidrojen-motoru-yollara-cikiyor",
-      "baslik": "Yerli hidrojen motoru yollara çıkıyor",
-      "tarih": "2026-12-21T19:20:20+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tubi-tak-lisans-bursu-7-500-tl-oldu",
-      "baslik": "TÜBİTAK lisans bursu 7.500 TL oldu",
-      "tarih": "2026-12-21T19:15:11+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "saglik-bakanligi-38-bin-personel-alimi-basvurulari-ne-zaman-kadro-ve-b",
-      "baslik": "Sağlık Bakanlığı 38 bin personel alımı başvuruları ne zaman? Kadro ve branş dağılımı belli oldu!",
-      "tarih": "2026-12-22T03:36:39+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bmgk-catherine-pollard-i-gecici-genel-sekreter-olarak-onerdi",
-      "baslik": "BMGK, Catherine Pollard'ı \"Geçici Genel Sekreter\" olarak önerdi",
-      "tarih": "2026-12-22T01:49:26+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
