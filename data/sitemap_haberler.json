@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-25T21:26:11.659951+00:00",
+  "guncelleme": "2026-12-25T22:29:06.845370+00:00",
   "toplam": 632,
   "haberler": [
+    {
+      "slug": "sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi",
+      "baslik": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+      "tarih": "2026-12-25T21:41:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yeni-nesil-suc-orgutlerine-3-dalga-operasyonda-yeni-gelisme-24-supheli",
+      "baslik": "Yeni nesil suç örgütlerine 3. dalga operasyonda yeni gelişme! 24 şüpheli tutuklandı",
+      "tarih": "2026-12-25T22:01:34+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "masterchef-turkiye-de-kim-kazandi-25-aralik-masterchef-te-5-ceketin-ka",
+      "baslik": "MasterChef Türkiye'de kim kazandı? 25 Aralık Masterchef'te 5.ceketin kazananı açıklandı!",
+      "tarih": "2026-12-25T21:22:18+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi",
+      "baslik": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
+      "tarih": "2026-12-25T22:06:44+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "peru-da-toprak-kaymasi-felaketi-can-kaybi-giderek-artiyor-olu-sayisi-7",
+      "baslik": "Peru'da toprak kayması felaketi! Can kaybı giderek artıyor: Ölü sayısı 73'e yükseldi",
+      "tarih": "2026-12-25T21:58:41+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "resmi-gazete-de-yayimlandi-sivil-havacilik-genel-mudurlugune-cengiz-pa",
+      "baslik": "Resmi Gazete'de yayımlandı: Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+      "tarih": "2026-12-25T21:36:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bagcilar-da-metro-girisindeki-yer-alti-elektrik-kablolari-yandi-kisa-s",
+      "baslik": "Bağcılar'da metro girişindeki yer altı elektrik kabloları yandı: Kısa süreli panik yaşandı",
+      "tarih": "2026-12-25T20:48:32+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "aydin-da-feci-kaza-karsiya-gecmeye-calisan-18-yasindaki-sila-subasi-ha",
+      "baslik": "Aydın'da feci kaza! Karşıya geçmeye çalışan 18 yaşındaki Sıla Subaşı hayatını kaybetti",
+      "tarih": "2026-12-25T20:39:24+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kaan-a-tubi-tak-imzasi-bakan-kacir-mill-muhendisligimizin-gucu-gokyuzu",
+      "baslik": "KAAN'a TÜBİTAK imzası! Bakan Kacır: Millî mühendisliğimizin gücü gökyüzünde",
+      "tarih": "2026-12-25T20:45:24+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turk-gida-sirketi-sili-de-uretime-basladi",
+      "baslik": "Türk gıda şirketi Şili'de üretime başladı",
+      "tarih": "2026-12-25T14:09:42+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "bakan-kacir-dan-kaan-paylasimi-gelistirilmesinde-tubi-tak-imzasi-var",
       "baslik": "Bakan Kacır'dan KAAN paylaşımı: Geliştirilmesinde TÜBİTAK imzası var",
@@ -1629,24 +1689,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "dis-destekli-zehirli-projenin-onune-gecildi",
-      "baslik": "Dış destekli zehirli projenin önüne geçildi",
-      "tarih": "2026-12-23T22:35:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "resat-sozen-e-veda",
-      "baslik": "Reşat Sözen’e veda",
-      "tarih": "2026-12-23T22:09:02+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-yi-dislayan-hicbir-girisim-basarili-olamaz",
-      "baslik": "Türkiye’yi dışlayan hiçbir girişim başarılı olamaz",
-      "tarih": "2026-12-23T21:47:03+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bakim-ve-onarim-hi-zmeti-alinacaktir",
       "baslik": "BAKIM VE ONARIM HİZMETİ ALINACAKTIR",
       "tarih": "2026-12-23T21:04:40+00:00",
@@ -1674,12 +1716,6 @@
       "slug": "odullu-yazar-sibel-eraslan-baskan-erdogan-la-gorusmesini-a-haber-e-anl",
       "baslik": "Ödüllü yazar Sibel Eraslan Başkan Erdoğan'la görüşmesini A Haber'e anlattı",
       "tarih": "2026-12-24T02:47:18+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "karar-resmi-gazete-de-kizilcahamam-da-6-bin-466-hektarlik-alan-saglik-",
-      "baslik": "Karar Resmi Gazete'de! Kızılcahamam'da 6 bin 466 hektarlık alan sağlık vadisi ilan edildi",
-      "tarih": "2026-12-23T21:34:46+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1755,18 +1791,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "rusya-ile-ukrayna-arasinda-noel-ateskesi-yururluge-girdi",
-      "baslik": "Rusya ile Ukrayna arasında Noel ateşkesi yürürlüğe girdi",
-      "tarih": "2026-12-23T21:31:59+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "resmi-gazete-de-yayimlandi-hazine-ve-maliye-bakanligi-nda-onemli-atama",
-      "baslik": "Resmi Gazete'de yayımlandı! Hazine ve Maliye Bakanlığı'nda önemli atamalar",
-      "tarih": "2026-12-23T21:39:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "koridorlarin-bos-duvarlari-tarih-oluyor-evlerde-yeni-kullanim-alani",
       "baslik": "Koridorların boş duvarları tarih oluyor! Evlerde yeni kullanım alanı",
       "tarih": "2026-12-23T20:42:14+00:00",
@@ -1777,30 +1801,6 @@
       "baslik": "Maltepe’de zincirleme kaza: 1 yaralı",
       "tarih": "2026-12-23T20:22:46+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "kahve-makineleri-artik-tezg-hta-durmuyor-mutfaklarda-yeni-tasarim-one-",
-      "baslik": "Kahve makineleri artık tezgâhta durmuyor! Mutfaklarda yeni tasarım öne çıkıyor",
-      "tarih": "2026-12-23T20:06:42+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "benlerdeki-degisime-dikkat",
-      "baslik": "Benlerdeki değişime dikkat",
-      "tarih": "2026-12-22T15:56:16+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "kas-kaybi-yasayanlarda-demans-riski-yuksek",
-      "baslik": "Kas kaybı yaşayanlarda demans riski yüksek",
-      "tarih": "2026-12-22T15:52:33+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "trump-araya-girmisti-rusya-ile-ukrayna-arasinda-noel-ateskesi-basladi",
-      "baslik": "Trump araya girmişti: Rusya ile Ukrayna arasında Noel ateşkesi başladı",
-      "tarih": "2026-12-23T21:37:00+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
