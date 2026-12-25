@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-25T03:40:31.919880+00:00",
+  "guncelleme": "2026-12-25T04:44:56.359666+00:00",
   "toplam": 629,
   "haberler": [
+    {
+      "slug": "s-400-lerin-endonezya-ya-sevkiyati-basladi",
+      "baslik": "S-400'lerin Endonezya'ya sevkiyatı başladı",
+      "tarih": "2026-12-24T22:28:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kaan-in-ilk-prototipi-goklerle-bulustu-turkiye-yuzyili-kaan-la-yuksele",
+      "baslik": "Kaan'ın ilk prototipi göklerle buluştu: Türkiye Yüzyılı Kaan'la yükselecek",
+      "tarih": "2026-12-24T21:12:27+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kalkinma-yolu-nda-tarihi-imzalar-atildi",
+      "baslik": "Kalkınma Yolu’nda tarihi imzalar atıldı",
+      "tarih": "2026-12-24T20:58:20+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "20-dogal-varlik-icin-pilot-proje",
+      "baslik": "20 doğal varlık için pilot proje",
+      "tarih": "2026-12-24T20:43:53+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yapay-zek-ajanlari-kendi-dijital-aglarini-kuruyor",
+      "baslik": "Yapay zekâ ajanları kendi dijital ağlarını kuruyor",
+      "tarih": "2026-12-24T19:55:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "firtina-ya-kupa-morali",
+      "baslik": "Fırtına’ya kupa morali",
+      "tarih": "2026-12-24T22:14:36+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hedefimiz-hep-zirve",
+      "baslik": "Hedefimiz hep zirve",
+      "tarih": "2026-12-24T22:11:21+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kartal-doludizgin",
+      "baslik": "Kartal doludizgin",
+      "tarih": "2026-12-24T21:55:05+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "flas-turkiye-den-isteyenler-var",
+      "baslik": "Flaş! Türkiye'den isteyenler var!",
+      "tarih": "2026-12-24T22:19:10+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "basmimar-i-taliano",
+      "baslik": "Başmimar İtaliano",
+      "tarih": "2026-12-24T21:56:50+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "ziraat-turkiye-kupasi-kura-cekimi-saat-kacta-hangi-kanalda-son-16-turu",
       "baslik": "Ziraat Türkiye Kupası kura çekimi saat kaçta, hangi kanalda? Son 16 turunda rakipler belli oluyor!",
@@ -1503,12 +1563,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "baskan-erdogan-ulkemizin-tuzaga-cekilmesine-izin-vermedik",
-      "baslik": "Başkan Erdoğan: Ülkemizin tuzağa çekilmesine izin vermedik",
-      "tarih": "2026-12-23T11:47:48+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "fenerbahce-de-baris-gokturk-istifa-ettigini-acikladi",
       "baslik": "Fenerbahçe’de Barış Göktürk istifa ettiğini açıkladı",
       "tarih": "2026-12-23T12:29:11+00:00",
@@ -1603,30 +1657,6 @@
       "baslik": "İntihar denilmişti! JASAT cinayet şüphesini ortaya çıkardı",
       "tarih": "2026-12-23T11:15:45+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "son-daki-ka-baskan-erdogan-dan-ak-parti-grup-toplantisi-nda-onemli-mes",
-      "baslik": "SON DAKİKA | Başkan Erdoğan'dan AK Parti Grup Toplantısı'nda önemli mesajlar",
-      "tarih": "2026-12-23T09:18:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ekrem-i-mamoglu-suc-orgutu-davasi-mutalaasinda-rusvet-eylemleri-tek-te",
-      "baslik": "Ekrem İmamoğlu Suç Örgütü davası mütalaasında rüşvet eylemleri tek tek anlatıldı: Kreş bağışı adı altında 1 milyon 250 bin dolar cebe indirilmiş!",
-      "tarih": "2026-12-23T08:59:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-stanbul-da-ramazan-ayi-icin-ilk-adimlar-atildi-ramazan-kulturunu-gel",
-      "baslik": "İstanbul’da ramazan ayı için ilk adımlar atıldı: “Ramazan kültürünü gelecek nesillere aktaracağız”",
-      "tarih": "2026-12-23T08:29:35+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ekrem-i-mamoglu-ile-3-sanigin-yargilandigi-casusluk-davasinin-altinci-",
-      "baslik": "Ekrem İmamoğlu ile 3 sanığın yargılandığı \"casusluk\" davasının altıncı duruşması başladı",
-      "tarih": "2026-12-23T07:57:31+00:00",
-      "kategori": "Gündem"
     },
     {
       "slug": "asgari-ucret-zammi-sonrasi-marketlerde-denetimler-siklasti-ankara-i-st",
@@ -1771,36 +1801,6 @@
       "baslik": "Bakırköy'de silahlı saldırıda 2 kişi öldürülmüştü: 5 tutuklama",
       "tarih": "2026-12-22T21:44:32+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "turistik-dogu-ekspresi-kars-a-ulasti-kentte-yolculara-sicak-karsilama",
-      "baslik": "Turistik Doğu Ekspresi, Kars'a ulaştı! Kentte yolculara sıcak karşılama",
-      "tarih": "2026-12-22T21:43:43+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "erzak-dolaplari-tarih-oluyor-mutfaklarin-yeni-gozdesi-belli-oldu",
-      "baslik": "Erzak dolapları tarih oluyor! Mutfakların yeni gözdesi belli oldu",
-      "tarih": "2026-12-22T20:23:24+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "beypazari-nda-mahalleye-inen-geyik-goruntulendi",
-      "baslik": "Beypazarı'nda mahalleye inen geyik görüntülendi",
-      "tarih": "2026-12-22T19:35:04+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "katar-duyurdu-basra-korfezi-nde-lng-tankeri-vuruldu",
-      "baslik": "Katar duyurdu: Basra Körfezi'nde LNG tankeri vuruldu!",
-      "tarih": "2026-12-22T20:35:02+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ran-dan-abd-nin-irak-saldirisina-sert-tepki-guclu-sekilde-karsilik-v",
-      "baslik": "İran'dan ABD'nin Irak saldırısına sert tepki: Güçlü şekilde karşılık verilecek",
-      "tarih": "2026-12-22T20:32:56+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
