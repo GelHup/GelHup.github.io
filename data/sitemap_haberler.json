@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-25T07:57:06.193392+00:00",
+  "guncelleme": "2026-12-25T09:38:15.461628+00:00",
   "toplam": 629,
   "haberler": [
+    {
+      "slug": "500-yillik-sanat-mirasi-yeniden-hayat-buldu-bakan-ersoy-baskan-erdogan",
+      "baslik": "500 yıllık sanat mirası yeniden hayat buldu! Bakan Ersoy Başkan Erdoğan’a takdim etti",
+      "tarih": "2026-12-25T08:36:06+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bolu-belediyesine-yonelik-irtikap-davasinin-gerekceli-karari-aciklandi",
+      "baslik": "Bolu Belediyesine yönelik \"irtikap\" davasının gerekçeli kararı açıklandı",
+      "tarih": "2026-12-25T08:30:05+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kaan-in-ilk-ucusuna-iliskin-yeni-goruntuler-gok-vatan-da-yeni-bir-guru",
+      "baslik": "KAAN'ın ilk uçuşuna ilişkin yeni görüntüler! Gök Vatan'da yeni bir gurur...",
+      "tarih": "2026-12-25T07:59:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "vatandasin-10-gunluk-bekleyisi-bitiyor-bakan-kurum-ruhsat-ve-iskanda-y",
+      "baslik": "Vatandaşın 10 günlük bekleyişi bitiyor! Bakan Kurum ruhsat ve iskanda yeni dönem için tarih verdi",
+      "tarih": "2026-12-25T08:12:16+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "besiktas-in-gozu-kulagi-milenkovic-te",
+      "baslik": "Beşiktaş'ın gözü kulağı Milenkovic'te!",
+      "tarih": "2026-12-25T06:37:51+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-in-en-istikrarli-ismi-ugurcan-cakir",
+      "baslik": "Galatasaray'ın en istikrarlı ismi Uğurcan Çakır!",
+      "tarih": "2026-12-25T08:16:21+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "super-lig-de-42-futbolcu-mac-kacirmadi",
+      "baslik": "Süper Lig'de 42 futbolcu maç kaçırmadı!",
+      "tarih": "2026-12-25T08:14:42+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "i-stanbul-basaksehir-evinde-guclu",
+      "baslik": "İstanbul Başakşehir evinde güçlü!",
+      "tarih": "2026-12-25T08:14:35+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "1-lig-in-ilk-devresine-bursasporlu-iheanacho-damga-vurdu",
+      "baslik": "1. Lig'in ilk devresine Bursasporlu Iheanacho damga vurdu",
+      "tarih": "2026-12-25T08:11:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-da-istikrar-abidesi-andre-onana",
+      "baslik": "Trabzonspor'da istikrar abidesi Andre Onana!",
+      "tarih": "2026-12-25T08:11:50+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "ak-partili-huseyin-yayman-terorsuz-turkiye-projesi-bir-devlet-projesid",
       "baslik": "AK Partili Hüseyin Yayman: Terörsüz Türkiye projesi bir devlet projesidir",
@@ -1503,12 +1563,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "bakan-uraloglu-dan-kalkinma-yolu-projesi-aciklamasi-i-mzalari-atip-sur",
-      "baslik": "Bakan Uraloğlu'dan 'Kalkınma Yolu Projesi' açıklaması: \"İmzaları atıp sürece başlıyoruz\"",
-      "tarih": "2026-12-23T15:32:47+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "turkcell-seninle-burasi-turkcell-isveren-markasini-duyurdu",
       "baslik": "Turkcell \"Seninle Burası Turkcell\" işveren markasını duyurdu",
       "tarih": "2026-12-23T16:16:25+00:00",
@@ -1603,18 +1657,6 @@
       "baslik": "Mutfaklarda bulaşık makinesi üstü boş kalmıyor! Yeni kullanım fikri dikkat çekti",
       "tarih": "2026-12-23T15:12:37+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "ak-parti-yalova-teskilati-kurucularindan-resat-sozen-son-yolculuguna-u",
-      "baslik": "AK Parti Yalova teşkilatı kurucularından Reşat Sözen, son yolculuğuna uğurlandı",
-      "tarih": "2026-12-23T13:14:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "milli-savunma-bakani-guler-eski-katar-savunma-bakani-ile-gorustu",
-      "baslik": "Milli Savunma Bakanı Güler, eski Katar Savunma Bakanı ile görüştü!",
-      "tarih": "2026-12-23T12:43:20+00:00",
-      "kategori": "Gündem"
     },
     {
       "slug": "son-daki-ka-abd-cekirdek-enflasyon-verisi-belli-oldu",
@@ -1758,48 +1800,6 @@
       "slug": "asgari-ucret-zammi-sonrasi-marketlerde-denetimler-siklasti-ankara-i-st",
       "baslik": "Asgari ücret zammı sonrası marketlerde denetimler sıklaştı! Ankara, İstanbul, İzmir ve Antalya'da ekipler sahada",
       "tarih": "2026-12-23T09:15:02+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-daki-ka-bakan-bolat-tan-made-in-eu-sunumu",
-      "baslik": "SON DAKİKA! Bakan Bolat'tan \"Made in EU\" sunumu",
-      "tarih": "2026-12-23T09:04:48+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "avrupa-nin-zorlu-sinavi-ekonomik-ve-siyasi-belirsizlik",
-      "baslik": "Avrupa'nın zorlu sınavı: Ekonomik ve siyasi belirsizlik",
-      "tarih": "2026-12-23T08:36:02+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "manchester-united-ligde-kumeye-borsada-tepeye-oynuyor",
-      "baslik": "Manchester United ligde kümeye borsada tepeye oynuyor",
-      "tarih": "2026-12-23T08:27:24+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "nba-de-quickley-nin-40-sayisi-raptors-a-wizards-karsisinda-galibiyet-g",
-      "baslik": "NBA'de Quickley'nin 40 sayısı Raptors'a Wizards karşısında galibiyet getirmedi",
-      "tarih": "2026-12-23T08:32:16+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-turkiye-kupasi-nda-sebatspor-ile-karsilasacak",
-      "baslik": "Trabzonspor, Türkiye Kupası'nda Sebatspor ile karşılaşacak",
-      "tarih": "2026-12-23T08:30:53+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "hanehalkinin-enflasyon-beklentisi-belli-oldu-altin-alirim-diyenlerin-s",
-      "baslik": "Hanehalkının enflasyon beklentisi belli oldu: 'Altın alırım' diyenlerin sayısı değişti",
-      "tarih": "2026-12-23T07:24:45+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "5g-abone-sayisi-turkiye-nufusunun-yarisini-gecti-fiber-altyapi-744-bin",
-      "baslik": "5G abone sayısı Türkiye nüfusunun yarısını geçti! Fiber altyapı 744 bin kilometreye ulaştı: İşte 5G, fiber ve mobil abone sayısında yeni rakamlar...",
-      "tarih": "2026-12-23T07:10:42+00:00",
       "kategori": "Ekonomi"
     }
   ]
