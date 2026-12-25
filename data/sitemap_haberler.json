@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-25T04:44:56.359666+00:00",
+  "guncelleme": "2026-12-25T06:48:35.495992+00:00",
   "toplam": 629,
   "haberler": [
+    {
+      "slug": "etnospor-kultur-festivali-rusya-yolunda-bilal-erdogan-putin-ile-bir-ar",
+      "baslik": "Etnospor Kültür Festivali Rusya yolunda! Bilal Erdoğan Putin ile bir araya geldi",
+      "tarih": "2026-12-25T06:38:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "evde-urun-tanitan-kapidan-satis-yapanlar-icin-yeni-karar-parasal-sinir",
+      "baslik": "Evde ürün tanıtan, kapıdan satış yapanlar için yeni karar! Parasal sınır 2027'de değişiyor",
+      "tarih": "2026-12-25T06:32:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "dort-ilde-petrol-ve-dogal-gaz-arama-faaliyetlerini-ilgilendiren-karar-",
+      "baslik": "Dört ilde petrol ve doğal gaz arama faaliyetlerini ilgilendiren karar Resmi Gazete'de",
+      "tarih": "2026-12-25T06:06:54+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "mapeg-den-petrol-sektorune-iliskin-iki-onemli-karar",
+      "baslik": "MAPEG'den petrol sektörüne ilişkin iki önemli karar",
+      "tarih": "2026-12-25T05:59:20+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "binalarda-enerji-verimliligi-duzenlemesi-yururluge-girdi-ruhsat-detayi",
+      "baslik": "Binalarda enerji verimliliği düzenlemesi yürürlüğe girdi: Ruhsat detayına dikkat!",
+      "tarih": "2026-12-25T05:48:02+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "elektrik-ve-dogal-gaz-yatirimlari-icin-yeni-karar-baskan-erdogan-imzal",
+      "baslik": "Elektrik ve doğal gaz yatırımları için yeni karar! Başkan Erdoğan imzaladı: TEİAŞ ve BOTAŞ'a kritik görev...",
+      "tarih": "2026-12-25T05:36:38+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "gumruksuz-satis-magazalarinda-yeni-donem-sevkiyat-islemlerinde-degisik",
+      "baslik": "Gümrüksüz satış mağazalarında yeni dönem! Sevkiyat işlemlerinde değişiklik",
+      "tarih": "2026-12-25T05:31:51+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "gumruk-vergilerinde-yeni-karar-bazi-esyalara-ek-mali-yukumluluk-uygula",
+      "baslik": "Gümrük vergilerinde yeni karar! Bazı eşyalara ek mali yükümlülük uygulanacak",
+      "tarih": "2026-12-25T05:27:28+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "asgari-ucret-karari-resmi-gazete-de",
+      "baslik": "Asgari ücret kararı Resmi Gazete'de!",
+      "tarih": "2026-12-25T04:44:24+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "trabzonspor-da-bir-donem-sona-eriyor-yildiz-oyuncu-yol-ayriminda",
+      "baslik": "Trabzonspor'da bir dönem sona eriyor! Yıldız oyuncu yol ayrımında...",
+      "tarih": "2026-12-25T06:32:40+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "s-400-lerin-endonezya-ya-sevkiyati-basladi",
       "baslik": "S-400'lerin Endonezya'ya sevkiyatı başladı",
@@ -1557,12 +1617,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "son-dakika-ekrem-i-mamoglu-nun-kurdugu-baski-ortaya-cikti-bir-sey-verm",
-      "baslik": "Son dakika | Ekrem İmamoğlu'nun kurduğu baskı ortaya çıktı: Bir şey vermeden bu imarı alamazlar",
-      "tarih": "2026-12-23T11:50:26+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "fenerbahce-de-baris-gokturk-istifa-ettigini-acikladi",
       "baslik": "Fenerbahçe’de Barış Göktürk istifa ettiğini açıkladı",
       "tarih": "2026-12-23T12:29:11+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "2027 yılı tanıklık ücret tarifesi belli oldu! Tanıklara günlük 260 TL'ye kadar ödeme yapılacak",
       "tarih": "2026-12-23T06:24:35+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tarim-sektorunde-157-projeye-2-milyar-lira-hibe",
-      "baslik": "Tarım sektöründe 157 projeye 2 milyar lira hibe",
-      "tarih": "2026-12-23T05:45:00+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "corum-fk-nin-ziraat-turkiye-kupasi-nda-rakibi-goztepe",
-      "baslik": "Çorum FK'nın Ziraat Türkiye Kupası'nda rakibi Göztepe",
-      "tarih": "2026-12-23T06:20:50+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-turkiye-kupasi-nda-eskisehirspor-u-konuk-edecek",
-      "baslik": "Beşiktaş, Türkiye Kupası'nda Eskişehirspor'u konuk edecek",
-      "tarih": "2026-12-23T06:18:22+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "netanyahu-davasinda-kritik-pazarlik-gozler-o-gorusmede-3-dosya-icin-ye",
-      "baslik": "Netanyahu davasında kritik pazarlık! Gözler o görüşmede: 3 dosya için yeni formül!",
-      "tarih": "2026-12-23T06:39:23+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "hakkari-merkezli-10-ilde-ihale-operasyonu-28-kisi-tutuklandi",
-      "baslik": "Hakkari merkezli 10 ilde ihale operasyonu: 28 kişi tutuklandı",
-      "tarih": "2026-12-23T06:38:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "abd-baskani-trump-erdogan-cok-guclu-bir-lider",
-      "baslik": "ABD Başkanı Trump: Erdoğan çok güçlü bir lider",
-      "tarih": "2026-12-23T01:45:31+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "kayip-yasli-adam-tarlada-donmak-uzereyken-bulundu",
-      "baslik": "Kayıp yaşlı adam tarlada donmak üzereyken bulundu",
-      "tarih": "2026-12-23T00:57:43+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "perre-de-tarihe-isik-tutan-yeni-buluntu",
-      "baslik": "Perre'de tarihe ışık tutan yeni buluntu",
-      "tarih": "2026-12-21T20:34:15+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "bakirkoy-de-silahli-saldirida-2-kisi-oldurulmustu-5-tutuklama",
-      "baslik": "Bakırköy'de silahlı saldırıda 2 kişi öldürülmüştü: 5 tutuklama",
-      "tarih": "2026-12-22T21:44:32+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
