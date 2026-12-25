@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-25T16:32:21.732257+00:00",
+  "guncelleme": "2026-12-25T18:31:31.087941+00:00",
   "toplam": 631,
   "haberler": [
+    {
+      "slug": "pisa-basarisi-rotayi-turkiye-ye-cevirdi-bakan-tekin-duyurdu-japonya-bi",
+      "baslik": "PISA başarısı rotayı Türkiye'ye çevirdi! Bakan Tekin duyurdu: Japonya bizden randevu aldı",
+      "tarih": "2026-12-25T17:56:09+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-guterres-ile-telefonda-gorustu",
+      "baslik": "Başkan Erdoğan, Guterres ile telefonda görüştü",
+      "tarih": "2026-12-25T17:09:21+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tusas-tan-kaan-1-in-ilk-ucusuna-ait-gururlandiran-yeni-goruntu",
+      "baslik": "TUSAŞ'tan KAAN-1'in ilk uçuşuna ait gururlandıran yeni görüntü",
+      "tarih": "2026-12-25T17:02:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ticaret-bakani-bolat-tan-made-in-eu-aciklamasi-13-14-aydir-yogun-diplo",
+      "baslik": "Ticaret Bakanı Bolat'tan \"Made in EU\" açıklaması: 13-14 aydır yoğun diplomasi yürütüyoruz",
+      "tarih": "2026-12-25T17:36:37+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ekrem-memnun-finaldeki-rakibimizi-bekleyecegiz",
+      "baslik": "Ekrem Memnun: \"Finaldeki rakibimizi bekleyeceğiz\"",
+      "tarih": "2026-12-25T16:57:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "esenyurt-ta-korkunc-olay-okulun-terasindan-dusen-ogrenci-hayatini-kayb",
+      "baslik": "Esenyurt'ta korkunç olay! Okulun terasından düşen öğrenci hayatını kaybetti",
+      "tarih": "2026-12-25T18:15:40+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "a101-aktuel-31-aralik-indirimleri-bu-hafta-a101-katalogunda-waffle-mak",
+      "baslik": "A101 aktüel 31 Aralık indirimleri! Bu hafta A101 kataloğunda: waffle makinesi, termal tayt, ayaklı ısıtıcı",
+      "tarih": "2026-12-25T18:00:47+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "guvercinleri-uyusturucu-kuryesi-yapti-polis-sucustu-yakaladi",
+      "baslik": "Güvercinleri uyuşturucu kuryesi yaptı! Polis suçüstü yakaladı",
+      "tarih": "2026-12-25T17:55:17+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sehit-eren-bulbul-e-ve-ailesine-hakaret-eden-o-alcak-tutuklandi",
+      "baslik": "Şehit Eren Bülbül'e ve ailesine hakaret eden o alçak tutuklandı",
+      "tarih": "2026-12-25T17:26:10+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "elazig-daki-narkotik-operasyonlarinda-4-supheli-tutuklandi",
+      "baslik": "Elazığ’daki narkotik operasyonlarında 4 şüpheli tutuklandı",
+      "tarih": "2026-12-25T16:57:25+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "galatasaray-cagdas-faktoring-turkiye-kupasi-nda-finalde",
       "baslik": "Galatasaray Çağdaş Faktoring Türkiye Kupası'nda finalde",
@@ -1479,18 +1539,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "belediye-baskanindan-skandal-talimat-yikilan-binanin-molozlarini-sahil",
-      "baslik": "Belediye başkanından skandal talimat! Yıkılan binanın molozlarını sahile döktüler",
-      "tarih": "2026-12-23T19:57:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "casusluk-davasinda-tutukluluga-devam-karari",
-      "baslik": "Casusluk davasında tutukluluğa devam kararı",
-      "tarih": "2026-12-23T20:01:12+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bakim-ve-onarim-hi-zmeti-alinacaktir",
       "baslik": "BAKIM VE ONARIM HİZMETİ ALINACAKTIR",
       "tarih": "2026-12-23T21:04:40+00:00",
@@ -1689,12 +1737,6 @@
       "kategori": "Dünya"
     },
     {
-      "slug": "disisleri-nden-peru-halkina-taziye-mesaji",
-      "baslik": "Dışişleri’nden Peru halkına taziye mesajı",
-      "tarih": "2026-12-23T20:01:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "okan-buruk-tan-transfer-aciklamasi",
       "baslik": "Okan Buruk'tan transfer açıklaması!",
       "tarih": "2026-12-23T20:45:39+00:00",
@@ -1759,48 +1801,6 @@
       "baslik": "Patikayı yol sanan sürücü kanala uçtu: 2.62 promil alkollü çıktı!",
       "tarih": "2026-12-23T19:30:15+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "afad-duyurdu-van-muradiye-ye-205-yasam-konteyneri-sevk-edildi",
-      "baslik": "AFAD duyurdu: Van Muradiye'ye 205 yaşam konteyneri sevk edildi",
-      "tarih": "2026-12-23T19:19:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "umraniye-de-alisveris-merkezinde-yangin-vatandaslar-tahliye-edildi",
-      "baslik": "Ümraniye'de alışveriş merkezinde yangın: Vatandaşlar tahliye edildi!",
-      "tarih": "2026-12-23T19:09:04+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "edirne-havsa-yolunda-feci-kaza-14-yarali",
-      "baslik": "Edirne-Havsa yolunda feci kaza: 14 yaralı!",
-      "tarih": "2026-12-23T16:31:33+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "turkcell-seninle-burasi-turkcell-isveren-markasini-duyurdu",
-      "baslik": "Turkcell \"Seninle Burası Turkcell\" işveren markasını duyurdu",
-      "tarih": "2026-12-23T16:16:25+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "canli-i-zle-galatasaray-mus-spor-ziraat-turkiye-kupasi-maci",
-      "baslik": "CANLI İZLE | Galatasaray-Muş Spor Ziraat Türkiye Kupası maçı!",
-      "tarih": "2026-12-23T16:20:39+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "6-gollu-macta-turu-gecen-caykur-rizespor",
-      "baslik": "6 gollü maçta turu geçen Çaykur Rizespor!",
-      "tarih": "2026-12-23T16:01:07+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "goztepe-corum-fk-macina-hazir",
-      "baslik": "Göztepe, Çorum FK maçına hazır!",
-      "tarih": "2026-12-23T17:09:56+00:00",
-      "kategori": "Spor"
     }
   ]
 }
