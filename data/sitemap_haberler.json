@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-25T11:30:01.635303+00:00",
+  "guncelleme": "2026-12-25T12:32:24.879882+00:00",
   "toplam": 629,
   "haberler": [
+    {
+      "slug": "beykoz-belediyesi-ne-yonelik-ihaleye-fesat-karistirma-davasi-8-subat-a",
+      "baslik": "Beykoz Belediyesi'ne yönelik 'ihaleye fesat karıştırma' davası: 8 Şubat'a ertelendi!",
+      "tarih": "2026-12-25T12:04:48+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "suriye-nin-baskenti-sam-daki-teror-saldirisina-tepki-kardes-suriye-hal",
+      "baslik": "Suriye'nin başkenti Şam'daki terör saldırısına tepki: Kardeş Suriye halkına başsağlığı diliyoruz",
+      "tarih": "2026-12-25T11:59:10+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-ki-guclu-deneyim-tek-ortak-hedef-sehrin-en-lerini-bulusturan-en-bost",
+      "baslik": "İki güçlü deneyim, tek ortak hedef: Şehrin ‘EN’lerini buluşturan eN Bostancı projesinin temeli atıldı",
+      "tarih": "2026-12-25T11:54:41+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "sabiha-gokcen-havalimani-nda-yolcu-rekoru-11-ayda-46-9-milyona-ulasti",
+      "baslik": "Sabiha Gökçen Havalimanı'nda yolcu rekoru! 11 ayda 46,9 milyona ulaştı",
+      "tarih": "2026-12-25T11:38:03+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "canli-ziraat-turkiye-kupasi-nda-dev-eslesmeler-son-16-turu-kuralari-ce",
+      "baslik": "CANLI | Ziraat Türkiye Kupası'nda dev eşleşmeler! Son 16 turu kuraları çekildi",
+      "tarih": "2026-12-25T12:00:40+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "batakliktan-blok-blok-kesip-sobaya-atiyorlar-bu-bolgede-isinma-masrafi",
+      "baslik": "Bataklıktan blok blok kesip sobaya atıyorlar: Bu bölgede ısınma masrafı sıfır!",
+      "tarih": "2026-12-25T12:06:42+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "esenboga-havalimani-nda-yilbasi-denetimi-15-av-fisegi-ele-gecirildi",
+      "baslik": "Esenboğa Havalimanı’nda yılbaşı denetimi: 15 av fişeği ele geçirildi",
+      "tarih": "2026-12-25T11:56:13+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-cisleri-bakanligi-duyurdu-46-ilde-sahte-alkol-operasyonu-350-milyon-",
+      "baslik": "İçişleri Bakanlığı duyurdu! 46 ilde sahte alkol operasyonu: 350 milyon TL'lik sahte içki ele geçirildi",
+      "tarih": "2026-12-25T11:56:12+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mugla-yi-saganak-vurdu-sokaklar-gole-dondu-oltasini-kapan-suya-kostu",
+      "baslik": "Muğla’yı sağanak vurdu! Sokaklar göle döndü: Oltasını kapan suya koştu!",
+      "tarih": "2026-12-25T11:39:10+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mutfak-dolaplarinda-yeni-donem-basliyor-bu-5-tasarim-2027-de-gozden-du",
+      "baslik": "Mutfak dolaplarında yeni dönem başlıyor! Bu 5 tasarım 2027'de gözden düşüyor",
+      "tarih": "2026-12-25T11:23:01+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "kahramanmaras-ta-supheli-olum-48-yasindaki-adam-bos-binada-kanlar-icin",
       "baslik": "Kahramanmaraş’ta şüpheli ölüm! 48 yaşındaki adam boş binada kanlar içinde bulundu",
@@ -1539,18 +1599,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "yeni-parti-nin-imza-yalanini-chp-tutanaklarla-desifre-etti-i-mamoglu-k",
-      "baslik": "Yeni Parti'nin imza yalanını CHP tutanaklarla deşifre etti! İmamoğlu kampanyasında usulsüzlükler zinciri...",
-      "tarih": "2026-12-23T18:36:40+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-ersoy-dan-bir-haftada-ikinci-moskova-cikarmasi-rusya-ya-vize-mua",
-      "baslik": "Bakan Ersoy'dan bir haftada ikinci Moskova çıkarması: Rusya'ya vize muafiyeti çağrısı! Yeni uçuş hatları ve  kapasite artışı masada",
-      "tarih": "2026-12-23T18:28:45+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "galatasaray-basketbol-sampiyonlar-ligi-nde-son-16-da",
       "baslik": "Galatasaray, Basketbol Şampiyonlar Ligi'nde son 16'da!",
       "tarih": "2026-12-23T19:29:27+00:00",
@@ -1752,54 +1800,6 @@
       "slug": "yer-kayseri-lisede-akran-dehseti-i-ki-erkek-ogrenci-genc-kizi-darp-ett",
       "baslik": "Yer Kayseri! Lisede akran dehşeti! İki erkek öğrenci genç kızı darp etti: Şah damarına basıp…",
       "tarih": "2026-12-23T11:55:57+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-ciftci-silah-birakma-ve-orgutsel-tasfiyeye-iliskin-taahhutlerin-",
-      "baslik": "Bakan Çiftçi: \"Silah bırakma ve örgütsel tasfiyeye ilişkin taahhütlerin yerine getirilip getirilmediğini titizlikle takip edeceğiz\"",
-      "tarih": "2026-12-23T11:50:19+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "galatasaray-cagdas-faktoring-ayriligi-acikladi",
-      "baslik": "Galatasaray Çağdaş Faktoring ayrılığı açıkladı",
-      "tarih": "2026-12-23T11:03:12+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kerem-akturkoglu-ve-dorgeles-nene-nin-performansi-portekiz-basininda",
-      "baslik": "Kerem Aktürkoğlu ve Dorgeles Nene’nin performansı Portekiz basınında",
-      "tarih": "2026-12-23T09:56:36+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "milli-guresci-riza-kayaalp-kirilmasi-daha-zor-bir-rekora-imza-atmak-is",
-      "baslik": "Milli güreşçi Rıza Kayaalp: \"Kırılması daha zor bir rekora imza atmak istiyorum\"",
-      "tarih": "2026-12-23T11:29:18+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-dan-gecen-sezona-benzer-grafik",
-      "baslik": "Trabzonspor'dan geçen sezona benzer grafik",
-      "tarih": "2026-12-23T08:29:37+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "hamdi-ulukaya-fenerbahce-ye-desteginin-surecegini-acikladi",
-      "baslik": "Hamdi Ulukaya, Fenerbahçe'ye desteğinin süreceğini açıkladı",
-      "tarih": "2026-12-23T09:04:57+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "super-lig-de-altin-yedeklerden-79-gol",
-      "baslik": "Süper Lig'de \"altın yedeklerden\" 79 gol",
-      "tarih": "2026-12-23T08:21:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bakirkoy-deki-cifte-cinayette-yeni-gelisme-5-supheli-tutuklandi",
-      "baslik": "Bakırköy’deki çifte cinayette yeni gelişme! 5 şüpheli tutuklandı",
-      "tarih": "2026-12-23T11:29:47+00:00",
       "kategori": "Yaşam"
     }
   ]
