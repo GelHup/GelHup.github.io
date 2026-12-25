@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-25T15:32:08.973516+00:00",
-  "toplam": 629,
+  "guncelleme": "2026-12-25T16:32:21.732257+00:00",
+  "toplam": 631,
   "haberler": [
+    {
+      "slug": "galatasaray-cagdas-faktoring-turkiye-kupasi-nda-finalde",
+      "baslik": "Galatasaray Çağdaş Faktoring Türkiye Kupası'nda finalde",
+      "tarih": "2026-12-25T16:05:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "i-stanbul-da-kacakcilik-operasyonu-12-supheli-tutuklandi",
+      "baslik": "İstanbul’da kaçakçılık operasyonu: 12 şüpheli tutuklandı",
+      "tarih": "2026-12-25T16:19:26+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-stanbul-da-etkili-olan-yagis-trafigi-felc-etti-yogunluk-yuzde-89-a-c",
+      "baslik": "İstanbul'da etkili olan yağış trafiği felç etti! Yoğunluk yüzde 89'a çıktı",
+      "tarih": "2026-12-25T15:55:46+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bagisikligi-celik-gibi-yapan-o-besinler-aciklandi-portakal-ve-mandalin",
+      "baslik": "Bağışıklığı çelik gibi yapan o besinler açıklandı! Portakal ve mandalinayı sollayan asıl C vitamini deposu...",
+      "tarih": "2026-12-25T08:34:49+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "zihinsel-olarak-aktif-olmak-demans-riskini-azaltiyor",
+      "baslik": "Zihinsel olarak aktif olmak demans riskini azaltıyor",
+      "tarih": "2026-12-24T16:58:57+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "kongo-demokratik-cumhuriyeti-nde-sel-felaketi-115-olu",
+      "baslik": "Kongo Demokratik Cumhuriyeti'nde sel felaketi! 115 ölü",
+      "tarih": "2026-12-25T12:35:53+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "yunanistan-da-kabus-buyuyor-1-haftada-grip-nedeniyle-33-kisi-hayatini-",
+      "baslik": "Yunanistan'da kabus büyüyor! 1 haftada grip nedeniyle 33 kişi hayatını kaybetti",
+      "tarih": "2026-12-25T08:54:15+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "cair-den-lonsdale-e-kinama-i-slam-karsiti-aciklamalarda-bulunmustu",
+      "baslik": "CAIR'den Lonsdale'e kınama: İslam karşıtı açıklamalarda bulunmuştu!",
+      "tarih": "2026-12-25T08:52:47+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "rusya-kirim-koprusu-yeniden-arac-trafigine-acildi",
+      "baslik": "Rusya: Kırım Köprüsü yeniden araç trafiğine açıldı",
+      "tarih": "2026-12-25T08:51:17+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "rusya-dan-ab-yaptirimlarina-karsilik-146-temsilciye-giris-yasagi",
+      "baslik": "Rusya'dan AB yaptırımlarına karşılık: 146 temsilciye giriş yasağı!",
+      "tarih": "2026-12-25T07:08:57+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "i-ste-17-25-aralik-darbe-girisiminin-perde-arkasi-berat-albayrak-in-o-",
       "baslik": "İşte 17-25 Aralık darbe girişiminin perde arkası! Berat Albayrak'ın o tarihi konuşması hala hafızalarda",
@@ -1741,66 +1801,6 @@
       "baslik": "Göztepe, Çorum FK maçına hazır!",
       "tarih": "2026-12-23T17:09:56+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "van-daki-5-4-luk-depremden-yeni-goruntu-yikilan-ev-saniye-saniye-kayde",
-      "baslik": "Van'daki 5.4'lük depremden yeni görüntü! Yıkılan ev saniye saniye kaydedildi",
-      "tarih": "2026-12-23T17:12:02+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "merdan-yanardag-tahliye-edildi",
-      "baslik": "Merdan Yanardağ tahliye edildi",
-      "tarih": "2026-12-23T16:36:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "saat-saat-ten-ikinci-dev-hamle-yarim-asirlik-i-svicreli-saat-markasi-m",
-      "baslik": "Saat&Saat'ten ikinci dev hamle: Yarım asırlık İsviçreli saat markası Maurice Lacroix'yı satın alıyor",
-      "tarih": "2026-12-23T14:32:43+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "din-i-sleri-yuksek-kurulu-uzman-yardimcisi-alacak",
-      "baslik": "Din İşleri Yüksek Kurulu uzman yardımcısı alacak",
-      "tarih": "2026-12-23T14:09:52+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "erzurumspor-fk-kupada-rahat-turladi-antalyaspor-u-6-golle-gecti",
-      "baslik": "Erzurumspor FK kupada rahat turladı! Antalyaspor'u 6 golle geçti",
-      "tarih": "2026-12-23T14:55:38+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "samsunspor-kupada-zorlanmadan-turladi-i-ste-goller",
-      "baslik": "Samsunspor kupada zorlanmadan turladı! İşte goller",
-      "tarih": "2026-12-23T13:49:54+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "nenad-bjelica-turu-gecmeyi-hak-ettik",
-      "baslik": "Nenad Bjelica: \"Turu geçmeyi hak ettik\"",
-      "tarih": "2026-12-23T14:21:21+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-cagdas-faktoring-de-ekrem-memnun-donemi",
-      "baslik": "Galatasaray Çağdaş Faktoring'de Ekrem Memnun dönemi",
-      "tarih": "2026-12-23T13:46:10+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-stanbul-da-trafik-cilesi-yogunluk-yuzde-81-e-ulasti",
-      "baslik": "İstanbul’da trafik çilesi! Yoğunluk yüzde 81’e ulaştı!",
-      "tarih": "2026-12-23T15:35:58+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "tekirdag-da-sagliksiz-kosullardaki-35-cuval-kaz-eti-imha-edildi",
-      "baslik": "Tekirdağ’da sağlıksız koşullardaki 35 çuval kaz eti imha edildi!",
-      "tarih": "2026-12-23T15:20:15+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
