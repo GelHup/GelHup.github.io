@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-25T22:29:06.845370+00:00",
+  "guncelleme": "2026-12-26T00:33:31.891640+00:00",
   "toplam": 632,
   "haberler": [
+    {
+      "slug": "endonezya-da-5-5-buyuklugunde-deprem-meydana-geldi",
+      "baslik": "Endonezya'da 5,5 büyüklüğünde deprem meydana geldi",
+      "tarih": "2026-12-26T00:12:38+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "nijerya-da-difteri-salgini-kano-eyaletinde-118-kisi-hayatini-kaybetti",
+      "baslik": "Nijerya'da difteri salgını: Kano eyaletinde 118 kişi hayatını kaybetti",
+      "tarih": "2026-12-25T22:43:36+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "irak-taki-i-ran-destekli-ketaib-hizbullah-kuveyt-teki-abd-ussunu-hedef",
+      "baslik": "Irak'taki İran destekli Ketaib Hizbullah Kuveyt'teki ABD üssünü hedef aldığını açıkladı",
+      "tarih": "2026-12-26T00:15:53+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "adalet-bakani-gurlek-13-yargi-paketimizi-meclis-e-sunuyoruz",
+      "baslik": "Adalet Bakanı Gürlek: 13. Yargı Paketimizi Meclis'e sunuyoruz",
+      "tarih": "2026-12-26T00:06:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "15-yil-once-kaybolan-sevda-ayhan-sorusturmasinda-esi-eltisi-kayinbirad",
+      "baslik": "15 yıl önce kaybolan Sevda Ayhan soruşturmasında eşi, eltisi, kayınbiraderi ve sahte dişçi cezaevinde!",
+      "tarih": "2026-12-25T23:57:36+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "gerede-de-kurtaricidan-dusen-otomobil-yol-ortasinda-kaldi-surucu-fark-",
+      "baslik": "Gerede'de kurtarıcıdan düşen otomobil yol ortasında kaldı; sürücü fark etmedi",
+      "tarih": "2026-12-25T23:13:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-negol-de-baraj-uyarisi-doluluk-yuzde-90-a-ulasti",
+      "baslik": "İnegöl'de baraj uyarısı! Doluluk yüzde 90'a ulaştı",
+      "tarih": "2026-12-25T22:34:38+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "2026-da-hiz-kazandi-bati-seria-da-59-yasa-disi-yerlesimin-adi-degistir",
+      "baslik": "2026'da hız kazandı! Batı Şeria'da 59 yasa dışı yerleşimin adı değiştirildi",
+      "tarih": "2026-12-26T00:32:43+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bilirkisi-ucretlerine-yeni-tarife-2027-de-alacaklari-ucretler-belli-ol",
+      "baslik": "Bilirkişi ücretlerine yeni tarife! 2027'de alacakları ücretler belli oldu",
+      "tarih": "2026-12-25T21:25:36+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "karar-resmi-gazete-de-sivil-havacilik-genel-mudurlugune-yeni-atama-kem",
+      "baslik": "Karar Resmi Gazete'de! Sivil Havacılık Genel Müdürlüğüne yeni atama: Kemal Yüksek'in yerine Cengiz Paşaoğlu atandı",
+      "tarih": "2026-12-25T21:18:06+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi",
       "baslik": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
@@ -1581,12 +1641,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "bakan-ciftci-den-tesekkur-mesaji-suc-orgutu-elebasi-camgoz-un-turkiye-",
-      "baslik": "Bakan Çiftçi'den teşekkür mesajı: Suç örgütü elebaşı Camgöz'ün Türkiye'ye iadesi!",
-      "tarih": "2026-12-24T07:22:57+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "trump-fed-in-para-politikasini-elestirdi-faiz-artislari-sacma",
       "baslik": "Trump, Fed'in para politikasını eleştirdi: Faiz artışları 'saçma'",
       "tarih": "2026-12-24T07:39:45+00:00",
@@ -1683,12 +1737,6 @@
       "kategori": "Yaşam"
     },
     {
-      "slug": "jet-dosya-da-son-perde-moskova-dan-evet-geldi",
-      "baslik": "“Jet dosya”da son perde Moskova’dan “evet” geldi",
-      "tarih": "2026-12-24T04:03:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bakim-ve-onarim-hi-zmeti-alinacaktir",
       "baslik": "BAKIM VE ONARIM HİZMETİ ALINACAKTIR",
       "tarih": "2026-12-23T21:04:40+00:00",
@@ -1701,24 +1749,6 @@
       "kategori": "Ekonomi"
     },
     {
-      "slug": "corum-da-feci-kaza-luks-otomobil-tira-ok-gibi-saplandi",
-      "baslik": "Çorum'da feci kaza! Lüks otomobil, tıra ok gibi saplandı",
-      "tarih": "2026-12-24T02:04:14+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "cumhurbaskani-erdogan-in-imzasiyla-yayimlandi-bu-alanlar-turkiye-sagli",
-      "baslik": "Cumhurbaşkanı Erdoğan’ın imzasıyla yayımlandı! Bu alanlar Türkiye Sağlık Vadisi Endüstri Bölgesi ilan edildi",
-      "tarih": "2026-12-24T01:59:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "odullu-yazar-sibel-eraslan-baskan-erdogan-la-gorusmesini-a-haber-e-anl",
-      "baslik": "Ödüllü yazar Sibel Eraslan Başkan Erdoğan'la görüşmesini A Haber'e anlattı",
-      "tarih": "2026-12-24T02:47:18+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "tokat-ta-gocmen-kacakciligi-operasyonu-87-kisi-yakalandi",
       "baslik": "Tokat’ta göçmen kaçakçılığı operasyonu: 87 kişi yakalandı",
       "tarih": "2026-12-24T01:42:20+00:00",
@@ -1729,12 +1759,6 @@
       "baslik": "Maduro'nun oğlundan Venezuela yönetimine tepki",
       "tarih": "2026-12-24T01:47:23+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "resmi-gazete-de-yayimlandi-hazine-ve-maliye-bakanligi-nda-5-ust-duzey-",
-      "baslik": "Resmi Gazete'de yayımlandı: Hazine ve Maliye Bakanlığı'nda 5 üst düzey atama",
-      "tarih": "2026-12-23T22:40:48+00:00",
-      "kategori": "Gündem"
     },
     {
       "slug": "abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi",
@@ -1777,30 +1801,6 @@
       "baslik": "İtalya'da \"Influenza\" ve \"Kovid\" alarmı! Vakalar hızla artıyor",
       "tarih": "2026-12-23T14:38:33+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "hurmuz-de-tansiyon-dusmuyor-bir-gemi-daha-mayina-carpti",
-      "baslik": "Hürmüz'de tansiyon düşmüyor: Bir gemi daha mayına çarptı!",
-      "tarih": "2026-12-23T14:38:04+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "trump-5-yillik-tarim-yasasini-imzaladi-1-4-trilyon-dolarlik-paket-yuru",
-      "baslik": "Trump, 5 yıllık tarım yasasını imzaladı! 1,4 trilyon dolarlık paket yürürlükte",
-      "tarih": "2026-12-23T22:48:41+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "koridorlarin-bos-duvarlari-tarih-oluyor-evlerde-yeni-kullanim-alani",
-      "baslik": "Koridorların boş duvarları tarih oluyor! Evlerde yeni kullanım alanı",
-      "tarih": "2026-12-23T20:42:14+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "maltepe-de-zincirleme-kaza-1-yarali",
-      "baslik": "Maltepe’de zincirleme kaza: 1 yaralı",
-      "tarih": "2026-12-23T20:22:46+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
