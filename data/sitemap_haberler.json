@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-26T04:36:07.050700+00:00",
-  "toplam": 632,
+  "guncelleme": "2026-12-26T06:32:36.532625+00:00",
+  "toplam": 634,
   "haberler": [
+    {
+      "slug": "hollanda-da-meta-nin-akilli-gozluklerine-satis-yasagi",
+      "baslik": "Hollanda’da Meta’nın akıllı gözlüklerine satış yasağı",
+      "tarih": "2026-12-25T19:03:20+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kablo-yiginlarina-son-duvara-gizlenen-o-ray-tum-karisikligi-tarihe-gom",
+      "baslik": "Kablo yığınlarına son: Duvara gizlenen o ray tüm karışıklığı tarihe gömüyor!",
+      "tarih": "2026-12-26T06:14:00+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "saglik-bakanligi-29-061-personel-alimi-ne-zaman-baslayacak-gozler-osym",
+      "baslik": "Sağlık Bakanlığı 29.061 personel alımı ne zaman başlayacak? Gözler ÖSYM tercih kılavuzunda!",
+      "tarih": "2026-12-26T06:11:37+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ankara-da-sanal-tetik-operasyonu-11-gozalti",
+      "baslik": "Ankara’da ‘Sanal Tetik’ operasyonu! 11 gözaltı",
+      "tarih": "2026-12-26T06:10:18+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "toki-kiralik-konut-kurasi-ne-zaman-cekilecek-yil-sonu-yaklasirken-gozl",
+      "baslik": "TOKİ kiralık konut kurası ne zaman çekilecek? Yıl sonu yaklaşırken gözler kura takviminde!",
+      "tarih": "2026-12-26T05:51:22+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mirac-kandili-ne-zaman-hangi-gun-idrak-edilecek-2027-yilinin-ilk-kandi",
+      "baslik": "Miraç Kandili ne zaman, hangi gün idrak edilecek? 2027 yılının ilk kandili için geri sayım başladı!",
+      "tarih": "2026-12-26T05:34:11+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kpss-merkezi-atama-sonuclari-ne-zaman-aciklanacak-osym-kpss-2026-2-yer",
+      "baslik": "KPSS merkezi atama sonuçları ne zaman açıklanacak? ÖSYM KPSS 2026/2 yerleştirme sonuç tarihi belli oldu mu?",
+      "tarih": "2026-12-26T05:16:57+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "dunun-reyting-sonuclari-aciklandi-mi-25-aralik-cuma-reyting-siralamasi",
+      "baslik": "Dünün reyting sonuçları açıklandı mı? 25 Aralık Cuma reyting sıralaması ile kim birinci oldu?",
+      "tarih": "2026-12-26T04:39:46+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sosyallesmek-yorgunlugu-azaltiyor",
+      "baslik": "Sosyalleşmek yorgunluğu azaltıyor",
+      "tarih": "2026-12-25T15:57:24+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "kus-civiltisi-arttikca-insanlar-daha-mutlu",
+      "baslik": "Kuş cıvıltısı arttıkça insanlar daha mutlu",
+      "tarih": "2026-12-25T15:54:39+00:00",
+      "kategori": "Sağlık"
+    },
     {
       "slug": "sener-koltuk-barbaros-demirbas-gokhan-bayramoglu",
       "baslik": "Şener Koltuk, Barbaros Demirbaş, Gökhan Bayramoğlu...",
@@ -1741,66 +1801,6 @@
       "baslik": "Sosyal medya kara para aklamanın yeni adresi oldu! İşte fenomenlerin lüks hayatının perde arkası",
       "tarih": "2026-12-24T06:41:54+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "sicakliklar-yukseliyor-3-tehlikeye-dikkat",
-      "baslik": "Sıcaklıklar yükseliyor, 3 tehlikeye dikkat!",
-      "tarih": "2026-12-24T06:35:42+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "suyunu-kendi-icine-cekiyor-turkiye-deki-golun-altinda-onlarca-dogal-ku",
-      "baslik": "Suyunu kendi içine çekiyor! Türkiye'deki gölün altında onlarca doğal kuyu bulundu",
-      "tarih": "2026-12-24T06:32:13+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "oyss-1-donem-2-yazili-sinavlari-ne-zaman-yapilacak-meb-ortak-sinav-tak",
-      "baslik": "OYSS 1. dönem 2. yazılı sınavları ne zaman yapılacak? MEB ortak sınav takvimi belli oldu!",
-      "tarih": "2026-12-24T06:24:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "van-da-yolcu-otobusu-sarampole-yuvarlandi-1-i-agir-12-kisi-yaralandi",
-      "baslik": "Van'da yolcu otobüsü şarampole yuvarlandı: 1'i ağır 12 kişi yaralandı",
-      "tarih": "2026-12-24T06:16:32+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "banyo-ve-mutfaklarda-duvar-devri-kapaniyor-karanlik-evleri-aydinlatan-",
-      "baslik": "Banyo ve mutfaklarda duvar devri kapanıyor: Karanlık evleri aydınlatan malzeme geri döndü",
-      "tarih": "2026-12-24T06:11:33+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "toki-kiralik-konut-kurasi-ne-zaman-cekilecek-1-071-konut-yeni-kiracila",
-      "baslik": "TOKİ kiralık konut kurası ne zaman çekilecek? 1.071 konut yeni kiracılarını bekliyor!",
-      "tarih": "2026-12-24T06:10:07+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakim-ve-onarim-hi-zmeti-alinacaktir",
-      "baslik": "BAKIM VE ONARIM HİZMETİ ALINACAKTIR",
-      "tarih": "2026-12-23T21:04:40+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "made-in-europe-degil-made-with-europe",
-      "baslik": "‘Made in Europe’ değil ‘Made with Europe!’",
-      "tarih": "2026-12-23T20:10:17+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tokat-ta-gocmen-kacakciligi-operasyonu-87-kisi-yakalandi",
-      "baslik": "Tokat’ta göçmen kaçakçılığı operasyonu: 87 kişi yakalandı",
-      "tarih": "2026-12-24T01:42:20+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "maduro-nun-oglundan-venezuela-yonetimine-tepki",
-      "baslik": "Maduro'nun oğlundan Venezuela yönetimine tepki",
-      "tarih": "2026-12-24T01:47:23+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
