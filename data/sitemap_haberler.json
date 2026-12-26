@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-26T15:23:15.414293+00:00",
+  "guncelleme": "2026-12-26T16:24:58.759440+00:00",
   "toplam": 634,
   "haberler": [
+    {
+      "slug": "baskan-erdogan-dan-i-zmir-buyuksehir-belediyesine-ziyaret",
+      "baslik": "Başkan Erdoğan'dan İzmir Büyükşehir Belediyesine ziyaret",
+      "tarih": "2026-12-26T15:36:29+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "fenerbahce-medicana-altekma-deplasmaninda-geri-dondu",
+      "baslik": "Fenerbahçe Medicana, Altekma deplasmanında geri döndü!",
+      "tarih": "2026-12-26T16:06:42+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ispanagi-yikarken-bu-hatayi-yapmayin-10-dakika-soguk-suda-bekletmek-ye",
+      "baslik": "Ispanağı yıkarken bu hatayı yapmayın! 10 dakika soğuk suda bekletmek yetmiyor",
+      "tarih": "2026-12-26T15:45:40+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "villayi-soyup-kactilar-sarji-biten-calinti-luks-arac-icin-cekici-cagir",
+      "baslik": "Villayı soyup kaçtılar, şarjı biten çalıntı lüks araç için çekici çağırdılar! 4 şüpheli tutuklandı",
+      "tarih": "2026-12-26T15:19:29+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "patlicanin-acisini-almak-icin-tuzlu-suda-bekletmeye-son-i-ste-daha-pra",
+      "baslik": "Patlıcanın acısını almak için tuzlu suda bekletmeye son! İşte daha pratik yöntem",
+      "tarih": "2026-12-26T15:11:11+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bolu-da-3-otomobil-zincirleme-kazaya-karisti-2-yarali",
+      "baslik": "Bolu'da 3 otomobil zincirleme kazaya karıştı: 2 yaralı",
+      "tarih": "2026-12-26T14:55:24+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "adiyaman-da-kamyon-dere-yatagina-devrildi-1-yarali",
+      "baslik": "Adıyaman'da kamyon dere yatağına devrildi: 1 yaralı",
+      "tarih": "2026-12-26T14:50:18+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ulke-genelinde-kacak-ve-sahte-icki-operasyonu-yapildi-122-supheli-hakk",
+      "baslik": "Ülke genelinde kaçak ve sahte içki operasyonu yapıldı! 122 şüpheli hakkında adli işlem",
+      "tarih": "2026-12-26T14:30:34+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "son-daki-ka-mi-t-ten-alfasystems-operasyonu-milyonluk-para-trafigi-des",
+      "baslik": "SON DAKİKA | MİT'ten 'AlfaSystems' operasyonu! Milyonluk para trafiği deşifre edildi",
+      "tarih": "2026-12-26T14:06:07+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "irak-ta-tansiyon-yukseliyor-guvenlik-gucleri-alarm-durumuna-gecirildi",
+      "baslik": "Irak'ta tansiyon yükseliyor: Güvenlik güçleri alarm durumuna geçirildi!",
+      "tarih": "2026-12-26T16:10:36+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "son-daki-ka-baskan-erdogan-i-zmir-de-is-dunyasina-seslendi-2027-de-ruz",
       "baslik": "SON DAKİKA | Başkan Erdoğan İzmir'de iş dünyasına seslendi: 2027'de rüzgar arkamızdan esecek",
@@ -1473,12 +1533,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "yeniden-refah-partisi-nde-bir-istifa-daha-ali-yuksel-in-ardindan-suat-",
-      "baslik": "Yeniden Refah Partisi'nde bir istifa daha! Ali Yüksel'in ardından Suat Kılıç da ayrıldı",
-      "tarih": "2026-12-24T18:28:40+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "asgari-ucret-kararina-iliskin-teblig-resmi-gazete-de",
       "baslik": "Asgari ücret kararına ilişkin tebliğ Resmi Gazete'de",
       "tarih": "2026-12-25T01:09:17+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "Çanakkale’de denize düşen alzheimer hastası kurtarıldı",
       "tarih": "2026-12-24T20:59:16+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "omer-celik-ten-pakistan-daki-teror-saldirisi-icin-taziye-mesaji",
-      "baslik": "Ömer Çelik'ten Pakistan'daki terör saldırısı için taziye mesajı",
-      "tarih": "2026-12-24T19:04:53+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-i-hazine-maliye-bakani-simsek-ten-emekli-zammi-aciklamasi-",
-      "baslik": "SON DAKİKA I Hazine Maliye Bakanı Şimşek’ten emekli zammı açıklaması: “En önemli kriter prim gün sayısı”",
-      "tarih": "2026-12-24T19:10:22+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bddk-dan-kredi-kartlarinda-limit-adimi-bazi-hukumler-yururlukten-kaldi",
-      "baslik": "BDDK'dan kredi kartlarında limit adımı: Bazı hükümler yürürlükten kaldırıldı",
-      "tarih": "2026-12-24T19:07:55+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-daki-ka-galatasaray-dan-victor-osimhen-ve-leao-aciklamasi",
-      "baslik": "SON DAKİKA | Galatasaray'dan Victor Osimhen ve Leao açıklaması!",
-      "tarih": "2026-12-24T18:59:47+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "dursun-ozbek-yeni-sampiyonluklari-kulubumuze-kazandirmaliyiz",
-      "baslik": "Dursun Özbek: Yeni şampiyonlukları kulübümüze kazandırmalıyız",
-      "tarih": "2026-12-24T18:57:55+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "arseniy-batagov-geri-dondugum-icin-cok-mutluyum",
-      "baslik": "Arseniy Batagov: Geri döndüğüm için çok mutluyum",
-      "tarih": "2026-12-24T18:50:29+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-tan-filistin-mesaji",
-      "baslik": "Beşiktaş'tan Filistin mesajı!",
-      "tarih": "2026-12-24T18:33:57+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "ticaret-bakanligi-nda-made-in-eu-toplantisi-2027-yol-haritasi-masada",
-      "baslik": "Ticaret Bakanlığı'nda \"Made in EU\" toplantısı: 2027 yol haritası masada",
-      "tarih": "2026-12-24T16:35:25+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "gaziantep-fk-de-olaganustu-genel-kurul-karari",
-      "baslik": "Gaziantep FK'de olağanüstü genel kurul kararı",
-      "tarih": "2026-12-24T17:04:59+00:00",
-      "kategori": "Spor"
     }
   ]
 }
