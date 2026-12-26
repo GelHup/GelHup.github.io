@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-26T00:33:31.891640+00:00",
+  "guncelleme": "2026-12-26T01:47:33.932794+00:00",
   "toplam": 632,
   "haberler": [
+    {
+      "slug": "avcilar-da-yangin-panigi-i-ki-binanin-catisi-kule-dondu",
+      "baslik": "Avcılar'da yangın paniği: İki binanın çatısı küle döndü!",
+      "tarih": "2026-12-26T01:26:42+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kahramanmaras-ta-iki-otomobil-carpisti-7-yarali",
+      "baslik": "Kahramanmaraş'ta iki otomobil çarpıştı: 7 yaralı",
+      "tarih": "2026-12-26T00:51:39+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "suudi-arabistan-dan-husilere-hava-saldirisi-3-kritik-nokta-hedef-alind",
+      "baslik": "Suudi Arabistan'dan Husilere hava saldırısı: 3 kritik nokta hedef alındı!",
+      "tarih": "2026-12-26T01:40:55+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "katar-i-ran-in-basra-korfezi-ndeki-saldirisini-bmgk-ye-sikayet-etti",
+      "baslik": "Katar, İran’ın Basra Körfezi'ndeki saldırısını BMGK'ye şikayet etti",
+      "tarih": "2026-12-26T00:49:20+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-zmir-de-kentsel-donusumde-yeni-destek-donemi",
+      "baslik": "İzmir'de kentsel dönüşümde yeni destek dönemi!",
+      "tarih": "2026-12-25T21:17:27+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-nin-pisa-basarisi-dunyaya-ornek-oldu-bakan-yusuf-tekin-japonya",
+      "baslik": "Türkiye'nin PISA başarısı dünyaya örnek oldu! Bakan Yusuf Tekin: \"Japonya heyeti randevu aldı\"",
+      "tarih": "2026-12-25T19:31:12+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "alihan-kuris-suc-orgutune-ankara-merkezli-14-ilde-operasyon-14-tutukla",
+      "baslik": "Alihan Kuriş suç örgütüne Ankara merkezli 14 ilde operasyon: 14 tutuklama",
+      "tarih": "2026-12-25T19:04:38+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tusas-tan-kaan-1-in-ilk-ucusuna-iliskin-yeni-goruntuler",
+      "baslik": "TUSAŞ'tan KAAN-1'in ilk uçuşuna ilişkin yeni görüntüler!",
+      "tarih": "2026-12-25T18:13:29+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "chp-ile-yeni-parti-arasindaki-gerilim-dinmek-bilmiyor-milletvekili-aid",
+      "baslik": "CHP ile Yeni Parti arasındaki gerilim dinmek bilmiyor! Milletvekili aidatları, parti kasası ve imza çuvalları krizi...",
+      "tarih": "2026-12-25T18:00:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-gazze-ve-sudan-",
+      "baslik": "Başkan Erdoğan BM Genel Sekreteri Guterres ile görüştü! Gazze ve Sudan vurgusu",
+      "tarih": "2026-12-25T17:04:59+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "endonezya-da-5-5-buyuklugunde-deprem-meydana-geldi",
       "baslik": "Endonezya'da 5,5 büyüklüğünde deprem meydana geldi",
@@ -1509,18 +1569,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "mi-lgem-in-i-sinifi-firkateynleri-havelsan-sistemleriyle-3-tersanede-i",
-      "baslik": "MİLGEM'in İ sınıfı fırkateynleri HAVELSAN sistemleriyle 3 tersanede inşa ediliyor",
-      "tarih": "2026-12-24T10:02:46+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "jandarma-genel-komutanligi-2026-yili-degerlendirme-toplantisi-bakan-ci",
-      "baslik": "Jandarma Genel Komutanlığı 2026 Yılı Değerlendirme Toplantısı: Bakan Çiftçi'den 'Terörsüz Türkiye' vurgusu!",
-      "tarih": "2026-12-24T10:02:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "asgari-ucret-zammi-sonrasi-marketlerde-fahis-fiyat-alarmi-raf-ve-etike",
       "baslik": "Asgari ücret zammı sonrası marketlerde fahiş fiyat alarmı! Raf ve etiket fiyatları tek tek inceleniyor",
       "tarih": "2026-12-24T10:09:02+00:00",
@@ -1561,12 +1609,6 @@
       "baslik": "Göztepe'de Arda Okan yine gözde",
       "tarih": "2026-12-24T09:43:30+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "son-daki-ka-msb-acikladi-s-400-lerin-sahipliginden-cikilma-sureci-basl",
-      "baslik": "SON DAKİKA | MSB açıkladı: S-400'lerin sahipliğinden çıkılma süreci başladı! F-35 tedariği süreci nasıl işleyecek?",
-      "tarih": "2026-12-24T08:59:06+00:00",
-      "kategori": "Gündem"
     },
     {
       "slug": "kadinlara-turizm-sektorunde-yeni-is-firsati-uc-onemli-protokolde-imzal",
@@ -1621,24 +1663,6 @@
       "baslik": "Figen Çoban'ın öldürülmesine ilişkin davada yeni gelişme: 17 yıl hapis cezası almıştı: Kayınbirader hakkında şoke eden karar",
       "tarih": "2026-12-24T09:36:19+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "ekrem-i-mamoglu-hakkinda-yeni-iddianame-yok-uyelerini-hedef-gostermist",
-      "baslik": "Ekrem İmamoğlu hakkında yeni iddianame! YÖK üyelerini hedef göstermişti: Yarın hakim karşısına çıkacak",
-      "tarih": "2026-12-24T07:47:23+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-gurlek-ten-yargida-birlik-dernegine-ziyaret",
-      "baslik": "Bakan Gürlek'ten Yargıda Birlik Derneğine ziyaret!",
-      "tarih": "2026-12-24T07:26:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "mhp-genel-baskani-devlet-bahceli-ye-sazdan-soze-degerler-kitabi-takdim",
-      "baslik": "MHP Genel Başkanı Devlet Bahçeli'ye \"Sazdan Söze Değerler\" kitabı takdim edildi",
-      "tarih": "2026-12-24T07:25:47+00:00",
-      "kategori": "Gündem"
     },
     {
       "slug": "trump-fed-in-para-politikasini-elestirdi-faiz-artislari-sacma",
@@ -1776,30 +1800,6 @@
       "slug": "i-ranli-ekonomist-savasin-bilancosunu-acikladi-petrol-gelirlerinde-dud",
       "baslik": "İranlı ekonomist savaşın bilançosunu açıkladı: Petrol gelirlerinde dudak uçuklatan kayıp!",
       "tarih": "2026-12-23T17:22:10+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "polonya-da-vatandaslara-siber-saldiri-uyarisi-yakit-ve-nakit-para-bulu",
-      "baslik": "Polonya’da vatandaşlara siber saldırı uyarısı! “Yakıt ve nakit para bulundurun”",
-      "tarih": "2026-12-23T16:15:36+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "fransa-da-cumhurbaskani-seciminin-yeni-tarihleri-belirlendi",
-      "baslik": "Fransa’da, cumhurbaşkanı seçiminin yeni tarihleri belirlendi!",
-      "tarih": "2026-12-23T15:45:43+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "rusya-dan-suriye-ye-anlasma-cagrisi-askeri-usler-egitim-kampina-donuse",
-      "baslik": "Rusya'dan Suriye'ye anlaşma çağrısı: Askeri üsler eğitim kampına dönüşecek!",
-      "tarih": "2026-12-23T15:16:29+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-talya-da-influenza-ve-kovid-alarmi-vakalar-hizla-artiyor",
-      "baslik": "İtalya'da \"Influenza\" ve \"Kovid\" alarmı! Vakalar hızla artıyor",
-      "tarih": "2026-12-23T14:38:33+00:00",
       "kategori": "Dünya"
     }
   ]
