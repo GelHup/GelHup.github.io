@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-26T07:44:24.032918+00:00",
+  "guncelleme": "2026-12-26T09:26:24.966853+00:00",
   "toplam": 634,
   "haberler": [
+    {
+      "slug": "bakan-uraloglu-ayrintilari-paylasti-milli-hizli-tren-tum-testleri-gect",
+      "baslik": "Bakan Uraloğlu ayrıntıları paylaştı: Milli Hızlı Tren tüm testleri geçti! Ne zaman hizmete girecek?",
+      "tarih": "2026-12-26T08:19:46+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "son-daki-ka-burger-king-den-dominos-a-simit-sarayi-ndan-starbucks-a-27",
+      "baslik": "SON DAKİKA! Burger King’den Dominos’a, Simit Sarayı’ndan Starbucks’a 27 restorana soruşturma açıldı",
+      "tarih": "2026-12-26T08:10:14+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fenerbahce-nin-en-istikrarli-ismi-milan-skriniar",
+      "baslik": "Fenerbahçe'nin en istikrarlı ismi Milan Skriniar",
+      "tarih": "2026-12-26T08:33:52+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-nin-en-golcusu-mason-greenwood",
+      "baslik": "Fenerbahçe'nin en golcüsü Mason Greenwood!",
+      "tarih": "2026-12-26T08:33:35+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "esenyurt-ta-silahli-dehset-i-s-yerinde-hayatini-kaybetti",
+      "baslik": "Esenyurt'ta silahlı dehşet: İş yerinde hayatını kaybetti!",
+      "tarih": "2026-12-26T09:14:02+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "son-daki-ka-beylikduzu-nde-panik-anlari-14-katli-binada-yangin-cikti",
+      "baslik": "SON DAKİKA | Beylikdüzü'nde panik anları: 14 katlı binada yangın çıktı!",
+      "tarih": "2026-12-26T08:59:56+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "26-aralik-2026-baraj-doluluk-oranlari-i-stanbul-ankara-ve-i-zmir-de-ba",
+      "baslik": "26 Aralık 2026 baraj doluluk oranları: İstanbul, Ankara ve İzmir'de barajlar yüzde kaç dolu?",
+      "tarih": "2026-12-26T08:57:16+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "16-yuzyil-arsivleri-guzellik-tarihini-bastan-yazdi-kozmetik-tutkusu-ka",
+      "baslik": "16. yüzyıl arşivleri güzellik tarihini baştan yazdı: Kozmetik tutkusu kadınlara özel değilmiş!",
+      "tarih": "2026-12-26T08:28:45+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ne-surgulu-ne-katlanir-2027-de-evlerin-yeni-gozdesi-hollanda-kapilari",
+      "baslik": "Ne sürgülü ne katlanır! 2027'de evlerin yeni gözdesi Hollanda kapıları",
+      "tarih": "2026-12-26T08:21:26+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "avcilar-da-yol-cilesi-hastaya-giden-ambulans-mahsur-kaldi",
+      "baslik": "Avcılar’da yol çilesi: Hastaya giden ambulans mahsur kaldı!",
+      "tarih": "2026-12-26T08:21:14+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "2027-bilirkisi-ucretleri-belli-oldu-i-ste-yeni-tarife",
       "baslik": "2027 bilirkişi ücretleri belli oldu! İşte yeni tarife...",
@@ -1740,66 +1800,6 @@
       "slug": "kadinlara-turizm-sektorunde-yeni-is-firsati-uc-onemli-protokolde-imzal",
       "baslik": "Kadınlara turizm sektöründe yeni iş fırsatı! Üç önemli protokolde imzalar atıldı",
       "tarih": "2026-12-24T09:26:20+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "ruzgar-enerjisi-sektorunde-is-gucu-ihtiyaci-artiyor-682-bin-teknisyen-",
-      "baslik": "Rüzgar enerjisi sektöründe iş gücü ihtiyacı artıyor: 682 bin teknisyen gerekecek",
-      "tarih": "2026-12-24T09:02:30+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "avrupa-da-dogal-gaz-fiyatlari-4-ayin-en-dusuk-seviyesinde",
-      "baslik": "Avrupa'da doğal gaz fiyatları 4 ayın en düşük seviyesinde!",
-      "tarih": "2026-12-24T08:51:02+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "makine-ve-techizata-yapilan-yatirim-harcamalari-3-5-trilyon-lirayi-gec",
-      "baslik": "Makine ve teçhizata yapılan yatırım harcamaları 3,5 trilyon lirayı geçti",
-      "tarih": "2026-12-24T08:17:45+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-daki-ka-gida-firsatcilarina-2-milyar-370-milyon-ceza-bakan-yumakli",
-      "baslik": "SON DAKİKA! Gıda fırsatçılarına 2 milyar 370 milyon ceza! Bakan Yumaklı'dan taklit ve tağşiş listesi açıklaması",
-      "tarih": "2026-12-24T08:15:36+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "fenerbahce-kulubumuzden-turk-futbolu-icin-koklu-reform-cagrisi",
-      "baslik": "Fenerbahçe: \"Kulübümüzden Türk futbolu için köklü reform çağrısı\"",
-      "tarih": "2026-12-24T09:17:57+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-in-16-haftalik-super-lig-karnesi",
-      "baslik": "Galatasaray'ın 16 haftalık Süper Lig karnesi",
-      "tarih": "2026-12-24T08:36:53+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "turk-kuluplerinin-fiba-organizasyonlarindaki-rakipleri-belli-oldu",
-      "baslik": "Türk kulüplerinin FIBA organizasyonlarındaki rakipleri belli oldu",
-      "tarih": "2026-12-24T07:56:13+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "figen-coban-in-oldurulmesine-iliskin-davada-yeni-gelisme-17-yil-hapis-",
-      "baslik": "Figen Çoban'ın öldürülmesine ilişkin davada yeni gelişme: 17 yıl hapis cezası almıştı: Kayınbirader hakkında şoke eden karar",
-      "tarih": "2026-12-24T09:36:19+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "trump-fed-in-para-politikasini-elestirdi-faiz-artislari-sacma",
-      "baslik": "Trump, Fed'in para politikasını eleştirdi: Faiz artışları 'saçma'",
-      "tarih": "2026-12-24T07:39:45+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "turkiye-de-yatirimin-adresi-belli-oldu-tui-k-acikladi-toplam-harcama-7",
-      "baslik": "Türkiye'de yatırımın adresi belli oldu! TÜİK açıkladı: Toplam harcama 7,7 trilyon TL'yi aştı",
-      "tarih": "2026-12-24T07:22:31+00:00",
       "kategori": "Ekonomi"
     }
   ]
