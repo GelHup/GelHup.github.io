@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-26T19:27:55.554663+00:00",
+  "guncelleme": "2026-12-26T21:23:05.348949+00:00",
   "toplam": 634,
   "haberler": [
+    {
+      "slug": "hull-city-liverpool-ile-puanlari-paylasti",
+      "baslik": "Hull City, Liverpool ile puanları paylaştı!",
+      "tarih": "2026-12-26T19:27:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "efeler-ligi-nde-ilk-devre-heyecani-geride-kaldi",
+      "baslik": "Efeler Ligi'nde ilk devre heyecanı geride kaldı!",
+      "tarih": "2026-12-26T19:31:58+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "anadolu-efes-cayirova-deplasmaninda-kazandi",
+      "baslik": "Anadolu Efes, Çayırova deplasmanında kazandı!",
+      "tarih": "2026-12-26T19:34:58+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-mades-mobilya-spor-toto-ya-takilmadi",
+      "baslik": "Galatasaray Madeş Mobilya, Spor Toto'ya takılmadı!",
+      "tarih": "2026-12-26T19:29:18+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "tereyagi-da-zeytinyagi-da-degil-sahanda-yumurtayi-bu-yag-ile-pisirin",
+      "baslik": "Tereyağı da zeytinyağı da değil! Sahanda yumurtayı bu yağ ile pişirin",
+      "tarih": "2026-12-26T20:17:04+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "survivor-2027-ne-zaman-basliyor-kirmizi-ve-mavi-takim-yarismacilari-be",
+      "baslik": "Survivor 2027 ne zaman başlıyor? Kırmızı ve Mavi takım yarışmacıları belli oldu!",
+      "tarih": "2026-12-26T19:34:39+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "pezeskiyan-i-ran-ve-azerbaycan-iliskilere-zarar-verilmesine-izin-verme",
+      "baslik": "Pezeşkiyan: İran ve Azerbaycan, ilişkilere zarar verilmesine izin vermeyecek",
+      "tarih": "2026-12-26T19:10:07+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "almanya-nin-dusseldorf-havalimani-nda-bagaj-sistemi-arizalandi-cok-say",
+      "baslik": "Almanya'nın Düsseldorf Havalimanı'nda bagaj sistemi arızalandı: Çok sayıda uçuş aksadı",
+      "tarih": "2026-12-26T15:14:04+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "polonya-rusya-nin-kesif-ucagini-onledigini-duyurdu",
+      "baslik": "Polonya, Rusya'nın keşif uçağını önlediğini duyurdu!",
+      "tarih": "2026-12-26T15:06:23+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "husilerden-riyad-a-fuze-saldirisi-olu-ve-yaralilar-var",
+      "baslik": "Husilerden Riyad'a füze saldırısı: Ölü ve yaralılar var!",
+      "tarih": "2026-12-26T14:49:15+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "goztepe-isonem-ahmet-kandemir-ile-anlasti",
       "baslik": "Göztepe ISONEM, Ahmet Kandemir ile anlaştı!",
@@ -1740,66 +1800,6 @@
       "slug": "g20-zirvesi-ne-damga-vurmustu-bakan-bayraktar-trump-ile-gorusmesinin-p",
       "baslik": "G20 Zirvesi'ne damga vurmuştu: Bakan Bayraktar, Trump ile görüşmesinin perde arkasını anlattı!",
       "tarih": "2026-12-24T23:19:02+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yeni-arastirma-anne-karni-zifiri-karanlik-degil",
-      "baslik": "Yeni araştırma: Anne karnı zifiri karanlık değil!",
-      "tarih": "2026-12-23T15:47:01+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "belcika-nin-en-buyuk-telekomunikasyon-sirketine-siber-saldiri",
-      "baslik": "Belçika’nın en büyük telekomünikasyon şirketine siber saldırı!",
-      "tarih": "2026-12-24T20:16:52+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "belcika-10-f-16-nin-ukrayna-ya-devrine-yonelik-anlasmayi-imzaladi",
-      "baslik": "Belçika, 10 F-16’nın Ukrayna’ya devrine yönelik anlaşmayı imzaladı!",
-      "tarih": "2026-12-24T16:48:29+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz",
-      "baslik": "İran: Egemenliğimize yönelik her türlü saldırıya karşılık vereceğiz",
-      "tarih": "2026-12-24T16:03:49+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "abd-kuba-ya-askeri-guc-mu-kullanacak-wsj-den-dikkat-ceken-iddia",
-      "baslik": "ABD, Küba'ya 'askeri güç' mü kullanacak? WSJ'den dikkat çeken iddia",
-      "tarih": "2026-12-24T08:29:40+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "abd-baskani-trump-tan-i-ran-a-yeni-tehdit-yolun-sonuna-geldiler",
-      "baslik": "ABD Başkanı Trump’tan İran’a yeni tehdit: Yolun sonuna geldiler!",
-      "tarih": "2026-12-24T07:44:35+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "bolivya-da-sel-felaketi-madenciler-yer-altinda-mahsur-kaldi-6-olu",
-      "baslik": "Bolivya'da sel felaketi: Madenciler yer altında mahsur kaldı! 6 ölü",
-      "tarih": "2026-12-24T07:42:08+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "trump-en-buyuk-sorunumuz-cin-degil-fed",
-      "baslik": "Trump: En büyük sorunumuz Çin değil, Fed",
-      "tarih": "2026-12-24T07:39:34+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "abd-deki-muzayededen-7-eser-kurtarildi",
-      "baslik": "ABD’deki müzayededen 7 eser kurtarıldı",
-      "tarih": "2026-12-23T19:20:42+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "resmi-gazete-de-yayimlandi-baskan-erdogan-in-imzasiyla-96-yeni-kaymaka",
-      "baslik": "Resmi Gazete'de yayımlandı: Başkan Erdoğan'ın imzasıyla 96 yeni kaymakam atandı!",
-      "tarih": "2026-12-24T21:24:23+00:00",
       "kategori": "Gündem"
     }
   ]
