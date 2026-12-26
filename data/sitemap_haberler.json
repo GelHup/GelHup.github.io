@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-26T21:23:05.348949+00:00",
+  "guncelleme": "2026-12-26T23:20:53.417580+00:00",
   "toplam": 634,
   "haberler": [
+    {
+      "slug": "manchester-city-newcastle-deplasmaninda-galip",
+      "baslik": "Manchester City, Newcastle deplasmanında galip!",
+      "tarih": "2026-12-26T21:59:57+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "samsun-da-husumetliler-arasinda-silahli-kavga-1-olu-4-yarali",
+      "baslik": "Samsun'da husumetliler arasında silahlı kavga: 1 ölü, 4 yaralı",
+      "tarih": "2026-12-26T22:41:40+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "pendik-te-dogalgaz-patlamasi-yaralilar-var",
+      "baslik": "Pendik'te doğalgaz patlaması: Yaralılar var",
+      "tarih": "2026-12-26T21:46:52+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "masterchef-te-ilk-finalist-belli-oldu-26-aralik-cumartesi-masterchef-t",
+      "baslik": "MasterChef'te ilk finalist belli oldu! 26 Aralık Cumartesi MasterChef Türkiye'de kim kazandı?",
+      "tarih": "2026-12-26T21:24:40+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "katil-i-srail-rejimi-iceriden-cokuyor-tel-aviv-sokaklari-savas-alanina",
+      "baslik": "Katil İsrail rejimi içeriden çöküyor! Tel Aviv sokakları savaş alanına döndü",
+      "tarih": "2026-12-26T21:40:09+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "turkiye-husilerin-suudi-arabistan-a-yonelik-saldirisini-kinadi",
+      "baslik": "Türkiye, Husilerin Suudi Arabistan’a yönelik saldırısını kınadı",
+      "tarih": "2026-12-26T22:18:25+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "abd-nin-kuba-harekati-basliyor-mu-florida-da-hava-hareketliligi-dikkat",
+      "baslik": "ABD'nin 'Küba harekatı' başlıyor mu? Florida'da hava hareketliliği: Dikkat çeken 10 saat",
+      "tarih": "2026-12-26T19:40:05+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "samsun-vezirkopru-de-kanli-catisma-olu-ve-yaralilar-var",
+      "baslik": "Samsun Vezirköprü'de kanlı çatışma: Ölü ve yaralılar var",
+      "tarih": "2026-12-26T23:04:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "cumhurbaskani-erdogan-dan-turkan-bebek-paylasimi",
+      "baslik": "Cumhurbaşkanı Erdoğan'dan 'Türkan bebek' paylaşımı",
+      "tarih": "2026-12-26T20:13:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-stanbul-da-korku-dolu-anlar-1-yasindaki-bebek-denize-dustu",
+      "baslik": "İstanbul'da korku dolu anlar! 1 yaşındaki bebek denize düştü",
+      "tarih": "2026-12-26T20:13:16+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "hull-city-liverpool-ile-puanlari-paylasti",
       "baslik": "Hull City, Liverpool ile puanları paylaştı!",
@@ -1647,12 +1707,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "yapay-zek-ajanlari-kendi-dijital-aglarini-kuruyor",
-      "baslik": "Yapay zekâ ajanları kendi dijital ağlarını kuruyor",
-      "tarih": "2026-12-24T19:55:46+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "firtina-ya-kupa-morali",
       "baslik": "Fırtına’ya kupa morali",
       "tarih": "2026-12-24T22:14:36+00:00",
@@ -1707,12 +1761,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "bulgaristan-da-tutuklanmisti-turk-vatandasi-ozgurlugune-kavustu",
-      "baslik": "Bulgaristan'da tutuklanmıştı! Türk vatandaşı özgürlüğüne kavuştu",
-      "tarih": "2026-12-24T19:23:23+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "asgari-ucret-kararina-iliskin-teblig-resmi-gazete-de",
       "baslik": "Asgari ücret kararına ilişkin tebliğ Resmi Gazete'de",
       "tarih": "2026-12-25T01:09:17+00:00",
@@ -1737,12 +1785,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "bakan-ciftci-den-kaan-mesaji-turkiye-yuzyili-nin-kanatlarini-guclendir",
-      "baslik": "Bakan Çiftçi'den KAAN mesajı! ‘Türkiye Yüzyılı'nın kanatlarını güçlendiriyor’",
-      "tarih": "2026-12-24T20:10:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bakan-kacir-dan-kaan-paylasimi-turk-tarihine-altin-harflerle-yazilacak",
       "baslik": "Bakan Kacır'dan KAAN paylaşımı: Türk tarihine altın harflerle yazılacak",
       "tarih": "2026-12-24T20:57:49+00:00",
@@ -1755,52 +1797,10 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "van-da-deprem-seferberligi-bakan-ciftci-duyurdu-230-yasam-konteyneri-g",
-      "baslik": "Van'da deprem seferberliği! Bakan Çiftçi duyurdu: 230 yaşam konteyneri gönderildi",
-      "tarih": "2026-12-24T20:31:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "turkiye-otomotivde-yeni-doneme-hazirlaniyor-2027-hedefleri-masaya-yati",
       "baslik": "Türkiye otomotivde yeni döneme hazırlanıyor! 2027 hedefleri masaya yatırıldı",
       "tarih": "2026-12-24T18:30:00+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "sultanbeyli-de-4-katli-binada-yangin-kafe-kule-dondu",
-      "baslik": "Sultanbeyli'de 4 katlı binada yangın: Kafe küle döndü!",
-      "tarih": "2026-12-25T00:20:31+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "abd-baskani-trump-tan-kuba-aciklamasi-ne-olacagini-yakinda-gorecegiz",
-      "baslik": "ABD Başkanı Trump'tan Küba açıklaması: Ne olacağını yakında göreceğiz",
-      "tarih": "2026-12-25T00:06:36+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "sifir-atik-sergisinde-tarihi-motifler",
-      "baslik": "Sıfır atık sergisinde tarihi motifler",
-      "tarih": "2026-12-23T19:08:57+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "trump-tan-kuba-aciklamasi-i-lerleyen-zamanda-ne-olacagini-gorecegiz",
-      "baslik": "Trump'tan Küba açıklaması: İlerleyen zamanda ne olacağını göreceğiz",
-      "tarih": "2026-12-25T00:26:46+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "eren-bulbul-ve-annesine-yonelik-hakaret-icerikli-paylasim-yapan-suphel",
-      "baslik": "Eren Bülbül ve annesine yönelik hakaret içerikli paylaşım yapan şüpheli yakalandı",
-      "tarih": "2026-12-24T22:50:41+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "g20-zirvesi-ne-damga-vurmustu-bakan-bayraktar-trump-ile-gorusmesinin-p",
-      "baslik": "G20 Zirvesi'ne damga vurmuştu: Bakan Bayraktar, Trump ile görüşmesinin perde arkasını anlattı!",
-      "tarih": "2026-12-24T23:19:02+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
