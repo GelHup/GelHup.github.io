@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-26T18:26:22.124946+00:00",
+  "guncelleme": "2026-12-26T19:27:55.554663+00:00",
   "toplam": 634,
   "haberler": [
+    {
+      "slug": "goztepe-isonem-ahmet-kandemir-ile-anlasti",
+      "baslik": "Göztepe ISONEM, Ahmet Kandemir ile anlaştı!",
+      "tarih": "2026-12-26T18:42:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "afyonkarahisar-da-4-kisi-dagda-mahsur-kaldi-2-si-kurtarildi-calismalar",
+      "baslik": "Afyonkarahisar'da 4 kişi dağda mahsur kaldı! 2'si kurtarıldı, çalışmalar sürüyor",
+      "tarih": "2026-12-26T19:16:04+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sayisal-loto-sonuclari-aciklandi-milli-piyango-ile-26-aralik-cilgin-sa",
+      "baslik": "Sayısal Loto sonuçları açıklandı! Milli Piyango ile 26 Aralık Çılgın Sayısal Loto sonuçları sorgulama",
+      "tarih": "2026-12-26T18:42:09+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "2027-ramazan-imsakiyesi-erisime-acildi",
+      "baslik": "2027 Ramazan imsakiyesi erişime açıldı",
+      "tarih": "2026-12-26T18:41:05+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bolu-da-atv-ucuruma-yuvarlandi-mhp-myk-yedek-uyesi-mesut-gonul-hayatin",
+      "baslik": "Bolu'da ATV uçuruma yuvarlandı: MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti",
+      "tarih": "2026-12-26T17:14:17+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "pezeskiyan-i-ran-ve-azerbaycan-iliskilerimize-zarar-verilmesine-izin-v",
+      "baslik": "Pezeşkiyan: İran ve Azerbaycan, ilişkilerimize zarar verilmesine izin vermeyecek",
+      "tarih": "2026-12-26T19:10:07+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-ran-dan-irak-taki-gelismelere-iliskin-taraflara-itidalli-davranma-ca",
+      "baslik": "İran’dan Irak’taki gelişmelere ilişkin taraflara \"itidalli davranma\" çağrısı",
+      "tarih": "2026-12-26T19:02:09+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-ran-destekli-husiler-riyad-a-hava-saldirisi-duzenledi-2-kisi-hayatin",
+      "baslik": "İran destekli Husiler, Riyad'a hava saldırısı düzenledi: 2 kişi hayatını kaybetti, 24 yaralı",
+      "tarih": "2026-12-26T16:56:52+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "irak-ta-petrol-rafinerisi-yakininda-yangin-bolgeye-cok-sayida-ekip-sev",
+      "baslik": "Irak'ta petrol rafinerisi yakınında yangın! Bölgeye çok sayıda ekip sevk edildi",
+      "tarih": "2026-12-26T16:45:54+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "arap-koalisyonu-ndan-husilere-karsi-saldiri-4-gemi-hedef-alindi",
+      "baslik": "Arap Koalisyonu'ndan Husilere karşı saldırı: 4 gemi hedef alındı",
+      "tarih": "2026-12-26T15:16:17+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "baskan-erdogan-i-zmir-de-taksi-esnafi-ile-sohbet-etti",
       "baslik": "Başkan Erdoğan İzmir'de taksi esnafı ile sohbet etti",
@@ -1740,66 +1800,6 @@
       "slug": "resmi-gazete-de-yayimlandi-baskan-erdogan-in-imzasiyla-96-yeni-kaymaka",
       "baslik": "Resmi Gazete'de yayımlandı: Başkan Erdoğan'ın imzasıyla 96 yeni kaymakam atandı!",
       "tarih": "2026-12-24T21:24:23+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-kinci-el-otomobil-satisinda-yeni-donem-6-ay-6-bin-kilometre-uygulama",
-      "baslik": "İkinci el otomobil satışında yeni dönem:6 ay-6 bin kilometre uygulamasında değişiklik!",
-      "tarih": "2026-12-24T21:36:11+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "hatay-da-otomobil-takla-atti-surucu-yaralandi",
-      "baslik": "Hatay’da otomobil takla attı: Sürücü yaralandı!",
-      "tarih": "2026-12-24T21:57:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sehit-eren-bulbul-ve-annesine-hakaret-paylasimina-gozalti",
-      "baslik": "Şehit Eren Bülbül ve annesine hakaret paylaşımına gözaltı",
-      "tarih": "2026-12-24T21:50:09+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "dunya-siralamasinda-turkiye-den-10-universite-zirvedeki-isim-dikkat-ce",
-      "baslik": "Dünya sıralamasında Türkiye'den 10 üniversite! Zirvedeki isim dikkat çekti",
-      "tarih": "2026-12-24T20:24:47+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "msb-den-kaan-paylasimi-tarihi-bir-donum-noktasidir",
-      "baslik": "MSB'den KAAN paylaşımı: Tarihi bir dönüm noktasıdır",
-      "tarih": "2026-12-24T19:29:59+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "malatya-da-feto-pdy-operasyonu-3-kisi-yakalandi",
-      "baslik": "Malatya’da FETÖ/PDY operasyonu: 3 kişi yakalandı!",
-      "tarih": "2026-12-24T18:44:05+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sosyal-medyada-mustehcen-icerikli-paylasimlar-yapan-zelal-yakalandi",
-      "baslik": "Sosyal medyada müstehcen içerikli paylaşımlar yapan “Zelal” yakalandı",
-      "tarih": "2026-12-24T18:15:47+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-memisoglu-turkiye-saglik-vadisi-nin-kuruldugunu-duyurdu",
-      "baslik": "Bakan Memişoğlu \"Türkiye Sağlık Vadisi'nin\" kurulduğunu duyurdu!",
-      "tarih": "2026-12-24T07:42:16+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "9-saatten-fazla-uyuyanlar-dikkat",
-      "baslik": "9 saatten fazla uyuyanlar dikkat!",
-      "tarih": "2026-12-23T15:49:37+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "i-letisim-baskani-duran-dan-pakistan-daki-teror-saldirisina-kinama",
-      "baslik": "İletişim Başkanı Duran’dan Pakistan’daki terör saldırısına kınama",
-      "tarih": "2026-12-24T21:15:33+00:00",
       "kategori": "Gündem"
     }
   ]
