@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-26T13:36:35.608496+00:00",
+  "guncelleme": "2026-12-26T15:23:15.414293+00:00",
   "toplam": 634,
   "haberler": [
+    {
+      "slug": "son-daki-ka-baskan-erdogan-i-zmir-de-is-dunyasina-seslendi-2027-de-ruz",
+      "baslik": "SON DAKİKA | Başkan Erdoğan İzmir'de iş dünyasına seslendi: 2027'de rüzgar arkamızdan esecek",
+      "tarih": "2026-12-26T14:33:55+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bilal-erdogan-dan-gazze-mesaji-filistin-davasina-milletce-sahip-cikmal",
+      "baslik": "Bilal Erdoğan'dan Gazze mesajı: Filistin davasına milletçe sahip çıkmalıyız",
+      "tarih": "2026-12-26T13:46:25+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bayraktar-akinci-dan-tarihi-atis-bakan-kacir-dan-tebrik-mesaji",
+      "baslik": "Bayraktar AKINCI'dan tarihi atış! Bakan Kacır'dan tebrik mesajı",
+      "tarih": "2026-12-26T13:49:48+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "aston-villa-leeds-united-a-takilmadi",
+      "baslik": "Aston Villa, Leeds United’a takılmadı!",
+      "tarih": "2026-12-26T14:42:29+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-mct-technic-turk-telekom-u-i-stanbul-da-devirdi",
+      "baslik": "Galatasaray MCT Technic, Türk Telekom'u İstanbul'da devirdi!",
+      "tarih": "2026-12-26T14:54:52+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sivasspor-da-devre-arasi-kampi-start-aldi",
+      "baslik": "Sivasspor'da devre arası kampı start aldı!",
+      "tarih": "2026-12-26T14:39:26+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "efeler-ligi-nde-ilk-yarinin-lideri-ziraat-bankkart",
+      "baslik": "Efeler Ligi'nde ilk yarının lideri Ziraat Bankkart!",
+      "tarih": "2026-12-26T14:01:03+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "zehra-gunes-yilin-en-iyi-10-kadin-voleybolcusu-arasinda",
+      "baslik": "Zehra Güneş yılın en iyi 10 kadın voleybolcusu arasında!",
+      "tarih": "2026-12-26T13:57:48+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "halkbank-gebze-belediyespor-deplasmaninda-galip",
+      "baslik": "Halkbank, Gebze Belediyespor deplasmanında galip!",
+      "tarih": "2026-12-26T14:04:25+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "antalya-da-celik-kapi-deposunda-yangin-i-sciler-malzemeleri-kurtarmak-",
+      "baslik": "Antalya'da çelik kapı deposunda yangın: İşçiler malzemeleri kurtarmak için zamanla yarıştı",
+      "tarih": "2026-12-26T15:19:15+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "son-daki-ka-kemal-kilicdaroglu-ndan-ozgur-ozel-e-arinma-mesaji-i-radey",
       "baslik": "SON DAKİKA… Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek!",
@@ -1695,18 +1755,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "yeniden-refah-partisi-nde-istifa-depremi-suat-kilic-gorevinden-ve-part",
-      "baslik": "Yeniden Refah Partisi'nde istifa depremi! Suat Kılıç görevinden ve parti üyeliğinden ayrıldığını duyurdu",
-      "tarih": "2026-12-24T18:22:47+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "disisleri-nden-pakistan-daki-teror-saldirisina-kinama",
-      "baslik": "Dışişleri’nden Pakistan’daki terör saldırısına kınama!",
-      "tarih": "2026-12-24T17:59:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "son-daki-ka-i-hazine-maliye-bakani-simsek-ten-emekli-zammi-aciklamasi-",
       "baslik": "SON DAKİKA I Hazine Maliye Bakanı Şimşek’ten emekli zammı açıklaması: “En önemli kriter prim gün sayısı”",
       "tarih": "2026-12-24T19:10:22+00:00",
@@ -1752,54 +1800,6 @@
       "slug": "gaziantep-fk-de-olaganustu-genel-kurul-karari",
       "baslik": "Gaziantep FK'de olağanüstü genel kurul kararı",
       "tarih": "2026-12-24T17:04:59+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mac-ozeti-i-zle-corum-fk-goztepe-yi-uzatmada-eledi",
-      "baslik": "Maç Özeti İzle | Çorum FK, Göztepe’yi uzatmada eledi!",
-      "tarih": "2026-12-24T16:42:29+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-da-ayrilik-anlasma-tamam",
-      "baslik": "Trabzonspor'da ayrılık! Anlaşma tamam...",
-      "tarih": "2026-12-24T16:18:06+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sivasspor-da-olaganustu-genel-kurul-ertelendi",
-      "baslik": "Sivasspor'da olağanüstü genel kurul ertelendi!",
-      "tarih": "2026-12-24T14:07:59+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sariyer-de-efecan-karaca-ile-yollar-ayrildi",
-      "baslik": "Sarıyer'de Efecan Karaca ile yollar ayrıldı!",
-      "tarih": "2026-12-24T14:06:14+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzon-un-besikduzu-ilcesinde-kavsakta-kaza-4-yarali",
-      "baslik": "Trabzon'un Beşikdüzü ilçesinde kavşakta kaza: 4 yaralı",
-      "tarih": "2026-12-24T16:58:06+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "hopa-da-park-halindeki-otobus-alev-alev-yandi",
-      "baslik": "Hopa’da park halindeki otobüs alev alev yandı",
-      "tarih": "2026-12-24T16:52:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "canli-i-zle-trabzonspor-sebat-spor-ziraat-turkiye-kupasi-maci-i-lk-11-",
-      "baslik": "CANLI İZLE | Trabzonspor - Sebat Spor Ziraat Türkiye Kupası maçı! İlk 11'ler belli oldu",
-      "tarih": "2026-12-24T14:47:17+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kayserispor-da-atila-gerin-ile-yollar-ayrildi",
-      "baslik": "Kayserispor'da Atila Gerin ile yollar ayrıldı!",
-      "tarih": "2026-12-24T14:14:48+00:00",
       "kategori": "Spor"
     }
   ]
