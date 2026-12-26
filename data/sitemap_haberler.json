@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-26T03:33:33.342873+00:00",
+  "guncelleme": "2026-12-26T04:36:07.050700+00:00",
   "toplam": 632,
   "haberler": [
+    {
+      "slug": "sener-koltuk-barbaros-demirbas-gokhan-bayramoglu",
+      "baslik": "Şener Koltuk, Barbaros Demirbaş, Gökhan Bayramoğlu...",
+      "tarih": "2026-12-25T21:38:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-yuzyili-ni-medeniyet-mirasimiz-uzerinde-insa-ediyoruz",
+      "baslik": "Türkiye Yüzyılı’nı medeniyet mirasımız üzerinde inşa ediyoruz",
+      "tarih": "2026-12-25T21:35:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "200-kaan-gok-vatanda-gucumuz-olacak",
+      "baslik": "200 KAAN Gök Vatanda gücümüz olacak",
+      "tarih": "2026-12-25T21:32:24+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "milli-guvenligin-neferleri-goreve-hazir",
+      "baslik": "Milli güvenliğin neferleri göreve hazır",
+      "tarih": "2026-12-25T21:23:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "duran-dan-kritik-s-400-ve-f-35-aciklamasi",
+      "baslik": "Duran’dan kritik S-400 ve F-35 açıklaması",
+      "tarih": "2026-12-25T21:15:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "zombiler-uyandi",
+      "baslik": "Zombiler uyandı",
+      "tarih": "2026-12-25T21:12:02+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "trump-plani-uygulanmali",
+      "baslik": "Trump planı uygulanmalı",
+      "tarih": "2026-12-25T20:00:39+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yumurtada-fiyat-tartismasi",
+      "baslik": "Yumurtada fiyat tartışması",
+      "tarih": "2026-12-25T19:11:56+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fahis-aidata-itiraz-edin",
+      "baslik": "Fahiş aidata itiraz edin!",
+      "tarih": "2026-12-25T19:09:26+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "i-kinci-el-satisinda-6-bin-km-sarti-kalkti",
+      "baslik": "İkinci el satışında 6 bin km şartı kalktı",
+      "tarih": "2026-12-25T19:05:18+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "seslere-uyanan-ev-sahibi-hirsizla-burun-buruna-geldi",
       "baslik": "Seslere uyanan ev sahibi hırsızla burun buruna geldi",
@@ -1011,12 +1071,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "ak-parti-den-kilicdaroglu-nun-tehdit-sozlerine-sert-tepki-sahte-siyase",
-      "baslik": "AK Parti'den Kılıçdaroğlu'nun \"tehdit\" sözlerine sert tepki: Sahte siyaset yapıyorlar",
-      "tarih": "2026-12-24T14:33:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "asgari-ucret-kararina-iliskin-teblig-resmi-gazete-de",
       "baslik": "Asgari ücret kararına ilişkin tebliğ Resmi Gazete'de",
       "tarih": "2026-12-25T01:09:17+00:00",
@@ -1431,36 +1485,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "bakan-memisoglu-turkiye-yi-bir-numara-yapacagiz",
-      "baslik": "Bakan Memişoğlu: “Türkiye’yi bir numara yapacağız”",
-      "tarih": "2026-12-24T14:59:29+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ak-parti-sozcusu-omer-celik-kilicdaroglu-nun-il-ve-ilce-baskanlarimiza",
-      "baslik": "AK Parti Sözcüsü Ömer Çelik: Kılıçdaroğlu'nun il ve ilçe başkanlarımıza iftira atması kabul edilemez",
-      "tarih": "2026-12-24T14:35:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-fidan-ukrayna-dis-i-stihbarat-servisi-baskani-ile-gorustu",
-      "baslik": "Bakan Fidan, Ukrayna Dış İstihbarat Servisi Başkanı ile görüştü!",
-      "tarih": "2026-12-24T14:34:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-cisleri-bakani-ciftci-aym-baskani-i-nce-yi-ziyaret-etti",
-      "baslik": "İçişleri Bakanı Çiftçi, AYM Başkanı İnce'yi ziyaret etti",
-      "tarih": "2026-12-24T13:59:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-fidan-irak-basbakan-yardimcisi-muhsin-mendelavi-ile-gorustu",
-      "baslik": "Bakan Fidan, Irak Başbakan Yardımcısı Muhsin Mendelavi ile görüştü!",
-      "tarih": "2026-12-24T13:53:28+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "canli-i-zle-trabzonspor-sebat-spor-ziraat-turkiye-kupasi-maci-i-lk-11-",
       "baslik": "CANLI İZLE | Trabzonspor - Sebat Spor Ziraat Türkiye Kupası maçı! İlk 11'ler belli oldu",
       "tarih": "2026-12-24T14:47:17+00:00",
@@ -1477,12 +1501,6 @@
       "baslik": "A Haber Canlı İzle | Türkiye Kupası’nda Beşiktaş – Eskişehirspor maçı!",
       "tarih": "2026-12-24T14:11:32+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "ak-parti-genel-sekreteri-i-nan-dan-ozgur-ozel-e-urla-cagrisi-feto-penc",
-      "baslik": "AK Parti Genel Sekreteri İnan'dan Özgür Özel'e 'Urla' çağrısı: FETÖ penceresinden bakıyor",
-      "tarih": "2026-12-24T13:21:52+00:00",
-      "kategori": "Gündem"
     },
     {
       "slug": "akkuyu-ngs-de-tarihi-adim-fiziksel-baslatmaya-geciliyor",
@@ -1782,24 +1800,6 @@
       "slug": "maduro-nun-oglundan-venezuela-yonetimine-tepki",
       "baslik": "Maduro'nun oğlundan Venezuela yönetimine tepki",
       "tarih": "2026-12-24T01:47:23+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi",
-      "baslik": "ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı",
-      "tarih": "2026-12-24T00:02:43+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "abd-ve-cin-busan-mutabakatini-uzatma-karari-aldi",
-      "baslik": "ABD ve Çin, Busan mutabakatını uzatma kararı aldı",
-      "tarih": "2026-12-23T23:49:29+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "i-ranli-ekonomist-savasin-bilancosunu-acikladi-petrol-gelirlerinde-dud",
-      "baslik": "İranlı ekonomist savaşın bilançosunu açıkladı: Petrol gelirlerinde dudak uçuklatan kayıp!",
-      "tarih": "2026-12-23T17:22:10+00:00",
       "kategori": "Dünya"
     }
   ]
