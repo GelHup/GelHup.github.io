@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-27T13:39:02.987703+00:00",
-  "toplam": 636,
+  "guncelleme": "2026-12-27T15:23:36.624945+00:00",
+  "toplam": 638,
   "haberler": [
+    {
+      "slug": "bakan-kurum-toki-nin-tuzla-da-insa-ettigi-sosyal-konutlari-paylasti",
+      "baslik": "Bakan Kurum, TOKİ'nin Tuzla'da inşa ettiği sosyal konutları paylaştı",
+      "tarih": "2026-12-27T13:43:17+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tofas-karsiyaka-deplasmaninda-kazandi",
+      "baslik": "Tofaş, Karşıyaka deplasmanında kazandı!",
+      "tarih": "2026-12-27T14:59:12+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "baskan-erdogan-mehmet-akif-ersoy-u-andi",
+      "baslik": "Başkan Erdoğan, Mehmet Akif Ersoy’u andı!",
+      "tarih": "2026-12-27T15:11:50+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mugla-da-feci-kaza-i-scilere-carpti-1-olu-2-yarali",
+      "baslik": "Muğla’da feci kaza: İşçilere çarptı! 1 ölü, 2 yaralı!",
+      "tarih": "2026-12-27T15:06:37+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "tarim-iscileri-selde-mahsur-kaldi-i-mdatlarina-ekipler-yetisti",
+      "baslik": "Tarım işçileri selde mahsur kaldı: İmdatlarına ekipler yetişti!",
+      "tarih": "2026-12-27T14:52:53+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "genc-kizin-evine-pencereden-girdi-uvey-babasini-bicakladi-o-supheli-tu",
+      "baslik": "Genç kızın evine pencereden girdi! Üvey babasını bıçakladı: O şüpheli tutuklandı!",
+      "tarih": "2026-12-27T13:55:45+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "uzmanlardan-depresyonu-hafifletecek-egzersizler",
+      "baslik": "Uzmanlardan depresyonu hafifletecek egzersizler",
+      "tarih": "2026-12-26T20:29:42+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "hafiza-kaybini-bagirsak-bakterisi-cozebilir",
+      "baslik": "Hafıza kaybını bağırsak bakterisi çözebilir",
+      "tarih": "2026-12-26T20:28:44+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "putin-den-baskan-trump-a-guveniyorum-yorumu",
+      "baslik": "Putin’den “Başkan Trump’a güveniyorum” yorumu!",
+      "tarih": "2026-12-27T14:38:44+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "kuba-lideri-diaz-canel-den-abd-nin-olasi-mudahalesine-iliskin-aciklama",
+      "baslik": "Küba lideri Diaz-Canel'den ABD'nin olası müdahalesine ilişkin açıklama: Tehditlerin farkındayız",
+      "tarih": "2026-12-27T10:44:47+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "i-ran-dan-nukleer-mesaji-calismalar-eskisinden-daha-guclu-devam-edecek",
       "baslik": "İran'dan 'nükleer' mesajı: Çalışmalar eskisinden daha güçlü devam edecek",
@@ -1741,66 +1801,6 @@
       "baslik": "Yunanistan'da kabus büyüyor! 1 haftada grip nedeniyle 33 kişi hayatını kaybetti",
       "tarih": "2026-12-25T08:54:15+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "cair-den-lonsdale-e-kinama-i-slam-karsiti-aciklamalarda-bulunmustu",
-      "baslik": "CAIR'den Lonsdale'e kınama: İslam karşıtı açıklamalarda bulunmuştu!",
-      "tarih": "2026-12-25T08:52:47+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "rusya-kirim-koprusu-yeniden-arac-trafigine-acildi",
-      "baslik": "Rusya: Kırım Köprüsü yeniden araç trafiğine açıldı",
-      "tarih": "2026-12-25T08:51:17+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "rusya-dan-ab-yaptirimlarina-karsilik-146-temsilciye-giris-yasagi",
-      "baslik": "Rusya'dan AB yaptırımlarına karşılık: 146 temsilciye giriş yasağı!",
-      "tarih": "2026-12-25T07:08:57+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ste-17-25-aralik-darbe-girisiminin-perde-arkasi-berat-albayrak-in-o-",
-      "baslik": "İşte 17-25 Aralık darbe girişiminin perde arkası! Berat Albayrak'ın o tarihi konuşması hala hafızalarda",
-      "tarih": "2026-12-25T14:54:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "arda-guler-aralik-ayi-en-iyi-11-ine-secildi",
-      "baslik": "Arda Güler, Aralık ayı en iyi 11’ine seçildi",
-      "tarih": "2026-12-25T12:40:03+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-genel-sekreteri-ugur-fora-bizde-transfer-hic-bitmiyor",
-      "baslik": "Beşiktaş Genel Sekreteri Uğur Fora: \"Bizde transfer hiç bitmiyor\"",
-      "tarih": "2026-12-25T12:57:52+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mehmet-burak-kutlug-guzel-ve-adil-mac-olsun-sonunda-da-insallah-galata",
-      "baslik": "Mehmet Burak Kutluğ: \"Güzel ve adil maç olsun, sonunda da inşallah Galatasaray kazansın\"",
-      "tarih": "2026-12-25T12:58:50+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "coken-bina-sorusturmasinda-1-kisi-tutuklandi-5-kisi-serbest",
-      "baslik": "Çöken bina soruşturmasında 1 kişi tutuklandı, 5 kişi serbest",
-      "tarih": "2026-12-25T15:06:02+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "tul-perdelerin-devri-bitiyor-pencerelerde-gozler-artik-o-modele-cevril",
-      "baslik": "Tül perdelerin devri bitiyor! Pencerelerde gözler artık o modele çevrildi",
-      "tarih": "2026-12-25T14:36:54+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "300-milyonluk-kripto-para-tuzagi-interpol-un-aradigi-orgut-lideri-i-st",
-      "baslik": "300 milyonluk kripto para tuzağı! Interpol'ün aradığı örgüt lideri İstanbul'da yakalandı: 5 şüpheli gözaltında!",
-      "tarih": "2026-12-25T13:54:30+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
