@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-27T15:23:36.624945+00:00",
+  "guncelleme": "2026-12-27T16:25:34.712172+00:00",
   "toplam": 638,
   "haberler": [
+    {
+      "slug": "chelsea-coventry-deplasmaninda-galip",
+      "baslik": "Chelsea, Coventry deplasmanında galip!",
+      "tarih": "2026-12-27T16:05:28+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fatih-te-ev-olarak-kullanilan-dukkan-alev-alev-yandi",
+      "baslik": "Fatih’te ev olarak kullanılan dükkan alev alev yandı",
+      "tarih": "2026-12-27T16:15:08+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ankara-da-zehir-tacirlerine-gecit-yok-31-kisi-tutuklandi",
+      "baslik": "Ankara’da zehir tacirlerine geçit yok! 31 kişi tutuklandı",
+      "tarih": "2026-12-27T16:14:11+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "antalya-da-insaat-alaninda-toprak-kaymasi-2-bina-tahliye-edildi",
+      "baslik": "Antalya’da inşaat alanında toprak kayması: 2 bina tahliye edildi!",
+      "tarih": "2026-12-27T15:45:21+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aksaray-da-kan-donduran-olay-havaya-ates-acti-duraktaki-oldurdu",
+      "baslik": "Aksaray’da kan donduran olay: Havaya ateş açtı, duraktaki öldürdü!",
+      "tarih": "2026-12-27T15:27:32+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sehir-magandasi-17-yasindaki-suhanmir-i-oldurdu",
+      "baslik": "Şehir magandası 17 yaşındaki Suhanmir'i öldürdü",
+      "tarih": "2026-12-27T15:08:22+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "fransiz-rapci-tiakola-nin-konseri-faciaya-donustu-en-az-10-kisi-hayati",
+      "baslik": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü! En az 10 kişi hayatını kaybetti! Çok sayıda yaralı var",
+      "tarih": "2026-12-27T05:52:13+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "karadeniz-e-ankara-muhru",
+      "baslik": "Karadeniz’e Ankara mührü",
+      "tarih": "2026-12-27T02:15:34+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "abd-kuba-hattinda-sular-isiniyor",
+      "baslik": "ABD-Küba hattında sular ısınıyor",
+      "tarih": "2026-12-27T02:13:41+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "irak-tan-tehditlere-net-mesaj-karsilik-verilecek",
+      "baslik": "Irak’tan tehditlere net mesaj: Karşılık verilecek",
+      "tarih": "2026-12-27T02:09:06+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "bakan-kurum-toki-nin-tuzla-da-insa-ettigi-sosyal-konutlari-paylasti",
       "baslik": "Bakan Kurum, TOKİ'nin Tuzla'da inşa ettiği sosyal konutları paylaştı",
@@ -1741,66 +1801,6 @@
       "baslik": "A101 aktüel 31 Aralık indirimleri! Bu hafta A101 kataloğunda: waffle makinesi, termal tayt, ayaklı ısıtıcı",
       "tarih": "2026-12-25T18:00:47+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "guvercinleri-uyusturucu-kuryesi-yapti-polis-sucustu-yakaladi",
-      "baslik": "Güvercinleri uyuşturucu kuryesi yaptı! Polis suçüstü yakaladı",
-      "tarih": "2026-12-25T17:55:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sehit-eren-bulbul-e-ve-ailesine-hakaret-eden-o-alcak-tutuklandi",
-      "baslik": "Şehit Eren Bülbül'e ve ailesine hakaret eden o alçak tutuklandı",
-      "tarih": "2026-12-25T17:26:10+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "elazig-daki-narkotik-operasyonlarinda-4-supheli-tutuklandi",
-      "baslik": "Elazığ’daki narkotik operasyonlarında 4 şüpheli tutuklandı",
-      "tarih": "2026-12-25T16:57:25+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "galatasaray-cagdas-faktoring-turkiye-kupasi-nda-finalde",
-      "baslik": "Galatasaray Çağdaş Faktoring Türkiye Kupası'nda finalde",
-      "tarih": "2026-12-25T16:05:07+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-stanbul-da-kacakcilik-operasyonu-12-supheli-tutuklandi",
-      "baslik": "İstanbul’da kaçakçılık operasyonu: 12 şüpheli tutuklandı",
-      "tarih": "2026-12-25T16:19:26+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-stanbul-da-etkili-olan-yagis-trafigi-felc-etti-yogunluk-yuzde-89-a-c",
-      "baslik": "İstanbul'da etkili olan yağış trafiği felç etti! Yoğunluk yüzde 89'a çıktı",
-      "tarih": "2026-12-25T15:55:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bagisikligi-celik-gibi-yapan-o-besinler-aciklandi-portakal-ve-mandalin",
-      "baslik": "Bağışıklığı çelik gibi yapan o besinler açıklandı! Portakal ve mandalinayı sollayan asıl C vitamini deposu...",
-      "tarih": "2026-12-25T08:34:49+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "zihinsel-olarak-aktif-olmak-demans-riskini-azaltiyor",
-      "baslik": "Zihinsel olarak aktif olmak demans riskini azaltıyor",
-      "tarih": "2026-12-24T16:58:57+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "kongo-demokratik-cumhuriyeti-nde-sel-felaketi-115-olu",
-      "baslik": "Kongo Demokratik Cumhuriyeti'nde sel felaketi! 115 ölü",
-      "tarih": "2026-12-25T12:35:53+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "yunanistan-da-kabus-buyuyor-1-haftada-grip-nedeniyle-33-kisi-hayatini-",
-      "baslik": "Yunanistan'da kabus büyüyor! 1 haftada grip nedeniyle 33 kişi hayatını kaybetti",
-      "tarih": "2026-12-25T08:54:15+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
