@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-26T23:20:53.417580+00:00",
+  "guncelleme": "2026-12-27T00:31:31.927542+00:00",
   "toplam": 634,
   "haberler": [
+    {
+      "slug": "diyarbakir-da-fabrikada-silahli-saldiri-fabrika-sahibi-yarali-kardesi-",
+      "baslik": "Diyarbakır'da fabrikada silahlı saldırı: Fabrika sahibi yaralı, kardeşi öldü",
+      "tarih": "2026-12-26T19:54:14+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-dan-som-seyir-fuzesi-sahi-n-in-hedefini-tam-isabetle-vurma",
+      "baslik": "Bakan Kacır'dan SOM seyir füzesi 'ŞAHİN'in hedefini tam isabetle vurmasına ilişkin paylaşım",
+      "tarih": "2026-12-26T13:41:28+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bi-lge-ile-ulusal-yapay-zek-modelleri-yarisacak",
+      "baslik": "‘BİLGE’ ile ulusal yapay zekâ modelleri yarışacak",
+      "tarih": "2026-12-26T04:01:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "borsalarin-yeni-yildizi-luks-oteller",
+      "baslik": "Borsaların yeni yıldızı lüks oteller",
+      "tarih": "2026-12-26T04:01:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yerli-yapay-zekaya-5-yilda-6-2-milyar-liralik-destek",
+      "baslik": "Yerli yapay zekaya 5 yılda 6.2 milyar liralık destek",
+      "tarih": "2026-12-26T04:01:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-den-husilere-tepki-riyad-a-yonelik-saldiriyi-en-guclu-sekilde-",
+      "baslik": "Türkiye'den Husilere tepki: Riyad'a yönelik saldırıyı en güçlü şekilde kınıyoruz",
+      "tarih": "2026-12-26T22:46:00+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-stanbul-pendik-te-dogal-gaz-patlamasi-yaralilar-var-o-anlar-kamerada",
+      "baslik": "İstanbul Pendik'te doğal gaz patlaması: Yaralılar var! O anlar kamerada",
+      "tarih": "2026-12-26T21:47:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-dan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-",
+      "baslik": "Başkan Erdoğan'dan Bulgaristan Türklerinin direnişinin sembolü 'Türkan bebek' paylaşımı: Hak ve özgürlük mücadelesinin simgesi oldu",
+      "tarih": "2026-12-26T21:26:21+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "karayipler-de-savas-canlari-trump-venezuela-nin-ardindan-rotasini-kuba",
+      "baslik": "Karayipler'de savaş çanları! Trump, Venezuela'nın ardından rotasını Küba'ya mı çevirdi?",
+      "tarih": "2026-12-26T19:55:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-in-i-zmir-cikarmasinin-perde-arkasi-a-haber-de-i-zmir-k",
+      "baslik": "Başkan Erdoğan'ın İzmir çıkarmasının perde arkası A Haber'de! \"İzmir kazandı, İzmirliler kazandı\"",
+      "tarih": "2026-12-26T18:20:15+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "manchester-city-newcastle-deplasmaninda-galip",
       "baslik": "Manchester City, Newcastle deplasmanında galip!",
@@ -1683,30 +1743,6 @@
       "kategori": "Spor"
     },
     {
-      "slug": "s-400-lerin-endonezya-ya-sevkiyati-basladi",
-      "baslik": "S-400'lerin Endonezya'ya sevkiyatı başladı",
-      "tarih": "2026-12-24T22:28:46+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kaan-in-ilk-prototipi-goklerle-bulustu-turkiye-yuzyili-kaan-la-yuksele",
-      "baslik": "Kaan'ın ilk prototipi göklerle buluştu: Türkiye Yüzyılı Kaan'la yükselecek",
-      "tarih": "2026-12-24T21:12:27+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kalkinma-yolu-nda-tarihi-imzalar-atildi",
-      "baslik": "Kalkınma Yolu’nda tarihi imzalar atıldı",
-      "tarih": "2026-12-24T20:58:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "20-dogal-varlik-icin-pilot-proje",
-      "baslik": "20 doğal varlık için pilot proje",
-      "tarih": "2026-12-24T20:43:53+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "firtina-ya-kupa-morali",
       "baslik": "Fırtına’ya kupa morali",
       "tarih": "2026-12-24T22:14:36+00:00",
@@ -1765,42 +1801,6 @@
       "baslik": "Asgari ücret kararına ilişkin tebliğ Resmi Gazete'de",
       "tarih": "2026-12-25T01:09:17+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "sultanbeyli-de-4-katli-binada-yangin-ekiplerin-mudahalesiyle-sonduruld",
-      "baslik": "Sultanbeyli’de 4 katlı binada yangın! Ekiplerin müdahalesiyle söndürüldü",
-      "tarih": "2026-12-25T01:15:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "atama-kararlari-resmi-gazete-de-afad-da-3-isim-gorevden-alindi",
-      "baslik": "Atama kararları Resmi Gazete'de! AFAD'da 3 isim görevden alındı",
-      "tarih": "2026-12-24T23:00:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-dakika-s-400-ler-endonezya-ya-naklediliyor",
-      "baslik": "Son dakika... S-400'ler Endonezya'ya naklediliyor",
-      "tarih": "2026-12-24T21:18:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kacir-dan-kaan-paylasimi-turk-tarihine-altin-harflerle-yazilacak",
-      "baslik": "Bakan Kacır'dan KAAN paylaşımı: Türk tarihine altın harflerle yazılacak",
-      "tarih": "2026-12-24T20:57:49+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-guler-den-terorsuz-turkiye-mesaji-ekonomiye-nefes-aldiracak",
-      "baslik": "Bakan Güler’den Terörsüz Türkiye mesajı: Ekonomiye nefes aldıracak!",
-      "tarih": "2026-12-24T21:14:03+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-otomotivde-yeni-doneme-hazirlaniyor-2027-hedefleri-masaya-yati",
-      "baslik": "Türkiye otomotivde yeni döneme hazırlanıyor! 2027 hedefleri masaya yatırıldı",
-      "tarih": "2026-12-24T18:30:00+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
