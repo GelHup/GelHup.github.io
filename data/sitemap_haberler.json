@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-27T19:28:48.749652+00:00",
+  "guncelleme": "2026-12-27T21:23:48.633719+00:00",
   "toplam": 640,
   "haberler": [
+    {
+      "slug": "t-c-ti-re-sulh-hukuk-mahkemesi-nden",
+      "baslik": "T.C. TİRE SULH HUKUK MAHKEMESİNDEN",
+      "tarih": "2026-12-27T21:00:35+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-eski-sehi-r-8-ai-le-mahkemesi-nden",
+      "baslik": "T.C. ESKİŞEHİR 8. AİLE MAHKEMESİNDEN",
+      "tarih": "2026-12-27T21:00:29+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "alapli-sulh-hukuk-mahkemesi-nden",
+      "baslik": "ALAPLI SULH HUKUK MAHKEMESİ'NDEN",
+      "tarih": "2026-12-27T21:00:24+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-bi-tli-s-1-asli-ye-hukuk-mahkemesi-nden",
+      "baslik": "T.C. BİTLİS 1. ASLİYE HUKUK MAHKEMESİNDEN",
+      "tarih": "2026-12-27T21:00:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-i-skenderun-1-asli-ye-hukuk-mahkemesi",
+      "baslik": "T.C. İSKENDERUN 1. ASLİYE HUKUK MAHKEMESİ",
+      "tarih": "2026-12-27T21:00:01+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "milli-basketbolcu-omer-kutluay-el-clasico-tarihine-gecti",
+      "baslik": "Milli basketbolcu Ömer Kutluay, El Clasico tarihine geçti!",
+      "tarih": "2026-12-27T21:14:28+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "arsenal-a-crystal-palace-soku",
+      "baslik": "Arsenal’a Crystal Palace şoku!",
+      "tarih": "2026-12-27T20:57:57+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-dan-olayli-derbi-sonrasi-fenerbahce-ye-cevap",
+      "baslik": "Galatasaray'dan olaylı derbi sonrası Fenerbahçe'ye cevap!",
+      "tarih": "2026-12-27T20:28:26+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nigde-de-cay-bahcesinde-bicakli-saldiri-1-olu-1-yarali",
+      "baslik": "Niğde'de çay bahçesinde bıçaklı saldırı: 1 ölü, 1 yaralı",
+      "tarih": "2026-12-27T21:13:42+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "karli-yolda-mahsur-kaldi-kayan-arac-otomobiline-carpti",
+      "baslik": "Karlı yolda mahsur kaldı: Kayan araç, otomobiline çarptı!",
+      "tarih": "2026-12-27T19:55:09+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "fenerbahce-den-olayli-derbi-sonrasi-ilk-aciklama",
       "baslik": "Fenerbahçe'den olaylı derbi sonrası ilk açıklama!",
@@ -1741,66 +1801,6 @@
       "baslik": "Resmi Gazete'de yayımlandı: Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
       "tarih": "2026-12-25T21:36:03+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "bagcilar-da-metro-girisindeki-yer-alti-elektrik-kablolari-yandi-kisa-s",
-      "baslik": "Bağcılar'da metro girişindeki yer altı elektrik kabloları yandı: Kısa süreli panik yaşandı",
-      "tarih": "2026-12-25T20:48:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "aydin-da-feci-kaza-karsiya-gecmeye-calisan-18-yasindaki-sila-subasi-ha",
-      "baslik": "Aydın'da feci kaza! Karşıya geçmeye çalışan 18 yaşındaki Sıla Subaşı hayatını kaybetti",
-      "tarih": "2026-12-25T20:39:24+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kaan-a-tubi-tak-imzasi-bakan-kacir-mill-muhendisligimizin-gucu-gokyuzu",
-      "baslik": "KAAN'a TÜBİTAK imzası! Bakan Kacır: Millî mühendisliğimizin gücü gökyüzünde",
-      "tarih": "2026-12-25T20:45:24+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turk-gida-sirketi-sili-de-uretime-basladi",
-      "baslik": "Türk gıda şirketi Şili'de üretime başladı",
-      "tarih": "2026-12-25T14:09:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kacir-dan-kaan-paylasimi-gelistirilmesinde-tubi-tak-imzasi-var",
-      "baslik": "Bakan Kacır'dan KAAN paylaşımı: Geliştirilmesinde TÜBİTAK imzası var",
-      "tarih": "2026-12-25T20:35:17+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ahmet-caki-finalde-umarim-kazanan-taraf-biz-oluruz",
-      "baslik": "Ahmet Çakı: \"Finalde umarım kazanan taraf biz oluruz\"",
-      "tarih": "2026-12-25T20:12:26+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "1969-bilecikspor-kulubu-nde-yeni-donem-basladi",
-      "baslik": "1969 Bilecikspor Kulübü’nde yeni dönem başladı",
-      "tarih": "2026-12-25T20:16:52+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "diyarbakir-da-7-katli-binada-yangin-panigi-7-kisi-dumandan-etkilendi",
-      "baslik": "Diyarbakır'da 7 katlı binada yangın paniği: 7 kişi dumandan etkilendi",
-      "tarih": "2026-12-25T19:44:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ketaib-hizbullah-duyurdu-kuveyt-teki-abd-ussune-saldiri-duzenlendi",
-      "baslik": "Ketaib Hizbullah duyurdu: Kuveyt'teki ABD üssüne saldırı düzenlendi!",
-      "tarih": "2026-12-25T20:20:36+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankeri-alev-aldi",
-      "baslik": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
-      "tarih": "2026-12-25T20:04:50+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
