@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-27T01:46:45.428460+00:00",
+  "guncelleme": "2026-12-27T03:40:14.565742+00:00",
   "toplam": 634,
   "haberler": [
+    {
+      "slug": "sariyer-de-uc-otomobilin-karistigi-kaza-9-kisi-yaralandi",
+      "baslik": "Sarıyer'de üç otomobilin karıştığı kaza! 9 kişi yaralandı",
+      "tarih": "2026-12-27T02:51:40+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "burger-king-den-starbucks-a-27-tesebbuse-sorusturma-tek-tip-fiyatlar-m",
+      "baslik": "Burger King'den Starbucks'a 27 teşebbüse soruşturma! Tek tip fiyatlar mercek altında",
+      "tarih": "2026-12-26T08:19:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "rusya-nin-uluslararasi-seviyede-aradigi-sergey-magin-antalya-da-yakala",
+      "baslik": "Rusya'nın uluslararası seviyede aradığı Sergey Magin Antalya'da yakalandı!",
+      "tarih": "2026-12-26T08:16:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "van-muradiye-de-deprem-bilancosu-982-binada-agir-hasar-ve-yikim",
+      "baslik": "Van Muradiye'de deprem bilançosu: 982 binada ağır hasar ve yıkım!",
+      "tarih": "2026-12-26T07:24:06+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-enerjide-tam-bagimsiz-olacak-bakan-bayraktar-dan-2040-hedefi",
+      "baslik": "Türkiye enerjide tam bağımsız olacak! Bakan Bayraktar'dan 2040 hedefi",
+      "tarih": "2026-12-26T12:13:15+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tuketici-hakem-heyetlerinde-yeni-kural-limit-degisti",
+      "baslik": "Tüketici hakem heyetlerinde yeni kural! Limit değişti",
+      "tarih": "2026-12-25T06:35:55+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "2027-yili-asgari-ucret-karari-resmi-gazete-de-yayimlandi",
+      "baslik": "2027 yılı asgari ücret kararı Resmi Gazete'de yayımlandı!",
+      "tarih": "2026-12-24T22:34:22+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-simsek-ten-milyonlarca-emekliye-zam-mesaji-maas-artisi-enflasyon",
+      "baslik": "Bakan Şimşek'ten milyonlarca emekliye zam mesajı: \"Maaş artışı enflasyonun epey üzerinde olacak\"",
+      "tarih": "2026-12-24T17:59:39+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-eylem-plani-ticarette",
+      "baslik": "Türkiye ile Özbekistan arasında 83 maddelik yeni eylem planı: Ticarette 10 milyar dolar hedefi",
+      "tarih": "2026-12-24T12:17:07+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-bayraktar-dan-abd-den-alinan-lng-aciklamasi-benim-en-onemli-stra",
+      "baslik": "Bakan Bayraktar'dan ABD'den alınan LNG açıklaması: \"Benim en önemli stratejim çeşitlendirme\"",
+      "tarih": "2026-12-24T10:17:08+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "van-da-deprem-sonrasi-egitime-ara-uzatildi-muradiye-de-okullar-4-gun-d",
       "baslik": "Van'da deprem sonrası eğitime ara uzatıldı! Muradiye'de okullar 4 gün daha tatil",
@@ -1593,12 +1653,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "feto-nun-17-25-aralik-kumpasi-baskan-erdogan-in-ailesi-hedef-alindi-15",
-      "baslik": "FETÖ’nün 17-25 Aralık kumpası! Başkan Erdoğan’ın ailesi hedef alındı: 15 Temmuz’un ön provası mıydı?",
-      "tarih": "2026-12-25T09:33:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "rosatom-dan-aciklama-paks-2-nukleer-santrali-nde-kritik-asama-tamamlan",
       "baslik": "Rosatom'dan açıklama: Paks-2 Nükleer Santrali'nde kritik aşama tamamlandı",
       "tarih": "2026-12-25T10:30:09+00:00",
@@ -1621,24 +1675,6 @@
       "baslik": "Erva öğretmen son yolculuğuna uğurlandı",
       "tarih": "2026-12-25T11:17:25+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "500-yillik-sanat-mirasi-yeniden-hayat-buldu-bakan-ersoy-baskan-erdogan",
-      "baslik": "500 yıllık sanat mirası yeniden hayat buldu! Bakan Ersoy Başkan Erdoğan’a takdim etti",
-      "tarih": "2026-12-25T08:36:06+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bolu-belediyesine-yonelik-irtikap-davasinin-gerekceli-karari-aciklandi",
-      "baslik": "Bolu Belediyesine yönelik \"irtikap\" davasının gerekçeli kararı açıklandı",
-      "tarih": "2026-12-25T08:30:05+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kaan-in-ilk-ucusuna-iliskin-yeni-goruntuler-gok-vatan-da-yeni-bir-guru",
-      "baslik": "KAAN'ın ilk uçuşuna ilişkin yeni görüntüler! Gök Vatan'da yeni bir gurur...",
-      "tarih": "2026-12-25T07:59:43+00:00",
-      "kategori": "Gündem"
     },
     {
       "slug": "vatandasin-10-gunluk-bekleyisi-bitiyor-bakan-kurum-ruhsat-ve-iskanda-y",
@@ -1765,42 +1801,6 @@
       "baslik": "Gümrük vergilerinde yeni karar! Bazı eşyalara ek mali yükümlülük uygulanacak",
       "tarih": "2026-12-25T05:27:28+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "asgari-ucret-karari-resmi-gazete-de",
-      "baslik": "Asgari ücret kararı Resmi Gazete'de!",
-      "tarih": "2026-12-25T04:44:24+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "trabzonspor-da-bir-donem-sona-eriyor-yildiz-oyuncu-yol-ayriminda",
-      "baslik": "Trabzonspor'da bir dönem sona eriyor! Yıldız oyuncu yol ayrımında...",
-      "tarih": "2026-12-25T06:32:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "firtina-ya-kupa-morali",
-      "baslik": "Fırtına’ya kupa morali",
-      "tarih": "2026-12-24T22:14:36+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "hedefimiz-hep-zirve",
-      "baslik": "Hedefimiz hep zirve",
-      "tarih": "2026-12-24T22:11:21+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kartal-doludizgin",
-      "baslik": "Kartal doludizgin",
-      "tarih": "2026-12-24T21:55:05+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "flas-turkiye-den-isteyenler-var",
-      "baslik": "Flaş! Türkiye'den isteyenler var!",
-      "tarih": "2026-12-24T22:19:10+00:00",
-      "kategori": "Spor"
     }
   ]
 }
