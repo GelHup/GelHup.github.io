@@ -48649,6 +48649,186 @@
       "durum": "onaylandi",
       "begeni": 3,
       "sahte": true
+    },
+    {
+      "id": "1798357427419499",
+      "haber_slug": "26-aralik-2026-i-zmir-in-hafizasinda-bir-donum-noktasi-olarak-yerini-a",
+      "ad": "Mustafa Ş.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-27T08:34:54+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419480",
+      "haber_slug": "ak-parti-genel-baskan-yardimcisi-hasan-basri-yalcin-filistinli-hastala",
+      "ad": "Mehmet D.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-27T09:08:07+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419168",
+      "haber_slug": "mhp-genel-baskani-devlet-bahceli-ankara-dan-dunyaya-baris-cagrisi-yapt",
+      "ad": "Fatma K.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-27T05:57:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419636",
+      "haber_slug": "mhp-genel-baskani-devlet-bahceli-ankara-dan-dunyaya-baris-cagrisi-yapt",
+      "ad": "Ayşe B.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-27T07:36:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419297",
+      "haber_slug": "son-daki-ka-bakan-kurum-acikladi-i-zmir-de-yarisi-bizden-basliyor",
+      "ad": "Cansu M.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-27T09:03:16+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419112",
+      "haber_slug": "osb-ler-icin-elektrik-dagitim-bedelleri-aciklandi",
+      "ad": "İbrahim Ö.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-27T07:36:52+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419908",
+      "haber_slug": "osb-ler-icin-elektrik-dagitim-bedelleri-aciklandi",
+      "ad": "İbrahim Ö.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-27T07:38:52+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419401",
+      "haber_slug": "epdk-2027-icin-lisans-ve-sertifika-bedellerini-belirledi",
+      "ad": "Ömer F.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-27T06:35:58+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419971",
+      "haber_slug": "epdk-2027-icin-lisans-ve-sertifika-bedellerini-belirledi",
+      "ad": "Hasan T.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-27T06:51:58+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419647",
+      "haber_slug": "sivil-havacilik-genel-mudurlugu-ne-pasaoglu-atandi",
+      "ad": "Zeynep A.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-27T03:02:35+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419831",
+      "haber_slug": "30-milyarlik-yilbasi",
+      "ad": "Mehmet D.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-27T03:56:02+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419627",
+      "haber_slug": "30-milyarlik-yilbasi",
+      "ad": "Zeynep A.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-27T03:25:02+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419677",
+      "haber_slug": "30-milyarlik-yilbasi",
+      "ad": "Fatma K.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-27T04:39:02+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419473",
+      "haber_slug": "dunya-devi-gida-markalarina-rekabet-sorusturmasi",
+      "ad": "Ali R.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-27T04:35:05+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419981",
+      "haber_slug": "dunya-devi-gida-markalarina-rekabet-sorusturmasi",
+      "ad": "Merve D.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-27T04:28:05+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419480",
+      "haber_slug": "dunya-devi-gida-markalarina-rekabet-sorusturmasi",
+      "ad": "Mehmet D.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-27T04:12:05+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419214",
+      "haber_slug": "yased-2027-yilinda-yatirim-istahi-artacak",
+      "ad": "Hatice G.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-27T04:26:21+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798357427419781",
+      "haber_slug": "yased-2027-yilinda-yatirim-istahi-artacak",
+      "ad": "Hatice G.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-27T03:00:21+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
     }
   ]
 }

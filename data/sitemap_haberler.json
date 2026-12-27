@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-27T05:33:52.180036+00:00",
+  "guncelleme": "2026-12-27T07:43:47.447939+00:00",
   "toplam": 634,
   "haberler": [
+    {
+      "slug": "26-aralik-2026-i-zmir-in-hafizasinda-bir-donum-noktasi-olarak-yerini-a",
+      "baslik": "“26 Aralık 2026, İzmir’in hafızasında bir dönüm noktası olarak yerini aldı”",
+      "tarih": "2026-12-27T07:30:54+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ak-parti-genel-baskan-yardimcisi-hasan-basri-yalcin-filistinli-hastala",
+      "baslik": "AK Parti Genel Başkan Yardımcısı Hasan Basri Yalçın Filistinli hastaları ve aileleri ziyaret etti",
+      "tarih": "2026-12-27T07:30:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "mhp-genel-baskani-devlet-bahceli-ankara-dan-dunyaya-baris-cagrisi-yapt",
+      "baslik": "MHP Genel Başkanı Devlet Bahçeli Ankara'dan dünyaya barış çağrısı yaptı: Dostlukların kurulduğu bir yılı armağan edelim",
+      "tarih": "2026-12-27T05:40:09+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-bakan-kurum-acikladi-i-zmir-de-yarisi-bizden-basliyor",
+      "baslik": "SON DAKİKA! Bakan Kurum açıkladı: İzmir'de Yarısı Bizden başlıyor",
+      "tarih": "2026-12-27T07:06:16+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "osb-ler-icin-elektrik-dagitim-bedelleri-aciklandi",
+      "baslik": "OSB'ler için elektrik dağıtım bedelleri açıklandı",
+      "tarih": "2026-12-27T06:48:52+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "epdk-2027-icin-lisans-ve-sertifika-bedellerini-belirledi",
+      "baslik": "EPDK 2027 için lisans ve sertifika bedellerini belirledi",
+      "tarih": "2026-12-27T06:30:58+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "sivil-havacilik-genel-mudurlugu-ne-pasaoglu-atandi",
+      "baslik": "Sivil Havacılık Genel Müdürlüğü’ne Paşaoğlu atandı",
+      "tarih": "2026-12-27T02:46:35+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "30-milyarlik-yilbasi",
+      "baslik": "30 milyarlık yılbaşı",
+      "tarih": "2026-12-27T02:45:02+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "dunya-devi-gida-markalarina-rekabet-sorusturmasi",
+      "baslik": "Dünya devi gıda markalarına rekabet soruşturması",
+      "tarih": "2026-12-27T02:40:05+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "yased-2027-yilinda-yatirim-istahi-artacak",
+      "baslik": "YASED: 2027 yılında yatırım iştahı artacak",
+      "tarih": "2026-12-27T02:39:21+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "herkes-sustu-sabah-feto-yu-desifre-etti-kanli-planlari-kamuoyuna-duyur",
       "baslik": "Herkes sustu, SABAH FETÖ’yü deşifre etti! Kanlı planları kamuoyuna duyurduk",
@@ -1059,12 +1119,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "sam-daki-bombali-saldiriya-ankara-dan-pes-pese-sert-tepkiler",
-      "baslik": "Şam'daki bombalı saldırıya Ankara'dan peş peşe sert tepkiler",
-      "tarih": "2026-12-25T12:07:28+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "avcilar-da-yangin-panigi-i-ki-binanin-catisi-kule-dondu",
       "baslik": "Avcılar'da yangın paniği: İki binanın çatısı küle döndü!",
       "tarih": "2026-12-26T01:26:42+00:00",
@@ -1605,18 +1659,6 @@
       "kategori": "Spor"
     },
     {
-      "slug": "beykoz-belediyesi-ne-yonelik-ihaleye-fesat-karistirma-davasi-8-subat-a",
-      "baslik": "Beykoz Belediyesi'ne yönelik 'ihaleye fesat karıştırma' davası: 8 Şubat'a ertelendi!",
-      "tarih": "2026-12-25T12:04:48+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "suriye-nin-baskenti-sam-daki-teror-saldirisina-tepki-kardes-suriye-hal",
-      "baslik": "Suriye'nin başkenti Şam'daki terör saldırısına tepki: Kardeş Suriye halkına başsağlığı diliyoruz",
-      "tarih": "2026-12-25T11:59:10+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "i-ki-guclu-deneyim-tek-ortak-hedef-sehrin-en-lerini-bulusturan-en-bost",
       "baslik": "İki güçlü deneyim, tek ortak hedef: Şehrin ‘EN’lerini buluşturan eN Bostancı projesinin temeli atıldı",
       "tarih": "2026-12-25T11:54:41+00:00",
@@ -1758,48 +1800,6 @@
       "slug": "turkiye-nin-bitkisel-uretiminde-guclu-artis-meyve-uretimi-yuzde-62-9-y",
       "baslik": "Türkiye'nin bitkisel üretiminde güçlü artış: Meyve üretimi yüzde 62,9 yükseldi",
       "tarih": "2026-12-25T07:07:12+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "epdk-2027-yili-ceza-tarifesini-acikladi-cezalar-148-milyon-lirayi-asti",
-      "baslik": "EPDK 2027 yılı ceza tarifesini açıkladı: Cezalar 148 milyon lirayı aştı",
-      "tarih": "2026-12-25T07:00:52+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "alisveriste-sorun-yasayanlari-ilgilendiriyor-i-tiraz-icin-yeni-basvuru",
-      "baslik": "Alışverişte sorun yaşayanları ilgilendiriyor! İtiraz için yeni başvuru limiti açıklandı",
-      "tarih": "2026-12-25T06:51:06+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "evde-urun-tanitan-kapidan-satis-yapanlar-icin-yeni-karar-parasal-sinir",
-      "baslik": "Evde ürün tanıtan, kapıdan satış yapanlar için yeni karar! Parasal sınır 2027'de değişiyor",
-      "tarih": "2026-12-25T06:32:18+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "dort-ilde-petrol-ve-dogal-gaz-arama-faaliyetlerini-ilgilendiren-karar-",
-      "baslik": "Dört ilde petrol ve doğal gaz arama faaliyetlerini ilgilendiren karar Resmi Gazete'de",
-      "tarih": "2026-12-25T06:06:54+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "mapeg-den-petrol-sektorune-iliskin-iki-onemli-karar",
-      "baslik": "MAPEG'den petrol sektörüne ilişkin iki önemli karar",
-      "tarih": "2026-12-25T05:59:20+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "binalarda-enerji-verimliligi-duzenlemesi-yururluge-girdi-ruhsat-detayi",
-      "baslik": "Binalarda enerji verimliliği düzenlemesi yürürlüğe girdi: Ruhsat detayına dikkat!",
-      "tarih": "2026-12-25T05:48:02+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "elektrik-ve-dogal-gaz-yatirimlari-icin-yeni-karar-baskan-erdogan-imzal",
-      "baslik": "Elektrik ve doğal gaz yatırımları için yeni karar! Başkan Erdoğan imzaladı: TEİAŞ ve BOTAŞ'a kritik görev...",
-      "tarih": "2026-12-25T05:36:38+00:00",
       "kategori": "Ekonomi"
     }
   ]
