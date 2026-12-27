@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-27T21:23:48.633719+00:00",
+  "guncelleme": "2026-12-27T22:25:14.662320+00:00",
   "toplam": 640,
   "haberler": [
+    {
+      "slug": "datca-aciklarinda-5-0-buyuklugunde-deprem",
+      "baslik": "Datça açıklarında 5.0 büyüklüğünde deprem!",
+      "tarih": "2026-12-27T22:19:51+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "turkiye-dahil-6-ulkeden-sudan-da-yasananlar-icin-ortak-aciklama",
+      "baslik": "Türkiye dahil 6 ülkeden Sudan’da yaşananlar için ortak açıklama!",
+      "tarih": "2026-12-27T19:43:46+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "putin-den-trump-a-mesaj-umarim-o-da-bana-guveniyordur",
+      "baslik": "Putin'den Trump'a mesaj: Umarım o da bana güveniyordur",
+      "tarih": "2026-12-27T14:41:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "gkry-lideri-hristodulidis-turk-askerini-hedef-aldi-bm-ye-mektup",
+      "baslik": "GKRY lideri Hristodulidis Türk askerini hedef aldı! BM'ye mektup",
+      "tarih": "2026-12-27T13:05:59+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "afad-sicak-gelismeyi-duyurdu-mugla-aciklarinda-deprem",
+      "baslik": "AFAD sıcak gelişmeyi duyurdu! Muğla açıklarında deprem",
+      "tarih": "2026-12-27T21:41:06+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kucukcekmece-de-trafikte-aracin-onunu-kesip-tehditler-savurmustu-sahte",
+      "baslik": "Küçükçekmece'de trafikte aracın önünü kesip tehditler savurmuştu! Sahte polis hakkında karar",
+      "tarih": "2026-12-27T20:36:39+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yariyil-tatili-ertelenecek-mi-bakan-tekin-acikladi",
+      "baslik": "Yarıyıl tatili ertelenecek mi? Bakan Tekin açıkladı",
+      "tarih": "2026-12-27T19:59:19+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "lojistik-sektorunde-dijitallesme-hamlesi-bakan-kacir-detaylari-aciklad",
+      "baslik": "Lojistik sektöründe dijitalleşme hamlesi! Bakan Kacır detayları açıkladı",
+      "tarih": "2026-12-27T11:52:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "rekabet-le-hesap-vakti",
+      "baslik": "‘Rekabet’le hesap vakti",
+      "tarih": "2026-12-27T04:01:48+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "madencilikte-5-yilda-5-728-isletme-ruhsati",
+      "baslik": "Madencilikte 5 yılda 5.728 işletme ruhsatı",
+      "tarih": "2026-12-27T04:01:48+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "t-c-ti-re-sulh-hukuk-mahkemesi-nden",
       "baslik": "T.C. TİRE SULH HUKUK MAHKEMESİNDEN",
@@ -1635,18 +1695,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "ak-parti-genel-baskan-yardimcisi-kursad-zorlu-dan-kaan-mesaji-turk-dun",
-      "baslik": "AK Parti Genel Başkan Yardımcısı Kürşad Zorlu'dan KAAN mesajı: \"Türk dünyasının gökteki zaferidir\"",
-      "tarih": "2026-12-25T15:06:29+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "meb-den-7-ve-9-uncu-siniflar-icin-ortak-sinav-kilavuzu-sinav-tarihleri",
-      "baslik": "MEB'den 7 ve 9'uncu sınıflar için ortak sınav kılavuzu: Sınav tarihleri ve saatleri belli oldu",
-      "tarih": "2026-12-25T13:55:50+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "avcilar-da-yangin-panigi-i-ki-binanin-catisi-kule-dondu",
       "baslik": "Avcılar'da yangın paniği: İki binanın çatısı küle döndü!",
       "tarih": "2026-12-26T01:26:42+00:00",
@@ -1701,12 +1749,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "baskan-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-gazze-ve-sudan-",
-      "baslik": "Başkan Erdoğan BM Genel Sekreteri Guterres ile görüştü! Gazze ve Sudan vurgusu",
-      "tarih": "2026-12-25T17:04:59+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "endonezya-da-5-5-buyuklugunde-deprem-meydana-geldi",
       "baslik": "Endonezya'da 5,5 büyüklüğünde deprem meydana geldi",
       "tarih": "2026-12-26T00:12:38+00:00",
@@ -1758,48 +1800,6 @@
       "slug": "bilirkisi-ucretlerine-yeni-tarife-2027-de-alacaklari-ucretler-belli-ol",
       "baslik": "Bilirkişi ücretlerine yeni tarife! 2027'de alacakları ücretler belli oldu",
       "tarih": "2026-12-25T21:25:36+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "karar-resmi-gazete-de-sivil-havacilik-genel-mudurlugune-yeni-atama-kem",
-      "baslik": "Karar Resmi Gazete'de! Sivil Havacılık Genel Müdürlüğüne yeni atama: Kemal Yüksek'in yerine Cengiz Paşaoğlu atandı",
-      "tarih": "2026-12-25T21:18:06+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi",
-      "baslik": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
-      "tarih": "2026-12-25T21:41:44+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yeni-nesil-suc-orgutlerine-3-dalga-operasyonda-yeni-gelisme-24-supheli",
-      "baslik": "Yeni nesil suç örgütlerine 3. dalga operasyonda yeni gelişme! 24 şüpheli tutuklandı",
-      "tarih": "2026-12-25T22:01:34+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "masterchef-turkiye-de-kim-kazandi-25-aralik-masterchef-te-5-ceketin-ka",
-      "baslik": "MasterChef Türkiye'de kim kazandı? 25 Aralık Masterchef'te 5.ceketin kazananı açıklandı!",
-      "tarih": "2026-12-25T21:22:18+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi",
-      "baslik": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
-      "tarih": "2026-12-25T22:06:44+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "peru-da-toprak-kaymasi-felaketi-can-kaybi-giderek-artiyor-olu-sayisi-7",
-      "baslik": "Peru'da toprak kayması felaketi! Can kaybı giderek artıyor: Ölü sayısı 73'e yükseldi",
-      "tarih": "2026-12-25T21:58:41+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "resmi-gazete-de-yayimlandi-sivil-havacilik-genel-mudurlugune-cengiz-pa",
-      "baslik": "Resmi Gazete'de yayımlandı: Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
-      "tarih": "2026-12-25T21:36:03+00:00",
       "kategori": "Gündem"
     }
   ]

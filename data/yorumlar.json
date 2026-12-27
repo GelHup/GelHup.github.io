@@ -50529,6 +50529,206 @@
       "durum": "onaylandi",
       "begeni": 3,
       "sahte": true
+    },
+    {
+      "id": "1798410314623289",
+      "haber_slug": "datca-aciklarinda-5-0-buyuklugunde-deprem",
+      "ad": "Hasan T.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-27T23:05:51+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623108",
+      "haber_slug": "datca-aciklarinda-5-0-buyuklugunde-deprem",
+      "ad": "Ahmet Y.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-28T00:18:51+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623923",
+      "haber_slug": "datca-aciklarinda-5-0-buyuklugunde-deprem",
+      "ad": "Elif S.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-27T23:48:51+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623824",
+      "haber_slug": "turkiye-dahil-6-ulkeden-sudan-da-yasananlar-icin-ortak-aciklama",
+      "ad": "Emine C.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-27T20:32:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623675",
+      "haber_slug": "turkiye-dahil-6-ulkeden-sudan-da-yasananlar-icin-ortak-aciklama",
+      "ad": "Elif S.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-27T20:41:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623454",
+      "haber_slug": "putin-den-trump-a-mesaj-umarim-o-da-bana-guveniyordur",
+      "ad": "Zeynep A.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-27T16:37:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623713",
+      "haber_slug": "putin-den-trump-a-mesaj-umarim-o-da-bana-guveniyordur",
+      "ad": "Emre K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-27T16:38:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623780",
+      "haber_slug": "putin-den-trump-a-mesaj-umarim-o-da-bana-guveniyordur",
+      "ad": "Ali R.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-27T16:09:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623858",
+      "haber_slug": "gkry-lideri-hristodulidis-turk-askerini-hedef-aldi-bm-ye-mektup",
+      "ad": "Cansu M.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-27T13:49:59+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623114",
+      "haber_slug": "gkry-lideri-hristodulidis-turk-askerini-hedef-aldi-bm-ye-mektup",
+      "ad": "Cansu M.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-27T13:28:59+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "179841031462399",
+      "haber_slug": "afad-sicak-gelismeyi-duyurdu-mugla-aciklarinda-deprem",
+      "ad": "Murat E.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-27T22:18:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623836",
+      "haber_slug": "afad-sicak-gelismeyi-duyurdu-mugla-aciklarinda-deprem",
+      "ad": "Elif S.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-27T23:36:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "179841031462346",
+      "haber_slug": "kucukcekmece-de-trafikte-aracin-onunu-kesip-tehditler-savurmustu-sahte",
+      "ad": "Büşra N.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-27T20:52:39+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "179841031462329",
+      "haber_slug": "kucukcekmece-de-trafikte-aracin-onunu-kesip-tehditler-savurmustu-sahte",
+      "ad": "Zeynep A.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-27T21:47:39+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623648",
+      "haber_slug": "lojistik-sektorunde-dijitallesme-hamlesi-bakan-kacir-detaylari-aciklad",
+      "ad": "Fatma K.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-27T12:41:11+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623810",
+      "haber_slug": "rekabet-le-hesap-vakti",
+      "ad": "Murat E.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-27T05:38:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623800",
+      "haber_slug": "rekabet-le-hesap-vakti",
+      "ad": "Hatice G.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-27T05:21:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623126",
+      "haber_slug": "madencilikte-5-yilda-5-728-isletme-ruhsati",
+      "ad": "Mehmet D.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-27T04:06:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623351",
+      "haber_slug": "madencilikte-5-yilda-5-728-isletme-ruhsati",
+      "ad": "Fatma K.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-27T05:11:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1798410314623372",
+      "haber_slug": "madencilikte-5-yilda-5-728-isletme-ruhsati",
+      "ad": "Büşra N.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-27T05:05:48+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
     }
   ]
 }
