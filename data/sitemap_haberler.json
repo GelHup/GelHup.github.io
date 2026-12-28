@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-28T00:34:49.002475+00:00",
+  "guncelleme": "2026-12-28T01:56:45.785213+00:00",
   "toplam": 640,
   "haberler": [
+    {
+      "slug": "sirbistan-da-cumhurbaskani-secimini-saicic-kazandi",
+      "baslik": "Sırbistan'da cumhurbaşkanı seçimini Saicic kazandı",
+      "tarih": "2026-12-28T00:53:43+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "antalya-da-saganak-esareti-yollar-gole-dondu-evleri-su-basti-3-yolcu-u",
+      "baslik": "Antalya'da sağanak esareti! Yollar göle döndü, evleri su bastı: 3 yolcu uçağına yıldırım isabet etti",
+      "tarih": "2026-12-27T10:29:13+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "chp-de-yeni-ihrac-dalgasi-mi-calistaya-katilmayan-10-belediye-baskani-",
+      "baslik": "CHP’de yeni ihraç dalgası mı? Çalıştaya katılmayan 10 belediye başkanı MYK'da: Nuri Aslan ve Fethi Yaşar da gündemde",
+      "tarih": "2026-12-27T09:36:09+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "van-depreminde-4-ilce-icin-afet-bolgesi-karari",
+      "baslik": "Van depreminde 4 ilçe için afet bölgesi kararı!",
+      "tarih": "2026-12-27T08:59:24+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dijitale-karsi-buyuk-donus-televizyon-izleme-sureleri-4-yilin-zirvesin",
+      "baslik": "Dijitale karşı büyük dönüş! Televizyon izleme süreleri 4 yılın zirvesinde: En çok izleyen il İzmir, zirve günü pazar",
+      "tarih": "2026-12-27T08:51:49+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ozlem-cercioglu-ndan-baskan-erdogan-a-aydin-inciri-hediyesi",
+      "baslik": "Özlem Çerçioğlu'ndan Başkan Erdoğan'a Aydın inciri hediyesi",
+      "tarih": "2026-12-27T08:34:27+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "van-da-hasar-tespit-calismalari-tamamlandi-bakan-kurum-acikladi",
+      "baslik": "Van'da hasar tespit çalışmaları tamamlandı! Bakan Kurum açıkladı",
+      "tarih": "2026-12-27T07:11:37+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "karadeniz-de-turkiye-ye-stratejik-gorev-cok-uluslu-koalisyonun-deniz-k",
+      "baslik": "Karadeniz'de Türkiye'ye stratejik görev! Çok uluslu koalisyonun deniz komutasını üstleniyor",
+      "tarih": "2026-12-27T06:36:21+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ankara-da-duran-tir-a-carpan-baba-ile-oglunun-feci-sonu",
+      "baslik": "Ankara’da duran TIR'a çarpan baba ile oğlunun feci sonu",
+      "tarih": "2026-12-27T06:21:39+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bahceli-den-dunyaya-tarihi-cagri-11-maddelik-baris-vizyonu-2027-baris-",
+      "baslik": "Bahçeli'den dünyaya tarihi çağrı! 11 maddelik barış vizyonu: 2027 Barış Yılı olsun",
+      "tarih": "2026-12-27T05:32:55+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "abd-kuba-ya-saldiracak-mi-kuba-devlet-baskani-diaz-canel-savastan-kork",
       "baslik": "ABD Küba'ya saldıracak mı? Küba Devlet Başkanı Diaz-Canel: Savaştan korkmuyoruz",
@@ -1701,24 +1761,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "milli-guvenligin-neferleri-goreve-hazir",
-      "baslik": "Milli güvenliğin neferleri göreve hazır",
-      "tarih": "2026-12-25T21:23:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "duran-dan-kritik-s-400-ve-f-35-aciklamasi",
-      "baslik": "Duran’dan kritik S-400 ve F-35 açıklaması",
-      "tarih": "2026-12-25T21:15:18+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "zombiler-uyandi",
-      "baslik": "Zombiler uyandı",
-      "tarih": "2026-12-25T21:12:02+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "yumurtada-fiyat-tartismasi",
       "baslik": "Yumurtada fiyat tartışması",
       "tarih": "2026-12-25T19:11:56+00:00",
@@ -1759,48 +1801,6 @@
       "baslik": "Kahramanmaraş'ta iki otomobil çarpıştı: 7 yaralı",
       "tarih": "2026-12-26T00:51:39+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "suudi-arabistan-dan-husilere-hava-saldirisi-3-kritik-nokta-hedef-alind",
-      "baslik": "Suudi Arabistan'dan Husilere hava saldırısı: 3 kritik nokta hedef alındı!",
-      "tarih": "2026-12-26T01:40:55+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "katar-i-ran-in-basra-korfezi-ndeki-saldirisini-bmgk-ye-sikayet-etti",
-      "baslik": "Katar, İran’ın Basra Körfezi'ndeki saldırısını BMGK'ye şikayet etti",
-      "tarih": "2026-12-26T00:49:20+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-zmir-de-kentsel-donusumde-yeni-destek-donemi",
-      "baslik": "İzmir'de kentsel dönüşümde yeni destek dönemi!",
-      "tarih": "2026-12-25T21:17:27+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "endonezya-da-5-5-buyuklugunde-deprem-meydana-geldi",
-      "baslik": "Endonezya'da 5,5 büyüklüğünde deprem meydana geldi",
-      "tarih": "2026-12-26T00:12:38+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "nijerya-da-difteri-salgini-kano-eyaletinde-118-kisi-hayatini-kaybetti",
-      "baslik": "Nijerya'da difteri salgını: Kano eyaletinde 118 kişi hayatını kaybetti",
-      "tarih": "2026-12-25T22:43:36+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "irak-taki-i-ran-destekli-ketaib-hizbullah-kuveyt-teki-abd-ussunu-hedef",
-      "baslik": "Irak'taki İran destekli Ketaib Hizbullah Kuveyt'teki ABD üssünü hedef aldığını açıkladı",
-      "tarih": "2026-12-26T00:15:53+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "adalet-bakani-gurlek-13-yargi-paketimizi-meclis-e-sunuyoruz",
-      "baslik": "Adalet Bakanı Gürlek: 13. Yargı Paketimizi Meclis'e sunuyoruz",
-      "tarih": "2026-12-26T00:06:49+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
