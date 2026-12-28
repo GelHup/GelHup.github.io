@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-28T08:26:08.322283+00:00",
+  "guncelleme": "2026-12-28T09:49:01.262539+00:00",
   "toplam": 640,
   "haberler": [
+    {
+      "slug": "tayfun-blok-2-ve-blok-3-kafile-kabul-testlerini-basariyla-tamamladi",
+      "baslik": "TAYFUN Blok-2 ve Blok-3 kafile kabul testlerini başarıyla tamamladı!",
+      "tarih": "2026-12-28T09:05:40+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "hakkari-de-helikopter-destekli-dev-operasyon-320-kilo-uyusturucu-ele-g",
+      "baslik": "Hakkari'de helikopter destekli dev operasyon: 320 kilo uyuşturucu ele geçirildi!",
+      "tarih": "2026-12-28T08:14:05+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "google-a-6-sorusturma-meta-ya-gecici-tedbir-rekabet-kurumu-ndan-yapay-",
+      "baslik": "Google'a 6 soruşturma, META'ya geçici tedbir! Rekabet Kurumu'ndan yapay zeka için erken müdahale mesajı",
+      "tarih": "2026-12-28T09:04:01+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ulker-cevre-performansiyla-uc-kategoride-lider-seviyesinde",
+      "baslik": "Ülker çevre performansıyla üç kategoride lider seviyesinde",
+      "tarih": "2026-12-28T08:44:11+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turksat-6a-iki-yilda-dunya-nin-cevresinde-732-tur-atti",
+      "baslik": "Türksat 6A iki yılda Dünya'nın çevresinde 732 tur attı",
+      "tarih": "2026-12-28T08:40:17+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "euroleague-de-20-hafta-heyecani-yasanacak",
+      "baslik": "EuroLeague'de 20. hafta heyecanı yaşanacak",
+      "tarih": "2026-12-28T08:53:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-da-ilk-bolumun-en-golcusu-muhammed-salah-oldu",
+      "baslik": "Trabzonspor'da ilk bölümün en golcüsü Muhammed Salah oldu",
+      "tarih": "2026-12-28T08:21:22+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "amed-sportif-faaliyetler-in-en-iyi-gol-basarisi",
+      "baslik": "Amed Sportif Faaliyetler’in en iyi ‘gol’ başarısı",
+      "tarih": "2026-12-28T07:18:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nevsehir-de-kan-donduran-cinayet-husumetlisini-traktorle-ezerek-oldurd",
+      "baslik": "Nevşehir'de kan donduran cinayet! Husumetlisini traktörle ezerek öldürdü",
+      "tarih": "2026-12-28T09:24:00+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "pendik-anadolu-lisesi-mudurunun-olumunde-santaj-detayi-2-kisi-tutuklan",
+      "baslik": "Pendik Anadolu Lisesi müdürünün ölümünde şantaj detayı! 2 kişi tutuklandı",
+      "tarih": "2026-12-28T09:05:10+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "milyarderlerin-kiyamet-senaryosu-hazirligi-abd-li-senatorden-sok-cikis",
       "baslik": "Milyarderlerin 'kıyamet senaryosu' hazırlığı! ABD'li senatörden şok çıkış: Bizim bilmediğimiz neyi biliyorlar?",
@@ -216,12 +276,6 @@
       "slug": "toki-den-2026-rekoru-199-bin-623-konutun-anahtari-verildi",
       "baslik": "TOKİ'den 2026 rekoru: 199 bin 623 konutun anahtarı verildi!",
       "tarih": "2026-12-27T10:16:15+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kentsel-donusum-kaynagi-bu-yil-yaklasik-8-katina-cikti-bakanlik-887-mi",
-      "baslik": "Kentsel dönüşüm kaynağı bu yıl yaklaşık 8 katına çıktı: Bakanlık 887 milyar liraya yükseltti",
-      "tarih": "2026-12-24T08:58:09+00:00",
       "kategori": "Ekonomi"
     },
     {
@@ -1197,18 +1251,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "bi-lge-ile-ulusal-yapay-zek-modelleri-yarisacak",
-      "baslik": "‘BİLGE’ ile ulusal yapay zekâ modelleri yarışacak",
-      "tarih": "2026-12-26T04:01:50+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "borsalarin-yeni-yildizi-luks-oteller",
-      "baslik": "Borsaların yeni yıldızı lüks oteller",
-      "tarih": "2026-12-26T04:01:50+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "turkiye-den-husilere-tepki-riyad-a-yonelik-saldiriyi-en-guclu-sekilde-",
       "baslik": "Türkiye'den Husilere tepki: Riyad'a yönelik saldırıyı en güçlü şekilde kınıyoruz",
       "tarih": "2026-12-26T22:46:00+00:00",
@@ -1759,48 +1801,6 @@
       "baslik": "Yeni mobilya almaya gerek yok! Evin havasını değiştirmek için tek bir sandalyeyi oynatın",
       "tarih": "2026-12-26T10:28:21+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "antalya-da-galeri-onunde-yangin-panigi-4-otomobil-alev-topuna-dondu",
-      "baslik": "Antalya'da galeri önünde yangın paniği: 4 otomobil alev topuna döndü!",
-      "tarih": "2026-12-26T10:16:09+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "son-daki-ka-uludag-da-telesiyej-arizasi-64-tatilciden-48-i-kurtarildi",
-      "baslik": "SON DAKİKA... Uludağ'da telesiyej arızası: 64 tatilciden 48'i kurtarıldı",
-      "tarih": "2026-12-26T09:36:20+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ozel-hastanede-bebek-skandali-evladini-kucagina-alinca-hayatinin-sokun",
-      "baslik": "Özel hastanede bebek skandalı! Evladını kucağına alınca hayatının şokunu yaşadı: Anne babanın dikkati gerçeği ortaya çıkardı!",
-      "tarih": "2026-12-26T09:24:30+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-uraloglu-ayrintilari-paylasti-milli-hizli-tren-tum-testleri-gect",
-      "baslik": "Bakan Uraloğlu ayrıntıları paylaştı: Milli Hızlı Tren tüm testleri geçti! Ne zaman hizmete girecek?",
-      "tarih": "2026-12-26T08:19:46+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-daki-ka-burger-king-den-dominos-a-simit-sarayi-ndan-starbucks-a-27",
-      "baslik": "SON DAKİKA! Burger King’den Dominos’a, Simit Sarayı’ndan Starbucks’a 27 restorana soruşturma açıldı",
-      "tarih": "2026-12-26T08:10:14+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "fenerbahce-nin-en-istikrarli-ismi-milan-skriniar",
-      "baslik": "Fenerbahçe'nin en istikrarlı ismi Milan Skriniar",
-      "tarih": "2026-12-26T08:33:52+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-nin-en-golcusu-mason-greenwood",
-      "baslik": "Fenerbahçe'nin en golcüsü Mason Greenwood!",
-      "tarih": "2026-12-26T08:33:35+00:00",
-      "kategori": "Spor"
     }
   ]
 }
