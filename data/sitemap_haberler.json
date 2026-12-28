@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-28T15:39:02.954238+00:00",
-  "toplam": 646,
+  "guncelleme": "2026-12-28T16:39:47.151655+00:00",
+  "toplam": 647,
   "haberler": [
+    {
+      "slug": "genclik-ve-spor-bakani-osman-askin-bak-tan-galatasaray-a-tebrik-mesaji",
+      "baslik": "Gençlik ve Spor Bakanı Osman Aşkın Bak'tan Galatasaray'a tebrik mesajı!",
+      "tarih": "2026-12-28T16:30:43+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-cagdas-faktoring-kupasini-aldi",
+      "baslik": "Galatasaray Çağdaş Faktoring kupasını aldı!",
+      "tarih": "2026-12-28T16:28:38+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kadinlar-turkiye-kupasi-nda-sampiyon-galatasaray",
+      "baslik": "Kadınlar Türkiye Kupası'nda şampiyon Galatasaray!",
+      "tarih": "2026-12-28T15:41:47+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sariyer-emrecan-terzi-yi-kadrosuna-katti",
+      "baslik": "Sarıyer, Emrecan Terzi'yi kadrosuna kattı!",
+      "tarih": "2026-12-28T16:15:06+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "osimhen-ve-olaitan-nijerya-da",
+      "baslik": "Osimhen ve Olaitan Nijerya'da!",
+      "tarih": "2026-12-28T15:45:51+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kisisel-verileri-satan-panel-operasyonu-19-tutuklama",
+      "baslik": "Kişisel verileri satan ‘Panel’ operasyonu! 19 tutuklama",
+      "tarih": "2026-12-28T14:13:36+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "cin-medyasindan-kuba-saldirisi-degerlendirmesi-ciplak-emperyalist-hirs",
+      "baslik": "Çin medyasından Küba saldırısı değerlendirmesi: Çıplak emperyalist hırslarını bir kez daha ifşa ediyor",
+      "tarih": "2026-12-28T15:15:10+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "sanliurfa-dunya-muziginin-kalbi-oldu",
+      "baslik": "Şanlıurfa dünya müziğinin kalbi oldu",
+      "tarih": "2026-12-27T19:36:44+00:00",
+      "kategori": "Kültür-Sanat"
+    },
+    {
+      "slug": "tahran-dan-kuba-ya-direnis-cagrisi-abd-iddia-ettiginden-daha-zayif",
+      "baslik": "Tahran'dan Küba'ya direniş çağrısı: ABD iddia ettiğinden daha zayıf",
+      "tarih": "2026-12-28T16:14:53+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kirsehir-de-feci-kaza-tir-ile-otomobil-carpisti-ayni-aileden-4-kisi-ol",
+      "baslik": "Kırşehir'de feci kaza! TIR ile otomobil çarpıştı: Aynı aileden 4 kişi olay yerinde can verdi",
+      "tarih": "2026-12-28T16:37:14+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "thy-den-yeni-yil-oncesi-ucak-bileti-kampanyasi-1-199-tl-den-basliyor-s",
       "baslik": "THY'den yeni yıl öncesi uçak bileti kampanyası! 1.199 TL'den başlıyor, son tarih açıklandı",
@@ -1371,12 +1431,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "rusya-nin-uluslararasi-seviyede-aradigi-sergey-magin-antalya-da-yakala",
-      "baslik": "Rusya'nın uluslararası seviyede aradığı Sergey Magin Antalya'da yakalandı!",
-      "tarih": "2026-12-26T08:16:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "turkiye-enerjide-tam-bagimsiz-olacak-bakan-bayraktar-dan-2040-hedefi",
       "baslik": "Türkiye enerjide tam bağımsız olacak! Bakan Bayraktar'dan 2040 hedefi",
       "tarih": "2026-12-26T12:13:15+00:00",
@@ -1746,60 +1800,6 @@
       "slug": "bolu-da-atv-ucuruma-yuvarlandi-1-olu-1-yarali",
       "baslik": "Bolu'da ATV uçuruma yuvarlandı: 1 ölü, 1 yaralı",
       "tarih": "2026-12-26T17:14:17+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "baskan-erdogan-dan-i-zmir-buyuksehir-belediyesine-ziyaret",
-      "baslik": "Başkan Erdoğan'dan İzmir Büyükşehir Belediyesine ziyaret",
-      "tarih": "2026-12-26T15:36:29+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "fenerbahce-medicana-altekma-deplasmaninda-geri-dondu",
-      "baslik": "Fenerbahçe Medicana, Altekma deplasmanında geri döndü!",
-      "tarih": "2026-12-26T16:06:42+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "ispanagi-yikarken-bu-hatayi-yapmayin-10-dakika-soguk-suda-bekletmek-ye",
-      "baslik": "Ispanağı yıkarken bu hatayı yapmayın! 10 dakika soğuk suda bekletmek yetmiyor",
-      "tarih": "2026-12-26T15:45:40+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "villayi-soyup-kactilar-sarji-biten-calinti-luks-arac-icin-cekici-cagir",
-      "baslik": "Villayı soyup kaçtılar, şarjı biten çalıntı lüks araç için çekici çağırdılar! 4 şüpheli tutuklandı",
-      "tarih": "2026-12-26T15:19:29+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "patlicanin-acisini-almak-icin-tuzlu-suda-bekletmeye-son-i-ste-daha-pra",
-      "baslik": "Patlıcanın acısını almak için tuzlu suda bekletmeye son! İşte daha pratik yöntem",
-      "tarih": "2026-12-26T15:11:11+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bolu-da-3-otomobil-zincirleme-kazaya-karisti-2-yarali",
-      "baslik": "Bolu'da 3 otomobil zincirleme kazaya karıştı: 2 yaralı",
-      "tarih": "2026-12-26T14:55:24+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "adiyaman-da-kamyon-dere-yatagina-devrildi-1-yarali",
-      "baslik": "Adıyaman'da kamyon dere yatağına devrildi: 1 yaralı",
-      "tarih": "2026-12-26T14:50:18+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ulke-genelinde-kacak-ve-sahte-icki-operasyonu-yapildi-122-supheli-hakk",
-      "baslik": "Ülke genelinde kaçak ve sahte içki operasyonu yapıldı! 122 şüpheli hakkında adli işlem",
-      "tarih": "2026-12-26T14:30:34+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "son-daki-ka-mi-t-ten-alfasystems-operasyonu-milyonluk-para-trafigi-des",
-      "baslik": "SON DAKİKA | MİT'ten 'AlfaSystems' operasyonu! Milyonluk para trafiği deşifre edildi",
-      "tarih": "2026-12-26T14:06:07+00:00",
       "kategori": "Yaşam"
     }
   ]
