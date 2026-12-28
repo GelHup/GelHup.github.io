@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-28T19:38:55.129727+00:00",
+  "guncelleme": "2026-12-28T21:29:13.628581+00:00",
   "toplam": 647,
   "haberler": [
+    {
+      "slug": "caykur-rizespor-dan-mustafa-erhan-hekimoglu-aciklamasi",
+      "baslik": "Çaykur Rizespor'dan Mustafa Erhan Hekimoğlu açıklaması!",
+      "tarih": "2026-12-28T20:35:12+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-baskani-dursun-ozbek-bu-sene-kadin-basketbolda-cok-iddiali",
+      "baslik": "Galatasaray Başkanı Dursun Özbek: \"Bu sene kadın basketbolda çok iddialıyız\"",
+      "tarih": "2026-12-28T19:50:26+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "omer-erdogan-kayserispor-un-bulunmasi-gereken-yer-super-lig",
+      "baslik": "Ömer Erdoğan: Kayserispor’un bulunması gereken yer Süper Lig!",
+      "tarih": "2026-12-28T20:09:02+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "atakoy-deki-cifte-cinayette-yeni-gelisme-tutuklu-sayisi-12-ye-yukseldi",
+      "baslik": "Ataköy’deki çifte cinayette yeni gelişme: Tutuklu sayısı 12’ye yükseldi!",
+      "tarih": "2026-12-28T21:17:49+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kayseri-de-kazaya-karisan-otomobil-kagit-gibi-bukuldu-2-yarali",
+      "baslik": "Kayseri’de kazaya karışan otomobil kağıt gibi büküldü: 2 yaralı",
+      "tarih": "2026-12-28T21:09:20+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "eski-carsaflari-cope-atmayin-evlerde-farkli-amaclarla-kullaniliyor",
+      "baslik": "Eski çarşafları çöpe atmayın! Evlerde farklı amaçlarla kullanılıyor",
+      "tarih": "2026-12-28T20:53:58+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "eski-perde-kornislerini-cope-atmayin-evlerde-farkli-bir-amacla-kullani",
+      "baslik": "Eski perde kornişlerini çöpe atmayın! Evlerde farklı bir amaçla kullanılıyor",
+      "tarih": "2026-12-28T20:34:38+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sanliurfa-da-otomobil-sarampole-devrildi-surucu-yaralandi",
+      "baslik": "Şanlıurfa’da otomobil şarampole devrildi! Sürücü yaralandı",
+      "tarih": "2026-12-28T19:37:27+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "putin-rus-ucaginin-finlandiya-nin-hava-sahasini-ihlal-ettigini-dogrula",
+      "baslik": "Putin, Rus uçağının Finlandiya’nın hava sahasını ihlal ettiğini doğruladı!",
+      "tarih": "2026-12-28T18:40:38+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "2026-nin-kuresel-muhasebesi",
+      "baslik": "2026’nın küresel muhasebesi",
+      "tarih": "2026-12-27T18:07:34+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "bakan-ciftci-den-vatandaslara-kimlik-karti-uyarisi",
       "baslik": "Bakan Çiftçi’den vatandaşlara kimlik kartı uyarısı!",
@@ -1741,66 +1801,6 @@
       "baslik": "Anadolu Efes, Çayırova deplasmanında kazandı!",
       "tarih": "2026-12-26T19:34:58+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-mades-mobilya-spor-toto-ya-takilmadi",
-      "baslik": "Galatasaray Madeş Mobilya, Spor Toto'ya takılmadı!",
-      "tarih": "2026-12-26T19:29:18+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "tereyagi-da-zeytinyagi-da-degil-sahanda-yumurtayi-bu-yag-ile-pisirin",
-      "baslik": "Tereyağı da zeytinyağı da değil! Sahanda yumurtayı bu yağ ile pişirin",
-      "tarih": "2026-12-26T20:17:04+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "survivor-2027-ne-zaman-basliyor-kirmizi-ve-mavi-takim-yarismacilari-be",
-      "baslik": "Survivor 2027 ne zaman başlıyor? Kırmızı ve Mavi takım yarışmacıları belli oldu!",
-      "tarih": "2026-12-26T19:34:39+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "pezeskiyan-i-ran-ve-azerbaycan-iliskilere-zarar-verilmesine-izin-verme",
-      "baslik": "Pezeşkiyan: İran ve Azerbaycan, ilişkilere zarar verilmesine izin vermeyecek",
-      "tarih": "2026-12-26T19:10:07+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "almanya-nin-dusseldorf-havalimani-nda-bagaj-sistemi-arizalandi-cok-say",
-      "baslik": "Almanya'nın Düsseldorf Havalimanı'nda bagaj sistemi arızalandı: Çok sayıda uçuş aksadı",
-      "tarih": "2026-12-26T15:14:04+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "polonya-rusya-nin-kesif-ucagini-onledigini-duyurdu",
-      "baslik": "Polonya, Rusya'nın keşif uçağını önlediğini duyurdu!",
-      "tarih": "2026-12-26T15:06:23+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "husilerden-riyad-a-fuze-saldirisi-olu-ve-yaralilar-var",
-      "baslik": "Husilerden Riyad'a füze saldırısı: Ölü ve yaralılar var!",
-      "tarih": "2026-12-26T14:49:15+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "goztepe-isonem-ahmet-kandemir-ile-anlasti",
-      "baslik": "Göztepe ISONEM, Ahmet Kandemir ile anlaştı!",
-      "tarih": "2026-12-26T18:42:07+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "afyonkarahisar-da-4-kisi-dagda-mahsur-kaldi-2-si-kurtarildi-calismalar",
-      "baslik": "Afyonkarahisar'da 4 kişi dağda mahsur kaldı! 2'si kurtarıldı, çalışmalar sürüyor",
-      "tarih": "2026-12-26T19:16:04+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sayisal-loto-sonuclari-aciklandi-milli-piyango-ile-26-aralik-cilgin-sa",
-      "baslik": "Sayısal Loto sonuçları açıklandı! Milli Piyango ile 26 Aralık Çılgın Sayısal Loto sonuçları sorgulama",
-      "tarih": "2026-12-26T18:42:09+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
