@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-28T09:49:01.262539+00:00",
+  "guncelleme": "2026-12-28T11:38:20.294517+00:00",
   "toplam": 640,
   "haberler": [
+    {
+      "slug": "16-ilde-siber-suclarla-mucadele-operasyonu-114-supheli-yakalandi",
+      "baslik": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı!",
+      "tarih": "2026-12-28T10:10:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "13-uncu-yuzyilin-hadis-kitabi-seyh-hamdullah-in-hattiyla-ilim-ve-sanat",
+      "baslik": "13’üncü yüzyılın hadis kitabı Şeyh Hamdullah’ın hattıyla ilim ve sanat dünyasıyla buluştu!",
+      "tarih": "2026-12-28T09:44:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "akkuyu-ngs-de-yeni-gelisme-fiziksel-baslatma-asamasina-gecildi",
+      "baslik": "Akkuyu NGS’de yeni gelişme: Fiziksel başlatma aşamasına geçildi",
+      "tarih": "2026-12-28T11:17:30+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "calisanlar-icin-2027-2031-yol-haritasi-belli-oldu-4-temel-oncelik-ve-1",
+      "baslik": "Çalışanlar için 2027-2031 yol haritası belli oldu! 4 temel öncelik ve 15 politikadan oluşuyor",
+      "tarih": "2026-12-28T11:17:08+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tcmb-den-dikkat-ceken-analiz-i-hracatta-yapay-zeka-etkisi",
+      "baslik": "TCMB'den dikkat çeken analiz: İhracatta yapay zeka etkisi",
+      "tarih": "2026-12-28T10:02:51+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "goztepe-de-hedef-30-milyon-euroluk-gelir",
+      "baslik": "Göztepe'de hedef 30 milyon euroluk gelir",
+      "tarih": "2026-12-28T09:50:44+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-tan-metecan-birsen-icin-sakatlik-aciklamasi",
+      "baslik": "Beşiktaş'tan Metecan Birsen için sakatlık açıklaması",
+      "tarih": "2026-12-28T11:27:31+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "yildirim-da-2026-da-hizmet-yili-oldu",
+      "baslik": "Yıldırım’da 2026’da hizmet yılı oldu",
+      "tarih": "2026-12-28T11:22:58+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "eski-valizleri-atmayin-evlerde-yeni-kullanim-alani-ortaya-cikti",
+      "baslik": "Eski valizleri atmayın! Evlerde yeni kullanım alanı ortaya çıktı",
+      "tarih": "2026-12-28T11:16:23+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "baharatlari-dogrudan-yemege-eklemeyin-seflerin-lezzet-artiran-yontemi",
+      "baslik": "Baharatları doğrudan yemeğe eklemeyin! Şeflerin lezzet artıran yöntemi",
+      "tarih": "2026-12-28T11:12:03+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "tayfun-blok-2-ve-blok-3-kafile-kabul-testlerini-basariyla-tamamladi",
       "baslik": "TAYFUN Blok-2 ve Blok-3 kafile kabul testlerini başarıyla tamamladı!",
@@ -1137,12 +1197,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "van-muradiye-de-deprem-bilancosu-982-binada-agir-hasar-ve-yikim",
-      "baslik": "Van Muradiye'de deprem bilançosu: 982 binada ağır hasar ve yıkım!",
-      "tarih": "2026-12-26T07:24:06+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "turkiye-enerjide-tam-bagimsiz-olacak-bakan-bayraktar-dan-2040-hedefi",
       "baslik": "Türkiye enerjide tam bağımsız olacak! Bakan Bayraktar'dan 2040 hedefi",
       "tarih": "2026-12-26T12:13:15+00:00",
@@ -1170,12 +1224,6 @@
       "slug": "turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-eylem-plani-ticarette",
       "baslik": "Türkiye ile Özbekistan arasında 83 maddelik yeni eylem planı: Ticarette 10 milyar dolar hedefi",
       "tarih": "2026-12-24T12:17:07+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-bayraktar-dan-abd-den-alinan-lng-aciklamasi-benim-en-onemli-stra",
-      "baslik": "Bakan Bayraktar'dan ABD'den alınan LNG açıklaması: \"Benim en önemli stratejim çeşitlendirme\"",
-      "tarih": "2026-12-24T10:17:08+00:00",
       "kategori": "Ekonomi"
     },
     {
@@ -1753,54 +1801,6 @@
       "baslik": "Brezilya'da yangın faciası: Huzurevinde 14 kişi hayatını kaybetti!",
       "tarih": "2026-12-26T09:59:01+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "i-srail-basinindan-eisenkot-iddiasi-oncelikli-tehdit-degil",
-      "baslik": "İsrail basınından Eisenkot iddiası! 'Öncelikli tehdit değil'",
-      "tarih": "2026-12-26T11:46:28+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "gok-vatan-da-milli-gurur-gokyuzunu-susleyen-kaan-in-yeni-goruntuleri-p",
-      "baslik": "Gök Vatan’da milli gurur: Gökyüzünü süsleyen KAAN'ın yeni görüntüleri paylaşıldı!",
-      "tarih": "2026-12-26T11:15:46+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-i-zmir-e-oy-orani-uzerinden-bakmadik",
-      "baslik": "Başkan Erdoğan: İzmir'e oy oranı üzerinden bakmadık",
-      "tarih": "2026-12-26T04:49:17+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-enerjide-tam-bagimsiz-olacak-bakan-bayraktar-dan-2040-vurgusu-",
-      "baslik": "Türkiye enerjide tam bağımsız olacak! Bakan Bayraktar'dan 2040 vurgusu: İşte yeni yol haritası...",
-      "tarih": "2026-12-26T10:21:12+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "son-daki-ka-i-cisleri-bakanligi-duyurdu-11-ilde-dolandiricilara-darbe-",
-      "baslik": "SON DAKİKA | İçişleri Bakanlığı duyurdu: 11 ilde dolandırıcılara darbe! 16 tutuklama",
-      "tarih": "2026-12-26T10:52:29+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "hatay-da-hastanede-hirsizlik-skandali-altin-calan-supheli-yakalandi",
-      "baslik": "Hatay'da hastanede hırsızlık skandalı: Altın çalan şüpheli yakalandı!",
-      "tarih": "2026-12-26T10:34:40+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "et-paketlerindeki-o-renk-ayrimi-bosuna-degil-sari-beyaz-ve-siyah-ne-an",
-      "baslik": "Et paketlerindeki o renk ayrımı boşuna değil: Sarı, beyaz ve siyah ne anlama geliyor?",
-      "tarih": "2026-12-26T10:32:00+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yeni-mobilya-almaya-gerek-yok-evin-havasini-degistirmek-icin-tek-bir-s",
-      "baslik": "Yeni mobilya almaya gerek yok! Evin havasını değiştirmek için tek bir sandalyeyi oynatın",
-      "tarih": "2026-12-26T10:28:21+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
