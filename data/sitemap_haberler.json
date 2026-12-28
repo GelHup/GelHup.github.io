@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-28T11:38:20.294517+00:00",
-  "toplam": 640,
+  "guncelleme": "2026-12-28T12:42:16.686650+00:00",
+  "toplam": 643,
   "haberler": [
+    {
+      "slug": "esenyurt-ta-kentsel-donusum-nedeniyle-yikimi-yapilan-bina-aniden-boyle",
+      "baslik": "Esenyurt’ta kentsel dönüşüm nedeniyle yıkımı yapılan bina aniden böyle çöktü",
+      "tarih": "2026-12-28T12:24:36+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "antalya-da-galeri-kundaklamanin-arkasindan-daltonlar-suc-orgutu-cikti",
+      "baslik": "Antalya’da galeri kundaklamanın arkasından ‘Daltonlar’ suç örgütü çıktı",
+      "tarih": "2026-12-28T11:44:39+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "son-daki-ka-atakoy-deki-cifte-cinayette-detaylar-ortaya-cikti-tetikci-",
+      "baslik": "SON DAKİKA! Ataköy’deki çifte cinayette detaylar ortaya çıktı! Tetikçi cinayeti kabul etti:“10 milyon alacaktım ama...\"",
+      "tarih": "2026-12-28T11:35:04+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "afad-detaylari-duyurdu-mugla-da-korkutan-deprem",
+      "baslik": "AFAD detayları duyurdu: Muğla'da korkutan deprem!",
+      "tarih": "2026-12-28T11:09:52+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mihriban-i-bogup-olduren-katile-agirlastirilmis-muebbet",
+      "baslik": "Mihriban’ı boğup öldüren katile ağırlaştırılmış müebbet",
+      "tarih": "2026-12-28T10:55:01+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bakan-memisoglu-ulkemizi-saglik-teknolojilerinde-dunyanin-sayili-ureti",
+      "baslik": "Bakan Memişoğlu: Ülkemizi sağlık teknolojilerinde dünyanın sayılı üretim merkezlerinden biri yapmayı hedefliyoruz",
+      "tarih": "2026-12-28T10:48:11+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mugla-da-deprem-mi-oldu-merkez-ussu-neresi-afad-duyurdu-ege-denizi-nde",
+      "baslik": "Muğla'da deprem mi oldu, merkez üssü neresi? AFAD duyurdu: Ege Denizi'nde peş peşe depremler!",
+      "tarih": "2026-12-28T10:45:14+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "uzaktan-ameliyat-hayaldi-gercek-oldu",
+      "baslik": "Uzaktan ameliyat hayaldi gerçek oldu",
+      "tarih": "2026-12-27T19:22:37+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "28-sehir-hastanesinde-455-milyon-muayene",
+      "baslik": "28 şehir hastanesinde 455 milyon muayene",
+      "tarih": "2026-12-27T19:20:31+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "ceyrek-asirlik-bir-destan-hastane-kuyruklarindan-saglikli-turkiye-yuzy",
+      "baslik": "Çeyrek asırlık bir destan: Hastane kuyruklarından ‘Sağlıklı Türkiye Yüzyılı’na",
+      "tarih": "2026-12-27T19:17:28+00:00",
+      "kategori": "Sağlık"
+    },
     {
       "slug": "16-ilde-siber-suclarla-mucadele-operasyonu-114-supheli-yakalandi",
       "baslik": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı!",
@@ -1741,66 +1801,6 @@
       "baslik": "Şehit kardeşi İbrahim Kızıltaş Şanlıurfa’da son yolculuğuna uğurlandı",
       "tarih": "2026-12-26T12:23:10+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "abd-nin-olasi-kuba-isgalinde-4-ihtimal-100-bin-asker-senaryosu",
-      "baslik": "ABD'nin olası Küba işgalinde 4 ihtimal! '100 bin asker senaryosu'",
-      "tarih": "2026-12-26T13:07:44+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-zmir-in-onunde-tarihi-bir-firsat-var-hizli-tren-3-bin-yatakli-yurt-i",
-      "baslik": "İzmir'in önünde tarihi bir fırsat var! Hızlı tren, 3 bin yataklı yurt... İşte yapılacak yatırımlar",
-      "tarih": "2026-12-26T12:13:39+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-aciklaniyor-4-2-milyon-u",
-      "baslik": "Cumhuriyet tarihinin en kapsamlı tarım sayımı açıklanıyor! 4,2 milyon üretici mercek altında",
-      "tarih": "2026-12-26T11:42:46+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tarla-ve-bahceden-rekor-geldi-kirazdan-kayisiya-yuzde-100-un-uzerinde-",
-      "baslik": "Tarla ve bahçeden rekor geldi! Kirazdan kayısıya \"yüzde 100\"ün üzerinde artış üreticiyi mutlu etti",
-      "tarih": "2026-12-26T11:34:57+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "enerjide-dengeleri-degistirecek-beklenti-fatih-birol-acikladi-elektrik",
-      "baslik": "Enerjide dengeleri değiştirecek beklenti! Fatih Birol açıkladı: Elektrikte 12 bin gigavatlık tahmin",
-      "tarih": "2026-12-26T11:26:30+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "mi-t-ve-emniyetten-tacik-kara-para-baronuna-safak-baskini",
-      "baslik": "MİT ve Emniyetten Tacik kara para baronuna şafak baskını",
-      "tarih": "2026-12-26T12:18:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "atakoy-cinayetinde-yeni-gelisme-2-kisinin-katil-zanlisi-cesme-de-yakal",
-      "baslik": "Ataköy cinayetinde yeni gelişme! 2 kişinin katil zanlısı Çeşme’de yakalandı: 3 şüpheli Gayrettepe'ye getirildi",
-      "tarih": "2026-12-26T12:17:08+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yeni-yil-mesajlari-2027-en-guzel-anlamli-yepyeni-yilbasi-mesajlari-ve-",
-      "baslik": "Yeni Yıl Mesajları 2027: En güzel, anlamlı, yepyeni yılbaşı mesajları ve mutlu yıllar sözleri - HOŞ GELDİN 2027",
-      "tarih": "2026-12-26T12:03:00+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-zmir-yarisi-bizden-kampanyasi-ne-zaman-baslayacak-sartlar-neler-hibe",
-      "baslik": "İzmir Yarısı Bizden kampanyası ne zaman başlayacak, şartlar neler? Hibe ve kredi tutarları belli oldu!",
-      "tarih": "2026-12-26T11:50:18+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "brezilya-da-yangin-faciasi-huzurevinde-14-kisi-hayatini-kaybetti",
-      "baslik": "Brezilya'da yangın faciası: Huzurevinde 14 kişi hayatını kaybetti!",
-      "tarih": "2026-12-26T09:59:01+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
