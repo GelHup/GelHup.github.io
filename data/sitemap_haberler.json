@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-28T21:29:13.628581+00:00",
+  "guncelleme": "2026-12-28T23:30:07.326235+00:00",
   "toplam": 647,
   "haberler": [
+    {
+      "slug": "bursaspor-onur-toroman-i-transfer-etti",
+      "baslik": "Bursaspor, Onur Toroman’ı transfer etti!",
+      "tarih": "2026-12-28T21:41:22+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hurmuz-bogazi-nda-saldiri-bir-tanker-kimligi-belirsiz-muhimmatla-vurul",
+      "baslik": "Hürmüz Boğazı'nda saldırı! Bir tanker kimliği belirsiz mühimmatla vuruldu",
+      "tarih": "2026-12-28T22:43:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kubalilar-abd-saldirisini-anlatti-gok-gurultusu-sandik-yanik-kokusu-ya",
+      "baslik": "Kübalılar ABD saldırısını anlattı: Gök gürültüsü sandık, yanık kokusu yayıldı",
+      "tarih": "2026-12-28T20:50:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "disisleri-bakani-hakan-fidan-suudi-arabistan-disisleri-bakani-bin-ferh",
+      "baslik": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Bin Ferhan ile görüştü",
+      "tarih": "2026-12-28T19:17:51+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "putin-den-rus-fuzesi-finlandiya-ya-teknik-arizayla-dustu-aciklamasi",
+      "baslik": "Putin'den 'Rus füzesi Finlandiya’ya teknik arızayla düştü' açıklaması",
+      "tarih": "2026-12-28T18:31:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "20-yil-once-de-yanmisti-yeniden-yanarak-kullanilamaz-hale-geldi",
+      "baslik": "20 yıl önce de yanmıştı! Yeniden yanarak kullanılamaz hale geldi",
+      "tarih": "2026-12-28T23:15:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-svicre-den-hindistan-a-yuruyorlar-tam-176-gunde-kastamonu-cide-ye-ge",
+      "baslik": "İsviçre’den Hindistan’a yürüyorlar! Tam 176 günde Kastamonu Cide’ye geldiler",
+      "tarih": "2026-12-28T23:04:51+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "14-ilde-1-milyona-yakin-esnafa-destek",
+      "baslik": "14 ilde 1 milyona yakın esnafa destek",
+      "tarih": "2026-12-28T14:54:10+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-",
+      "baslik": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sağlandı",
+      "tarih": "2026-12-28T14:03:32+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-yumakli-81-ilde-es-zamanli-gida-denetimlerimiz-suruyor",
+      "baslik": "Bakan Yumaklı: 81 ilde eş zamanlı gıda denetimlerimiz sürüyor",
+      "tarih": "2026-12-28T09:47:54+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "caykur-rizespor-dan-mustafa-erhan-hekimoglu-aciklamasi",
       "baslik": "Çaykur Rizespor'dan Mustafa Erhan Hekimoğlu açıklaması!",
@@ -1671,27 +1731,9 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "mi-t-ten-yasa-disi-bahis-ve-dolandiricilik-agina-darbe-10-dan-fazla-od",
-      "baslik": "MİT'ten yasa dışı bahis ve dolandırıcılık ağına darbe! 10'dan fazla ödeme altyapısı deşifre edildi",
-      "tarih": "2026-12-26T14:00:27+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-genelinde-sahte-icki-operasyonu-68-bin-litreyi-askin-kacak-alk",
-      "baslik": "Türkiye genelinde sahte içki operasyonu: 68 bin litreyi aşkın kaçak alkol ele geçirildi",
-      "tarih": "2026-12-26T13:24:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "diyarbakir-da-fabrikada-silahli-saldiri-fabrika-sahibi-yarali-kardesi-",
       "baslik": "Diyarbakır'da fabrikada silahlı saldırı: Fabrika sahibi yaralı, kardeşi öldü",
       "tarih": "2026-12-26T19:54:14+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kacir-dan-som-seyir-fuzesi-sahi-n-in-hedefini-tam-isabetle-vurma",
-      "baslik": "Bakan Kacır'dan SOM seyir füzesi 'ŞAHİN'in hedefini tam isabetle vurmasına ilişkin paylaşım",
-      "tarih": "2026-12-26T13:41:28+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1759,48 +1801,6 @@
       "baslik": "Türkiye, Husilerin Suudi Arabistan’a yönelik saldırısını kınadı",
       "tarih": "2026-12-26T22:18:25+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "abd-nin-kuba-harekati-basliyor-mu-florida-da-hava-hareketliligi-dikkat",
-      "baslik": "ABD'nin 'Küba harekatı' başlıyor mu? Florida'da hava hareketliliği: Dikkat çeken 10 saat",
-      "tarih": "2026-12-26T19:40:05+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "samsun-vezirkopru-de-kanli-catisma-olu-ve-yaralilar-var",
-      "baslik": "Samsun Vezirköprü'de kanlı çatışma: Ölü ve yaralılar var",
-      "tarih": "2026-12-26T23:04:49+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "cumhurbaskani-erdogan-dan-turkan-bebek-paylasimi",
-      "baslik": "Cumhurbaşkanı Erdoğan'dan 'Türkan bebek' paylaşımı",
-      "tarih": "2026-12-26T20:13:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-stanbul-da-korku-dolu-anlar-1-yasindaki-bebek-denize-dustu",
-      "baslik": "İstanbul'da korku dolu anlar! 1 yaşındaki bebek denize düştü",
-      "tarih": "2026-12-26T20:13:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "hull-city-liverpool-ile-puanlari-paylasti",
-      "baslik": "Hull City, Liverpool ile puanları paylaştı!",
-      "tarih": "2026-12-26T19:27:09+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "efeler-ligi-nde-ilk-devre-heyecani-geride-kaldi",
-      "baslik": "Efeler Ligi'nde ilk devre heyecanı geride kaldı!",
-      "tarih": "2026-12-26T19:31:58+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "anadolu-efes-cayirova-deplasmaninda-kazandi",
-      "baslik": "Anadolu Efes, Çayırova deplasmanında kazandı!",
-      "tarih": "2026-12-26T19:34:58+00:00",
-      "kategori": "Spor"
     }
   ]
 }
