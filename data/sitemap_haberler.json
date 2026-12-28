@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-28T12:42:16.686650+00:00",
-  "toplam": 643,
+  "guncelleme": "2026-12-28T13:54:17.731061+00:00",
+  "toplam": 646,
   "haberler": [
+    {
+      "slug": "ak-parti-myk-toplandi-parti-sozcusu-celik-ten-onemli-mesajlar",
+      "baslik": "AK Parti MYK toplandı.. Parti Sözcüsü Çelik'ten önemli mesajlar",
+      "tarih": "2026-12-28T13:30:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-ziraat-turkiye-kupasi-nda-son-16-turu-programi-aciklandi",
+      "baslik": "SON DAKİKA | Ziraat Türkiye Kupası'nda son 16 turu programı açıklandı!",
+      "tarih": "2026-12-28T13:27:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "super-lig-in-17-hafta-programinda-degisiklige-gidildi",
+      "baslik": "Süper Lig'in 17. hafta programında değişikliğe gidildi!",
+      "tarih": "2026-12-28T13:40:48+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ak-parti-myk-toplantisi-basladi",
+      "baslik": "AK Parti MYK toplantısı başladı",
+      "tarih": "2026-12-28T12:50:02+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kecioren-belediye-baskani-mesut-ozarslan-ak-parti-ye-gecis-surecini-an",
+      "baslik": "Keçiören Belediye Başkanı Mesut Özarslan AK Parti’ye geçiş sürecini anlattı",
+      "tarih": "2026-12-28T12:38:01+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "alzheimer-a-karsi-duzenli-yumurta-tuketin",
+      "baslik": "Alzheimer’a karşı düzenli yumurta tüketin",
+      "tarih": "2026-12-27T16:50:58+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "kolon-kanserinde-yeni-umut",
+      "baslik": "Kolon kanserinde yeni umut",
+      "tarih": "2026-12-27T16:47:59+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "kamerun-daki-konser-izdihaminda-olenlerin-sayisi-21-e-yukseldi-yasanan",
+      "baslik": "Kamerun'daki konser izdihamında ölenlerin sayısı 21'e yükseldi! Yaşanan izdihamı görgü tanıkları anlattı: \"Kıyamet kopmuş gibiydi\"",
+      "tarih": "2026-12-28T06:45:01+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "rusya-da-iki-ayri-mevsim-bir-arada",
+      "baslik": "Rusya'da iki ayrı mevsim bir arada",
+      "tarih": "2026-12-27T19:56:09+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "anadolu-arkeolojisi-altin-cagini-yasiyor",
+      "baslik": "Anadolu arkeolojisi altın çağını yaşıyor",
+      "tarih": "2026-12-27T19:59:25+00:00",
+      "kategori": "Kültür-Sanat"
+    },
     {
       "slug": "esenyurt-ta-kentsel-donusum-nedeniyle-yikimi-yapilan-bina-aniden-boyle",
       "baslik": "Esenyurt’ta kentsel dönüşüm nedeniyle yıkımı yapılan bina aniden böyle çöktü",
@@ -1741,66 +1801,6 @@
       "baslik": "Halkbank, Gebze Belediyespor deplasmanında galip!",
       "tarih": "2026-12-26T14:04:25+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "antalya-da-celik-kapi-deposunda-yangin-i-sciler-malzemeleri-kurtarmak-",
-      "baslik": "Antalya'da çelik kapı deposunda yangın: İşçiler malzemeleri kurtarmak için zamanla yarıştı",
-      "tarih": "2026-12-26T15:19:15+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "son-daki-ka-kemal-kilicdaroglu-ndan-ozgur-ozel-e-arinma-mesaji-i-radey",
-      "baslik": "SON DAKİKA… Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek!",
-      "tarih": "2026-12-26T13:20:57+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "cemil-tugay-dan-i-zmir-in-kroniklesen-cop-sorunu-aciklamasi-atiklar-ar",
-      "baslik": "Cemil Tugay'dan İzmir’in kronikleşen çöp sorunu açıklaması! ‘Atıklar artık dağlara dökülmeyecek’",
-      "tarih": "2026-12-26T13:16:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-i-zmir-valiligini-ziyaret-etti",
-      "baslik": "Başkan Erdoğan İzmir Valiliğini ziyaret etti",
-      "tarih": "2026-12-26T13:04:18+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-zmir-in-sorunlari-bir-bir-cozulecek-bakan-kurum-korfez-deki-kirlilig",
-      "baslik": "İzmir'in sorunları bir bir çözülecek! Bakan Kurum Körfez'deki kirliliğe dikkat çekti: Bu durum güzel İzmir'imize yakışıyor mu?",
-      "tarih": "2026-12-26T12:40:14+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "fenerbahce-tarfin-deplasmanda-farkli-kazandi",
-      "baslik": "Fenerbahçe Tarfin deplasmanda farklı kazandı!",
-      "tarih": "2026-12-26T12:48:54+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-cisleri-bakanligi-duyurdu-sahte-icki-agina-agir-darbe-122-supheli-ha",
-      "baslik": "İçişleri Bakanlığı duyurdu! Sahte içki ağına ağır darbe: 122 şüpheli hakkında adli işlem!",
-      "tarih": "2026-12-26T12:58:25+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "colun-ortasina-ag-gibi-bakteri-serptiler-kumlari-sabitleyip-yesertmeye",
-      "baslik": "Çölün ortasına ağ gibi bakteri serptiler! Kumları sabitleyip yeşertmeye başladı",
-      "tarih": "2026-12-26T12:42:59+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "atakoy-deki-cifte-cinayette-yeni-gelisme-firarilerin-yurt-disi-planlar",
-      "baslik": "Ataköy’deki çifte cinayette yeni gelişme! Firarilerin yurt dışı planları suya düştü: Tetikçi Çeşme’de yakalandı!",
-      "tarih": "2026-12-26T12:31:01+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sehit-kardesi-i-brahim-kiziltas-sanliurfa-da-son-yolculuguna-ugurlandi",
-      "baslik": "Şehit kardeşi İbrahim Kızıltaş Şanlıurfa’da son yolculuğuna uğurlandı",
-      "tarih": "2026-12-26T12:23:10+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
