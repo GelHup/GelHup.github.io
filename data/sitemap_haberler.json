@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-29T15:38:28.961601+00:00",
-  "toplam": 647,
+  "guncelleme": "2026-12-29T16:38:46.682978+00:00",
+  "toplam": 648,
   "haberler": [
+    {
+      "slug": "bakan-ciftci-sahada-personelimiz-ile-calismalarimizi-surduruyoruz",
+      "baslik": "Bakan Çiftçi: Sahada personelimiz ile çalışmalarımızı sürdürüyoruz",
+      "tarih": "2026-12-29T15:45:52+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "borsa-gunu-yukselisle-tamamladi",
+      "baslik": "Borsa günü yükselişle tamamladı",
+      "tarih": "2026-12-29T15:38:42+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fenerbahce-antalya-kampinda-hiz-kesmedi",
+      "baslik": "Fenerbahçe, Antalya kampında hız kesmedi!",
+      "tarih": "2026-12-29T16:18:50+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sivasspor-da-mert-celik-e-i-talya-dan-teklif-var",
+      "baslik": "Sivasspor'da Mert Çelik'e İtalya'dan teklif var!",
+      "tarih": "2026-12-29T16:08:26+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "metehan-mimaroglu-alanyaspor-cok-kaliteli-bir-kadroya-sahip",
+      "baslik": "Metehan Mimaroğlu: Alanyaspor çok kaliteli bir kadroya sahip!",
+      "tarih": "2026-12-29T15:35:11+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sakarya-da-kan-donduran-olay-evine-gelen-kiracisini-katletti",
+      "baslik": "Sakarya’da kan donduran olay: Evine gelen kiracısını katletti!",
+      "tarih": "2026-12-29T16:17:51+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "d-100-kara-yolunda-korkunc-kaza-yolda-kalan-otomobili-iterken-iki-baca",
+      "baslik": "D-100 kara yolunda korkunç kaza! Yolda kalan otomobili iterken iki bacağı koptu",
+      "tarih": "2026-12-29T16:07:23+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aksaray-da-otomobil-takla-atti-1-yarali",
+      "baslik": "Aksaray'da otomobil takla attı: 1 yaralı!",
+      "tarih": "2026-12-29T15:40:40+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "tartistigi-enistesini-yaraladi",
+      "baslik": "Tartıştığı eniştesini yaraladı!",
+      "tarih": "2026-12-29T15:32:24+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "merdiven-inip-cikarken-diziniz-agriyorsa-dikkat-her-kireclenme-ameliya",
+      "baslik": "Merdiven inip çıkarken diziniz ağrıyorsa dikkat! Her kireçlenme ameliyat demek değil, işte asıl kritik detay...",
+      "tarih": "2026-12-29T11:40:55+00:00",
+      "kategori": "Sağlık"
+    },
     {
       "slug": "i-cisleri-bakani-mustafa-ciftci-katarli-mevkidasi-seyh-halife-bin-hama",
       "baslik": "İçişleri Bakanı Mustafa Çiftçi, Katarlı Mevkidaşı Şeyh Halife Bin Hamad Bin Halife El Sani ile bir araya geldi",
@@ -1377,12 +1437,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "van-da-hasar-tespit-calismalari-tamamlandi-bakan-kurum-acikladi",
-      "baslik": "Van'da hasar tespit çalışmaları tamamlandı! Bakan Kurum açıkladı",
-      "tarih": "2026-12-27T07:11:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "abd-kuba-ya-saldiracak-mi-kuba-devlet-baskani-diaz-canel-savastan-kork",
       "baslik": "ABD Küba'ya saldıracak mı? Küba Devlet Başkanı Diaz-Canel: Savaştan korkmuyoruz",
       "tarih": "2026-12-27T23:18:39+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "Muğla’da feci kaza: İşçilere çarptı! 1 ölü, 2 yaralı!",
       "tarih": "2026-12-27T15:06:37+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "tarim-iscileri-selde-mahsur-kaldi-i-mdatlarina-ekipler-yetisti",
-      "baslik": "Tarım işçileri selde mahsur kaldı: İmdatlarına ekipler yetişti!",
-      "tarih": "2026-12-27T14:52:53+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "genc-kizin-evine-pencereden-girdi-uvey-babasini-bicakladi-o-supheli-tu",
-      "baslik": "Genç kızın evine pencereden girdi! Üvey babasını bıçakladı: O şüpheli tutuklandı!",
-      "tarih": "2026-12-27T13:55:45+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "uzmanlardan-depresyonu-hafifletecek-egzersizler",
-      "baslik": "Uzmanlardan depresyonu hafifletecek egzersizler",
-      "tarih": "2026-12-26T20:29:42+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "hafiza-kaybini-bagirsak-bakterisi-cozebilir",
-      "baslik": "Hafıza kaybını bağırsak bakterisi çözebilir",
-      "tarih": "2026-12-26T20:28:44+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "putin-den-baskan-trump-a-guveniyorum-yorumu",
-      "baslik": "Putin’den “Başkan Trump’a güveniyorum” yorumu!",
-      "tarih": "2026-12-27T14:38:44+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "kuba-lideri-diaz-canel-den-abd-nin-olasi-mudahalesine-iliskin-aciklama",
-      "baslik": "Küba lideri Diaz-Canel'den ABD'nin olası müdahalesine ilişkin açıklama: Tehditlerin farkındayız",
-      "tarih": "2026-12-27T10:44:47+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ran-dan-nukleer-mesaji-calismalar-eskisinden-daha-guclu-devam-edecek",
-      "baslik": "İran'dan 'nükleer' mesajı: Çalışmalar eskisinden daha güçlü devam edecek",
-      "tarih": "2026-12-27T12:32:02+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-yumakli-van-da-depremden-etkilenen-aileleri-ziyaret-etti",
-      "baslik": "Bakan Yumaklı Van'da depremden etkilenen aileleri ziyaret etti!",
-      "tarih": "2026-12-27T12:26:29+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sivasspor-da-devre-arasi-kampi-devam-etti",
-      "baslik": "Sivasspor'da devre arası kampı devam etti!",
-      "tarih": "2026-12-27T13:22:17+00:00",
-      "kategori": "Spor"
     }
   ]
 }
