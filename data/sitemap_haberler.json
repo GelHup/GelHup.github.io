@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-29T19:41:29.521088+00:00",
-  "toplam": 648,
+  "guncelleme": "2026-12-29T21:29:31.158217+00:00",
+  "toplam": 649,
   "haberler": [
+    {
+      "slug": "i-letisim-baskani-duran-barisi-onceleyen-kurucu-konumdayiz",
+      "baslik": "İletişim Başkanı Duran: Barışı önceleyen kurucu konumdayız",
+      "tarih": "2026-12-29T21:01:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "fenerbahce-tarfin-panathinaikos-u-maglup-etti",
+      "baslik": "Fenerbahçe Tarfin, Panathinaikos’u mağlup etti!",
+      "tarih": "2026-12-29T20:32:35+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-den-transfer-yetkisi-aciklamasi",
+      "baslik": "Fenerbahçe'den transfer yetkisi açıklaması!",
+      "tarih": "2026-12-29T21:11:19+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "eyupspor-zafer-turan-ile-anlasma-sagladi",
+      "baslik": "Eyüpspor, Zafer Turan ile anlaşma sağladı!",
+      "tarih": "2026-12-29T20:27:25+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "alanyaspor-da-ikinci-yari-hazirliklari-basladi",
+      "baslik": "Alanyaspor'da ikinci yarı hazırlıkları başladı!",
+      "tarih": "2026-12-29T20:39:41+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "baskale-de-buzlanma-riski-nedeniyle-tasimali-egitime-1-gun-ara-verildi",
+      "baslik": "Başkale'de buzlanma riski nedeniyle taşımalı eğitime 1 gün ara verildi",
+      "tarih": "2026-12-29T21:13:52+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sultangazi-de-5-katli-bos-binanin-catisi-alev-alev-yandi",
+      "baslik": "Sultangazi’de 5 katlı boş binanın çatısı alev alev yandı",
+      "tarih": "2026-12-29T20:49:46+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "17-yillik-bebek-cinayetinde-karar-babaya-agirlastirilmis-muebbet",
+      "baslik": "17 yıllık bebek cinayetinde karar: Babaya ağırlaştırılmış müebbet!",
+      "tarih": "2026-12-29T20:30:55+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sultangazi-de-5-katli-bos-binanin-catisi-yandi",
+      "baslik": "Sultangazi’de 5 katlı boş binanın çatısı yandı",
+      "tarih": "2026-12-29T19:54:18+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "saglik-bakani-memisoglu-2026-dijital-saglik-verilerini-acikladi-mhrs-u",
+      "baslik": "Sağlık Bakanı Memişoğlu 2026 dijital sağlık verilerini açıkladı: MHRS üzerinden 458 milyon randevu alındı",
+      "tarih": "2026-12-29T11:05:33+00:00",
+      "kategori": "Sağlık"
+    },
     {
       "slug": "bakan-tekin-cumhurbaskanimiz-imam-hatip-okullarinin-ucuncu-kurucusu-ol",
       "baslik": "Bakan Tekin: Cumhurbaşkanımız imam hatip okullarının üçüncü kurucusu olmuştur",
@@ -1551,12 +1611,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "ozlem-cercioglu-ndan-baskan-erdogan-a-aydin-inciri-hediyesi",
-      "baslik": "Özlem Çerçioğlu'ndan Başkan Erdoğan'a Aydın inciri hediyesi",
-      "tarih": "2026-12-27T08:34:27+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "abd-kuba-ya-saldiracak-mi-kuba-devlet-baskani-diaz-canel-savastan-kork",
       "baslik": "ABD Küba'ya saldıracak mı? Küba Devlet Başkanı Diaz-Canel: Savaştan korkmuyoruz",
       "tarih": "2026-12-27T23:18:39+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "Ömer Erdoğan, Kayserispor'un kampına katıldı!",
       "tarih": "2026-12-27T18:41:20+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "22-yasindaki-kadinin-feci-sonu-tren-altinda-can-verdi",
-      "baslik": "22 yaşındaki kadının feci sonu: Tren altında can verdi!",
-      "tarih": "2026-12-27T18:58:30+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yalova-sahilinde-i-ha-bulundu-funye-ile-patlatildi",
-      "baslik": "Yalova sahilinde İHA bulundu: Fünye ile patlatıldı!",
-      "tarih": "2026-12-27T18:54:30+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bagdat-caddesi-ve-kiziltoprak-ta-denetim-48-kisiye-ceza-kesildi",
-      "baslik": "Bağdat Caddesi ve Kızıltoprak’ta denetim! 48 kişiye ceza kesildi",
-      "tarih": "2026-12-27T18:18:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "milli-mucadelenin-iman-ve-fikir-neferi",
-      "baslik": "Milli mücadelenin iman ve fikir neferi",
-      "tarih": "2026-12-27T03:16:36+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "sinirlari-asan-hik-yelere-odul",
-      "baslik": "Sınırları aşan hikâyelere ödül",
-      "tarih": "2026-12-27T03:08:36+00:00",
-      "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "yariyil-tatili-ertelenecek-mi-bakan-tekin-acikladi",
-      "baslik": "Yarıyıl tatili ertelenecek mi? Bakan Tekin açıkladı!",
-      "tarih": "2026-12-27T18:18:02+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kerem-akturkoglu-ndan-mert-hakan-yandas-a-veda-paylasimi",
-      "baslik": "Kerem Aktürkoğlu’ndan Mert Hakan Yandaş’a veda paylaşımı!",
-      "tarih": "2026-12-27T16:48:59+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "adana-demirspor-un-86-kurulus-yil-donumu-coskuyla-kutlandi",
-      "baslik": "Adana Demirspor'un 86. kuruluş yıl dönümü coşkuyla kutlandı!",
-      "tarih": "2026-12-27T17:39:39+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bursa-da-kamyonet-sarampole-yuvarlandi-1-yarali",
-      "baslik": "Bursa'da kamyonet şarampole yuvarlandı: 1 yaralı",
-      "tarih": "2026-12-27T17:50:52+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
