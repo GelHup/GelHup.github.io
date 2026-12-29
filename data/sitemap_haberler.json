@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-29T13:51:05.810234+00:00",
+  "guncelleme": "2026-12-29T15:38:28.961601+00:00",
   "toplam": 647,
   "haberler": [
+    {
+      "slug": "i-cisleri-bakani-mustafa-ciftci-katarli-mevkidasi-seyh-halife-bin-hama",
+      "baslik": "İçişleri Bakanı Mustafa Çiftçi, Katarlı Mevkidaşı Şeyh Halife Bin Hamad Bin Halife El Sani ile bir araya geldi",
+      "tarih": "2026-12-29T14:37:02+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-goktas-aile-ve-nufus-on-yili-nda-aile-dostu-bir-ekosistem-olustu",
+      "baslik": "Bakan Göktaş: Aile ve Nüfus On Yılı'nda aile dostu bir ekosistem oluşturmak için çalışıyoruz",
+      "tarih": "2026-12-29T14:35:24+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-dsp-genel-baskani-aksakal-i-kabul-etti",
+      "baslik": "Başkan Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+      "tarih": "2026-12-29T14:25:55+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-bolat-duyurdu-made-in-eu-ya-karsi-kritik-zirve-diplomasi-trafigi",
+      "baslik": "Bakan Bolat duyurdu! Made in EU'ya karşı kritik zirve: Diplomasi trafiğimiz sürüyor",
+      "tarih": "2026-12-29T14:23:04+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "yeka-2026-yarismalarinda-imzalar-atildi-gunes-ve-ruzgarda-2-bin-285-me",
+      "baslik": "YEKA-2026 yarışmalarında imzalar atıldı! Güneş ve rüzgarda 2 bin 285 megavatlık kapasite",
+      "tarih": "2026-12-29T13:43:30+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "dubai-deki-dunya-spor-zirvesi-sona-erdi",
+      "baslik": "Dubai'deki Dünya Spor Zirvesi sona erdi!",
+      "tarih": "2026-12-29T15:19:10+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "i-stanbul-da-trafik-durma-noktasinda-yogunluk-yuzde-87",
+      "baslik": "İstanbul'da trafik durma noktasında: Yoğunluk yüzde 87!",
+      "tarih": "2026-12-29T15:04:12+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "aglayan-bebegi-susturmak-icin-emzigi-agzina-bantlayan-hemsire-gorevden",
+      "baslik": "Ağlayan bebeği susturmak için emziği ağzına bantlayan hemşire görevden uzaklaştırıldı",
+      "tarih": "2026-12-29T14:57:13+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-stanbul-altin-rafinerisi-davasinda-yeni-gelisme-44-sanigin-yargilanm",
+      "baslik": "İstanbul Altın Rafinerisi davasında yeni gelişme: 44 sanığın yargılanmasına başlandı",
+      "tarih": "2026-12-29T14:54:48+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "arkadasini-bicaklayip-kacmisti-saldirgan-hakkinda-karar-verildi",
+      "baslik": "Arkadaşını bıçaklayıp kaçmıştı: Saldırgan hakkında karar verildi!",
+      "tarih": "2026-12-29T14:43:03+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "sifir-atik-vakfindan-sifir-atik-ve-geri-donusum-farkindaligina-iliskin",
       "baslik": "Sıfır Atık Vakfından sıfır atık ve geri dönüşüm farkındalığına ilişkin kamu spotu",
@@ -1323,18 +1383,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "karadeniz-de-turkiye-ye-stratejik-gorev-cok-uluslu-koalisyonun-deniz-k",
-      "baslik": "Karadeniz'de Türkiye'ye stratejik görev! Çok uluslu koalisyonun deniz komutasını üstleniyor",
-      "tarih": "2026-12-27T06:36:21+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ankara-da-duran-tir-a-carpan-baba-ile-oglunun-feci-sonu",
-      "baslik": "Ankara’da duran TIR'a çarpan baba ile oğlunun feci sonu",
-      "tarih": "2026-12-27T06:21:39+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "abd-kuba-ya-saldiracak-mi-kuba-devlet-baskani-diaz-canel-savastan-kork",
       "baslik": "ABD Küba'ya saldıracak mı? Küba Devlet Başkanı Diaz-Canel: Savaştan korkmuyoruz",
       "tarih": "2026-12-27T23:18:39+00:00",
@@ -1753,54 +1801,6 @@
       "baslik": "Sivasspor'da devre arası kampı devam etti!",
       "tarih": "2026-12-27T13:22:17+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "karsiyaka-yakuba-ouattara-nin-sozlesmesini-feshetti",
-      "baslik": "Karşıyaka, Yakuba Ouattara'nın sözleşmesini feshetti!",
-      "tarih": "2026-12-27T13:20:56+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mobil-bankacilik-bilmeyen-esnaf-boyle-dolandirildi-iban-tuzagi-kamerad",
-      "baslik": "Mobil bankacılık bilmeyen esnaf böyle dolandırıldı! IBAN tuzağı kamerada",
-      "tarih": "2026-12-27T13:31:52+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "minibusun-altin-kalan-esnaf-yasadigi-dehseti-anlatti-neredeyse-kendi-m",
-      "baslik": "Minibüsün altın kalan esnaf yaşadığı dehşeti anlattı: Neredeyse kendi mezarımızı kazacakmışız!",
-      "tarih": "2026-12-27T13:21:23+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-stanbul-fatih-te-dehset-anlari-kamerada-10-milyon-lira-harac-istedik",
-      "baslik": "İstanbul Fatih’te dehşet anları kamerada! 10 milyon lira haraç istedikleri inşaat firmasını kurşunladılar",
-      "tarih": "2026-12-27T13:21:02+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kapi-arkasi-askiliklara-veda-ediliyor-evlerde-yer-kazandiran-yeni-cozu",
-      "baslik": "Kapı arkası askılıklara veda ediliyor! Evlerde yer kazandıran yeni çözüm",
-      "tarih": "2026-12-27T13:11:15+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "gripte-ilk-48-saat-kritik",
-      "baslik": "Gripte ilk 48 saat kritik",
-      "tarih": "2026-12-27T02:20:14+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "yaban-mersini-beyindeki-kan-akisini-artiriyor",
-      "baslik": "Yaban mersini beyindeki kan akışını artırıyor",
-      "tarih": "2026-12-26T20:30:30+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "ekonomi-koordinasyon-kurulu-yarin-toplaniyor-made-in-eu-masaya-gelecek",
-      "baslik": "Ekonomi Koordinasyon Kurulu yarın toplanıyor: Made in EU masaya gelecek",
-      "tarih": "2026-12-27T11:10:22+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
