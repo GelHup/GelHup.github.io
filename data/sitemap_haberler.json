@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-28T23:30:07.326235+00:00",
+  "guncelleme": "2026-12-29T01:01:57.783869+00:00",
   "toplam": 647,
   "haberler": [
+    {
+      "slug": "serbest-tuketici-limiti-dusuruldu",
+      "baslik": "Serbest tüketici limiti düşürüldü",
+      "tarih": "2026-12-28T04:01:48+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tuketici-hakem-heyetlerine-11-ayda-934-bin-basvuru",
+      "baslik": "Tüketici hakem heyetlerine 11 ayda 934 bin başvuru",
+      "tarih": "2026-12-28T04:01:47+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "saglikta-yeni-denetim-donemi-resmi-gazete-de-yayimlanan-kararla-hastan",
+      "baslik": "Sağlıkta yeni denetim dönemi! Resmi Gazete’de yayımlanan kararla hastaneler mercek altında",
+      "tarih": "2026-12-28T21:20:32+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "saglik-turizminde-yeni-donem-yeni-yonetmelik-resmi-gazete-de-yayimland",
+      "baslik": "Sağlık turizminde yeni dönem! Yeni yönetmelik Resmi Gazete'de yayımlandı: İşte tüm değişiklikler",
+      "tarih": "2026-12-28T21:13:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ak-parti-de-kritik-kadro-degisimi-12-yeni-isim-gorevlendirildi",
+      "baslik": "AK Parti’de kritik kadro değişimi: 12 yeni isim görevlendirildi",
+      "tarih": "2026-12-28T19:59:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "aydin-da-ak-parti-ye-6-yeni-katilim-belediye-meclis-uyeleri-rozet-takt",
+      "baslik": "Aydın'da AK Parti'ye 6 yeni katılım! Belediye meclis üyeleri rozet taktı",
+      "tarih": "2026-12-28T17:44:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "atakoy-deki-cifte-cinayete-yeni-gelisme-tetikci-itiraf-etti-cinayet-te",
+      "baslik": "Ataköy'deki çifte cinayete yeni gelişme! Tetikçi itiraf etti: Cinayet Telegram'dan planlanmış",
+      "tarih": "2026-12-28T13:36:12+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "thy-den-kktc-seferlerinde-avantajli-bilet-kampanyasi",
+      "baslik": "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
+      "tarih": "2026-12-28T13:14:12+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yapay-zek-santaji-faciayla-bitti-lise-mudurunun-olumunde-kahreden-gerc",
+      "baslik": "Yapay zekâ şantajı faciayla bitti! Lise müdürünün ölümünde kahreden gerçek: \"Onur candan önce gelir\"",
+      "tarih": "2026-12-28T10:39:10+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "akkuyu-da-uretilen-ilk-elektrigin-sebekeye-verilecegi-tarih-belli-oldu",
+      "baslik": "Akkuyu'da üretilen ilk elektriğin şebekeye verileceği tarih belli oldu",
+      "tarih": "2026-12-28T09:51:45+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "bursaspor-onur-toroman-i-transfer-etti",
       "baslik": "Bursaspor, Onur Toroman’ı transfer etti!",
@@ -1695,42 +1755,6 @@
       "kategori": "Ekonomi"
     },
     {
-      "slug": "van-da-deprem-sonrasi-egitime-ara-uzatildi-muradiye-de-okullar-4-gun-d",
-      "baslik": "Van'da deprem sonrası eğitime ara uzatıldı! Muradiye'de okullar 4 gün daha tatil",
-      "tarih": "2026-12-26T17:32:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-i-zmir-de-taksicilerle-bir-araya-geldi-esnafin-sorunlar",
-      "baslik": "Başkan Erdoğan İzmir'de taksicilerle bir araya geldi: Esnafın sorunlarını dinledi",
-      "tarih": "2026-12-26T17:06:28+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kaan-projesi-turkiye-ye-neler-kazandirdi-savunma-sanayii-baskanligi-5-",
-      "baslik": "KAAN projesi Türkiye'ye neler kazandırdı? Savunma Sanayii Başkanlığı 5 kritik yetkinliği açıkladı",
-      "tarih": "2026-12-26T16:26:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-zmir-de-saglik-yatirimlari-yatak-kapasitesi-14-bin-714-e-ambulans-sa",
-      "baslik": "İzmir'de sağlık yatırımları: Yatak kapasitesi 14 bin 714'e, ambulans sayısı 6,5 katına çıktı",
-      "tarih": "2026-12-26T14:47:22+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-dan-i-zmir-i-s-dunyasi-toplantisi-nda-net-mesaj-2027-yi",
-      "baslik": "Başkan Erdoğan'dan İzmir İş Dünyası Toplantısı'nda net mesaj: 2027 yılında rüzgar yatırımcının arkasından esecek",
-      "tarih": "2026-12-26T14:35:22+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-dan-i-zmir-buyuksehir-belediyesine-ziyaret-cemil-tugay-",
-      "baslik": "Başkan Erdoğan'dan İzmir Büyükşehir Belediyesine ziyaret! Cemil Tugay'dan teşekkür mesajı",
-      "tarih": "2026-12-26T14:31:53+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "diyarbakir-da-fabrikada-silahli-saldiri-fabrika-sahibi-yarali-kardesi-",
       "baslik": "Diyarbakır'da fabrikada silahlı saldırı: Fabrika sahibi yaralı, kardeşi öldü",
       "tarih": "2026-12-26T19:54:14+00:00",
@@ -1761,12 +1785,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "baskan-erdogan-in-i-zmir-cikarmasinin-perde-arkasi-a-haber-de-i-zmir-k",
-      "baslik": "Başkan Erdoğan'ın İzmir çıkarmasının perde arkası A Haber'de! \"İzmir kazandı, İzmirliler kazandı\"",
-      "tarih": "2026-12-26T18:20:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "manchester-city-newcastle-deplasmaninda-galip",
       "baslik": "Manchester City, Newcastle deplasmanında galip!",
       "tarih": "2026-12-26T21:59:57+00:00",
@@ -1783,24 +1801,6 @@
       "baslik": "Pendik'te doğalgaz patlaması: Yaralılar var",
       "tarih": "2026-12-26T21:46:52+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "masterchef-te-ilk-finalist-belli-oldu-26-aralik-cumartesi-masterchef-t",
-      "baslik": "MasterChef'te ilk finalist belli oldu! 26 Aralık Cumartesi MasterChef Türkiye'de kim kazandı?",
-      "tarih": "2026-12-26T21:24:40+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "katil-i-srail-rejimi-iceriden-cokuyor-tel-aviv-sokaklari-savas-alanina",
-      "baslik": "Katil İsrail rejimi içeriden çöküyor! Tel Aviv sokakları savaş alanına döndü",
-      "tarih": "2026-12-26T21:40:09+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "turkiye-husilerin-suudi-arabistan-a-yonelik-saldirisini-kinadi",
-      "baslik": "Türkiye, Husilerin Suudi Arabistan’a yönelik saldırısını kınadı",
-      "tarih": "2026-12-26T22:18:25+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
