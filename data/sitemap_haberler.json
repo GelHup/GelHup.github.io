@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-29T16:38:46.682978+00:00",
+  "guncelleme": "2026-12-29T18:36:58.119329+00:00",
   "toplam": 648,
   "haberler": [
+    {
+      "slug": "bahceli-den-kibris-aciklamasi-stratejik-bir-meseledir",
+      "baslik": "Bahçeli’den Kıbrıs açıklaması: “Stratejik bir meseledir”",
+      "tarih": "2026-12-29T18:20:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kurum-dan-yarisi-bizden-paylasimi-guvenli-yuvalarimizi-birlikte-",
+      "baslik": "Bakan Kurum’dan “Yarısı Bizden” paylaşımı: Güvenli yuvalarımızı birlikte çoğaltalım",
+      "tarih": "2026-12-29T16:38:52+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "sabri-sarioglu-nun-babasi-hayatini-kaybetti",
+      "baslik": "Sabri Sarıoğlu'nun babası hayatını kaybetti",
+      "tarih": "2026-12-29T18:18:08+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "bursaspor-da-enes-celik-ten-transfer-aciklamasi",
+      "baslik": "Bursaspor'da Enes Çelik'ten transfer açıklaması!",
+      "tarih": "2026-12-29T18:05:52+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-leonie-fiebich-ile-anlasma-sagladi",
+      "baslik": "Fenerbahçe, Leonie Fiebich ile anlaşma sağladı!",
+      "tarih": "2026-12-29T17:06:59+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "corum-fk-nin-yeni-sportif-direktoru-mert-cetin",
+      "baslik": "Çorum FK'nın yeni sportif direktörü Mert Çetin!",
+      "tarih": "2026-12-29T18:15:17+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "igdir-da-bir-kisi-evinde-olu-bulundu",
+      "baslik": "Iğdır’da bir kişi evinde ölü bulundu!",
+      "tarih": "2026-12-29T18:25:31+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "antalya-da-3-katli-villada-yangin-panigi",
+      "baslik": "Antalya’da 3 katlı villada yangın paniği!",
+      "tarih": "2026-12-29T18:04:42+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "atasehir-de-okul-servisi-cukura-dustu-arac-surucusu-yaralandi",
+      "baslik": "Ataşehir'de okul servisi çukura düştü: Araç sürücüsü yaralandı",
+      "tarih": "2026-12-29T17:54:45+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "catalca-da-otomobille-kamyonet-carpisti-3-kisi-yaralandi",
+      "baslik": "Çatalca'da otomobille kamyonet çarpıştı: 3 kişi yaralandı",
+      "tarih": "2026-12-29T17:53:26+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-ciftci-sahada-personelimiz-ile-calismalarimizi-surduruyoruz",
       "baslik": "Bakan Çiftçi: Sahada personelimiz ile çalışmalarımızı sürdürüyoruz",
@@ -1740,66 +1800,6 @@
       "slug": "antalya-da-insaat-alaninda-toprak-kaymasi-2-bina-tahliye-edildi",
       "baslik": "Antalya’da inşaat alanında toprak kayması: 2 bina tahliye edildi!",
       "tarih": "2026-12-27T15:45:21+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "aksaray-da-kan-donduran-olay-havaya-ates-acti-duraktaki-oldurdu",
-      "baslik": "Aksaray’da kan donduran olay: Havaya ateş açtı, duraktaki öldürdü!",
-      "tarih": "2026-12-27T15:27:32+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sehir-magandasi-17-yasindaki-suhanmir-i-oldurdu",
-      "baslik": "Şehir magandası 17 yaşındaki Suhanmir'i öldürdü",
-      "tarih": "2026-12-27T15:08:22+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "fransiz-rapci-tiakola-nin-konseri-faciaya-donustu-en-az-10-kisi-hayati",
-      "baslik": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü! En az 10 kişi hayatını kaybetti! Çok sayıda yaralı var",
-      "tarih": "2026-12-27T05:52:13+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "karadeniz-e-ankara-muhru",
-      "baslik": "Karadeniz’e Ankara mührü",
-      "tarih": "2026-12-27T02:15:34+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "abd-kuba-hattinda-sular-isiniyor",
-      "baslik": "ABD-Küba hattında sular ısınıyor",
-      "tarih": "2026-12-27T02:13:41+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "irak-tan-tehditlere-net-mesaj-karsilik-verilecek",
-      "baslik": "Irak’tan tehditlere net mesaj: Karşılık verilecek",
-      "tarih": "2026-12-27T02:09:06+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "bakan-kurum-toki-nin-tuzla-da-insa-ettigi-sosyal-konutlari-paylasti",
-      "baslik": "Bakan Kurum, TOKİ'nin Tuzla'da inşa ettiği sosyal konutları paylaştı",
-      "tarih": "2026-12-27T13:43:17+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tofas-karsiyaka-deplasmaninda-kazandi",
-      "baslik": "Tofaş, Karşıyaka deplasmanında kazandı!",
-      "tarih": "2026-12-27T14:59:12+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "baskan-erdogan-mehmet-akif-ersoy-u-andi",
-      "baslik": "Başkan Erdoğan, Mehmet Akif Ersoy’u andı!",
-      "tarih": "2026-12-27T15:11:50+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "mugla-da-feci-kaza-i-scilere-carpti-1-olu-2-yarali",
-      "baslik": "Muğla’da feci kaza: İşçilere çarptı! 1 ölü, 2 yaralı!",
-      "tarih": "2026-12-27T15:06:37+00:00",
       "kategori": "Yaşam"
     }
   ]
