@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-29T03:52:56.466576+00:00",
+  "guncelleme": "2026-12-29T05:41:47.053964+00:00",
   "toplam": 647,
   "haberler": [
+    {
+      "slug": "dijital-reklam-pastasi-turkiye-de-kalmali",
+      "baslik": "Dijital reklam pastası Türkiye’de kalmalı!..",
+      "tarih": "2026-12-28T20:59:21+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "saglikta-bati-dan-cok-ilerideyiz",
+      "baslik": "Sağlıkta Batı’dan çok ilerideyiz",
+      "tarih": "2026-12-28T20:49:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-kizilelma-ve-kaan-la-buyuk-sicrama-yapti",
+      "baslik": "Türkiye, Kızılelma ve Kaan'la büyük sıçrama yaptı",
+      "tarih": "2026-12-28T20:42:26+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "savas-pandemisi-sona-ermeli",
+      "baslik": "Savaş pandemisi sona ermeli",
+      "tarih": "2026-12-28T20:41:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ne-biliyorlar",
+      "baslik": "Ne biliyorlar?",
+      "tarih": "2026-12-28T20:14:27+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "500-yillik-miras-yeniden-hayat-buldu",
+      "baslik": "500 yıllık miras yeniden hayat buldu",
+      "tarih": "2026-12-28T19:32:15+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bahceli-den-ezber-bozan-baris-cagrisi",
+      "baslik": "Bahçeli’den ezber bozan barış çağrısı",
+      "tarih": "2026-12-28T19:24:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "sabah-turk-basininin-oncu-markasi",
+      "baslik": "Sabah, Türk basınının öncü markası",
+      "tarih": "2026-12-28T19:16:54+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "gumus-fiyatlari-toparlandi-gram-gumus-ne-kadar-oldu",
+      "baslik": "Gümüş fiyatları toparlandı: Gram gümüş ne kadar oldu?",
+      "tarih": "2026-12-29T03:55:44+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "emegin-ve-uretimin-gucuyle-yuzyillik-hedeflere",
+      "baslik": "Emeğin ve üretimin gücüyle yüzyıllık hedeflere...",
+      "tarih": "2026-12-28T22:30:14+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "abd-nin-kuba-saldirisi-sonrasi-bmgk-ya-acil-toplanti-cagrisi",
       "baslik": "ABD'nin Küba saldırısı sonrası BMGK'ya acil toplantı çağrısı",
@@ -1731,42 +1791,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "i-zmir-de-hizmet-seferberligi-baslatiyoruz",
-      "baslik": "İzmir'de hizmet seferberliği başlatıyoruz",
-      "tarih": "2026-12-27T02:06:17+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "beraber-yuruduk-biz-bu-yollarda",
-      "baslik": "‘Beraber yürüdük biz bu yollarda’",
-      "tarih": "2026-12-27T01:52:28+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "nato-tatbikati-nda-dosta-guven-dusmana-korku",
-      "baslik": "NATO Tatbikatı’nda dosta güven düşmana korku",
-      "tarih": "2026-12-27T01:45:07+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sahi-n-akinci-yla-hedefi-12-den-vurdu",
-      "baslik": "ŞAHİN, AKINCI’yla hedefi 12’den vurdu",
-      "tarih": "2026-12-27T01:44:10+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "milli-hizli-trende-testler-tamam",
-      "baslik": "Milli hızlı trende testler tamam",
-      "tarih": "2026-12-27T01:41:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "gaziantep-te-hayran-birakan-donusum",
-      "baslik": "Gaziantep’te hayran bırakan dönüşüm",
-      "tarih": "2026-12-27T01:33:22+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "hedef-enerjide-tam-bagimsizlik",
       "baslik": "Hedef enerjide tam bağımsızlık",
       "tarih": "2026-12-27T02:49:51+00:00",
@@ -1776,30 +1800,6 @@
       "slug": "orman-icin-alinan-ozel-mulke-hazine-den-karsilik-verilecek",
       "baslik": "Orman için alınan özel mülke Hazine’den karşılık verilecek",
       "tarih": "2026-12-27T02:48:40+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "sariyer-de-uc-otomobilin-karistigi-kaza-9-kisi-yaralandi",
-      "baslik": "Sarıyer'de üç otomobilin karıştığı kaza! 9 kişi yaralandı",
-      "tarih": "2026-12-27T02:51:40+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-enerjide-tam-bagimsiz-olacak-bakan-bayraktar-dan-2040-hedefi",
-      "baslik": "Türkiye enerjide tam bağımsız olacak! Bakan Bayraktar'dan 2040 hedefi",
-      "tarih": "2026-12-26T12:13:15+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tuketici-hakem-heyetlerinde-yeni-kural-limit-degisti",
-      "baslik": "Tüketici hakem heyetlerinde yeni kural! Limit değişti",
-      "tarih": "2026-12-25T06:35:55+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "2027-yili-asgari-ucret-karari-resmi-gazete-de-yayimlandi",
-      "baslik": "2027 yılı asgari ücret kararı Resmi Gazete'de yayımlandı!",
-      "tarih": "2026-12-24T22:34:22+00:00",
       "kategori": "Ekonomi"
     }
   ]
