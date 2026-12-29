@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-29T08:43:50.788957+00:00",
+  "guncelleme": "2026-12-29T10:41:53.489851+00:00",
   "toplam": 647,
   "haberler": [
+    {
+      "slug": "bakan-ersoy-dan-anayasa-mahkemesi-baskani-i-nce-ye-hayirli-olsun-ziyar",
+      "baslik": "Bakan Ersoy’dan Anayasa Mahkemesi Başkanı İnce’ye hayırlı olsun ziyareti!",
+      "tarih": "2026-12-29T09:57:01+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-letisim-baskani-burhanettin-duran-suriye-nin-basarili-bir-ulke-olara",
+      "baslik": "İletişim Başkanı Burhanettin Duran:  Suriye'nin başarılı bir ülke olarak ayakta durması önemli bir öncelik",
+      "tarih": "2026-12-29T09:48:22+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "seta-genel-koordinatoru-nebi-mis-suriye-de-baslayan-yeni-donem-yeni-bi",
+      "baslik": "SETA Genel Koordinatörü Nebi Miş: Suriye'de başlayan yeni dönem yeni bir stratejiyi zorunlu kılıyor",
+      "tarih": "2026-12-29T09:42:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-de-elektrikli-arac-sayisi-520-bini-asti-sarj-tuketiminde-yuzde",
+      "baslik": "Türkiye'de elektrikli araç sayısı 520 bini aştı! Şarj tüketiminde yüzde 79,6 artış",
+      "tarih": "2026-12-29T09:34:07+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "zirai-ilac-devlerine-rekabet-sorusturmasi-basf-bayer-ve-corteva-ya-cez",
+      "baslik": "Zirai ilaç devlerine rekabet soruşturması! BASF, Bayer ve Corteva'ya ceza talebi",
+      "tarih": "2026-12-29T09:29:36+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "arabuluculukta-2027-ucret-tarifesi-belli-oldu",
+      "baslik": "Arabuluculukta 2027 ücret tarifesi belli oldu",
+      "tarih": "2026-12-29T09:15:27+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "i-stanbul-havalimani-2026-yilini-86-milyon-yolcuyla-kapatacak",
+      "baslik": "İstanbul Havalimanı 2026 yılını 86 milyon yolcuyla kapatacak",
+      "tarih": "2026-12-29T08:36:13+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "a-milli-futbol-takimi-nda-2026-yili-boyle-gecti",
+      "baslik": "A Milli Futbol Takımı'nda 2026 yılı böyle geçti",
+      "tarih": "2026-12-29T08:38:18+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "anadolu-efes-euroleague-de-barcelona-yi-agirlayacak",
+      "baslik": "Anadolu Efes, EuroLeague'de Barcelona'yı ağırlayacak",
+      "tarih": "2026-12-29T08:44:00+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "goztepe-de-henrique-ilk-yarida-parladi",
+      "baslik": "Göztepe'de Henrique ilk yarıda parladı!",
+      "tarih": "2026-12-29T08:48:53+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "atak-helikopterinden-yeni-basari-banglades-e-6-atak-helikopteri-teslim",
       "baslik": "ATAK helikopterinden yeni başarı: Bangladeş'e 6 ATAK helikopteri teslim edilecek",
@@ -1191,12 +1251,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "enerjide-63-yil",
-      "baslik": "Enerjide 63 yıl!",
-      "tarih": "2026-12-27T04:01:47+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "i-s-sagligi-ve-guvenliginde-yeni-donem-karar-resmi-gazete-de",
       "baslik": "İş sağlığı ve güvenliğinde yeni dönem! Karar Resmi Gazete’de",
       "tarih": "2026-12-27T22:07:37+00:00",
@@ -1284,18 +1338,6 @@
       "slug": "lojistik-sektorunde-dijitallesme-hamlesi-bakan-kacir-detaylari-aciklad",
       "baslik": "Lojistik sektöründe dijitalleşme hamlesi! Bakan Kacır detayları açıkladı",
       "tarih": "2026-12-27T11:52:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "rekabet-le-hesap-vakti",
-      "baslik": "‘Rekabet’le hesap vakti",
-      "tarih": "2026-12-27T04:01:48+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "madencilikte-5-yilda-5-728-isletme-ruhsati",
-      "baslik": "Madencilikte 5 yılda 5.728 işletme ruhsatı",
-      "tarih": "2026-12-27T04:01:48+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1759,48 +1801,6 @@
       "baslik": "Anadolu Efes'ten ayrılan Jordan Loyd'un yeni adresi açıklandı",
       "tarih": "2026-12-27T09:50:24+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-de-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown",
-      "baslik": "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
-      "tarih": "2026-12-27T09:07:22+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "ligin-ilk-bolumunde-besiktas-in-en-hircini-orkun-kokcu-oldu",
-      "baslik": "Ligin ilk bölümünde Beşiktaş'ın en hırçını Orkun Kökçü oldu",
-      "tarih": "2026-12-27T08:59:24+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kasimpasa-nin-super-lig-performansi",
-      "baslik": "Kasımpaşa'nın Süper Lig performansı",
-      "tarih": "2026-12-27T08:56:46+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "muradiye-afet-bolgesi-ilan-edildi",
-      "baslik": "Muradiye, afet bölgesi ilan edildi",
-      "tarih": "2026-12-27T08:55:59+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "chp-de-yeni-ihrac-dalgasi-mi-ankara-kulisleri-bunu-konusuyor-nuri-asla",
-      "baslik": "CHP'de yeni ihraç dalgası mı? Ankara kulisleri bunu konuşuyor! 'Nuri Aslan' detayı",
-      "tarih": "2026-12-27T08:51:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "tbmm-baskani-numan-kurtulmus-tan-milli-sair-mehmet-akif-ersoy-u-anma-m",
-      "baslik": "TBMM Başkanı Numan Kurtulmuş'tan milli şair Mehmet Akif Ersoy'u anma mesajı",
-      "tarih": "2026-12-27T07:47:03+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ak-partili-eyyup-kadir-i-nan-dan-i-zmir-is-dunyasi-mesaji-cumhurbaskan",
-      "baslik": "AK Partili Eyyüp Kadir İnan'dan 'İzmir iş dünyası' mesajı: Cumhurbaşkanımızın yanında olduğunu göstermiştir",
-      "tarih": "2026-12-27T07:38:48+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
