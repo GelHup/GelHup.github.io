@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-29T18:36:58.119329+00:00",
+  "guncelleme": "2026-12-29T19:41:29.521088+00:00",
   "toplam": 648,
   "haberler": [
+    {
+      "slug": "bakan-tekin-cumhurbaskanimiz-imam-hatip-okullarinin-ucuncu-kurucusu-ol",
+      "baslik": "Bakan Tekin: Cumhurbaşkanımız imam hatip okullarının üçüncü kurucusu olmuştur",
+      "tarih": "2026-12-29T19:08:32+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turk-savunma-sanayiinde-uretim-seferberligi-gokbey-de-83-helikopter-so",
+      "baslik": "Türk savunma sanayiinde üretim seferberliği: GÖKBEY'de 83 helikopter sözleşmeye bağlandı",
+      "tarih": "2026-12-29T19:02:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "nba-all-star-oylamasinda-ilk-sonuclar-belli-oldu",
+      "baslik": "NBA All-Star oylamasında ilk sonuçlar belli oldu!",
+      "tarih": "2026-12-29T19:01:27+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "altay-in-yeni-baskani-26-yasindaki-meric-yorulmaz-oldu",
+      "baslik": "Altay'ın yeni başkanı 26 yaşındaki Meriç Yorulmaz oldu!",
+      "tarih": "2026-12-29T18:45:39+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "denizli-de-muhtar-dehset-sacti-tartistigi-kisiyi-tabancayla-oldurdu",
+      "baslik": "Denizli'de muhtar dehşet saçtı! Tartıştığı kişiyi tabancayla öldürdü",
+      "tarih": "2026-12-29T19:33:35+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "tedavi-icin-gitti-olumden-dondu-sirtima-igneyi-batirdiginda-nefesim-ke",
+      "baslik": "Tedavi için gitti, ölümden döndü! \"Sırtıma iğneyi batırdığında nefesim kesildi”",
+      "tarih": "2026-12-29T19:23:18+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kayseri-de-silahli-kavga-1-agir-yarali",
+      "baslik": "Kayseri'de silahlı kavga: 1 ağır yaralı",
+      "tarih": "2026-12-29T19:23:18+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "gumushane-de-kaza-yapan-traktor-yan-yatti-1-olu-2-yarali",
+      "baslik": "Gümüşhane'de kaza yapan traktör yan yattı: 1 ölü, 2 yaralı",
+      "tarih": "2026-12-29T19:22:56+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-stanbul-da-kuyumcunun-aracini-kursunlayan-zanli-kovalamaca-sonucu-ya",
+      "baslik": "İstanbul'da kuyumcunun aracını kurşunlayan zanlı kovalamaca sonucu yakalandı",
+      "tarih": "2026-12-29T19:10:38+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bakirkoy-de-otomobile-silahli-saldiri-kacan-supheli-yakalandi",
+      "baslik": "Bakırköy’de otomobile silahlı saldırı: Kaçan şüpheli yakalandı!",
+      "tarih": "2026-12-29T17:49:38+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bahceli-den-kibris-aciklamasi-stratejik-bir-meseledir",
       "baslik": "Bahçeli’den Kıbrıs açıklaması: “Stratejik bir meseledir”",
@@ -1740,66 +1800,6 @@
       "slug": "bursa-da-kamyonet-sarampole-yuvarlandi-1-yarali",
       "baslik": "Bursa'da kamyonet şarampole yuvarlandı: 1 yaralı",
       "tarih": "2026-12-27T17:50:52+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "adana-da-okul-mudur-yardimcisi-olduruldu",
-      "baslik": "Adana’da okul müdür yardımcısı öldürüldü",
-      "tarih": "2026-12-27T17:41:43+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "antalya-da-uyusturucu-operasyonu-1-tutuklama",
-      "baslik": "Antalya’da uyuşturucu operasyonu! 1 tutuklama",
-      "tarih": "2026-12-27T16:47:04+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "market-raflarinda-urunlerin-yerlesim-duzeni-degisiyor-nedeni-dikkat-ce",
-      "baslik": "Market raflarında ürünlerin yerleşim düzeni değişiyor! Nedeni dikkat çekiyor",
-      "tarih": "2026-12-27T17:38:55+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yunanistan-da-grip-ve-kovid-19-vakalari-artiyor-hastaneler-alarma-gect",
-      "baslik": "Yunanistan'da grip ve Kovid-19 vakaları artıyor! Hastaneler alarma geçti: Son 8 yılın en yoğun dönemi",
-      "tarih": "2026-12-27T18:14:18+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "turkiye-ye-dostluk-eli-uzatiyoruz",
-      "baslik": "‘Türkiye’ye dostluk eli uzatıyoruz’",
-      "tarih": "2026-12-27T02:08:36+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "husilerden-riyad-a-fuze-saldirisi-2-olu",
-      "baslik": "Husilerden Riyad’a füze saldırısı: 2 ölü",
-      "tarih": "2026-12-27T02:07:38+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "chelsea-coventry-deplasmaninda-galip",
-      "baslik": "Chelsea, Coventry deplasmanında galip!",
-      "tarih": "2026-12-27T16:05:28+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fatih-te-ev-olarak-kullanilan-dukkan-alev-alev-yandi",
-      "baslik": "Fatih’te ev olarak kullanılan dükkan alev alev yandı",
-      "tarih": "2026-12-27T16:15:08+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ankara-da-zehir-tacirlerine-gecit-yok-31-kisi-tutuklandi",
-      "baslik": "Ankara’da zehir tacirlerine geçit yok! 31 kişi tutuklandı",
-      "tarih": "2026-12-27T16:14:11+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "antalya-da-insaat-alaninda-toprak-kaymasi-2-bina-tahliye-edildi",
-      "baslik": "Antalya’da inşaat alanında toprak kayması: 2 bina tahliye edildi!",
-      "tarih": "2026-12-27T15:45:21+00:00",
       "kategori": "Yaşam"
     }
   ]
