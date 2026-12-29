@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-29T21:29:31.158217+00:00",
-  "toplam": 649,
+  "guncelleme": "2026-12-29T23:24:05.842558+00:00",
+  "toplam": 650,
   "haberler": [
+    {
+      "slug": "everton-ile-manchester-city-yenisemedi",
+      "baslik": "Everton ile Manchester City yenişemedi!",
+      "tarih": "2026-12-29T22:22:48+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "hull-city-evinde-5-golle-yikildi",
+      "baslik": "Hull City evinde 5 golle yıkıldı!",
+      "tarih": "2026-12-29T21:52:40+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "tottenham-ile-brighton-puanlari-paylasti",
+      "baslik": "Tottenham ile Brighton puanları paylaştı!",
+      "tarih": "2026-12-29T21:47:03+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "nigde-de-viraji-alamayan-arac-zincirleme-kazaya-neden-oldu",
+      "baslik": "Niğde'de virajı alamayan araç zincirleme kazaya neden oldu",
+      "tarih": "2026-12-29T22:36:44+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-nsaat-deposu-gorunumlu-kacak-sigara-fabrikasina-operasyon-cok-sayida",
+      "baslik": "İnşaat deposu görünümlü \"kaçak sigara\" fabrikasına operasyon: Çok sayıda gözaltı var",
+      "tarih": "2026-12-29T22:27:14+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mutfakta-saklama-kabi-kalabaligina-son-yeni-duzenleme-yontemi-dikkat-c",
+      "baslik": "Mutfakta saklama kabı kalabalığına son! Yeni düzenleme yöntemi dikkat çekiyor",
+      "tarih": "2026-12-29T21:33:12+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "saglik-bakanligi-29-bin-61-sozlesmeli-personel-alimi-yapacak",
+      "baslik": "Sağlık Bakanlığı 29 bin 61 sözleşmeli personel alımı yapacak",
+      "tarih": "2026-12-29T21:29:40+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "saglik-bakanligi-ndan-yonetmelik-reformu-resmi-gazete-de-yayimlandi-ha",
+      "baslik": "Sağlık Bakanlığı'ndan yönetmelik reformu! Resmi Gazete'de yayımlandı: Hasta ve çalışan hakları tek çatı altında birleşti",
+      "tarih": "2026-12-29T21:22:42+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "100-yasindaki-insanlarin-tukettigi-6-besin",
+      "baslik": "100 yaşındaki insanların tükettiği 6 besin",
+      "tarih": "2026-12-28T15:38:23+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "abd-de-hava-ussunde-korkutan-kaza-2-adet-f-16-savas-ucagi-carpisti",
+      "baslik": "ABD'de hava üssünde korkutan kaza: 2 adet F-16 savaş uçağı çarpıştı!",
+      "tarih": "2026-12-29T22:19:30+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "i-letisim-baskani-duran-barisi-onceleyen-kurucu-konumdayiz",
       "baslik": "İletişim Başkanı Duran: Barışı önceleyen kurucu konumdayız",
@@ -1741,66 +1801,6 @@
       "baslik": "T.C. İSKENDERUN 1. ASLİYE HUKUK MAHKEMESİ",
       "tarih": "2026-12-27T21:00:01+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "milli-basketbolcu-omer-kutluay-el-clasico-tarihine-gecti",
-      "baslik": "Milli basketbolcu Ömer Kutluay, El Clasico tarihine geçti!",
-      "tarih": "2026-12-27T21:14:28+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "arsenal-a-crystal-palace-soku",
-      "baslik": "Arsenal’a Crystal Palace şoku!",
-      "tarih": "2026-12-27T20:57:57+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-dan-olayli-derbi-sonrasi-fenerbahce-ye-cevap",
-      "baslik": "Galatasaray'dan olaylı derbi sonrası Fenerbahçe'ye cevap!",
-      "tarih": "2026-12-27T20:28:26+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "nigde-de-cay-bahcesinde-bicakli-saldiri-1-olu-1-yarali",
-      "baslik": "Niğde'de çay bahçesinde bıçaklı saldırı: 1 ölü, 1 yaralı",
-      "tarih": "2026-12-27T21:13:42+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "karli-yolda-mahsur-kaldi-kayan-arac-otomobiline-carpti",
-      "baslik": "Karlı yolda mahsur kaldı: Kayan araç, otomobiline çarptı!",
-      "tarih": "2026-12-27T19:55:09+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "fenerbahce-den-olayli-derbi-sonrasi-ilk-aciklama",
-      "baslik": "Fenerbahçe'den olaylı derbi sonrası ilk açıklama!",
-      "tarih": "2026-12-27T19:20:19+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "pizzabulls-bordo-bandirma-esenler-erokspor-u-maglup-etti",
-      "baslik": "Pizzabulls Bordo Bandırma, Esenler Erokspor'u mağlup etti!",
-      "tarih": "2026-12-27T18:58:54+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "manchester-united-a-4-dakika-yetti",
-      "baslik": "Manchester United’a 4 dakika yetti!",
-      "tarih": "2026-12-27T18:24:51+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "yarida-kalan-derbi-i-stanbul-da-tamamlanacak",
-      "baslik": "Yarıda kalan derbi İstanbul'da tamamlanacak!",
-      "tarih": "2026-12-27T18:44:06+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "omer-erdogan-kayserispor-un-kampina-katildi",
-      "baslik": "Ömer Erdoğan, Kayserispor'un kampına katıldı!",
-      "tarih": "2026-12-27T18:41:20+00:00",
-      "kategori": "Spor"
     }
   ]
 }
