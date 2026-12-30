@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-30T11:32:25.213174+00:00",
+  "guncelleme": "2026-12-30T12:37:05.264233+00:00",
   "toplam": 650,
   "haberler": [
+    {
+      "slug": "irak-ta-tum-sinir-kapilari-merkezi-hukumet-tarafindan-yonetilecek-basb",
+      "baslik": "Irak'ta tüm sınır kapıları merkezi hükümet tarafından yönetilecek: Başbakan Ali ez-Zeydi'den açıklama",
+      "tarih": "2026-12-30T12:30:41+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-cisleri-bakanligi-duyurdu-7-ilde-organize-suc-operasyonu-153-supheli",
+      "baslik": "İçişleri Bakanlığı duyurdu: 7 ilde organize suç operasyonu: 153 şüpheliye işlem, 81 tutuklama",
+      "tarih": "2026-12-30T12:23:51+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-cisleri-bakani-mustafa-ciftci-den-muradiye-deki-depremlere-iliskin-a",
+      "baslik": "İçişleri Bakanı Mustafa Çiftçi'den Muradiye'deki depremlere ilişkin açıklama: Hasar tespit çalışmaları tamamen bitmiş durumda",
+      "tarih": "2026-12-30T11:45:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-stanbul-jandarmasindan-yeni-yil-oncesi-alinan-tedbirlere-iliskin-pay",
+      "baslik": "İstanbul jandarmasından yeni yıl öncesi alınan tedbirlere ilişkin paylaşım",
+      "tarih": "2026-12-30T11:34:40+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ak-parti-beykoz-da-25-bin-fidani-toprakla-bulusturdu-bizim-medeniyetim",
+      "baslik": "AK Parti, Beykoz'da 25 bin fidanı toprakla buluşturdu! \"Bizim medeniyetimiz bize bunu öğretiyor\"",
+      "tarih": "2026-12-30T11:32:00+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "mhp-lideri-devlet-bahceli-den-ankara-merkezli-kuresel-baris-komisyonu-",
+      "baslik": "MHP lideri Devlet Bahçeli'den Ankara merkezli \"Küresel Barış Komisyonu\" açıklaması: Bu çağrı tüm insanlığa yönelik",
+      "tarih": "2026-12-30T11:28:13+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "adana-da-cevreyi-kirleten-isletmeye-10-4-milyon-tl-ceza-motor-yaglarin",
+      "baslik": "Adana'da çevreyi kirleten işletmeye 10,4 milyon TL ceza! Motor yağlarını araziye dökmüşler",
+      "tarih": "2026-12-30T12:23:36+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "altin-fiyatlari-2027-de-ne-kadar-olacak-dunyaca-unlu-kurumlardan-pes-p",
+      "baslik": "Altın fiyatları 2027'de ne kadar olacak? Dünyaca ünlü kurumlardan peş peşe tahmin...",
+      "tarih": "2026-12-30T12:08:21+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "trabzonspor-dan-dev-anlasma-turkcell-sponsorlugundan-gelecek-kazanc-be",
+      "baslik": "Trabzonspor'dan dev anlaşma! Turkcell sponsorluğundan gelecek kazanç belli oldu...",
+      "tarih": "2026-12-30T12:10:00+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-de-ademola-lookman-sesleri-nijeryali-yildizdan-yesil-isik",
+      "baslik": "Fenerbahçe'de Ademola Lookman sesleri! Nijeryalı yıldızdan yeşil ışık...",
+      "tarih": "2026-12-30T12:01:57+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "muhittin-bocek-ve-oglu-icin-yeni-dava-maddi-menfaat-karsiliginda-insaa",
       "baslik": "Muhittin Böcek ve oğlu için yeni dava: Maddi menfaat karşılığında inşaat alanı artışı sağladıkları iddia edildi",
@@ -1233,24 +1293,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "tayfun-da-kritik-esik-asildi-blok-2-ve-blok-3-testleri-tamamlandi",
-      "baslik": "TAYFUN'da kritik eşik aşıldı: Blok-2 ve Blok-3 testleri tamamlandı",
-      "tarih": "2026-12-28T09:48:46+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "esini-sokak-ortasinda-katletti-o-anlarin-goruntuleri-ortaya-cikti",
-      "baslik": "Eşini sokak ortasında katletti! O anların görüntüleri ortaya çıktı",
-      "tarih": "2026-12-28T09:14:21+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "osmanli-medreselerinde-asirlarca-okutulan-hadis-kitabi-gun-yuzune-cikt",
-      "baslik": "Osmanlı medreselerinde asırlarca okutulan hadis kitabı gün yüzüne çıktı",
-      "tarih": "2026-12-28T09:04:46+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "saglikta-yeni-denetim-donemi-resmi-gazete-de-yayimlanan-kararla-hastan",
       "baslik": "Sağlıkta yeni denetim dönemi! Resmi Gazete’de yayımlanan kararla hastaneler mercek altında",
       "tarih": "2026-12-28T21:20:32+00:00",
@@ -1350,12 +1392,6 @@
       "slug": "bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-",
       "baslik": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sağlandı",
       "tarih": "2026-12-28T14:03:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-yumakli-81-ilde-es-zamanli-gida-denetimlerimiz-suruyor",
-      "baslik": "Bakan Yumaklı: 81 ilde eş zamanlı gıda denetimlerimiz sürüyor",
-      "tarih": "2026-12-28T09:47:54+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1765,42 +1801,6 @@
       "baslik": "Uzaktan ameliyat hayaldi gerçek oldu",
       "tarih": "2026-12-27T19:22:37+00:00",
       "kategori": "Sağlık"
-    },
-    {
-      "slug": "28-sehir-hastanesinde-455-milyon-muayene",
-      "baslik": "28 şehir hastanesinde 455 milyon muayene",
-      "tarih": "2026-12-27T19:20:31+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "ceyrek-asirlik-bir-destan-hastane-kuyruklarindan-saglikli-turkiye-yuzy",
-      "baslik": "Çeyrek asırlık bir destan: Hastane kuyruklarından ‘Sağlıklı Türkiye Yüzyılı’na",
-      "tarih": "2026-12-27T19:17:28+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "16-ilde-siber-suclarla-mucadele-operasyonu-114-supheli-yakalandi",
-      "baslik": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı!",
-      "tarih": "2026-12-28T10:10:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "13-uncu-yuzyilin-hadis-kitabi-seyh-hamdullah-in-hattiyla-ilim-ve-sanat",
-      "baslik": "13’üncü yüzyılın hadis kitabı Şeyh Hamdullah’ın hattıyla ilim ve sanat dünyasıyla buluştu!",
-      "tarih": "2026-12-28T09:44:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "akkuyu-ngs-de-yeni-gelisme-fiziksel-baslatma-asamasina-gecildi",
-      "baslik": "Akkuyu NGS’de yeni gelişme: Fiziksel başlatma aşamasına geçildi",
-      "tarih": "2026-12-28T11:17:30+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "calisanlar-icin-2027-2031-yol-haritasi-belli-oldu-4-temel-oncelik-ve-1",
-      "baslik": "Çalışanlar için 2027-2031 yol haritası belli oldu! 4 temel öncelik ve 15 politikadan oluşuyor",
-      "tarih": "2026-12-28T11:17:08+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
