@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-30T04:45:31.719066+00:00",
+  "guncelleme": "2026-12-30T06:48:08.903129+00:00",
   "toplam": 650,
   "haberler": [
+    {
+      "slug": "ozel-kilicdaroglu-cephesi-karsi-karsiya-bozuk-tohum-polemigi-alevleniy",
+      "baslik": "Özel-Kılıçdaroğlu cephesi karşı karşıya! ‘Bozuk tohum’ polemiği alevleniyor: Siyasi ahlak vurgusu",
+      "tarih": "2026-12-30T06:19:51+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "berat-albayrak-gundeme-getirmisti-hal-yasasi-meclis-e-geliyor-tarladan",
+      "baslik": "Berat Albayrak gündeme getirmişti: Hal Yasası Meclis'e geliyor! Tarladan esnafa uzanan zincir kırılacak",
+      "tarih": "2026-12-30T06:04:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "aselsan-dan-274-milyon-dolarlik-anlasma-gudumlu-muhimmat-tedarik-edece",
+      "baslik": "ASELSAN'dan 274 milyon dolarlık anlaşma! Güdümlü mühimmat tedarik edecek",
+      "tarih": "2026-12-30T06:41:13+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "2027-muhasebeci-ucretleri-belli-oldu-defter-tutma-bedeli-15-bin-tl-ye-",
+      "baslik": "2027 muhasebeci ücretleri belli oldu! Defter tutma bedeli 15 bin TL'ye kadar çıkacak",
+      "tarih": "2026-12-30T06:20:14+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkpatent-18-uzman-yardimcisi-alacak",
+      "baslik": "TÜRKPATENT 18 uzman yardımcısı alacak",
+      "tarih": "2026-12-30T06:15:11+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ticaret-bakanligi-245-personel-alacak-resmi-gazete-de-yayimlandi",
+      "baslik": "Ticaret Bakanlığı 245 personel alacak! Resmi Gazete'de yayımlandı",
+      "tarih": "2026-12-30T06:14:03+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "enerji-verimliliginde-2027-yili-cezalari-belli-oldu-2-milyon-lirayi-as",
+      "baslik": "Enerji verimliliğinde 2027 yılı cezaları belli oldu! 2 milyon lirayı aşıyor",
+      "tarih": "2026-12-30T05:46:46+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "spk-dan-yatirim-fonlari-icin-yeni-adim-manipulasyonun-onune-gecilecek-",
+      "baslik": "SPK'dan yatırım fonları için yeni adım: Manipülasyonun önüne geçilecek,  piyasa şeffaflığı artacak",
+      "tarih": "2026-12-30T05:46:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "romelu-lukaku-da-fark-4-5-milyon-euro-fenerbahce-cozum-ariyor",
+      "baslik": "Romelu Lukaku'da fark 4,5 milyon Euro! Fenerbahçe çözüm arıyor",
+      "tarih": "2026-12-30T06:38:57+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "milli-piyango-da-en-cok-cikan-rakamlar-hangileri-buyuk-ikramiyede-11-k",
+      "baslik": "Milli Piyango'da en çok çıkan rakamlar hangileri? Büyük ikramiyede 11 kez görülen o rakam!",
+      "tarih": "2026-12-30T06:41:00+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "saglik-bakanligi-personel-alacak",
       "baslik": "Sağlık Bakanlığı personel alacak",
@@ -1740,66 +1800,6 @@
       "slug": "eyupspor-un-super-lig-performansi",
       "baslik": "Eyüpspor'un Süper Lig performansı",
       "tarih": "2026-12-28T08:12:58+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "aselsan-ve-tusas-arasinda-milyon-dolarlik-imza",
-      "baslik": "ASELSAN ve TUSAŞ arasında milyon dolarlık imza",
-      "tarih": "2026-12-28T06:21:12+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "trump-fed-i-dusman-ilan-etti",
-      "baslik": "Trump, Fed'i düşman ilan etti",
-      "tarih": "2026-12-28T06:10:30+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "trump-tan-cip-ihracati-karari-yasa-tasarisini-imzalamayacak",
-      "baslik": "Trump'tan çip ihracatı kararı: Yasa tasarısını imzalamayacak",
-      "tarih": "2026-12-28T05:45:02+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kiyi-emniyeti-96-isci-alacak",
-      "baslik": "Kıyı Emniyeti 96 işçi alacak",
-      "tarih": "2026-12-28T05:36:30+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "cevre-dostu-surdurulebilir-sehir-basaksehir",
-      "baslik": "Çevre dostu sürdürülebilir şehir Başakşehir",
-      "tarih": "2026-12-27T21:25:49+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "umraniye-nin-cehresi-dev-projelerle-degisiyor",
-      "baslik": "Ümraniye’nin çehresi dev projelerle değişiyor",
-      "tarih": "2026-12-27T21:22:54+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "galatasaray-gabriel-sara-nin-halefini-buldu",
-      "baslik": "Galatasaray, Gabriel Sara'nın halefini buldu!",
-      "tarih": "2026-12-28T06:27:35+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "yuksel-yildirim-kulubu-avrupa-ya-tasimak-icin-geldim",
-      "baslik": "Yüksel Yıldırım: \"Kulübü Avrupa'ya taşımak için geldim\"",
-      "tarih": "2026-12-28T06:40:00+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-in-gozu-yusuf-akcicek-te",
-      "baslik": "Galatasaray'ın gözü Yusuf Akçiçek'te!",
-      "tarih": "2026-12-28T06:36:11+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-dan-ayriliga-sartli-evet",
-      "baslik": "Galatasaray’dan ayrılığa şartlı evet!",
-      "tarih": "2026-12-28T05:17:53+00:00",
       "kategori": "Spor"
     }
   ]
