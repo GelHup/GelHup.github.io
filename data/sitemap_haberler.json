@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-30T19:41:29.378799+00:00",
-  "toplam": 650,
+  "guncelleme": "2026-12-30T21:29:20.700711+00:00",
+  "toplam": 654,
   "haberler": [
+    {
+      "slug": "t-c-horasan-asli-ye-hukuk-mahkemesi-nden",
+      "baslik": "T.C. HORASAN ASLİYE HUKUK MAHKEMESİNDEN",
+      "tarih": "2026-12-30T21:21:16+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-ni-zi-p-2-ai-le-mahkemesi-nden-baskanligindan",
+      "baslik": "T.C. NİZİP 2. AİLE MAHKEMESİNDEN / BAŞKANLIĞINDAN",
+      "tarih": "2026-12-30T21:11:16+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "t-c-bergama-agir-ceza-mahkemesi",
+      "baslik": "T.C. BERGAMA AĞIR CEZA MAHKEMESİ",
+      "tarih": "2026-12-30T21:09:14+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "pablo-laso-cok-hak-edilmis-bir-galibiyet",
+      "baslik": "Pablo Laso: \"Çok hak edilmiş bir galibiyet\"",
+      "tarih": "2026-12-30T20:35:16+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-fuzul-den-munih-te-muthis-galibiyet",
+      "baslik": "Beşiktaş Fuzul'den Münih'te müthiş galibiyet!",
+      "tarih": "2026-12-30T21:15:41+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "anadolu-efes-barcelona-yi-farkli-gecti",
+      "baslik": "Anadolu Efes, Barcelona'yı farklı geçti!",
+      "tarih": "2026-12-30T19:39:23+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "saglik-bakanligi-2026-da-460-milyonu-askin-basvuru-karsilandi",
+      "baslik": "Sağlık Bakanlığı: 2026'da 460 milyonu aşkın başvuru karşılandı",
+      "tarih": "2026-12-30T12:26:40+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "turkiye-nin-iklim-ve-saglik-politikalari-dso-platformunda-yayimlandi",
+      "baslik": "Türkiye'nin iklim ve sağlık politikaları DSÖ platformunda yayımlandı!",
+      "tarih": "2026-12-30T09:39:25+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "sarimsak-kaslari-genc-tutabilir-mi",
+      "baslik": "Sarımsak kasları genç tutabilir mi?",
+      "tarih": "2026-12-29T15:47:45+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "2026-vogue-turkiye-best-dressed-gecesinde-yildizlar-gecidi-i-ste-yilin",
+      "baslik": "2026 Vogue Türkiye 'Best Dressed' gecesinde yıldızlar geçidi!  İşte yılın en stil sahibi isimleri…",
+      "tarih": "2026-12-30T11:57:23+00:00",
+      "kategori": "Kültür-Sanat"
+    },
     {
       "slug": "turkiye-nin-s-400-hamlesine-abd-den-ilk-mesaj-memnuniyetle-karsiliyoru",
       "baslik": "Türkiye'nin S-400 hamlesine ABD'den ilk mesaj: Memnuniyetle karşılıyoruz",
@@ -1740,66 +1800,6 @@
       "slug": "metehan-mimaroglu-trabzonspor-dan-ayrildi",
       "baslik": "Metehan Mimaroğlu, Trabzonspor'dan ayrıldı!",
       "tarih": "2026-12-28T19:17:20+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "mardin-1969-spor-huseyin-eroglu-ile-sozlesme-imzaladi",
-      "baslik": "Mardin 1969 Spor, Hüseyin Eroğlu ile sözleşme imzaladı!",
-      "tarih": "2026-12-28T18:48:16+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bursaspor-aliaga-petkimspor-u-maglup-etti",
-      "baslik": "Bursaspor, Aliağa Petkimspor'u mağlup etti!",
-      "tarih": "2026-12-28T18:50:24+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "evin-mutfaginda-cikan-yangin-diger-odalara-sicramadan-sonduruldu",
-      "baslik": "Evin mutfağında çıkan yangın diğer odalara sıçramadan söndürüldü",
-      "tarih": "2026-12-28T19:07:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yumurta-kolilerini-cope-atmayin-evlerde-ve-bahcelerde-farkli-amaclarla",
-      "baslik": "Yumurta kolilerini çöpe atmayın! Evlerde ve bahçelerde farklı amaçlarla kullanılıyor",
-      "tarih": "2026-12-28T18:00:24+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "komsular-arasinda-tasli-sopali-kavga-5-kisi-yaralandi",
-      "baslik": "Komşular arasında taşlı sopalı kavga: 5 kişi yaralandı!",
-      "tarih": "2026-12-28T17:50:15+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "van-da-taksi-sarampole-yuvarlandi-3-yarali",
-      "baslik": "Van’da taksi şarampole yuvarlandı: 3 yaralı!",
-      "tarih": "2026-12-28T17:47:57+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "disisleri-nden-kuba-aciklamasi-gelismeleri-takip-ediyoruz",
-      "baslik": "Dışişleri’nden Küba açıklaması! “Gelişmeleri takip ediyoruz”",
-      "tarih": "2026-12-28T16:37:13+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "goksen-fitik-hedefleri-olan-bir-takimiz",
-      "baslik": "Gökşen Fitik: Hedefleri olan bir takımız!",
-      "tarih": "2026-12-28T17:46:40+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "elif-bayram-maalesef-olmamasi-gereken-olaylar-yasandi",
-      "baslik": "Elif Bayram: Maalesef olmaması gereken olaylar yaşandı!",
-      "tarih": "2026-12-28T17:45:18+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-antalya-kampindaki-ilk-antrenmanini-yapti",
-      "baslik": "Fenerbahçe, Antalya kampındaki ilk antrenmanını yaptı!",
-      "tarih": "2026-12-28T18:18:53+00:00",
       "kategori": "Spor"
     }
   ]
