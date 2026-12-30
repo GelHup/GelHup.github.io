@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-30T03:42:56.219273+00:00",
+  "guncelleme": "2026-12-30T04:45:31.719066+00:00",
   "toplam": 650,
   "haberler": [
+    {
+      "slug": "saglik-bakanligi-personel-alacak",
+      "baslik": "Sağlık Bakanlığı personel alacak",
+      "tarih": "2026-12-29T23:03:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "oyun-bozan-tayfun-envantere-girdi",
+      "baslik": "Oyun bozan Tayfun envantere girdi",
+      "tarih": "2026-12-29T20:06:14+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-gucune-guc-katti",
+      "baslik": "Türkiye gücüne güç kattı",
+      "tarih": "2026-12-29T20:02:55+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "a-takimi-30-yilla-yargilaniyor",
+      "baslik": "A takımı 30 yılla yargılanıyor",
+      "tarih": "2026-12-29T19:50:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "8-cerrah-dolandiricilik-ve-rusvetten-tutuklandi",
+      "baslik": "8 cerrah dolandırıcılık ve rüşvetten tutuklandı",
+      "tarih": "2026-12-29T19:48:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "cakal-vicdani",
+      "baslik": "Çakal vicdanı",
+      "tarih": "2026-12-29T19:23:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "siyasetsizlesme",
+      "baslik": "Siyasetsizleşme",
+      "tarih": "2026-12-29T19:23:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "t-c-seri-k-i-cra-dai-resi",
+      "baslik": "T.C. SERİK İCRA DAİRESİ",
+      "tarih": "2026-12-29T21:04:28+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "savasan-golcu-ariyorum",
+      "baslik": "Savaşan golcü arıyorum!",
+      "tarih": "2026-12-29T21:59:12+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "madrid-in-prensi",
+      "baslik": "Madrid’in prensi",
+      "tarih": "2026-12-29T22:03:45+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "telefon-numarasi-tasima-sayisi-turkiye-nufusunun-2-5-katini-gecti",
       "baslik": "Telefon numarası taşıma sayısı Türkiye nüfusunun 2,5 katını geçti",
@@ -1741,66 +1801,6 @@
       "baslik": "Galatasaray’dan ayrılığa şartlı evet!",
       "tarih": "2026-12-28T05:17:53+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "mega-yatirimlar-turkiye-nin-cehresini-degistirdi-i-ste-turkiye-nin-kal",
-      "baslik": "Mega yatırımlar Türkiye’nin çehresini değiştirdi: İşte Türkiye'nin kalkınma yolculuğu!",
-      "tarih": "2026-12-28T03:57:24+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "cumhurbaskani-erdogan-dan-afyon-un-donusumune-destek",
-      "baslik": "Cumhurbaşkanı Erdoğan’dan Afyon’un dönüşümüne destek",
-      "tarih": "2026-12-27T22:40:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "28-aralik-ataturk-ve-iceride-birlik",
-      "baslik": "28 Aralık... Atatürk... Ve ‘içeride birlik’",
-      "tarih": "2026-12-27T22:05:39+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "gecekondudan-guvenli-sehirlere",
-      "baslik": "Gecekondudan güvenli şehirlere",
-      "tarih": "2026-12-27T21:31:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "pandemiyle-ne-oldu",
-      "baslik": "Pandemiyle ne oldu?",
-      "tarih": "2026-12-27T20:38:00+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ak-parti-de-yilin-son-myk-toplantisi-2027-nin-yol-haritasi-belirlenece",
-      "baslik": "AK Parti'de yılın son MYK toplantısı: 2027'nin yol haritası belirlenecek",
-      "tarih": "2026-12-27T20:35:46+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "gumus-fiyatlari-enflasyon-endiseleriyle-geriledi",
-      "baslik": "Gümüş fiyatları enflasyon endişeleriyle geriledi",
-      "tarih": "2026-12-28T04:10:33+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "2027-ye-ne-tasiyoruz",
-      "baslik": "2027’ye ne taşıyoruz?",
-      "tarih": "2026-12-27T17:19:05+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bulgaristan-basbakani-radev-milliyet-e-konustu-yatirimlar-artiyor-vize",
-      "baslik": "Bulgaristan Başbakanı Radev Milliyet ’e konuştu! Yatırımlar artıyor vize hızlanacak",
-      "tarih": "2026-12-28T03:45:01+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ekonomi-koordinasyon-kurulu-toplaniyor-kritik-gundem-ab-nin-made-in-eu",
-      "baslik": "Ekonomi Koordinasyon Kurulu toplanıyor! Kritik gündem: AB'nin \"Made in EU\" teklifi",
-      "tarih": "2026-12-27T11:16:00+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }
