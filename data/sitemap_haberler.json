@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-30T15:38:42.992079+00:00",
+  "guncelleme": "2026-12-30T17:33:08.503438+00:00",
   "toplam": 650,
   "haberler": [
+    {
+      "slug": "baskan-erdogan-dan-ahmet-turk-e-taziye-telefonu",
+      "baslik": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
+      "tarih": "2026-12-30T17:17:29+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "mhp-lideri-bahceli-den-ahmet-turk-e-taziye-telefonu",
+      "baslik": "MHP lideri Bahçeli'den Ahmet Türk'e taziye telefonu",
+      "tarih": "2026-12-30T16:46:53+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "14-ilde-yeni-bitkilendirme-calismalari-gerceklestirildi-bakan-kurum-du",
+      "baslik": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
+      "tarih": "2026-12-30T15:55:27+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "rafael-leao-nun-guvenlik-sefi-sasirtti-futbolcu-kadar-maasi-var-dikkat",
+      "baslik": "Rafael Leao’nun güvenlik şefi şaşırttı! Futbolcu kadar maaşı var! Dikkat çeken Ronaldo detayı...",
+      "tarih": "2026-12-30T16:33:26+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "genclerbirligi-morten-bjorlo-yu-acikladi",
+      "baslik": "Gençlerbirliği, Morten Bjorlo'yu açıkladı!",
+      "tarih": "2026-12-30T17:00:14+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-de-devre-arasi-hazirliklari-devam-ediyor",
+      "baslik": "Fenerbahçe'de devre arası hazırlıkları devam ediyor!",
+      "tarih": "2026-12-30T16:53:54+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ediz-gurel-2026-dunya-hizli-ve-yildirim-satranc-sampiyonasi-nda-finald",
+      "baslik": "Ediz Gürel, 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda finalde",
+      "tarih": "2026-12-30T16:11:17+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "gorev-basinda-kalp-krizi-gecirmisti-polis-memuru-9-gunluk-yasam-mucade",
+      "baslik": "Görev başında kalp krizi geçirmişti: Polis memuru 9 günlük yaşam mücadelesini kaybetti",
+      "tarih": "2026-12-30T17:06:46+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bakan-ciftci-van-da-depremzedelerle-bir-araya-geldi-bolgeye-190-milyon",
+      "baslik": "Bakan Çiftçi, Van'da depremzedelerle bir araya geldi: Bölgeye 190 milyon lira kaynak aktarıldı",
+      "tarih": "2026-12-30T16:39:32+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "parkeye-rakip-cikti-evlerde-yeni-zemin-trendi-dikkat-cekiyor",
+      "baslik": "Parkeye rakip çıktı! Evlerde yeni zemin trendi dikkat çekiyor",
+      "tarih": "2026-12-30T16:37:12+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-telefonda-gorustu",
       "baslik": "Bakan Fidan, Arap Birliği Genel Sekreteri Fehmi ile telefonda görüştü",
@@ -1443,18 +1503,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "thy-den-kktc-seferlerinde-avantajli-bilet-kampanyasi",
-      "baslik": "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
-      "tarih": "2026-12-28T13:14:12+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yapay-zek-santaji-faciayla-bitti-lise-mudurunun-olumunde-kahreden-gerc",
-      "baslik": "Yapay zekâ şantajı faciayla bitti! Lise müdürünün ölümünde kahreden gerçek: \"Onur candan önce gelir\"",
-      "tarih": "2026-12-28T10:39:10+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "bursaspor-onur-toroman-i-transfer-etti",
       "baslik": "Bursaspor, Onur Toroman’ı transfer etti!",
       "tarih": "2026-12-28T21:41:22+00:00",
@@ -1753,54 +1801,6 @@
       "baslik": "THY'den yeni yıl öncesi uçak bileti kampanyası! 1.199 TL'den başlıyor, son tarih açıklandı",
       "tarih": "2026-12-28T14:12:26+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "i-skur-odemelerine-yuzde-30-zam-gunluk-tutar-1-790-liraya-yukseliyor",
-      "baslik": "İŞKUR ödemelerine yüzde 30 zam! Günlük tutar 1.790 liraya yükseliyor",
-      "tarih": "2026-12-28T14:07:28+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "konsollar-tarih-oluyor-evlerde-yeni-dekorasyon-trendi-belli-oldu",
-      "baslik": "Konsollar tarih oluyor! Evlerde yeni dekorasyon trendi belli oldu",
-      "tarih": "2026-12-28T15:32:15+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "gaziantep-te-yagmur-ve-sis-etkili-oldu",
-      "baslik": "Gaziantep'te yağmur ve sis etkili oldu",
-      "tarih": "2026-12-28T14:17:41+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "antalya-da-saganak-sonrasi-tarim-arazilerinde-hasar-tespit-calismasi",
-      "baslik": "Antalya'da sağanak sonrası tarım arazilerinde hasar tespit çalışması",
-      "tarih": "2026-12-28T13:29:39+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kayip-olarak-araniyordu-45-yasindaki-adamin-cansiz-bedeni-bulundu",
-      "baslik": "Kayıp olarak aranıyordu: 45 yaşındaki adamın cansız bedeni bulundu!",
-      "tarih": "2026-12-28T14:57:07+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "fayanslara-veda-ediliyor-evlerin-yeni-gozdesi-belli-oldu",
-      "baslik": "Fayanslara veda ediliyor! Evlerin yeni gözdesi belli oldu",
-      "tarih": "2026-12-28T14:48:56+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "tekirdag-da-zincirleme-kaza-1-i-agir-3-yarali",
-      "baslik": "Tekirdağ’da zincirleme kaza: 1’i ağır 3 yaralı!",
-      "tarih": "2026-12-28T14:42:41+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kuvetler-tarih-oluyor-banyolarin-yeni-gozdesi-belli-oldu",
-      "baslik": "Küvetler tarih oluyor! Banyoların yeni gözdesi belli oldu",
-      "tarih": "2026-12-28T14:25:41+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
