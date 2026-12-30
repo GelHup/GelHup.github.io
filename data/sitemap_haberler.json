@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-30T00:33:20.115077+00:00",
+  "guncelleme": "2026-12-30T01:51:50.849302+00:00",
   "toplam": 650,
   "haberler": [
+    {
+      "slug": "adana-da-kacak-sigara-operasyonu-32-gozalti",
+      "baslik": "Adana'da kaçak sigara operasyonu: 32 gözaltı",
+      "tarih": "2026-12-30T00:44:52+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "saglikta-yeni-donem-hasta-ve-calisan-haklari-icin-yeni-duzenleme-resmi",
+      "baslik": "Sağlıkta yeni dönem! Hasta ve çalışan hakları için yeni düzenleme Resmi Gazete'de",
+      "tarih": "2026-12-29T22:11:55+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-bolat-is-dunyasi-ile-made-in-eu-politikasini-gorustu",
+      "baslik": "Bakan Bolat, iş dünyası ile 'Made in EU' politikasını görüştü",
+      "tarih": "2026-12-29T14:29:59+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "stratejik-ham-madde-ile-yuksek-katma-degerli-urun-hedefi",
+      "baslik": "Stratejik ham madde ile yüksek katma değerli ürün hedefi",
+      "tarih": "2026-12-29T13:47:48+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "made-in-eu-ekk-masasinda",
+      "baslik": "‘Made in EU’ EKK masasında",
+      "tarih": "2026-12-29T04:01:47+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "duran-dan-terorsuz-turkiye-mesaji-2027-nin-basina-dikkat-silahlarin-bi",
+      "baslik": "Duran'dan Terörsüz Türkiye mesajı! 2027'nin başına dikkat: Silahların bırakıldığı teyit edilecek, MGK kararıyla 6 aylık süre işleyecek",
+      "tarih": "2026-12-29T22:39:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "saglikta-yeni-donem-hasta-haklari-yonetmeligi-degisti-i-ste-yeni-siste",
+      "baslik": "Sağlıkta yeni dönem! Hasta Hakları Yönetmeliği değişti: İşte yeni sistem",
+      "tarih": "2026-12-29T21:32:37+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-ciftci-den-van-daki-depremzedelere-kalici-konut-mujdesi-anahtar-",
+      "baslik": "Bakan Çiftçi'den Van'daki depremzedelere kalıcı konut müjdesi: Anahtar teslimi için tarih verdi",
+      "tarih": "2026-12-29T17:57:26+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "terorle-mucadelede-ortak-adim-turkiye-ve-katar-dan-stratejik-is-birlig",
+      "baslik": "Terörle mücadelede ortak adım! Türkiye ve Katar'dan stratejik iş birliği",
+      "tarih": "2026-12-29T14:42:57+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-dsp-genel-baskani-onder-aksakal-i-kabul-etti",
+      "baslik": "Başkan Erdoğan DSP Genel Başkanı Önder Aksakal'ı kabul etti",
+      "tarih": "2026-12-29T14:27:45+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "husiler-suudi-arabistan-a-saldiri-duzenlediklerini-ileri-surdu",
       "baslik": "Husiler, Suudi Arabistan'a saldırı düzenlediklerini ileri sürdü",
@@ -1707,24 +1767,6 @@
       "kategori": "Dünya"
     },
     {
-      "slug": "antalya-da-saganak-esareti-yollar-gole-dondu-evleri-su-basti-3-yolcu-u",
-      "baslik": "Antalya'da sağanak esareti! Yollar göle döndü, evleri su bastı: 3 yolcu uçağına yıldırım isabet etti",
-      "tarih": "2026-12-27T10:29:13+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "chp-de-yeni-ihrac-dalgasi-mi-calistaya-katilmayan-10-belediye-baskani-",
-      "baslik": "CHP’de yeni ihraç dalgası mı? Çalıştaya katılmayan 10 belediye başkanı MYK'da: Nuri Aslan ve Fethi Yaşar da gündemde",
-      "tarih": "2026-12-27T09:36:09+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "van-depreminde-4-ilce-icin-afet-bolgesi-karari",
-      "baslik": "Van depreminde 4 ilçe için afet bölgesi kararı!",
-      "tarih": "2026-12-27T08:59:24+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "abd-kuba-ya-saldiracak-mi-kuba-devlet-baskani-diaz-canel-savastan-kork",
       "baslik": "ABD Küba'ya saldıracak mı? Küba Devlet Başkanı Diaz-Canel: Savaştan korkmuyoruz",
       "tarih": "2026-12-27T23:18:39+00:00",
@@ -1758,48 +1800,6 @@
       "slug": "genc-kizin-evine-pencereden-girdi-gece-yarisi-bicakli-dehset",
       "baslik": "Genç kızın evine pencereden girdi! Gece yarısı bıçaklı dehşet",
       "tarih": "2026-12-27T14:12:21+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-yilin-son-myk-sini-topluyor-emekliye-seyyanen-zam-made-",
-      "baslik": "Başkan Erdoğan yılın son MYK'sını topluyor! Emekliye seyyanen zam, Made in EU  ve S-400'ler masada",
-      "tarih": "2026-12-27T13:32:10+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "s-400-lerde-sevkiyat-sureci-basladi-murted-hava-ussu-nden-endonezya-ya",
-      "baslik": "S-400'lerde sevkiyat süreci başladı! Mürted Hava Üssü'nden Endonezya'ya 3 kollu transfer",
-      "tarih": "2026-12-27T13:26:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ahlaksizligi-boyle-savundu-sozde-fenomen-zelal-in-ifadesi-ortaya-cikti",
-      "baslik": "Ahlaksızlığı böyle savundu! Sözde fenomen 'Zelal'in ifadesi ortaya çıktı",
-      "tarih": "2026-12-27T12:05:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "datca-aciklarinda-5-0-buyuklugunde-deprem",
-      "baslik": "Datça açıklarında 5.0 büyüklüğünde deprem!",
-      "tarih": "2026-12-27T22:19:51+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "turkiye-dahil-6-ulkeden-sudan-da-yasananlar-icin-ortak-aciklama",
-      "baslik": "Türkiye dahil 6 ülkeden Sudan’da yaşananlar için ortak açıklama!",
-      "tarih": "2026-12-27T19:43:46+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "putin-den-trump-a-mesaj-umarim-o-da-bana-guveniyordur",
-      "baslik": "Putin'den Trump'a mesaj: Umarım o da bana güveniyordur",
-      "tarih": "2026-12-27T14:41:03+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "gkry-lideri-hristodulidis-turk-askerini-hedef-aldi-bm-ye-mektup",
-      "baslik": "GKRY lideri Hristodulidis Türk askerini hedef aldı! BM'ye mektup",
-      "tarih": "2026-12-27T13:05:59+00:00",
       "kategori": "Gündem"
     }
   ]
