@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-30T09:40:57.080630+00:00",
+  "guncelleme": "2026-12-30T11:32:25.213174+00:00",
   "toplam": 650,
   "haberler": [
+    {
+      "slug": "muhittin-bocek-ve-oglu-icin-yeni-dava-maddi-menfaat-karsiliginda-insaa",
+      "baslik": "Muhittin Böcek ve oğlu için yeni dava: Maddi menfaat karşılığında inşaat alanı artışı sağladıkları iddia edildi",
+      "tarih": "2026-12-30T11:09:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ev-ve-arsa-alacaklar-dikkat-tapuda-yeni-donem-basliyor-bakan-kurum-ayr",
+      "baslik": "Ev ve arsa alacaklar dikkat! Tapuda yeni dönem başlıyor! Bakan Kurum ayrıntıları paylaştı: Mahalle mahalle taşınmaz değerleri görülebilecek",
+      "tarih": "2026-12-30T11:09:23+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "avrupa-nin-gelecegi-turkiye-ye-bagli-bakan-bolat-tan-made-in-eu-uyaris",
+      "baslik": "Avrupa'nın geleceği Türkiye'ye bağlı! Bakan Bolat'tan \"Made in EU\" uyarısı: Üretim yüzde 29'a düşüyor",
+      "tarih": "2026-12-30T10:42:17+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "gencler-icin-teknoloji-seferberligi-bakan-kacir-yeni-projeleri-duyurdu",
+      "baslik": "Gençler için teknoloji seferberliği! Bakan Kacır yeni projeleri duyurdu",
+      "tarih": "2026-12-30T10:24:10+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakan-kacir-duyurdu-turkiye-nin-osb-sayisi-376-ya-yukseldi-ankara-ve-c",
+      "baslik": "Bakan Kacır duyurdu! Türkiye'nin OSB sayısı 376'ya yükseldi: Ankara ve Çorum'a 2 yeni OSB kuruldu",
+      "tarih": "2026-12-30T10:04:01+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-ile-ukrayna-ticaretinde-yeni-donem",
+      "baslik": "Türkiye ile Ukrayna ticaretinde yeni dönem",
+      "tarih": "2026-12-30T08:30:46+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kamudan-istihdam-atagi-kamu-personeli-olmak-isteyenler-dikkat-2027-de-",
+      "baslik": "Kamudan istihdam atağı: Kamu personeli olmak isteyenler dikkat! 2027'de binlerce kadro açılacak",
+      "tarih": "2026-12-30T07:54:15+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "trabzonspor-baskani-ertugrul-dogan-dan-sampiyonluk-aciklamasi",
+      "baslik": "Trabzonspor Başkanı Ertuğrul Doğan'dan şampiyonluk açıklaması!",
+      "tarih": "2026-12-30T09:01:56+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-dan-baris-alper-yilmaz-karari-i-ngiltere-ye-gitmek-icin-di",
+      "baslik": "Galatasaray'dan Barış Alper Yılmaz kararı! İngiltere'ye gitmek için dil eğitimi alıyordu...",
+      "tarih": "2026-12-30T08:06:59+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "besiktas-ta-dusan-vlahovic-endisesi-dunya-devleri-siraya-girdi",
+      "baslik": "Beşiktaş'ta Dusan Vlahovic endişesi! Dünya devleri sıraya girdi...",
+      "tarih": "2026-12-30T09:07:47+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "bakan-ersoy-duyurdu-2026-yilinin-kelimesi-gerceklik-oldu",
       "baslik": "Bakan Ersoy duyurdu! 2026 yılının kelimesi “gerçeklik” oldu",
@@ -1740,66 +1800,6 @@
       "slug": "calisanlar-icin-2027-2031-yol-haritasi-belli-oldu-4-temel-oncelik-ve-1",
       "baslik": "Çalışanlar için 2027-2031 yol haritası belli oldu! 4 temel öncelik ve 15 politikadan oluşuyor",
       "tarih": "2026-12-28T11:17:08+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tcmb-den-dikkat-ceken-analiz-i-hracatta-yapay-zeka-etkisi",
-      "baslik": "TCMB'den dikkat çeken analiz: İhracatta yapay zeka etkisi",
-      "tarih": "2026-12-28T10:02:51+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "goztepe-de-hedef-30-milyon-euroluk-gelir",
-      "baslik": "Göztepe'de hedef 30 milyon euroluk gelir",
-      "tarih": "2026-12-28T09:50:44+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-tan-metecan-birsen-icin-sakatlik-aciklamasi",
-      "baslik": "Beşiktaş'tan Metecan Birsen için sakatlık açıklaması",
-      "tarih": "2026-12-28T11:27:31+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "yildirim-da-2026-da-hizmet-yili-oldu",
-      "baslik": "Yıldırım’da 2026’da hizmet yılı oldu",
-      "tarih": "2026-12-28T11:22:58+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "eski-valizleri-atmayin-evlerde-yeni-kullanim-alani-ortaya-cikti",
-      "baslik": "Eski valizleri atmayın! Evlerde yeni kullanım alanı ortaya çıktı",
-      "tarih": "2026-12-28T11:16:23+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "baharatlari-dogrudan-yemege-eklemeyin-seflerin-lezzet-artiran-yontemi",
-      "baslik": "Baharatları doğrudan yemeğe eklemeyin! Şeflerin lezzet artıran yöntemi",
-      "tarih": "2026-12-28T11:12:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "tayfun-blok-2-ve-blok-3-kafile-kabul-testlerini-basariyla-tamamladi",
-      "baslik": "TAYFUN Blok-2 ve Blok-3 kafile kabul testlerini başarıyla tamamladı!",
-      "tarih": "2026-12-28T09:05:40+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "hakkari-de-helikopter-destekli-dev-operasyon-320-kilo-uyusturucu-ele-g",
-      "baslik": "Hakkari'de helikopter destekli dev operasyon: 320 kilo uyuşturucu ele geçirildi!",
-      "tarih": "2026-12-28T08:14:05+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "google-a-6-sorusturma-meta-ya-gecici-tedbir-rekabet-kurumu-ndan-yapay-",
-      "baslik": "Google'a 6 soruşturma, META'ya geçici tedbir! Rekabet Kurumu'ndan yapay zeka için erken müdahale mesajı",
-      "tarih": "2026-12-28T09:04:01+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "ulker-cevre-performansiyla-uc-kategoride-lider-seviyesinde",
-      "baslik": "Ülker çevre performansıyla üç kategoride lider seviyesinde",
-      "tarih": "2026-12-28T08:44:11+00:00",
       "kategori": "Ekonomi"
     }
   ]
