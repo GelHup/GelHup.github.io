@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-30T01:51:50.849302+00:00",
+  "guncelleme": "2026-12-30T03:42:56.219273+00:00",
   "toplam": 650,
   "haberler": [
+    {
+      "slug": "telefon-numarasi-tasima-sayisi-turkiye-nufusunun-2-5-katini-gecti",
+      "baslik": "Telefon numarası taşıma sayısı Türkiye nüfusunun 2,5 katını geçti",
+      "tarih": "2026-12-29T13:55:04+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "mhrs-uzerinden-458-milyon-randevu-alindi-saglikta-dijital-hizmetlerin-",
+      "baslik": "MHRS üzerinden 458 milyon randevu alındı: Sağlıkta dijital hizmetlerin 2026 bilançosu açıklandı",
+      "tarih": "2026-12-29T13:47:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kilicdaroglu-ndan-ozel-e-arinma-mesaji-kul-hakki-yiyenler-yanimizda-de",
+      "baslik": "Kılıçdaroğlu'ndan Özel'e arınma mesajı: \"Kul hakkı yiyenler yanımızda değil, başka yerde\"",
+      "tarih": "2026-12-29T12:48:31+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "osym-kilavuzu-yayimladi-29-bin-61-saglik-personeli-icin-kpss-2026-3-te",
+      "baslik": "ÖSYM kılavuzu yayımladı: 29 bin 61 sağlık personeli için KPSS-2026/3 tercihleri nasıl yapılacak?",
+      "tarih": "2026-12-29T12:08:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-dan-yapay-zeka-uyarisi-akademi-akisa-yon-vermeli",
+      "baslik": "Başkan Erdoğan'dan yapay zeka uyarısı: \"Akademi akışa yön vermeli\"",
+      "tarih": "2026-12-29T11:35:24+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "telefonunu-tamire-verdi-hayati-karardi-yargitay-dan-sasirtan-karar",
+      "baslik": "Telefonunu tamire verdi, hayatı karardı! Yargıtay'dan şaşırtan karar",
+      "tarih": "2026-12-29T09:23:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "haydarpasa-gari-nin-catisinda-yangin-alarmi-i-tfaiye-ekipleri-mudahale",
+      "baslik": "Haydarpaşa Garı’nın çatısında yangın alarmı! İtfaiye ekipleri müdahale etti",
+      "tarih": "2026-12-29T08:42:55+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tusas-tan-banglades-e-6-adet-t129-atak-ihracati-nihai-sozlesme-dakka-d",
+      "baslik": "TUSAŞ'tan Bangladeş'e 6 adet T129 ATAK ihracatı: Nihai sözleşme Dakka'da imzalandı",
+      "tarih": "2026-12-29T08:33:11+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "hukumluler-kulturel-mirasin-korunmasina-destek-verecek-i-lk-adim-deniz",
+      "baslik": "Hükümlüler kültürel mirasın korunmasına destek verecek: İlk adım Denizli'de atılıyor",
+      "tarih": "2026-12-29T08:11:12+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "kuryelere-src-kurye-mujdesi-belge-alma-suresi-1-temmuz-2027-ye-uzatild",
+      "baslik": "Kuryelere SRC-KURYE müjdesi: Belge alma süresi 1 Temmuz 2027'ye uzatıldı",
+      "tarih": "2026-12-29T07:59:49+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "adana-da-kacak-sigara-operasyonu-32-gozalti",
       "baslik": "Adana'da kaçak sigara operasyonu: 32 gözaltı",
@@ -1683,12 +1743,6 @@
       "kategori": "Spor"
     },
     {
-      "slug": "turkiye-nin-hafizasi-milletin-yol-arkadasi",
-      "baslik": "Türkiye’nin hafızası milletin yol arkadaşı",
-      "tarih": "2026-12-27T20:27:20+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "mega-yatirimlar-turkiye-nin-cehresini-degistirdi-i-ste-turkiye-nin-kal",
       "baslik": "Mega yatırımlar Türkiye’nin çehresini değiştirdi: İşte Türkiye'nin kalkınma yolculuğu!",
       "tarih": "2026-12-28T03:57:24+00:00",
@@ -1725,12 +1779,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "i-lmek-ilmek-sevgi-orduler",
-      "baslik": "İlmek ilmek sevgi ördüler",
-      "tarih": "2026-12-27T20:33:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "gumus-fiyatlari-enflasyon-endiseleriyle-geriledi",
       "baslik": "Gümüş fiyatları enflasyon endişeleriyle geriledi",
       "tarih": "2026-12-28T04:10:33+00:00",
@@ -1753,54 +1801,6 @@
       "baslik": "Ekonomi Koordinasyon Kurulu toplanıyor! Kritik gündem: AB'nin \"Made in EU\" teklifi",
       "tarih": "2026-12-27T11:16:00+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "toki-den-2026-rekoru-199-bin-623-konutun-anahtari-verildi",
-      "baslik": "TOKİ'den 2026 rekoru: 199 bin 623 konutun anahtarı verildi!",
-      "tarih": "2026-12-27T10:16:15+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "sirbistan-da-cumhurbaskani-secimini-saicic-kazandi",
-      "baslik": "Sırbistan'da cumhurbaşkanı seçimini Saicic kazandı",
-      "tarih": "2026-12-28T00:53:43+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "abd-kuba-ya-saldiracak-mi-kuba-devlet-baskani-diaz-canel-savastan-kork",
-      "baslik": "ABD Küba'ya saldıracak mı? Küba Devlet Başkanı Diaz-Canel: Savaştan korkmuyoruz",
-      "tarih": "2026-12-27T23:18:39+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "mugla-da-yogun-kar-yaylada-mahsur-kalan-10-kisi-kurtarildi",
-      "baslik": "Muğla'da yoğun kar! Yaylada mahsur kalan 10 kişi kurtarıldı",
-      "tarih": "2026-12-27T23:29:49+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-s-sagligi-ve-guvenliginde-yeni-donem-karar-resmi-gazete-de",
-      "baslik": "İş sağlığı ve güvenliğinde yeni dönem! Karar Resmi Gazete’de",
-      "tarih": "2026-12-27T22:07:37+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sudan-da-savas-gerilimi-buyuyor-turkiye-dahil-6-ulkeden-ortak-aciklama",
-      "baslik": "Sudan'da savaş gerilimi büyüyor! Türkiye dahil 6 ülkeden ortak açıklama",
-      "tarih": "2026-12-27T19:27:27+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-dan-mehmet-akif-ersoy-u-anma-mesaji",
-      "baslik": "Başkan Erdoğan'dan Mehmet Akif Ersoy'u anma mesajı",
-      "tarih": "2026-12-27T15:11:32+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "genc-kizin-evine-pencereden-girdi-gece-yarisi-bicakli-dehset",
-      "baslik": "Genç kızın evine pencereden girdi! Gece yarısı bıçaklı dehşet",
-      "tarih": "2026-12-27T14:12:21+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
