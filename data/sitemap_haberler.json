@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T11:36:52.144216+00:00",
+  "guncelleme": "2026-12-31T12:40:21.220789+00:00",
   "toplam": 654,
   "haberler": [
+    {
+      "slug": "bakir-fiyatlarinda-2027-alarmi-ing-den-arz-daralmasi-ve-yukselis-uyari",
+      "baslik": "Bakır fiyatlarında 2027 alarmı! ING'den arz daralması ve yükseliş uyarısı",
+      "tarih": "2026-12-31T12:24:00+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "i-ran-a-yeni-saldiri-iddiasi-petrolu-ucurdu-brent-ve-wti-da-yuzde-6-ya",
+      "baslik": "İran'a yeni saldırı iddiası petrolü uçurdu! Brent ve WTI'da yüzde 6'ya yakın yükseliş",
+      "tarih": "2026-12-31T12:13:15+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "yurt-disi-yatirimcilar-hisse-ve-tahvile-yoneldi",
+      "baslik": "Yurt dışı yatırımcılar hisse ve tahvile yöneldi",
+      "tarih": "2026-12-31T12:06:01+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "merkez-bankasi-rezervlerinde-toparlanma-6-haftanin-zirvesine-cikti",
+      "baslik": "Merkez Bankası rezervlerinde toparlanma: 6 haftanın zirvesine çıktı",
+      "tarih": "2026-12-31T11:59:21+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "avrupa-nin-lng-ithalatinda-tarihi-rekor-aralik-ayinda-14-5-milyon-tona",
+      "baslik": "Avrupa'nın LNG ithalatında tarihi rekor! Aralık ayında 14,5 milyon tona ulaştı",
+      "tarih": "2026-12-31T11:53:31+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "otv-siz-aracta-sevindirici-gelisme-artik-zorunlu-degil-iki-kisi-ve-ayn",
+      "baslik": "ÖTV'siz araçta sevindirici gelişme! Artık zorunlu değil, iki kişi ve aynı şehir şartı değişti",
+      "tarih": "2026-12-31T11:37:58+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bakanlik-devreye-girdi-3-gumruk-kapisinda-es-zamanli-operasyon-235-kil",
+      "baslik": "Bakanlık devreye girdi! 3 gümrük kapısında eş zamanlı operasyon! 235 kilo yasaklı madde ele geçirildi",
+      "tarih": "2026-12-31T11:37:42+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bankalarin-kredi-hacmi-30-trilyon-109-3-milyar-lira",
+      "baslik": "Bankaların kredi hacmi 30 trilyon 109,3 milyar lira",
+      "tarih": "2026-12-31T11:35:05+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ozan-kabak-in-yeni-takimi-herkesi-sasirtacak-bonservis-bedeli-acikland",
+      "baslik": "Ozan Kabak'ın yeni takımı herkesi şaşırtacak! Bonservis bedeli açıklandı...",
+      "tarih": "2026-12-31T12:01:29+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-icin-dev-takas-iddiasi-sara-singo-ve-baris-alper-ihtimali",
+      "baslik": "Galatasaray için dev takas iddiası! Sara, Singo ve Barış Alper ihtimali...",
+      "tarih": "2026-12-31T07:02:22+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "emine-erdogan-dan-yeni-yil-mesaji-2027-iyiligin-ve-hakkaniyetin-cogald",
       "baslik": "Emine Erdoğan'dan yeni yıl mesajı: 2027, iyiliğin ve hakkaniyetin çoğaldığı bir yıl olsun",
@@ -1741,66 +1801,6 @@
       "baslik": "Bakan Bolat duyurdu! Made in EU'ya karşı kritik zirve: Diplomasi trafiğimiz sürüyor",
       "tarih": "2026-12-29T14:23:04+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "yeka-2026-yarismalarinda-imzalar-atildi-gunes-ve-ruzgarda-2-bin-285-me",
-      "baslik": "YEKA-2026 yarışmalarında imzalar atıldı! Güneş ve rüzgarda 2 bin 285 megavatlık kapasite",
-      "tarih": "2026-12-29T13:43:30+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "dubai-deki-dunya-spor-zirvesi-sona-erdi",
-      "baslik": "Dubai'deki Dünya Spor Zirvesi sona erdi!",
-      "tarih": "2026-12-29T15:19:10+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "i-stanbul-da-trafik-durma-noktasinda-yogunluk-yuzde-87",
-      "baslik": "İstanbul'da trafik durma noktasında: Yoğunluk yüzde 87!",
-      "tarih": "2026-12-29T15:04:12+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "aglayan-bebegi-susturmak-icin-emzigi-agzina-bantlayan-hemsire-gorevden",
-      "baslik": "Ağlayan bebeği susturmak için emziği ağzına bantlayan hemşire görevden uzaklaştırıldı",
-      "tarih": "2026-12-29T14:57:13+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-stanbul-altin-rafinerisi-davasinda-yeni-gelisme-44-sanigin-yargilanm",
-      "baslik": "İstanbul Altın Rafinerisi davasında yeni gelişme: 44 sanığın yargılanmasına başlandı",
-      "tarih": "2026-12-29T14:54:48+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "arkadasini-bicaklayip-kacmisti-saldirgan-hakkinda-karar-verildi",
-      "baslik": "Arkadaşını bıçaklayıp kaçmıştı: Saldırgan hakkında karar verildi!",
-      "tarih": "2026-12-29T14:43:03+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sifir-atik-vakfindan-sifir-atik-ve-geri-donusum-farkindaligina-iliskin",
-      "baslik": "Sıfır Atık Vakfından sıfır atık ve geri dönüşüm farkındalığına ilişkin kamu spotu",
-      "tarih": "2026-12-29T13:21:45+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-cisleri-bakani-mustafa-ciftci-katarli-mevkidasini-agirladi-karsilikl",
-      "baslik": "İçişleri Bakanı Mustafa Çiftçi Katarlı mevkidaşını ağırladı! \"Karşılıklı paylaşımı artıracağız\"",
-      "tarih": "2026-12-29T13:04:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "aselsan-dan-kritik-hamle-savunmada-disa-bagimlilik-azaliyor",
-      "baslik": "ASELSAN'dan kritik hamle! Savunmada dışa bağımlılık azalıyor",
-      "tarih": "2026-12-29T13:27:39+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "metehan-mimaroglu-resmen-alanyaspor-da",
-      "baslik": "Metehan Mimaroğlu resmen Alanyaspor'da!",
-      "tarih": "2026-12-29T13:24:31+00:00",
-      "kategori": "Spor"
     }
   ]
 }
