@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T06:49:45.974092+00:00",
+  "guncelleme": "2026-12-31T07:59:42.014693+00:00",
   "toplam": 654,
   "haberler": [
+    {
+      "slug": "milli-savunma-bakani-yasar-guler-den-yeni-yil-mesaji-ordumuzun-her-sar",
+      "baslik": "Milli Savunma Bakanı Yaşar Güler'den yeni yıl mesajı: Ordumuzun her şartta göreve hazır olmasını sağlayacağız",
+      "tarih": "2026-12-31T07:35:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "enerji-ithalati-faturasi-artti",
+      "baslik": "Enerji ithalatı faturası arttı",
+      "tarih": "2026-12-31T07:45:24+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "calisanlar-icin-hayati-duzenleme-bu-cihaz-artik-zorunlu-olacak",
+      "baslik": "Çalışanlar için hayati düzenleme: Bu cihaz artık zorunlu olacak!",
+      "tarih": "2026-12-31T07:36:42+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "muayene-ucretlerinde-yuzde-50-indirim-firsati-i-ste-hastane-randevusun",
+      "baslik": "Muayene ücretlerinde yüzde 50 indirim fırsatı! İşte hastane randevusunda önemli detay",
+      "tarih": "2026-12-31T07:31:46+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "konya-antalya-guzergahinda-seyahat-suresi-20-dakika-kisaldi",
+      "baslik": "Konya-Antalya güzergahında seyahat süresi 20 dakika kısaldı",
+      "tarih": "2026-12-31T07:25:45+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "arac-sahiplerini-de-ilgilendiriyor-otomobilde-geri-cagirma-kurallari-d",
+      "baslik": "Araç sahiplerini de ilgilendiriyor! Otomobilde geri çağırma kuralları değişti: İşte yeni düzenlemenin detayları...",
+      "tarih": "2026-12-31T07:21:40+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "petrol-2027-ye-yukselisle-giriyor-orta-dogu-da-cifte-gerilim-fiyatlari",
+      "baslik": "Petrol 2027'ye yükselişle giriyor! Orta Doğu'da çifte gerilim fiyatları uçurdu",
+      "tarih": "2026-12-31T07:05:13+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kredi-karti-borcunun-asgarisini-odeyenler-dikkat-yarindan-itibaren-hes",
+      "baslik": "Kredi kartı borcunun asgarisini ödeyenler dikkat! Yarından itibaren hesaplar değişiyor: İşte yeni faiz tablosu...",
+      "tarih": "2026-12-31T07:04:15+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bitcoin-yeniden-yukselise-gecti-yilin-son-gununde-51-bin-dolari-asti",
+      "baslik": "Bitcoin yeniden yükselişe geçti! Yılın son gününde 51 bin doları aştı",
+      "tarih": "2026-12-31T06:56:22+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bu-ilaclari-kullananlar-dikkat-geri-odeme-ve-tedavi-kriterlerinde-degi",
+      "baslik": "Bu ilaçları kullananlar dikkat! Geri ödeme ve tedavi kriterlerinde değişiklik! 11 ilaç daha SGK'nın geri ödeme listesinde...",
+      "tarih": "2026-12-31T06:45:19+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "aym-uyeligine-sukran-dogan-secildi",
       "baslik": "AYM üyeliğine Şükran Doğan seçildi",
@@ -1741,66 +1801,6 @@
       "baslik": "Gaziantep'te akademisyen üniversitenin bahçesinde ölü bulundu",
       "tarih": "2026-12-29T12:34:41+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-ersoy-dan-anayasa-mahkemesi-baskani-i-nce-ye-hayirli-olsun-ziyar",
-      "baslik": "Bakan Ersoy’dan Anayasa Mahkemesi Başkanı İnce’ye hayırlı olsun ziyareti!",
-      "tarih": "2026-12-29T09:57:01+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-letisim-baskani-burhanettin-duran-suriye-nin-basarili-bir-ulke-olara",
-      "baslik": "İletişim Başkanı Burhanettin Duran:  Suriye'nin başarılı bir ülke olarak ayakta durması önemli bir öncelik",
-      "tarih": "2026-12-29T09:48:22+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "seta-genel-koordinatoru-nebi-mis-suriye-de-baslayan-yeni-donem-yeni-bi",
-      "baslik": "SETA Genel Koordinatörü Nebi Miş: Suriye'de başlayan yeni dönem yeni bir stratejiyi zorunlu kılıyor",
-      "tarih": "2026-12-29T09:42:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-de-elektrikli-arac-sayisi-520-bini-asti-sarj-tuketiminde-yuzde",
-      "baslik": "Türkiye'de elektrikli araç sayısı 520 bini aştı! Şarj tüketiminde yüzde 79,6 artış",
-      "tarih": "2026-12-29T09:34:07+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "zirai-ilac-devlerine-rekabet-sorusturmasi-basf-bayer-ve-corteva-ya-cez",
-      "baslik": "Zirai ilaç devlerine rekabet soruşturması! BASF, Bayer ve Corteva'ya ceza talebi",
-      "tarih": "2026-12-29T09:29:36+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "arabuluculukta-2027-ucret-tarifesi-belli-oldu",
-      "baslik": "Arabuluculukta 2027 ücret tarifesi belli oldu",
-      "tarih": "2026-12-29T09:15:27+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "i-stanbul-havalimani-2026-yilini-86-milyon-yolcuyla-kapatacak",
-      "baslik": "İstanbul Havalimanı 2026 yılını 86 milyon yolcuyla kapatacak",
-      "tarih": "2026-12-29T08:36:13+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "a-milli-futbol-takimi-nda-2026-yili-boyle-gecti",
-      "baslik": "A Milli Futbol Takımı'nda 2026 yılı böyle geçti",
-      "tarih": "2026-12-29T08:38:18+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "anadolu-efes-euroleague-de-barcelona-yi-agirlayacak",
-      "baslik": "Anadolu Efes, EuroLeague'de Barcelona'yı ağırlayacak",
-      "tarih": "2026-12-29T08:44:00+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "goztepe-de-henrique-ilk-yarida-parladi",
-      "baslik": "Göztepe'de Henrique ilk yarıda parladı!",
-      "tarih": "2026-12-29T08:48:53+00:00",
-      "kategori": "Spor"
     }
   ]
 }
