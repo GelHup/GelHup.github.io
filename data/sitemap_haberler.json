@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T13:51:01.509965+00:00",
+  "guncelleme": "2026-12-31T15:38:48.012946+00:00",
   "toplam": 654,
   "haberler": [
+    {
+      "slug": "disisleri-nden-i-srail-in-suriye-deki-saldirilarina-kinama",
+      "baslik": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
+      "tarih": "2026-12-31T15:14:22+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-memisoglu-duyurdu-80-bin-243-saglik-calisani-gorev-basinda",
+      "baslik": "Bakan Memişoğlu duyurdu: 80 bin 243 sağlık çalışanı görev başında!",
+      "tarih": "2026-12-31T15:08:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-ciftci-den-yeni-yil-mesaji-gorevli-personele-telsizden-seslendi",
+      "baslik": "Bakan Çiftçi’den yeni yıl mesajı: Görevli personele telsizden seslendi!",
+      "tarih": "2026-12-31T14:54:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "petrolde-yuzde-5-lik-yukselis-orta-dogu-da-artan-arz-endiseleri-etkili",
+      "baslik": "Petrolde yüzde 5'lik yükseliş! Orta Doğu'da artan arz endişeleri etkili oldu",
+      "tarih": "2026-12-31T13:55:53+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "marco-asensio-da-buyuk-surpriz-i-spanyollar-fenerbahce-nin-yildizi-ici",
+      "baslik": "Marco Asensio'da büyük sürpriz! İspanyollar Fenerbahçe'nin yıldızı için transferi duyurdu...",
+      "tarih": "2026-12-31T15:10:29+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-umut-nayir-in-transferini-acikladi-i-ste-bonservis-ucreti",
+      "baslik": "Trabzonspor, Umut Nayir'in transferini açıkladı! İşte bonservis ücreti...",
+      "tarih": "2026-12-31T14:52:37+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "super-lig-de-guncellenen-harcama-limitleri-aciklandi",
+      "baslik": "Süper Lig'de güncellenen harcama limitleri açıklandı!",
+      "tarih": "2026-12-31T14:26:05+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "arsenal-den-max-dowman-a-uzun-sureli-sozlesme",
+      "baslik": "Arsenal'den Max Dowman'a uzun süreli sözleşme!",
+      "tarih": "2026-12-31T14:07:45+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "sanliurfa-da-uc-otomobil-carpisti-2-olu-6-yarali",
+      "baslik": "Şanlıurfa'da üç otomobil çarpıştı! 2 ölü, 6 yaralı",
+      "tarih": "2026-12-31T15:25:28+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "kutahya-da-feci-olay-patlayan-tup-1-kisiyi-canindan-etti",
+      "baslik": "Kütahya’da feci olay: Patlayan tüp, 1 kişiyi canından etti!",
+      "tarih": "2026-12-31T14:56:19+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "cumhurbaskani-yardimcisi-yilmaz-dan-yeni-yil-mesaji",
       "baslik": "Cumhurbaşkanı Yardımcısı Yılmaz'dan yeni yıl mesajı!",
@@ -1741,66 +1801,6 @@
       "baslik": "Çorum FK'nın yeni sportif direktörü Mert Çetin!",
       "tarih": "2026-12-29T18:15:17+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "igdir-da-bir-kisi-evinde-olu-bulundu",
-      "baslik": "Iğdır’da bir kişi evinde ölü bulundu!",
-      "tarih": "2026-12-29T18:25:31+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "antalya-da-3-katli-villada-yangin-panigi",
-      "baslik": "Antalya’da 3 katlı villada yangın paniği!",
-      "tarih": "2026-12-29T18:04:42+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "atasehir-de-okul-servisi-cukura-dustu-arac-surucusu-yaralandi",
-      "baslik": "Ataşehir'de okul servisi çukura düştü: Araç sürücüsü yaralandı",
-      "tarih": "2026-12-29T17:54:45+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "catalca-da-otomobille-kamyonet-carpisti-3-kisi-yaralandi",
-      "baslik": "Çatalca'da otomobille kamyonet çarpıştı: 3 kişi yaralandı",
-      "tarih": "2026-12-29T17:53:26+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-ciftci-sahada-personelimiz-ile-calismalarimizi-surduruyoruz",
-      "baslik": "Bakan Çiftçi: Sahada personelimiz ile çalışmalarımızı sürdürüyoruz",
-      "tarih": "2026-12-29T15:45:52+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "borsa-gunu-yukselisle-tamamladi",
-      "baslik": "Borsa günü yükselişle tamamladı",
-      "tarih": "2026-12-29T15:38:42+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "fenerbahce-antalya-kampinda-hiz-kesmedi",
-      "baslik": "Fenerbahçe, Antalya kampında hız kesmedi!",
-      "tarih": "2026-12-29T16:18:50+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sivasspor-da-mert-celik-e-i-talya-dan-teklif-var",
-      "baslik": "Sivasspor'da Mert Çelik'e İtalya'dan teklif var!",
-      "tarih": "2026-12-29T16:08:26+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "metehan-mimaroglu-alanyaspor-cok-kaliteli-bir-kadroya-sahip",
-      "baslik": "Metehan Mimaroğlu: Alanyaspor çok kaliteli bir kadroya sahip!",
-      "tarih": "2026-12-29T15:35:11+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sakarya-da-kan-donduran-olay-evine-gelen-kiracisini-katletti",
-      "baslik": "Sakarya’da kan donduran olay: Evine gelen kiracısını katletti!",
-      "tarih": "2026-12-29T16:17:51+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
