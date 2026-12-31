@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T15:38:48.012946+00:00",
+  "guncelleme": "2026-12-31T17:36:52.748020+00:00",
   "toplam": 654,
   "haberler": [
+    {
+      "slug": "bakan-bayraktar-duyurdu-gabar-da-gunluk-petrol-uretimi-rekor-kirdi",
+      "baslik": "Bakan Bayraktar duyurdu: Gabar'da günlük petrol üretimi rekor kırdı!",
+      "tarih": "2026-12-31T16:47:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-lkay-gundogan-a-iki-avrupa-devinden-kanca-transfer-gelismesini-duyur",
+      "baslik": "İlkay Gündoğan'a iki Avrupa devinden kanca! Transfer gelişmesini duyurdular...",
+      "tarih": "2026-12-31T17:05:24+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "vaclav-cerny-den-besiktas-karari-ayrilik-icin-sarti-belli-oldu",
+      "baslik": "Vaclav Cerny’den Beşiktaş kararı! Ayrılık için şartı belli oldu...",
+      "tarih": "2026-12-31T16:07:53+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "emre-belozoglu-basin-mensuplarinin-yeni-yilini-kutladi",
+      "baslik": "Emre Belözoğlu, basın mensuplarının yeni yılını kutladı!",
+      "tarih": "2026-12-31T17:09:06+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "real-madrid-de-thibaut-courtois-soku",
+      "baslik": "Real Madrid'de Thibaut Courtois şoku!",
+      "tarih": "2026-12-31T15:43:35+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "tff-baskani-i-brahim-haciosmanoglu-ndan-yeni-yil-mesaji",
+      "baslik": "TFF Başkanı İbrahim Hacıosmanoğlu'ndan yeni yıl mesajı!",
+      "tarih": "2026-12-31T15:42:11+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "milli-piyango-ceyrek-yarim-ve-tam-bilete-ne-kadar-veriyor-i-ste-2027-i",
+      "baslik": "Milli Piyango çeyrek, yarım ve tam bilete ne kadar veriyor? İşte 2027 ikramiye tablosu",
+      "tarih": "2026-12-31T17:09:31+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sivas-ta-feto-hukumlusu-yakalandi",
+      "baslik": "Sivas’ta FETÖ hükümlüsü yakalandı",
+      "tarih": "2026-12-31T15:55:19+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "erzurum-artvin-kara-yolundaki-trafik-kazasinda-hemsire-hatice-boztimur",
+      "baslik": "Erzurum-Artvin kara yolundaki trafik kazasında hemşire Hatice Boztimur hayatını kaybetti",
+      "tarih": "2026-12-31T16:45:40+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ak-parti-den-i-srail-in-suriye-deki-saldirilarina-kinama-bu-saldirilar",
+      "baslik": "AK Parti'den İsrail’in Suriye’deki saldırılarına kınama! \"Bu saldırılar derhal durdurulmalı\"",
+      "tarih": "2026-12-31T15:46:00+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "disisleri-nden-i-srail-in-suriye-deki-saldirilarina-kinama",
       "baslik": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
@@ -1467,12 +1527,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "baskan-erdogan-dan-yapay-zeka-uyarisi-akademi-akisa-yon-vermeli",
-      "baslik": "Başkan Erdoğan'dan yapay zeka uyarısı: \"Akademi akışa yön vermeli\"",
-      "tarih": "2026-12-29T11:35:24+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "adana-da-kacak-sigara-operasyonu-32-gozalti",
       "baslik": "Adana'da kaçak sigara operasyonu: 32 gözaltı",
       "tarih": "2026-12-30T00:44:52+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "Kayseri'de silahlı kavga: 1 ağır yaralı",
       "tarih": "2026-12-29T19:23:18+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "gumushane-de-kaza-yapan-traktor-yan-yatti-1-olu-2-yarali",
-      "baslik": "Gümüşhane'de kaza yapan traktör yan yattı: 1 ölü, 2 yaralı",
-      "tarih": "2026-12-29T19:22:56+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-stanbul-da-kuyumcunun-aracini-kursunlayan-zanli-kovalamaca-sonucu-ya",
-      "baslik": "İstanbul'da kuyumcunun aracını kurşunlayan zanlı kovalamaca sonucu yakalandı",
-      "tarih": "2026-12-29T19:10:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakirkoy-de-otomobile-silahli-saldiri-kacan-supheli-yakalandi",
-      "baslik": "Bakırköy’de otomobile silahlı saldırı: Kaçan şüpheli yakalandı!",
-      "tarih": "2026-12-29T17:49:38+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bahceli-den-kibris-aciklamasi-stratejik-bir-meseledir",
-      "baslik": "Bahçeli’den Kıbrıs açıklaması: “Stratejik bir meseledir”",
-      "tarih": "2026-12-29T18:20:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kurum-dan-yarisi-bizden-paylasimi-guvenli-yuvalarimizi-birlikte-",
-      "baslik": "Bakan Kurum’dan “Yarısı Bizden” paylaşımı: Güvenli yuvalarımızı birlikte çoğaltalım",
-      "tarih": "2026-12-29T16:38:52+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "sabri-sarioglu-nun-babasi-hayatini-kaybetti",
-      "baslik": "Sabri Sarıoğlu'nun babası hayatını kaybetti",
-      "tarih": "2026-12-29T18:18:08+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bursaspor-da-enes-celik-ten-transfer-aciklamasi",
-      "baslik": "Bursaspor'da Enes Çelik'ten transfer açıklaması!",
-      "tarih": "2026-12-29T18:05:52+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-leonie-fiebich-ile-anlasma-sagladi",
-      "baslik": "Fenerbahçe, Leonie Fiebich ile anlaşma sağladı!",
-      "tarih": "2026-12-29T17:06:59+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "corum-fk-nin-yeni-sportif-direktoru-mert-cetin",
-      "baslik": "Çorum FK'nın yeni sportif direktörü Mert Çetin!",
-      "tarih": "2026-12-29T18:15:17+00:00",
-      "kategori": "Spor"
     }
   ]
 }

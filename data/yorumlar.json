@@ -62179,6 +62179,226 @@
       "durum": "onaylandi",
       "begeni": 6,
       "sahte": true
+    },
+    {
+      "id": "1798738612699585",
+      "haber_slug": "bakan-bayraktar-duyurdu-gabar-da-gunluk-petrol-uretimi-rekor-kirdi",
+      "ad": "Merve D.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-31T17:35:35+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699189",
+      "haber_slug": "bakan-bayraktar-duyurdu-gabar-da-gunluk-petrol-uretimi-rekor-kirdi",
+      "ad": "Emre K.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-31T18:13:35+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699909",
+      "haber_slug": "i-lkay-gundogan-a-iki-avrupa-devinden-kanca-transfer-gelismesini-duyur",
+      "ad": "Fatma K.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-31T17:52:24+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699110",
+      "haber_slug": "i-lkay-gundogan-a-iki-avrupa-devinden-kanca-transfer-gelismesini-duyur",
+      "ad": "Hatice G.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-31T17:46:24+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699461",
+      "haber_slug": "vaclav-cerny-den-besiktas-karari-ayrilik-icin-sarti-belli-oldu",
+      "ad": "Cansu M.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-31T16:24:53+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699452",
+      "haber_slug": "vaclav-cerny-den-besiktas-karari-ayrilik-icin-sarti-belli-oldu",
+      "ad": "Cansu M.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-31T17:09:53+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699852",
+      "haber_slug": "vaclav-cerny-den-besiktas-karari-ayrilik-icin-sarti-belli-oldu",
+      "ad": "İbrahim Ö.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-31T17:21:53+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699266",
+      "haber_slug": "emre-belozoglu-basin-mensuplarinin-yeni-yilini-kutladi",
+      "ad": "Elif S.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-31T17:46:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699842",
+      "haber_slug": "emre-belozoglu-basin-mensuplarinin-yeni-yilini-kutladi",
+      "ad": "Murat E.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-31T18:09:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699691",
+      "haber_slug": "emre-belozoglu-basin-mensuplarinin-yeni-yilini-kutladi",
+      "ad": "Mustafa Ş.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-31T18:05:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699155",
+      "haber_slug": "real-madrid-de-thibaut-courtois-soku",
+      "ad": "Murat E.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-31T16:33:35+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699993",
+      "haber_slug": "real-madrid-de-thibaut-courtois-soku",
+      "ad": "Elif S.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-31T16:35:35+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699739",
+      "haber_slug": "tff-baskani-i-brahim-haciosmanoglu-ndan-yeni-yil-mesaji",
+      "ad": "Cansu M.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-31T17:28:11+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699878",
+      "haber_slug": "tff-baskani-i-brahim-haciosmanoglu-ndan-yeni-yil-mesaji",
+      "ad": "Murat E.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-31T17:19:11+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699781",
+      "haber_slug": "milli-piyango-ceyrek-yarim-ve-tam-bilete-ne-kadar-veriyor-i-ste-2027-i",
+      "ad": "Emine C.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-31T17:28:31+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699936",
+      "haber_slug": "milli-piyango-ceyrek-yarim-ve-tam-bilete-ne-kadar-veriyor-i-ste-2027-i",
+      "ad": "Büşra N.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-31T17:41:31+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699572",
+      "haber_slug": "sivas-ta-feto-hukumlusu-yakalandi",
+      "ad": "Emine C.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-31T17:07:19+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699230",
+      "haber_slug": "erzurum-artvin-kara-yolundaki-trafik-kazasinda-hemsire-hatice-boztimur",
+      "ad": "Cansu M.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-31T17:56:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699395",
+      "haber_slug": "erzurum-artvin-kara-yolundaki-trafik-kazasinda-hemsire-hatice-boztimur",
+      "ad": "Ömer F.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-31T17:19:40+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699724",
+      "haber_slug": "ak-parti-den-i-srail-in-suriye-deki-saldirilarina-kinama-bu-saldirilar",
+      "ad": "Hatice G.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-31T17:16:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699399",
+      "haber_slug": "ak-parti-den-i-srail-in-suriye-deki-saldirilarina-kinama-bu-saldirilar",
+      "ad": "Cansu M.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-31T17:27:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798738612699990",
+      "haber_slug": "ak-parti-den-i-srail-in-suriye-deki-saldirilarina-kinama-bu-saldirilar",
+      "ad": "Emre K.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-31T16:41:00+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
     }
   ]
 }
