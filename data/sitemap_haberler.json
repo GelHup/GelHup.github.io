@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T19:35:01.646555+00:00",
+  "guncelleme": "2026-12-31T21:28:17.652904+00:00",
   "toplam": 654,
   "haberler": [
+    {
+      "slug": "bakan-kacir-togg-un-2026-uretim-verilerini-paylasti",
+      "baslik": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
+      "tarih": "2026-12-31T20:37:38+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "i-cisleri-bakani-mustafa-ciftci-etimesgut-i-lce-jandarma-komutanligini",
+      "baslik": "İçişleri Bakanı Mustafa Çiftçi, Etimesgut İlçe Jandarma Komutanlığını ziyaret etti",
+      "tarih": "2026-12-31T20:24:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-i-gok-vatan-da-milli-gurur-kaan-ikinci-ucusunu-tamamladi",
+      "baslik": "SON DAKİKA I Gök Vatan'da milli gurur: KAAN ikinci uçuşunu tamamladı!",
+      "tarih": "2026-12-31T20:18:48+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "mi-lli-pi-yango-bi-let-sorgulama-buyuk-ikramiye-sahibini-buldu-i-ste-2",
+      "baslik": "MİLLİ PİYANGO BİLET SORGULAMA: Büyük ikramiye sahibini buldu! İşte 2027 Milli Piyango sonuçları ile büyük ikramiye ve amorti kazandıran numaralar",
+      "tarih": "2026-12-31T21:18:00+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "milyonlarca-emekliyi-ilgilendiriyor-ak-partili-isim-acikladi-zam-tekli",
+      "baslik": "Milyonlarca emekliyi ilgilendiriyor: AK Partili isim açıkladı! Zam teklifinde tarih netleşti",
+      "tarih": "2026-12-31T19:51:51+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "trabzonspor-kulubu-baskani-ertugrul-dogan-dan-yeni-yil-mesaji",
+      "baslik": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan'dan yeni yıl mesajı!",
+      "tarih": "2026-12-31T19:31:07+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "yilbasi-oncesi-taksim-de-yogunluk-i-stiklal-caddesi-nde-adim-atacak-ye",
+      "baslik": "Yılbaşı öncesi Taksim’de yoğunluk! İstiklal Caddesi’nde adım atacak yer kalmadı! Atlı polisler de devrede",
+      "tarih": "2026-12-31T20:07:19+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-zmir-de-tugva-uyeleri-filistin-e-destek-yuruyusune-katilmak-icin-yol",
+      "baslik": "İzmir'de TÜGVA üyeleri, Filistin'e destek yürüyüşüne katılmak için yola çıktı",
+      "tarih": "2026-12-31T19:27:46+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "rojin-kabais-sorusturmasinda-yeni-gelisme-502-kisiden-dna-ornegi-alind",
+      "baslik": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
+      "tarih": "2026-12-31T18:08:49+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ankara-da-yilbasi-tedbirleri-kapsaminda-19-bin-363-polis-gorev-yapiyor",
+      "baslik": "Ankara'da yılbaşı tedbirleri kapsamında 19 bin 363 polis görev yapıyor",
+      "tarih": "2026-12-31T18:02:39+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "turkiye-yeni-yila-teyakkuzda-girecek-310-bin-personel-gorev-basinda-ba",
       "baslik": "Türkiye yeni yıla teyakkuzda girecek! 310 bin personel görev başında! Bakan Çiftçi: “Tüm tedbirleri planladık”",
@@ -1569,12 +1629,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "mhrs-uzerinden-458-milyon-randevu-alindi-saglikta-dijital-hizmetlerin-",
-      "baslik": "MHRS üzerinden 458 milyon randevu alındı: Sağlıkta dijital hizmetlerin 2026 bilançosu açıklandı",
-      "tarih": "2026-12-29T13:47:18+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "adana-da-kacak-sigara-operasyonu-32-gozalti",
       "baslik": "Adana'da kaçak sigara operasyonu: 32 gözaltı",
       "tarih": "2026-12-30T00:44:52+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "ABD'de hava üssünde korkutan kaza: 2 adet F-16 savaş uçağı çarpıştı!",
       "tarih": "2026-12-29T22:19:30+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "i-letisim-baskani-duran-barisi-onceleyen-kurucu-konumdayiz",
-      "baslik": "İletişim Başkanı Duran: Barışı önceleyen kurucu konumdayız",
-      "tarih": "2026-12-29T21:01:41+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "fenerbahce-tarfin-panathinaikos-u-maglup-etti",
-      "baslik": "Fenerbahçe Tarfin, Panathinaikos’u mağlup etti!",
-      "tarih": "2026-12-29T20:32:35+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-den-transfer-yetkisi-aciklamasi",
-      "baslik": "Fenerbahçe'den transfer yetkisi açıklaması!",
-      "tarih": "2026-12-29T21:11:19+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "eyupspor-zafer-turan-ile-anlasma-sagladi",
-      "baslik": "Eyüpspor, Zafer Turan ile anlaşma sağladı!",
-      "tarih": "2026-12-29T20:27:25+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "alanyaspor-da-ikinci-yari-hazirliklari-basladi",
-      "baslik": "Alanyaspor'da ikinci yarı hazırlıkları başladı!",
-      "tarih": "2026-12-29T20:39:41+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "baskale-de-buzlanma-riski-nedeniyle-tasimali-egitime-1-gun-ara-verildi",
-      "baslik": "Başkale'de buzlanma riski nedeniyle taşımalı eğitime 1 gün ara verildi",
-      "tarih": "2026-12-29T21:13:52+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sultangazi-de-5-katli-bos-binanin-catisi-alev-alev-yandi",
-      "baslik": "Sultangazi’de 5 katlı boş binanın çatısı alev alev yandı",
-      "tarih": "2026-12-29T20:49:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "17-yillik-bebek-cinayetinde-karar-babaya-agirlastirilmis-muebbet",
-      "baslik": "17 yıllık bebek cinayetinde karar: Babaya ağırlaştırılmış müebbet!",
-      "tarih": "2026-12-29T20:30:55+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sultangazi-de-5-katli-bos-binanin-catisi-yandi",
-      "baslik": "Sultangazi’de 5 katlı boş binanın çatısı yandı",
-      "tarih": "2026-12-29T19:54:18+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
