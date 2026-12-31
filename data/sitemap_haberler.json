@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T04:44:39.216909+00:00",
+  "guncelleme": "2026-12-31T06:49:45.974092+00:00",
   "toplam": 654,
   "haberler": [
+    {
+      "slug": "aym-uyeligine-sukran-dogan-secildi",
+      "baslik": "AYM üyeliğine Şükran Doğan seçildi",
+      "tarih": "2026-12-31T06:34:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-s-400-turkiye-den-ayrildi-f35-yolu-acildi-i-lk-6-ucak-sonb",
+      "baslik": "SON DAKİKA… S-400 Türkiye’den ayrıldı F35 yolu açıldı… İlk 6 uçak sonbaharda teslim edilecek!",
+      "tarih": "2026-12-31T05:59:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yatirimciya-vergi-avantaji-0-stopaj-uzatildi",
+      "baslik": "Yatırımcıya vergi avantajı: %0 stopaj uzatıldı",
+      "tarih": "2026-12-31T05:49:22+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kirsal-kalkinma-desteklerinde-yeni-donem-hibe-oranlari-yuzde-70-e-kada",
+      "baslik": "Kırsal kalkınma desteklerinde yeni dönem! Hibe oranları yüzde 70'e kadar çıkacak",
+      "tarih": "2026-12-31T05:42:24+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "akaryakit-fiyatlarina-6-aylik-otv-freni-benzin-ve-motorinde-yeni-fiyat",
+      "baslik": "Akaryakıt fiyatlarına 6 aylık ÖTV freni! Benzin ve motorinde yeni fiyatlar belli oldu",
+      "tarih": "2026-12-31T05:33:56+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fed-den-yeni-faiz-artisi-sinyali-tamami-destekliyor-25-baz-puanin-uzer",
+      "baslik": "Fed'den yeni faiz artışı sinyali! Tamamı destekliyor, 25 baz puanın üzeri gündemde",
+      "tarih": "2026-12-31T05:14:18+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "altay-bayindir-geri-donuyor-i-spanya-da-buyuk-sok-yasadi",
+      "baslik": "Altay Bayındır geri dönüyor! İspanya'da büyük şok yaşadı...",
+      "tarih": "2026-12-31T05:48:57+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "emre-belozoglu-istedi-fenerbahce-harekete-gecti-i-talya-ya-golcu-cikar",
+      "baslik": "Emre Belözoğlu istedi, Fenerbahçe harekete geçti! İtalya'ya golcü çıkarması...",
+      "tarih": "2026-12-30T20:02:08+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-in-yildizi-ayrilmiyor-once-besinci-sampiyonluk",
+      "baslik": "Galatasaray’ın yıldızı ayrılmıyor! “Önce beşinci şampiyonluk”",
+      "tarih": "2026-12-30T19:39:51+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "n-golo-kante-nin-sicacik-tatili-fransiz-yildiz-tercihiyle-yine-gonulle",
+      "baslik": "N’Golo Kante’nin sıcacık tatili! Fransız yıldız tercihiyle yine gönüllere dokundu",
+      "tarih": "2026-12-30T19:51:53+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "yila-1-ilave-edilip-omurden-1-eksilirken",
       "baslik": "Yıla 1 ilave edilip ömürden 1 eksilirken...",
@@ -1741,66 +1801,6 @@
       "baslik": "Göztepe'de Henrique ilk yarıda parladı!",
       "tarih": "2026-12-29T08:48:53+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "atak-helikopterinden-yeni-basari-banglades-e-6-atak-helikopteri-teslim",
-      "baslik": "ATAK helikopterinden yeni başarı: Bangladeş'e 6 ATAK helikopteri teslim edilecek",
-      "tarih": "2026-12-29T08:22:51+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-bb-kultur-a-s-genel-mudur-yardimcisi-erhan-karaal-in-kacirilmasi-dav",
-      "baslik": "İBB Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal’ın kaçırılması davasında 2'nci duruşma!",
-      "tarih": "2026-12-29T08:14:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-uraloglu-acikladi-src-kurye-belgesi-icin-sure-uzatildi",
-      "baslik": "Bakan Uraloğlu açıkladı: SRC-KURYE belgesi için süre uzatıldı",
-      "tarih": "2026-12-29T07:57:27+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "gida-standartlarinda-yeni-donem-bakan-yumakli-tek-tek-anlatti-i-ste-ma",
-      "baslik": "Gıda standartlarında yeni dönem! Bakan Yumaklı tek tek anlattı: İşte market raflarındaki düzenlemenin detayları",
-      "tarih": "2026-12-29T07:21:40+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakan-kurum-2026-bilancosunu-acikladi-sifir-atik-ta-tarihi-basari-90-m",
-      "baslik": "Bakan Kurum 2026 bilançosunu açıkladı! Sıfır Atık'ta tarihi başarı: 90 milyon ton atık geri kazanıldı",
-      "tarih": "2026-12-29T07:12:25+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "galatasaray-da-ilk-veda-gerceklesiyor",
-      "baslik": "Galatasaray'da ilk veda gerçekleşiyor",
-      "tarih": "2026-12-29T08:33:41+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-a-napoli-den-3-yildiz",
-      "baslik": "Beşiktaş’a Napoli’den 3 yıldız!",
-      "tarih": "2026-12-29T07:41:18+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-da-paul-onuachu-bilmecesi",
-      "baslik": "Trabzonspor’da Paul Onuachu bilmecesi!",
-      "tarih": "2026-12-29T08:34:06+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "nba-de-boston-celtics-ust-uste-12-galibiyetini-aldi",
-      "baslik": "NBA'de Boston Celtics üst üste 12. galibiyetini aldı",
-      "tarih": "2026-12-29T07:07:20+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "yilbasi-oncesi-5-ilde-es-zamanli-sahte-icki-operasyonu-31-gozalti",
-      "baslik": "Yılbaşı öncesi 5 ilde eş zamanlı sahte içki operasyonu: 31 gözaltı",
-      "tarih": "2026-12-29T08:34:22+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
