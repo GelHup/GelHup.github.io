@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T21:28:17.652904+00:00",
-  "toplam": 654,
+  "guncelleme": "2026-12-31T23:25:35.863110+00:00",
+  "toplam": 656,
   "haberler": [
+    {
+      "slug": "bakan-memisoglu-rize-de-yeni-yilin-ilk-bebegini-ziyaret-etti",
+      "baslik": "Bakan Memişoğlu, Rize'de yeni yılın ilk bebeğini ziyaret etti",
+      "tarih": "2026-12-31T23:04:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-in-sesi-gonullere-dokundu-a-haber-den-yeni-yila-anlamli",
+      "baslik": "Başkan Erdoğan'ın sesi gönüllere dokundu: A Haber'den yeni yıla anlamlı başlangıç",
+      "tarih": "2026-12-31T21:31:50+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ankara-da-binlerce-kisi-yeni-yili-coskuyla-kutladi",
+      "baslik": "Ankara'da binlerce kişi yeni yılı coşkuyla kutladı",
+      "tarih": "2026-12-31T22:33:50+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "elazig-da-yeni-yilin-ilk-bebekleri-dunyaya-geldi",
+      "baslik": "Elazığ’da yeni yılın ilk bebekleri dünyaya geldi",
+      "tarih": "2026-12-31T22:21:56+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "alzheimer-tedavisinde-yeni-umut",
+      "baslik": "Alzheimer tedavisinde yeni umut",
+      "tarih": "2026-12-30T15:32:52+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "yapay-zeka-kalp-krizini-onceden-tespit-edecek",
+      "baslik": "Yapay zeka kalp krizini önceden tespit edecek",
+      "tarih": "2026-12-30T15:32:20+00:00",
+      "kategori": "Sağlık"
+    },
+    {
+      "slug": "i-ran-kuba-ya-i-ha-ve-silah-sevkiyati-iddiasini-yalanladi",
+      "baslik": "İran, Küba'ya İHA ve silah sevkiyatı iddiasını yalanladı",
+      "tarih": "2026-12-31T22:36:46+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "trump-in-i-ran-a-saldiri-konusunda-kararsiz-oldugu-one-suruldu",
+      "baslik": "Trump'ın İran'a saldırı konusunda kararsız olduğu öne sürüldü",
+      "tarih": "2026-12-31T19:16:29+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-ran-duyurdu-hurmuz-de-bugun-4-gemide-patlama-meydana-geldi",
+      "baslik": "İran duyurdu: Hürmüz'de bugün 4 gemide patlama meydana geldi",
+      "tarih": "2026-12-31T19:03:02+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "kuba-lideri-diaz-canel-den-tehlikeler-sona-ermedi-uyarisi",
+      "baslik": "Küba lideri Diaz-Canel'den 'tehlikeler sona ermedi' uyarısı",
+      "tarih": "2026-12-31T19:00:26+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "bakan-kacir-togg-un-2026-uretim-verilerini-paylasti",
       "baslik": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
@@ -1623,12 +1683,6 @@
       "kategori": "Spor"
     },
     {
-      "slug": "telefon-numarasi-tasima-sayisi-turkiye-nufusunun-2-5-katini-gecti",
-      "baslik": "Telefon numarası taşıma sayısı Türkiye nüfusunun 2,5 katını geçti",
-      "tarih": "2026-12-29T13:55:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "adana-da-kacak-sigara-operasyonu-32-gozalti",
       "baslik": "Adana'da kaçak sigara operasyonu: 32 gözaltı",
       "tarih": "2026-12-30T00:44:52+00:00",
@@ -1644,12 +1698,6 @@
       "slug": "bakan-bolat-is-dunyasi-ile-made-in-eu-politikasini-gorustu",
       "baslik": "Bakan Bolat, iş dünyası ile 'Made in EU' politikasını görüştü",
       "tarih": "2026-12-29T14:29:59+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "stratejik-ham-madde-ile-yuksek-katma-degerli-urun-hedefi",
-      "baslik": "Stratejik ham madde ile yüksek katma değerli ürün hedefi",
-      "tarih": "2026-12-29T13:47:48+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1753,54 +1801,6 @@
       "baslik": "Hull City evinde 5 golle yıkıldı!",
       "tarih": "2026-12-29T21:52:40+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "tottenham-ile-brighton-puanlari-paylasti",
-      "baslik": "Tottenham ile Brighton puanları paylaştı!",
-      "tarih": "2026-12-29T21:47:03+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "nigde-de-viraji-alamayan-arac-zincirleme-kazaya-neden-oldu",
-      "baslik": "Niğde'de virajı alamayan araç zincirleme kazaya neden oldu",
-      "tarih": "2026-12-29T22:36:44+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-nsaat-deposu-gorunumlu-kacak-sigara-fabrikasina-operasyon-cok-sayida",
-      "baslik": "İnşaat deposu görünümlü \"kaçak sigara\" fabrikasına operasyon: Çok sayıda gözaltı var",
-      "tarih": "2026-12-29T22:27:14+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "mutfakta-saklama-kabi-kalabaligina-son-yeni-duzenleme-yontemi-dikkat-c",
-      "baslik": "Mutfakta saklama kabı kalabalığına son! Yeni düzenleme yöntemi dikkat çekiyor",
-      "tarih": "2026-12-29T21:33:12+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "saglik-bakanligi-29-bin-61-sozlesmeli-personel-alimi-yapacak",
-      "baslik": "Sağlık Bakanlığı 29 bin 61 sözleşmeli personel alımı yapacak",
-      "tarih": "2026-12-29T21:29:40+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "saglik-bakanligi-ndan-yonetmelik-reformu-resmi-gazete-de-yayimlandi-ha",
-      "baslik": "Sağlık Bakanlığı'ndan yönetmelik reformu! Resmi Gazete'de yayımlandı: Hasta ve çalışan hakları tek çatı altında birleşti",
-      "tarih": "2026-12-29T21:22:42+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "100-yasindaki-insanlarin-tukettigi-6-besin",
-      "baslik": "100 yaşındaki insanların tükettiği 6 besin",
-      "tarih": "2026-12-28T15:38:23+00:00",
-      "kategori": "Sağlık"
-    },
-    {
-      "slug": "abd-de-hava-ussunde-korkutan-kaza-2-adet-f-16-savas-ucagi-carpisti",
-      "baslik": "ABD'de hava üssünde korkutan kaza: 2 adet F-16 savaş uçağı çarpıştı!",
-      "tarih": "2026-12-29T22:19:30+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
