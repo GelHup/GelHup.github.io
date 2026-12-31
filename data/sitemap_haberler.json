@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T03:41:23.012687+00:00",
+  "guncelleme": "2026-12-31T04:44:39.216909+00:00",
   "toplam": 654,
   "haberler": [
+    {
+      "slug": "yila-1-ilave-edilip-omurden-1-eksilirken",
+      "baslik": "Yıla 1 ilave edilip ömürden 1 eksilirken...",
+      "tarih": "2026-12-30T21:29:03+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-diplomasinin-merkezi-oldu",
+      "baslik": "Türkiye diplomasinin merkezi oldu",
+      "tarih": "2026-12-30T21:26:10+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "s-400-dosyasinda-kritik-gelisme-f-35-yolu-acildi",
+      "baslik": "S-400 dosyasında kritik gelişme: F-35 yolu açıldı",
+      "tarih": "2026-12-30T21:20:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "25-yila-25-bin-yesil-imza",
+      "baslik": "25. yıla 25 bin yeşil imza",
+      "tarih": "2026-12-30T21:01:45+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "eminonu-nde-18-metrelik-hanzala",
+      "baslik": "Eminönü'nde 18 metrelik Hanzala",
+      "tarih": "2026-12-30T20:17:55+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "sik-yetler-dijital-ortamdan-iletilecek",
+      "baslik": "Şikâyetler dijital ortamdan iletilecek",
+      "tarih": "2026-12-30T19:51:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "catalca-beledi-ye-baskanligi-i-hale-i-lani",
+      "baslik": "ÇATALCA BELEDİYE BAŞKANLIĞI İHALE İLANI",
+      "tarih": "2026-12-30T21:00:19+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "once-besinci-sampiyonluk",
+      "baslik": "Önce beşinci şampiyonluk",
+      "tarih": "2026-12-30T22:07:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "kariyerimin-en-guzel-duragi",
+      "baslik": "Kariyerimin en güzel durağı",
+      "tarih": "2026-12-30T21:42:42+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "rrahmani-operasyonu-hizlandi",
+      "baslik": "Rrahmani operasyonu hızlandı",
+      "tarih": "2026-12-30T22:00:46+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "2026-nin-son-gunu-mesajlari-en-guzel-anlamli-kisa-ve-duygusal-2027-yen",
       "baslik": "2026’nın son günü mesajları! En güzel, anlamlı, kısa ve duygusal 2027 yeni yıl ve yılbaşı mesajları",
@@ -1740,66 +1800,6 @@
       "slug": "yilbasi-oncesi-5-ilde-es-zamanli-sahte-icki-operasyonu-31-gozalti",
       "baslik": "Yılbaşı öncesi 5 ilde eş zamanlı sahte içki operasyonu: 31 gözaltı",
       "tarih": "2026-12-29T08:34:22+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "son-dakika-i-stanbul-valiligi-yilbasi-tedbirlerini-acikladi-52-bin-guv",
-      "baslik": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
-      "tarih": "2026-12-29T05:45:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "saglik-hizmetleri-denetiminde-yeni-donem",
-      "baslik": "Sağlık hizmetleri denetiminde yeni dönem",
-      "tarih": "2026-12-29T06:45:07+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "41-yilinda-bakanlar-sabah-icin-yazdi-hedefimiz-gelecek-nesillere-guclu",
-      "baslik": "41. yılında bakanlar SABAH için yazdı: Hedefimiz gelecek nesillere güçlü Türkiye bırakmak!",
-      "tarih": "2026-12-29T06:08:50+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "ticaret-bakanligi-asgari-ucret-haksiz-fiyat-artisinin-gerekcesi-olamaz",
-      "baslik": "Ticaret Bakanlığı: Asgari ücret haksız fiyat artışının gerekçesi olamaz",
-      "tarih": "2026-12-29T05:58:42+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tarimsal-hasilada-5-basamak-yukseldik",
-      "baslik": "Tarımsal hasılada 5 basamak yükseldik",
-      "tarih": "2026-12-28T22:21:34+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "cografi-konumu-stratejik-guce-donusturduk",
-      "baslik": "Coğrafi konumu stratejik güce dönüştürdük",
-      "tarih": "2026-12-28T22:16:51+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "sermaye-piyasalarinda-2027-toparlanma-yili",
-      "baslik": "Sermaye piyasalarında 2027 toparlanma yılı",
-      "tarih": "2026-12-28T22:10:44+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "erzurumspor-un-100-bin-forma-kampanyasina-taninmis-isimlerden-destek",
-      "baslik": "Erzurumspor'un 100 bin forma kampanyasına tanınmış isimlerden destek",
-      "tarih": "2026-12-29T06:23:57+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "maydanozu-tek-tek-ayiklayanlar-dikkat-mutfaktaki-bu-esya-saniyeler-ici",
-      "baslik": "Maydanozu tek tek ayıklayanlar dikkat! Mutfaktaki bu eşya saniyeler içinde işinizi bitiriyor",
-      "tarih": "2026-12-29T06:52:24+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "6-subat-depremi-nde-yikilan-nilufer-apartmani-davasinin-firari-supheli",
-      "baslik": "6 Şubat Depremi’nde yıkılan nilüfer apartmanı davasının firari şüphelisi Irak’ta yakalandı",
-      "tarih": "2026-12-29T06:47:37+00:00",
       "kategori": "Yaşam"
     }
   ]
