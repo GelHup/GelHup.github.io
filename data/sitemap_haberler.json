@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T07:59:42.014693+00:00",
+  "guncelleme": "2026-12-31T09:42:31.909041+00:00",
   "toplam": 654,
   "haberler": [
+    {
+      "slug": "bakan-ciftci-2027-yilbasi-tedbirlerini-degerlendirdi-18-bin-204-noktad",
+      "baslik": "Bakan Çiftçi, 2027 yılbaşı tedbirlerini değerlendirdi: 18 bin 204 noktada 310 bin 548 personel görev yapacak",
+      "tarih": "2026-12-31T09:14:19+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-s-400-ler-hangi-ulkeye-gonderildi-msb-den-f-35-tedarigi-ac",
+      "baslik": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
+      "tarih": "2026-12-31T09:11:10+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-dan-yeni-yil-mesaji-terorsuz-turkiye-surecinde-cok-onem",
+      "baslik": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
+      "tarih": "2026-12-31T09:02:10+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "mhp-lideri-devlet-bahceli-den-erzurum-daki-kazaya-iliskin-bassagligi-m",
+      "baslik": "MHP lideri Devlet Bahçeli'den Erzurum'daki kazaya ilişkin başsağlığı mesajı",
+      "tarih": "2026-12-31T08:45:56+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "mhp-lideri-devlet-bahceli-den-erzurum-daki-tur-faciasi-sonrasi-bassagl",
+      "baslik": "MHP lideri Devlet Bahçeli'den Erzurum'daki tur faciası sonrası başsağlığı mesajı",
+      "tarih": "2026-12-31T08:33:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-1-milyon-tl-nin-32-gunluk-faiz-getirisi-belli-oldu-hangi-b",
+      "baslik": "SON DAKİKA | 1 milyon TL'nin 32 günlük faiz getirisi belli oldu! Hangi banka ne kadar kazandırıyor?",
+      "tarih": "2026-12-31T09:35:59+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "hazine-ve-maliye-bakanligi-borc-stoku-verilerini-acikladi",
+      "baslik": "Hazine ve Maliye Bakanlığı borç stoku verilerini açıkladı",
+      "tarih": "2026-12-31T09:20:07+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "memur-ve-kamu-gorevlilerine-yeni-odeme-2027-gundelik-ucretleri-belli-o",
+      "baslik": "Memur ve kamu görevlilerine yeni ödeme! 2027 gündelik ücretleri belli oldu: 3.277 TL'ye kadar çıkıyor",
+      "tarih": "2026-12-31T08:40:30+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-nin-dogal-mirasinda-yeni-rekor-bakan-kurum-rakamlarla-acikladi",
+      "baslik": "Türkiye'nin doğal mirasında yeni rekor! Bakan Kurum rakamlarla açıkladı: Tescilli anıt ağaç sayısı 11 bine dayandı",
+      "tarih": "2026-12-31T08:20:11+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "hububat-uretiminde-kritik-surec-yagislar-ekilisleri-olumlu-etkiledi-ma",
+      "baslik": "Hububat üretiminde kritik süreç! Yağışlar ekilişleri olumlu etkiledi, maliyetler belirleyici olacak",
+      "tarih": "2026-12-31T08:09:10+00:00",
+      "kategori": "Ekonomi"
+    },
     {
       "slug": "milli-savunma-bakani-yasar-guler-den-yeni-yil-mesaji-ordumuzun-her-sar",
       "baslik": "Milli Savunma Bakanı Yaşar Güler'den yeni yıl mesajı: Ordumuzun her şartta göreve hazır olmasını sağlayacağız",
@@ -1191,18 +1251,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "hukumluler-kulturel-mirasin-korunmasina-destek-verecek-i-lk-adim-deniz",
-      "baslik": "Hükümlüler kültürel mirasın korunmasına destek verecek: İlk adım Denizli'de atılıyor",
-      "tarih": "2026-12-29T08:11:12+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kuryelere-src-kurye-mujdesi-belge-alma-suresi-1-temmuz-2027-ye-uzatild",
-      "baslik": "Kuryelere SRC-KURYE müjdesi: Belge alma süresi 1 Temmuz 2027'ye uzatıldı",
-      "tarih": "2026-12-29T07:59:49+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "adana-da-kacak-sigara-operasyonu-32-gozalti",
       "baslik": "Adana'da kaçak sigara operasyonu: 32 gözaltı",
       "tarih": "2026-12-30T00:44:52+00:00",
@@ -1224,12 +1272,6 @@
       "slug": "stratejik-ham-madde-ile-yuksek-katma-degerli-urun-hedefi",
       "baslik": "Stratejik ham madde ile yüksek katma değerli ürün hedefi",
       "tarih": "2026-12-29T13:47:48+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "made-in-eu-ekk-masasinda",
-      "baslik": "‘Made in EU’ EKK masasında",
-      "tarih": "2026-12-29T04:01:47+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1759,48 +1801,6 @@
       "baslik": "Bakan Kacır duyurdu: Türkiye 2027'de Ay araştırma görevine hazırlanıyor",
       "tarih": "2026-12-29T12:03:35+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tayfun-blok-3-tsk-envanterine-girdi",
-      "baslik": "TAYFUN Blok-3 TSK envanterine girdi",
-      "tarih": "2026-12-29T11:05:35+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kenan-yildiz-transferi-icin-tarih-verdiler-rekor-teklif-yapilacak",
-      "baslik": "Kenan Yıldız transferi için tarih verdiler! Rekor teklif yapılacak...",
-      "tarih": "2026-12-29T11:30:31+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-in-hadj-moussa-icin-yapacagi-son-teklif-ortaya-cikti",
-      "baslik": "Beşiktaş’ın Hadj Moussa için yapacağı son teklif ortaya çıktı!",
-      "tarih": "2026-12-29T11:16:14+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "genclerbirligi-nden-arda-guler-e-tebrik",
-      "baslik": "Gençlerbirliği’nden Arda Güler’e tebrik",
-      "tarih": "2026-12-29T09:16:52+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "besiktas-fuzul-euroleague-de-bayern-munih-e-konuk-olacak",
-      "baslik": "Beşiktaş Fuzul, EuroLeague'de Bayern Münih'e konuk olacak",
-      "tarih": "2026-12-29T08:42:06+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "goztepe-de-sinclair-armstrong-formaya-uzak-kaldi",
-      "baslik": "Göztepe’de Sinclair Armstrong formaya uzak kaldı!",
-      "tarih": "2026-12-29T08:36:18+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "gaziantep-te-akademisyen-universitenin-bahcesinde-olu-bulundu",
-      "baslik": "Gaziantep'te akademisyen üniversitenin bahçesinde ölü bulundu",
-      "tarih": "2026-12-29T12:34:41+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
