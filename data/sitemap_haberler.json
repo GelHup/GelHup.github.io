@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T09:42:31.909041+00:00",
+  "guncelleme": "2026-12-31T11:36:52.144216+00:00",
   "toplam": 654,
   "haberler": [
+    {
+      "slug": "emine-erdogan-dan-yeni-yil-mesaji-2027-iyiligin-ve-hakkaniyetin-cogald",
+      "baslik": "Emine Erdoğan'dan yeni yıl mesajı: 2027, iyiliğin ve hakkaniyetin çoğaldığı bir yıl olsun",
+      "tarih": "2026-12-31T11:24:06+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "ak-parti-sozcusu-omer-celik-ten-yeni-yil-mesaji-bu-yilin-en-asil-kelim",
+      "baslik": "AK Parti Sözcüsü Ömer Çelik'ten yeni yıl mesajı: Bu yılın en asil kelimesi 'Gazze'dir",
+      "tarih": "2026-12-31T09:43:59+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-kurum-meteorolojik-gozlem-ve-tahmin-altyapimizi-guclendirdik",
+      "baslik": "Bakan Kurum: Meteorolojik gözlem ve tahmin altyapımızı güçlendirdik",
+      "tarih": "2026-12-31T11:31:13+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "hurmuz-de-gemi-trafigi-yuzde-81-azaldi",
+      "baslik": "Hürmüz'de gemi trafiği yüzde 81 azaldı",
+      "tarih": "2026-12-31T11:15:10+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "cay-ureticileri-dikkat-2027-yili-yas-cay-sezonu-hazirliklari-basladi",
+      "baslik": "Çay üreticileri dikkat! 2027 yılı yaş çay sezonu hazırlıkları başladı",
+      "tarih": "2026-12-31T11:07:47+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bu-meslekleri-yapanlar-icin-tarih-verildi-uzaktan-calisma-tesvik-orani",
+      "baslik": "Bu meslekleri yapanlar için tarih verildi! Uzaktan çalışma teşvik oranı yüzde 80'de eşitleniyor",
+      "tarih": "2026-12-31T10:54:09+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "dondurma-devleri-arasinda-kiyasiya-rekabet-rakip-markalara-dolap-engel",
+      "baslik": "Dondurma devleri arasında kıyasıya rekabet! Rakip markalara dolap engeli: İşte pazardaki son durum...",
+      "tarih": "2026-12-31T10:10:26+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "turkiye-enerjide-yeni-rekorlara-imza-atti-bakan-bayraktar-2027-hedefle",
+      "baslik": "Türkiye enerjide yeni rekorlara imza attı! Bakan Bayraktar 2027 hedeflerini duyurdu",
+      "tarih": "2026-12-31T09:41:03+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fenerbahce-yeni-on-numarasini-buldu-menajeriyle-gorusmeler-basladi",
+      "baslik": "Fenerbahçe yeni on numarasını buldu! Menajeriyle görüşmeler başladı...",
+      "tarih": "2026-12-31T09:43:50+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "richarlison-un-gelis-saati-belli-oldu-trabzonspor-golcusune-kavusuyor",
+      "baslik": "Richarlison'un geliş saati belli oldu! Trabzonspor golcüsüne kavuşuyor!",
+      "tarih": "2026-12-31T09:43:14+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "bakan-ciftci-2027-yilbasi-tedbirlerini-degerlendirdi-18-bin-204-noktad",
       "baslik": "Bakan Çiftçi, 2027 yılbaşı tedbirlerini değerlendirdi: 18 bin 204 noktada 310 bin 548 personel görev yapacak",
@@ -1245,12 +1305,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "tusas-tan-banglades-e-6-adet-t129-atak-ihracati-nihai-sozlesme-dakka-d",
-      "baslik": "TUSAŞ'tan Bangladeş'e 6 adet T129 ATAK ihracatı: Nihai sözleşme Dakka'da imzalandı",
-      "tarih": "2026-12-29T08:33:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "adana-da-kacak-sigara-operasyonu-32-gozalti",
       "baslik": "Adana'da kaçak sigara operasyonu: 32 gözaltı",
       "tarih": "2026-12-30T00:44:52+00:00",
@@ -1747,60 +1801,6 @@
       "baslik": "Metehan Mimaroğlu resmen Alanyaspor'da!",
       "tarih": "2026-12-29T13:24:31+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-hazirliklarini-surduruyor",
-      "baslik": "Fenerbahçe hazırlıklarını sürdürüyor!",
-      "tarih": "2026-12-29T12:58:58+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "manisa-da-feci-kaza-panelvan-ile-otomobil-carpisti-1-olu-2-yarali",
-      "baslik": "Manisa'da feci kaza! Panelvan ile otomobil çarpıştı: 1 ölü 2 yaralı!",
-      "tarih": "2026-12-29T13:41:04+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "domates-sosuna-seker-atanlar-dikkat-i-talyan-sef-ailesinden-ogrendigi-",
-      "baslik": "Domates sosuna şeker atanlar dikkat! İtalyan şef ailesinden öğrendiği sırrı açıkladı",
-      "tarih": "2026-12-29T13:39:13+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "i-cisleri-bakani-mustafa-ciftci-hatirlatmisti-kimlik-karti-ve-ehliyet-",
-      "baslik": "İçişleri Bakanı Mustafa Çiftçi hatırlatmıştı: Kimlik kartı ve ehliyet nasıl yenileniyor?",
-      "tarih": "2026-12-29T13:27:45+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kisin-daha-sik-yikamaniz-gereken-7-esya-battaniyeler-de-listede",
-      "baslik": "Kışın daha sık yıkamanız gereken 7 eşya! Battaniyeler de listede",
-      "tarih": "2026-12-29T13:27:20+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "parkenin-tahti-sallaniyor-anneannelerimizin-evlerindeki-zemin-modasi-g",
-      "baslik": "Parkenin tahtı sallanıyor! Anneannelerimizin evlerindeki zemin modası geri dönüyor",
-      "tarih": "2026-12-29T13:26:07+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "okul-muduru-i-smail-bayram-in-olumu-sonrasi-tekrar-gundeme-geldi-yuzum",
-      "baslik": "Okul müdürü İsmail Bayram'ın ölümü sonrası tekrar gündeme geldi: Yüzümüzü, sesimizi ve kimliğimizi nasıl koruyabiliriz?",
-      "tarih": "2026-12-29T11:52:42+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kilicdaroglu-ndan-ozgur-ozel-e-arinma-mesaji-kul-hakki-yiyenler-yanimi",
-      "baslik": "Kılıçdaroğlu'ndan Özgür Özel'e arınma mesajı! \"Kul hakkı yiyenler yanımızda değil başka yerde\"",
-      "tarih": "2026-12-29T11:29:33+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kacir-duyurdu-turkiye-2027-de-ay-arastirma-gorevine-hazirlaniyor",
-      "baslik": "Bakan Kacır duyurdu: Türkiye 2027'de Ay araştırma görevine hazırlanıyor",
-      "tarih": "2026-12-29T12:03:35+00:00",
-      "kategori": "Ekonomi"
     }
   ]
 }

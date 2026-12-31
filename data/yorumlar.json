@@ -61359,6 +61359,236 @@
       "durum": "onaylandi",
       "begeni": 6,
       "sahte": true
+    },
+    {
+      "id": "1798717012096168",
+      "haber_slug": "emine-erdogan-dan-yeni-yil-mesaji-2027-iyiligin-ve-hakkaniyetin-cogald",
+      "ad": "Ahmet Y.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-31T13:06:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096242",
+      "haber_slug": "emine-erdogan-dan-yeni-yil-mesaji-2027-iyiligin-ve-hakkaniyetin-cogald",
+      "ad": "Fatma K.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2026-12-31T12:39:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096157",
+      "haber_slug": "emine-erdogan-dan-yeni-yil-mesaji-2027-iyiligin-ve-hakkaniyetin-cogald",
+      "ad": "Elif S.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2026-12-31T13:14:06+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096769",
+      "haber_slug": "ak-parti-sozcusu-omer-celik-ten-yeni-yil-mesaji-bu-yilin-en-asil-kelim",
+      "ad": "Zeynep A.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2026-12-31T09:59:59+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096989",
+      "haber_slug": "ak-parti-sozcusu-omer-celik-ten-yeni-yil-mesaji-bu-yilin-en-asil-kelim",
+      "ad": "Mustafa Ş.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2026-12-31T09:48:59+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "179871701209680",
+      "haber_slug": "bakan-kurum-meteorolojik-gozlem-ve-tahmin-altyapimizi-guclendirdik",
+      "ad": "Zeynep A.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-31T13:19:13+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096771",
+      "haber_slug": "hurmuz-de-gemi-trafigi-yuzde-81-azaldi",
+      "ad": "Fatma K.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-31T12:14:10+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096372",
+      "haber_slug": "hurmuz-de-gemi-trafigi-yuzde-81-azaldi",
+      "ad": "Hatice G.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-31T11:20:10+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096888",
+      "haber_slug": "cay-ureticileri-dikkat-2027-yili-yas-cay-sezonu-hazirliklari-basladi",
+      "ad": "Ayşe B.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-31T12:34:47+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096885",
+      "haber_slug": "cay-ureticileri-dikkat-2027-yili-yas-cay-sezonu-hazirliklari-basladi",
+      "ad": "Ahmet Y.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-31T11:36:47+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096572",
+      "haber_slug": "bu-meslekleri-yapanlar-icin-tarih-verildi-uzaktan-calisma-tesvik-orani",
+      "ad": "Hasan T.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-31T11:02:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096638",
+      "haber_slug": "bu-meslekleri-yapanlar-icin-tarih-verildi-uzaktan-calisma-tesvik-orani",
+      "ad": "Cansu M.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-31T11:04:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "179871701209662",
+      "haber_slug": "bu-meslekleri-yapanlar-icin-tarih-verildi-uzaktan-calisma-tesvik-orani",
+      "ad": "Mustafa Ş.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-31T11:42:09+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096547",
+      "haber_slug": "dondurma-devleri-arasinda-kiyasiya-rekabet-rakip-markalara-dolap-engel",
+      "ad": "Elif S.",
+      "metin": "Fiyatlar artmaya devam ediyor.",
+      "tarih": "2026-12-31T12:07:26+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096633",
+      "haber_slug": "turkiye-enerjide-yeni-rekorlara-imza-atti-bakan-bayraktar-2027-hedefle",
+      "ad": "Emine C.",
+      "metin": "Bu gelişmeler önemli.",
+      "tarih": "2026-12-31T11:35:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096987",
+      "haber_slug": "turkiye-enerjide-yeni-rekorlara-imza-atti-bakan-bayraktar-2027-hedefle",
+      "ad": "Murat E.",
+      "metin": "Umarım daha iyi günler gelir.",
+      "tarih": "2026-12-31T11:38:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 8,
+      "sahte": true
+    },
+    {
+      "id": "179871701209697",
+      "haber_slug": "turkiye-enerjide-yeni-rekorlara-imza-atti-bakan-bayraktar-2027-hedefle",
+      "ad": "Büşra N.",
+      "metin": "Ekonomi haberleri endişe verici.",
+      "tarih": "2026-12-31T10:14:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096840",
+      "haber_slug": "fenerbahce-yeni-on-numarasini-buldu-menajeriyle-gorusmeler-basladi",
+      "ad": "Hasan T.",
+      "metin": "Harika bir maç!",
+      "tarih": "2026-12-31T09:54:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096521",
+      "haber_slug": "fenerbahce-yeni-on-numarasini-buldu-menajeriyle-gorusmeler-basladi",
+      "ad": "Merve D.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-31T10:07:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "179871701209683",
+      "haber_slug": "fenerbahce-yeni-on-numarasini-buldu-menajeriyle-gorusmeler-basladi",
+      "ad": "Büşra N.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-31T11:14:50+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096259",
+      "haber_slug": "richarlison-un-gelis-saati-belli-oldu-trabzonspor-golcusune-kavusuyor",
+      "ad": "Hatice G.",
+      "metin": "Teknik direktör doğru kararlar alıyor.",
+      "tarih": "2026-12-31T10:52:14+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096445",
+      "haber_slug": "richarlison-un-gelis-saati-belli-oldu-trabzonspor-golcusune-kavusuyor",
+      "ad": "Elif S.",
+      "metin": "Tribünler dolup taşıyordu.",
+      "tarih": "2026-12-31T11:42:14+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798717012096491",
+      "haber_slug": "richarlison-un-gelis-saati-belli-oldu-trabzonspor-golcusune-kavusuyor",
+      "ad": "Elif S.",
+      "metin": "Takımımız bu sezon çok iyi.",
+      "tarih": "2026-12-31T10:11:14+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
     }
   ]
 }
