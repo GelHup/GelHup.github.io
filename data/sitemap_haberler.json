@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-01T12:39:17.455242+00:00",
+  "guncelleme": "2027-01-01T13:49:05.031634+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "baskan-erdogan-bahceli-nin-dogum-gununu-kutladi",
+      "baslik": "Başkan Erdoğan Bahçeli'nin doğum gününü kutladı",
+      "tarih": "2027-01-01T12:35:21+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yunanistan-basbakani-micotakis-ten-a-haber-e-ozel-aciklama-i-stanbul-d",
+      "baslik": "Yunanistan Başbakanı Miçotakis'ten A Haber'e özel açıklama! İstanbul'da dostluk mesajı verdi",
+      "tarih": "2027-01-01T12:33:54+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "emeklilere-cifte-zam-sonrasi-yeni-adim-bakan-simsek-refahi-artiracak-2",
+      "baslik": "Emeklilere çifte zam sonrası yeni adım! Bakan Şimşek refahı artıracak 2027 yol haritasını açıkladı",
+      "tarih": "2027-01-01T13:12:32+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "14-elektrik-santraline-1-08-milyar-liralik-kapasite-odemesi",
+      "baslik": "14 elektrik santraline 1,08 milyar liralık kapasite ödemesi",
+      "tarih": "2027-01-01T12:38:55+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "gram-altinda-2027-yol-haritasi-son-4-yili-unutun-i-slam-memis-ve-tongu",
+      "baslik": "Gram altında 2027 yol haritası! Son 4 yılı unutun: İslam Memiş ve Tonguç Erbaş tarih ve rakam verdi",
+      "tarih": "2027-01-01T12:35:19+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "besiktas-ta-2-veda-yildiz-isim-ayriligi-kafasina-koydu-son-karar-itali",
+      "baslik": "Beşiktaş'ta 2 veda: Yıldız isim ayrılığı kafasına koydu! Son karar Italiano'nun...",
+      "tarih": "2027-01-01T12:47:58+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-den-yerli-orta-saha-plani-demir-ege-tiknaz-listede",
+      "baslik": "Fenerbahçe'den yerli orta saha planı! Demir Ege Tıknaz listede...",
+      "tarih": "2027-01-01T13:34:42+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "i-lkokul-ogrencilerinden-kaan-a-buyuk-ilgi",
+      "baslik": "İlkokul öğrencilerinden KAAN'a büyük ilgi!",
+      "tarih": "2027-01-01T13:19:49+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "banyolarda-orgu-liflerin-devri-kapaniyor-mu-yeni-modeller-kullanim-kol",
+      "baslik": "Banyolarda örgü liflerin devri kapanıyor mu? Yeni modeller kullanım kolaylığı sağlıyor",
+      "tarih": "2027-01-01T13:18:07+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mutfaklarda-bu-5-dolap-tasarimi-tarih-oluyor-2027-de-dekorasyon-anlayi",
+      "baslik": "Mutfaklarda bu 5 dolap tasarımı tarih oluyor! 2027'de dekorasyon anlayışı değişiyor",
+      "tarih": "2027-01-01T13:13:56+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "baskan-erdogan-rize-valiligi-ni-ziyaret-etti",
       "baslik": "Başkan Erdoğan, Rize Valiliği'ni ziyaret etti",
@@ -1740,66 +1800,6 @@
       "slug": "parkeye-rakip-cikti-evlerde-yeni-zemin-trendi-dikkat-cekiyor",
       "baslik": "Parkeye rakip çıktı! Evlerde yeni zemin trendi dikkat çekiyor",
       "tarih": "2026-12-30T16:37:12+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-telefonda-gorustu",
-      "baslik": "Bakan Fidan, Arap Birliği Genel Sekreteri Fehmi ile telefonda görüştü",
-      "tarih": "2026-12-30T15:31:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kurum-2026-da-sehirlerimizin-gelecegine-yatirim-yaptik",
-      "baslik": "Bakan Kurum: 2026'da şehirlerimizin geleceğine yatırım yaptık",
-      "tarih": "2026-12-30T13:47:07+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "singo-nun-yerine-dev-transfer-galatasaray-dan-20-milyon-euroluk-hamle",
-      "baslik": "Singo’nun yerine dev transfer! Galatasaray’dan 20 milyon euroluk hamle...",
-      "tarih": "2026-12-30T15:29:02+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-de-lukaku-gidiyor-sorloth-geliyor-transferde-sicak-gelisme",
-      "baslik": "Fenerbahçe'de Lukaku gidiyor, Sörloth geliyor! Transferde sıcak gelişme....",
-      "tarih": "2026-12-30T15:06:06+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "club-brugge-acikladi-kasimpasa-da-yine-ayrilik",
-      "baslik": "Club Brugge açıkladı: Kasımpaşa’da yine ayrılık",
-      "tarih": "2026-12-30T14:36:16+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kayserispor-antalya-kampini-tamamladi",
-      "baslik": "Kayserispor, Antalya kampını tamamladı!",
-      "tarih": "2026-12-30T15:17:31+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "rams-park-ta-yeni-cimler-serildi",
-      "baslik": "RAMS Park’ta yeni çimler serildi!!",
-      "tarih": "2026-12-30T14:22:03+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "ci-mer-e-2026-da-7-milyon-525-bin-basvuru-yapildi",
-      "baslik": "CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı",
-      "tarih": "2026-12-30T15:29:16+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "son-daki-ka-meteoroloji-den-sari-kodlu-uyari-o-illerde-yasayanlar-dikk",
-      "baslik": "SON DAKİKA | Meteoroloji'den sarı kodlu uyarı! O illerde yaşayanlar dikkat: Kar, kuvvetli sağanak...",
-      "tarih": "2026-12-30T15:21:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "uzunkopru-de-2-arac-carpisti-2-yarali",
-      "baslik": "Uzunköprü'de 2 araç çarpıştı: 2 yaralı",
-      "tarih": "2026-12-30T15:20:41+00:00",
       "kategori": "Yaşam"
     }
   ]
