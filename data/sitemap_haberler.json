@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-01T03:45:10.177490+00:00",
+  "guncelleme": "2027-01-01T04:49:48.427895+00:00",
   "toplam": 656,
   "haberler": [
+    {
+      "slug": "canli-turkiye-gazze-icin-tek-yurek-merhametin-kalbi-i-stanbul-da-atiyo",
+      "baslik": "CANLI- Türkiye Gazze için tek yürek! Merhametin kalbi İstanbul'da atıyor",
+      "tarih": "2027-01-01T04:21:10+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tom-barrack-turkiye-ajaniysa-bunlar-nerenin-usagi",
+      "baslik": "Tom Barrack, Türkiye ajanıysa bunlar nerenin uşağı?",
+      "tarih": "2026-12-31T20:57:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "vali-gul-vatandaslarin-yeni-yilini-kutladi",
+      "baslik": "Vali Gül, vatandaşların yeni yılını kutladı",
+      "tarih": "2026-12-31T20:34:30+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-emekliye-ek-zam-duzenlemesi-meclis-e-geliyor-takvim-belli-",
+      "baslik": "SON DAKİKA | Emekliye ek zam düzenlemesi Meclis'e geliyor! Takvim belli oldu: İşte masadaki zam senaryoları...",
+      "tarih": "2027-01-01T04:12:32+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "akkuyu-devreye-girecek-turkiye-ay-a-gidecek-enerjiden-savunmaya-uzayda",
+      "baslik": "Akkuyu devreye girecek, Türkiye Ay'a gidecek! Enerjiden savunmaya, uzaydan ulaştırmaya 2027'de dev projeler hayata geçiyor",
+      "tarih": "2027-01-01T03:54:30+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "milyonlari-ilgilendiriyor-bankadan-markete-trafikten-sagliga-2027-de-h",
+      "baslik": "Milyonları ilgilendiriyor! Bankadan markete, trafikten sağlığa... 2027'de hayatımızda neler değişecek? İşte değişen tüm uygulamalar ve ücretler...",
+      "tarih": "2027-01-01T03:27:10+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "2026-ya-veda-2027-ye-umut",
+      "baslik": "2026’ya veda 2027’ye umut",
+      "tarih": "2026-12-31T20:47:59+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "akkuyu-devreye-girecek-turkiye-ay-a-gidecek",
+      "baslik": "Akkuyu devreye girecek, Türkiye Ay’a gidecek",
+      "tarih": "2026-12-31T20:46:36+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "altin-adamin-yeni-oyunu",
+      "baslik": "Altın adamın yeni oyunu!",
+      "tarih": "2026-12-31T21:15:55+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fener-fernandez-savasinda",
+      "baslik": "Fener Fernandez savaşında!",
+      "tarih": "2026-12-31T21:49:55+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "i-stanbul-da-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatildi",
       "baslik": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
@@ -1740,66 +1800,6 @@
       "slug": "o-bolgede-deprem-riski-yok-saniliyordu-uzman-isimden-kritik-3-fay-uyar",
       "baslik": "O bölgede deprem riski yok sanılıyordu! Uzman isimden kritik 3 fay uyarısı: ‘7 yılda bir 7’den büyük deprem yaşıyoruz’",
       "tarih": "2026-12-30T07:34:29+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "ozel-kilicdaroglu-cephesi-karsi-karsiya-bozuk-tohum-polemigi-alevleniy",
-      "baslik": "Özel-Kılıçdaroğlu cephesi karşı karşıya! ‘Bozuk tohum’ polemiği alevleniyor: Siyasi ahlak vurgusu",
-      "tarih": "2026-12-30T06:19:51+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "berat-albayrak-gundeme-getirmisti-hal-yasasi-meclis-e-geliyor-tarladan",
-      "baslik": "Berat Albayrak gündeme getirmişti: Hal Yasası Meclis'e geliyor! Tarladan esnafa uzanan zincir kırılacak",
-      "tarih": "2026-12-30T06:04:18+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "aselsan-dan-274-milyon-dolarlik-anlasma-gudumlu-muhimmat-tedarik-edece",
-      "baslik": "ASELSAN'dan 274 milyon dolarlık anlaşma! Güdümlü mühimmat tedarik edecek",
-      "tarih": "2026-12-30T06:41:13+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "2027-muhasebeci-ucretleri-belli-oldu-defter-tutma-bedeli-15-bin-tl-ye-",
-      "baslik": "2027 muhasebeci ücretleri belli oldu! Defter tutma bedeli 15 bin TL'ye kadar çıkacak",
-      "tarih": "2026-12-30T06:20:14+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "turkpatent-18-uzman-yardimcisi-alacak",
-      "baslik": "TÜRKPATENT 18 uzman yardımcısı alacak",
-      "tarih": "2026-12-30T06:15:11+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "ticaret-bakanligi-245-personel-alacak-resmi-gazete-de-yayimlandi",
-      "baslik": "Ticaret Bakanlığı 245 personel alacak! Resmi Gazete'de yayımlandı",
-      "tarih": "2026-12-30T06:14:03+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "enerji-verimliliginde-2027-yili-cezalari-belli-oldu-2-milyon-lirayi-as",
-      "baslik": "Enerji verimliliğinde 2027 yılı cezaları belli oldu! 2 milyon lirayı aşıyor",
-      "tarih": "2026-12-30T05:46:46+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "spk-dan-yatirim-fonlari-icin-yeni-adim-manipulasyonun-onune-gecilecek-",
-      "baslik": "SPK'dan yatırım fonları için yeni adım: Manipülasyonun önüne geçilecek,  piyasa şeffaflığı artacak",
-      "tarih": "2026-12-30T05:46:18+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "romelu-lukaku-da-fark-4-5-milyon-euro-fenerbahce-cozum-ariyor",
-      "baslik": "Romelu Lukaku'da fark 4,5 milyon Euro! Fenerbahçe çözüm arıyor",
-      "tarih": "2026-12-30T06:38:57+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "milli-piyango-da-en-cok-cikan-rakamlar-hangileri-buyuk-ikramiyede-11-k",
-      "baslik": "Milli Piyango'da en çok çıkan rakamlar hangileri? Büyük ikramiyede 11 kez görülen o rakam!",
-      "tarih": "2026-12-30T06:41:00+00:00",
       "kategori": "Yaşam"
     }
   ]
