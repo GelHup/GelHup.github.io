@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-01T09:41:55.043980+00:00",
+  "guncelleme": "2027-01-01T11:35:23.804431+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "i-zmir-van-arasindaki-mesafeyi-geride-birakti-bakan-uraloglu-rakamlarl",
+      "baslik": "İzmir-Van arasındaki mesafeyi geride bıraktı! Bakan Uraloğlu rakamlarla açıkladı: Ulaşım ağında dikkat çeken tablo...",
+      "tarih": "2027-01-01T11:12:34+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "bitcoin-de-ust-uste-ikinci-yil-kayip-2027-ye-de-dususle-basladi",
+      "baslik": "Bitcoin'de üst üste ikinci yıl kayıp! 2027'ye de düşüşle başladı",
+      "tarih": "2027-01-01T10:36:39+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fenerbahce-den-alvyn-sanches-bombasi-kanarya-transfer-atesini-yakti",
+      "baslik": "Fenerbahçe'den Alvyn Sanches bombası! Kanarya transfer ateşini yaktı...",
+      "tarih": "2027-01-01T11:09:00+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "galatasaray-yildiz-isimle-anlasmaya-vardi-kazanacagi-maas-belli-oldu",
+      "baslik": "Galatasaray yıldız isimle anlaşmaya vardı! Kazanacağı maaş belli oldu...",
+      "tarih": "2027-01-01T09:43:19+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "evinde-kedi-besleyenler-dikkat-bu-bitkilerin-vazodaki-suyu-bile-tehlik",
+      "baslik": "Evinde kedi besleyenler dikkat! Bu bitkilerin vazodaki suyu bile tehlikeli olabilir",
+      "tarih": "2027-01-01T11:16:57+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bakan-ersoy-duyurdu-kekova-batigi-bbc-nin-2026-nin-en-onemli-bilimsel-",
+      "baslik": "Bakan Ersoy duyurdu: Kekova Batığı, BBC’nin 2026’nın en önemli bilimsel keşifleri listesinde zirvede!",
+      "tarih": "2027-01-01T10:13:32+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "erzurum-da-tur-otobusu-faciasi-hayatini-kaybedenlerden-geriye-yurek-ya",
+      "baslik": "Erzurum’da tur otobüsü faciası: Hayatını kaybedenlerden geriye yürek yakan hikayeler kaldı! 23 can kaybına ilk gözaltı kararı...",
+      "tarih": "2027-01-01T09:38:09+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-zmir-de-kacak-hayvan-ticaretine-operasyon-bir-parmak-maymunu-ele-gec",
+      "baslik": "İzmir'de kaçak hayvan ticaretine operasyon! Bir parmak maymunu ele geçirildi",
+      "tarih": "2027-01-01T09:34:40+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "otobusu-kazasinda-olen-ceylan-yeni-yilin-ilk-saatlerinde-topraga-veril",
+      "baslik": "Otobüsü kazasında ölen Ceylan, yeni yılın ilk saatlerinde toprağa verildi",
+      "tarih": "2027-01-01T09:03:02+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-stanbul-daki-filistin-eylemi-dunya-basininda-soguga-ragmen-meydanlar",
+      "baslik": "İstanbul’daki Filistin eylemi dünya basınında: Soğuğa rağmen meydanlara indiler!",
+      "tarih": "2027-01-01T09:49:29+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "berat-albayrak-in-vizyonu-turkiye-yi-2040-a-tasiyor-enerji-diplomasisi",
       "baslik": "Berat Albayrak'ın vizyonu Türkiye'yi 2040'a taşıyor! Enerji diplomasisi 2026'da dört kıtaya uzandı",
@@ -1741,66 +1801,6 @@
       "baslik": "Milli Piyango bilet sorgulama 2027: Milli Piyango yılbaşı çekiliş sonuçları sıralı tam liste sabah.com.tr’de olacak!",
       "tarih": "2026-12-30T12:57:44+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "irak-ta-tum-sinir-kapilari-merkezi-hukumet-tarafindan-yonetilecek-basb",
-      "baslik": "Irak'ta tüm sınır kapıları merkezi hükümet tarafından yönetilecek: Başbakan Ali ez-Zeydi'den açıklama",
-      "tarih": "2026-12-30T12:30:41+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-cisleri-bakanligi-duyurdu-7-ilde-organize-suc-operasyonu-153-supheli",
-      "baslik": "İçişleri Bakanlığı duyurdu: 7 ilde organize suç operasyonu: 153 şüpheliye işlem, 81 tutuklama",
-      "tarih": "2026-12-30T12:23:51+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-cisleri-bakani-mustafa-ciftci-den-muradiye-deki-depremlere-iliskin-a",
-      "baslik": "İçişleri Bakanı Mustafa Çiftçi'den Muradiye'deki depremlere ilişkin açıklama: Hasar tespit çalışmaları tamamen bitmiş durumda",
-      "tarih": "2026-12-30T11:45:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-stanbul-jandarmasindan-yeni-yil-oncesi-alinan-tedbirlere-iliskin-pay",
-      "baslik": "İstanbul jandarmasından yeni yıl öncesi alınan tedbirlere ilişkin paylaşım",
-      "tarih": "2026-12-30T11:34:40+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "ak-parti-beykoz-da-25-bin-fidani-toprakla-bulusturdu-bizim-medeniyetim",
-      "baslik": "AK Parti, Beykoz'da 25 bin fidanı toprakla buluşturdu! \"Bizim medeniyetimiz bize bunu öğretiyor\"",
-      "tarih": "2026-12-30T11:32:00+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "mhp-lideri-devlet-bahceli-den-ankara-merkezli-kuresel-baris-komisyonu-",
-      "baslik": "MHP lideri Devlet Bahçeli'den Ankara merkezli \"Küresel Barış Komisyonu\" açıklaması: Bu çağrı tüm insanlığa yönelik",
-      "tarih": "2026-12-30T11:28:13+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "adana-da-cevreyi-kirleten-isletmeye-10-4-milyon-tl-ceza-motor-yaglarin",
-      "baslik": "Adana'da çevreyi kirleten işletmeye 10,4 milyon TL ceza! Motor yağlarını araziye dökmüşler",
-      "tarih": "2026-12-30T12:23:36+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "altin-fiyatlari-2027-de-ne-kadar-olacak-dunyaca-unlu-kurumlardan-pes-p",
-      "baslik": "Altın fiyatları 2027'de ne kadar olacak? Dünyaca ünlü kurumlardan peş peşe tahmin...",
-      "tarih": "2026-12-30T12:08:21+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "trabzonspor-dan-dev-anlasma-turkcell-sponsorlugundan-gelecek-kazanc-be",
-      "baslik": "Trabzonspor'dan dev anlaşma! Turkcell sponsorluğundan gelecek kazanç belli oldu...",
-      "tarih": "2026-12-30T12:10:00+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-de-ademola-lookman-sesleri-nijeryali-yildizdan-yesil-isik",
-      "baslik": "Fenerbahçe'de Ademola Lookman sesleri! Nijeryalı yıldızdan yeşil ışık...",
-      "tarih": "2026-12-30T12:01:57+00:00",
-      "kategori": "Spor"
     }
   ]
 }
