@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-01T17:29:53.700690+00:00",
+  "guncelleme": "2027-01-01T19:35:54.064358+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "abdullah-avci-nin-babasi-muhsin-avci-hayatini-kaybetti",
+      "baslik": "Abdullah Avcı'nın babası Muhsin Avcı hayatını kaybetti",
+      "tarih": "2027-01-01T19:25:46+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-tarfin-de-kazys-maksvytis-ile-yollar-ayrildi",
+      "baslik": "Fenerbahçe Tarfin'de Kazys Maksvytis ile yollar ayrıldı",
+      "tarih": "2027-01-01T19:27:35+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "korfez-basket-evinde-pizzabulls-bordo-bandirma-ya-takilmadi",
+      "baslik": "Körfez Basket evinde Pizzabulls Bordo Bandırma'ya takılmadı!",
+      "tarih": "2027-01-01T18:39:09+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "tbf-den-fenerbahce-ve-galatasaray-a-tarihi-ceza",
+      "baslik": "TBF'den Fenerbahçe ve Galatasaray'a tarihi ceza!",
+      "tarih": "2027-01-01T17:51:29+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "basaksehir-de-davie-selke-ile-yollar-ayrildi",
+      "baslik": "Başakşehir'de Davie Selke ile yollar ayrıldı!",
+      "tarih": "2027-01-01T19:24:25+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "adiyaman-da-otomobil-takla-atti-6-yarali",
+      "baslik": "Adıyaman’da otomobil takla attı: 6 yaralı!",
+      "tarih": "2027-01-01T19:03:04+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "annesiyle-tartisti-elinde-bicakla-kapiyi-kilitledi-poh-devreye-girdi",
+      "baslik": "Annesiyle tartıştı elinde bıçakla kapıyı kilitledi! PÖH devreye girdi…",
+      "tarih": "2027-01-01T19:00:15+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "yer-arnavutkoy-korkunc-kazanin-goruntuleri-ortaya-cikti-hayatini-kaybe",
+      "baslik": "Yer: Arnavutköy! Korkunç kazanın görüntüleri ortaya çıktı: Hayatını kaybeden sürücü ile ilgili yürek burkan detay",
+      "tarih": "2027-01-01T18:55:04+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "konya-da-coken-bina-3-kisiye-mezar-olmustu-yapi-denetim-sorumlusu-tutu",
+      "baslik": "Konya'da çöken bina 3 kişiye mezar olmuştu: Yapı denetim sorumlusu tutuklandı",
+      "tarih": "2027-01-01T18:47:11+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-ngiltere-guvenlik-gerekcesiyle-i-ran-daki-personelini-gecici-olarak-",
+      "baslik": "İngiltere, güvenlik gerekçesiyle İran’daki personelini geçici olarak geri çekti!",
+      "tarih": "2027-01-01T19:05:41+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "yeni-yilin-ilk-gununde-sehitlere-vefa-vali-ustaoglu-ile-cemil-tugay-ka",
       "baslik": "Yeni yılın ilk gününde şehitlere vefa: Vali Ustaoğlu ile Cemil Tugay Kadifekale Hava Şehitliği'ni ziyaret etti",
@@ -1741,66 +1801,6 @@
       "baslik": "2026 Vogue Türkiye 'Best Dressed' gecesinde yıldızlar geçidi!  İşte yılın en stil sahibi isimleri…",
       "tarih": "2026-12-30T11:57:23+00:00",
       "kategori": "Kültür-Sanat"
-    },
-    {
-      "slug": "turkiye-nin-s-400-hamlesine-abd-den-ilk-mesaj-memnuniyetle-karsiliyoru",
-      "baslik": "Türkiye'nin S-400 hamlesine ABD'den ilk mesaj: Memnuniyetle karşılıyoruz",
-      "tarih": "2026-12-30T19:33:53+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "cevdet-yilmaz-milletimiz-icin-urettik-turkiye-icin-bir-yila-sigdirdik",
-      "baslik": "Cevdet Yılmaz: \"Milletimiz için ürettik, Türkiye için bir yıla sığdırdık\"",
-      "tarih": "2026-12-30T19:22:50+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "i-letisim-baskanligi-ndan-dezenformasyonla-mucadele-raporu-9-dilde-229",
-      "baslik": "İletişim Başkanlığı'ndan dezenformasyonla mücadele raporu: 9 dilde 229 açıklama",
-      "tarih": "2026-12-30T18:36:54+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yu",
-      "baslik": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
-      "tarih": "2026-12-30T19:15:27+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "fenerbahce-den-rus-10-numaraya-kanca",
-      "baslik": "Fenerbahçe’den Rus 10 numaraya kanca",
-      "tarih": "2026-12-30T19:10:54+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bakan-bak-milli-satrancci-ediz-gurel-i-tebrik-etti",
-      "baslik": "Bakan Bak, milli satranççı Ediz Gürel'i tebrik etti",
-      "tarih": "2026-12-30T18:50:20+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "tofas-tan-avrupa-da-105-sayilik-galibiyet",
-      "baslik": "TOFAŞ'tan Avrupa'da 105 sayılık galibiyet",
-      "tarih": "2026-12-30T19:02:24+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "kasimpasa-alfred-schreuder-e-veda-etti",
-      "baslik": "Kasımpaşa Alfred Schreuder’e veda etti!",
-      "tarih": "2026-12-30T18:34:17+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "milli-satrancci-ediz-gurel-i-leride-turkiye-den-bir-dunya-sampiyonu-ci",
-      "baslik": "Milli satranççı Ediz Gürel: \"İleride Türkiye'den bir dünya şampiyonu çıkacak\"",
-      "tarih": "2026-12-30T18:58:34+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bilecik-te-otomobil-ile-cekici-carpisti-3-yarali",
-      "baslik": "Bilecik'te otomobil ile çekici çarpıştı: 3 yaralı",
-      "tarih": "2026-12-30T19:39:30+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
