@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2026-12-31T23:25:35.863110+00:00",
+  "guncelleme": "2027-01-01T00:35:43.695603+00:00",
   "toplam": 656,
   "haberler": [
+    {
+      "slug": "abd-de-siber-saldiri-tehdidi-buyuyor-virginia-da-olaganustu-hal-ilan-e",
+      "baslik": "ABD'de siber saldırı tehdidi büyüyor: Virginia'da olağanüstü hal ilan edildi!",
+      "tarih": "2026-12-31T18:44:42+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-srail-de-ic-savas-alarmi-yeni-hukumetin-savunma-bakani-netanyahu-nun",
+      "baslik": "İsrail’de iç savaş alarmı: Yeni hükümetin Savunma Bakanı, Netanyahu’nun planını ifşa etti! ‘Sokakları kana bulamak istiyor’",
+      "tarih": "2026-12-31T13:49:31+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "dunya-2027-ye-merhaba-diyor-avustralya-yeni-yila-girdi",
+      "baslik": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
+      "tarih": "2026-12-31T13:06:31+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "son-daki-ka-yunanistan-basbakani-micotakis-yarin-turkiye-ye-geliyor",
+      "baslik": "SON DAKİKA| Yunanistan Başbakanı Miçotakis yarın Türkiye’ye geliyor",
+      "tarih": "2026-12-31T12:29:04+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "volodimir-zelenskiy-acikladi-buyuk-esir-takasi-surecinin-4-asamasi-ger",
+      "baslik": "Volodimir Zelenskiy açıkladı: Büyük esir takası sürecinin 4. aşaması gerçekleşti",
+      "tarih": "2026-12-31T11:29:19+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "trump-tan-cin-i-kizdiracak-hamle-2042-ye-kadar-yasakladi",
+      "baslik": "Trump'tan Çin'i kızdıracak hamle: 2042'ye kadar yasakladı",
+      "tarih": "2026-12-31T11:27:08+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "bir-eyaleti-kilitleyen-tehdit-abd-de-siber-saldiri-nedeniyle-ohal-ilan",
+      "baslik": "Bir eyaleti kilitleyen tehdit! ABD'de siber saldırı nedeniyle OHAL ilan edildi",
+      "tarih": "2026-12-31T19:11:47+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dunyada-yeni-yil-heyecani-yeni-zelanda-ve-kiribati-2027-ye-girdi",
+      "baslik": "Dünyada yeni yıl heyecanı! Yeni Zelanda ve Kiribati 2027'ye girdi",
+      "tarih": "2026-12-31T16:56:47+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dunyada-yeni-yil-heyecani-2027-yi-boyle-karsiladilar",
+      "baslik": "Dünyada yeni yıl heyecanı! 2027'yi böyle karşıladılar",
+      "tarih": "2026-12-31T18:38:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "edirne-de-yeni-yilin-ilk-dakikalarinda-meydan-savasi-cikti",
+      "baslik": "Edirne'de yeni yılın ilk dakikalarında meydan savaşı çıktı",
+      "tarih": "2026-12-31T22:44:44+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "bakan-memisoglu-rize-de-yeni-yilin-ilk-bebegini-ziyaret-etti",
       "baslik": "Bakan Memişoğlu, Rize'de yeni yılın ilk bebeğini ziyaret etti",
@@ -1695,12 +1755,6 @@
       "kategori": "Gündem"
     },
     {
-      "slug": "bakan-bolat-is-dunyasi-ile-made-in-eu-politikasini-gorustu",
-      "baslik": "Bakan Bolat, iş dünyası ile 'Made in EU' politikasını görüştü",
-      "tarih": "2026-12-29T14:29:59+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "duran-dan-terorsuz-turkiye-mesaji-2027-nin-basina-dikkat-silahlarin-bi",
       "baslik": "Duran'dan Terörsüz Türkiye mesajı! 2027'nin başına dikkat: Silahların bırakıldığı teyit edilecek, MGK kararıyla 6 aylık süre işleyecek",
       "tarih": "2026-12-29T22:39:44+00:00",
@@ -1722,12 +1776,6 @@
       "slug": "terorle-mucadelede-ortak-adim-turkiye-ve-katar-dan-stratejik-is-birlig",
       "baslik": "Terörle mücadelede ortak adım! Türkiye ve Katar'dan stratejik iş birliği",
       "tarih": "2026-12-29T14:42:57+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-dsp-genel-baskani-onder-aksakal-i-kabul-etti",
-      "baslik": "Başkan Erdoğan DSP Genel Başkanı Önder Aksakal'ı kabul etti",
-      "tarih": "2026-12-29T14:27:45+00:00",
       "kategori": "Gündem"
     },
     {
@@ -1753,54 +1801,6 @@
       "baslik": "İran ve BAE dışişleri bakanları bölgesel gelişmeleri görüştü",
       "tarih": "2026-12-29T16:19:59+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ran-dan-carpici-abd-degerlendirmesi-kuba-ya-i-ran-savasinin-cikmazin",
-      "baslik": "İran’dan çarpıcı ABD değerlendirmesi! “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”",
-      "tarih": "2026-12-29T15:48:04+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "google-skandali-duyurdu-gemini-modellerine-ait-kodlar-ele-gecirildi",
-      "baslik": "Google skandalı duyurdu! Gemini modellerine ait kodlar ele geçirildi!",
-      "tarih": "2026-12-29T15:28:54+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "ukrayna-da-saldirilarin-bilancosu-agirlasiyor-11-kisi-hayatini-kaybett",
-      "baslik": "Ukrayna'da saldırıların bilançosu ağırlaşıyor: 11 kişi hayatını kaybetti!",
-      "tarih": "2026-12-29T14:47:58+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "abd-de-f-16-kazasi-2-savas-ucagi-carpisti",
-      "baslik": "ABD'de F-16 kazası! 2 savaş uçağı çarpıştı",
-      "tarih": "2026-12-29T21:58:36+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "alman-e-posta-platformu-cleverreach-e-siber-saldiri-duzenlendi",
-      "baslik": "Alman e-posta platformu CleverReach'e siber saldırı düzenlendi",
-      "tarih": "2026-12-29T17:52:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "mossad-ve-cia-in-gozu-burada-cnn-turk-i-ran-ussunu-goruntuledi",
-      "baslik": "MOSSAD ve CIA'in gözü burada! CNN Türk İran üssünü görüntüledi",
-      "tarih": "2026-12-29T17:02:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "everton-ile-manchester-city-yenisemedi",
-      "baslik": "Everton ile Manchester City yenişemedi!",
-      "tarih": "2026-12-29T22:22:48+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "hull-city-evinde-5-golle-yikildi",
-      "baslik": "Hull City evinde 5 golle yıkıldı!",
-      "tarih": "2026-12-29T21:52:40+00:00",
-      "kategori": "Spor"
     }
   ]
 }
