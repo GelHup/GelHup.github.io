@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-01T21:25:59.141414+00:00",
+  "guncelleme": "2027-01-01T23:23:44.911281+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "bakan-gurlek-ten-i-yi-partili-comez-e-pinokyo-gondermesi",
+      "baslik": "Bakan Gürlek'ten İYİ Partili Çömez’e \"Pinokyo\" göndermesi",
+      "tarih": "2027-01-01T21:35:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "leeds-united-everton-i-ilk-yarida-yikti",
+      "baslik": "Leeds United, Everton’ı ilk yarıda yıktı!",
+      "tarih": "2027-01-01T22:27:24+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "ernest-poku-besiktas-tan-ayrilacak-mi-girisimler-basladi",
+      "baslik": "Ernest Poku, Beşiktaş'tan ayrılacak mı? Girişimler başladı",
+      "tarih": "2027-01-01T22:23:03+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-dan-abdullah-avci-ya-bassagligi-mesaji",
+      "baslik": "Trabzonspor'dan Abdullah Avcı'ya başsağlığı mesajı!",
+      "tarih": "2027-01-01T21:53:04+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "son-daki-ka-trump-saldiri-sinyali-vermisti-orta-dogu-da-savas-alarmi-i",
+      "baslik": "SON DAKİKA | Trump saldırı sinyali vermişti! Orta Doğu'da savaş alarmı: İran'da 21 nokta aynı anda vuruldu",
+      "tarih": "2027-01-01T22:54:24+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sultangazi-de-servis-ile-arac-carpisti-7-kisi-yaralandi",
+      "baslik": "Sultangazi’de servis ile araç çarpıştı: 7 kişi yaralandı",
+      "tarih": "2027-01-01T22:04:28+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "beykoz-da-gecekonduda-yangin-1-yarali",
+      "baslik": "Beykoz'da gecekonduda yangın: 1 yaralı",
+      "tarih": "2027-01-01T21:59:07+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "hatay-da-restoranda-yangin-panigi",
+      "baslik": "Hatay’da restoranda yangın paniği!",
+      "tarih": "2027-01-01T21:54:18+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-ran-basini-duyurdu-meshed-kentinde-3-ayri-patlama",
+      "baslik": "İran basını duyurdu: Meşhed kentinde 3 ayrı patlama!",
+      "tarih": "2027-01-01T22:25:01+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "kktc-de-yayin-yapan-gazeteden-tepki-ceken-manset-rum-bayragiyla-hasret",
+      "baslik": "KKTC’de yayın yapan gazeteden tepki çeken manşet: Rum bayrağıyla hasret ilanı!",
+      "tarih": "2027-01-01T17:30:49+00:00",
+      "kategori": "Dünya"
+    },
     {
       "slug": "turkcell-super-kupa-da-basin-toplantilari-ortak-duzenlenecek",
       "baslik": "Turkcell Süper Kupa'da basın toplantıları ortak düzenlenecek!",
@@ -1741,66 +1801,6 @@
       "baslik": "Katil İsrail ordusu Lübnan'da otobüsü vurdu",
       "tarih": "2026-12-30T15:15:57+00:00",
       "kategori": "Dünya"
-    },
-    {
-      "slug": "disisleri-nden-mozambik-teki-teror-saldirisina-kinama-turkiye-mozambik",
-      "baslik": "Dışişleri'nden Mozambik’teki terör saldırısına kınama: Türkiye Mozambik ile dayanışma içinde olmaya devam edecek",
-      "tarih": "2026-12-30T21:48:55+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "liverpool-2-0-dan-dondu-farka-kostu",
-      "baslik": "Liverpool 2-0’dan döndü, farka koştu!",
-      "tarih": "2026-12-30T22:17:48+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "lider-arsenal-hata-yapmadi",
-      "baslik": "Lider Arsenal hata yapmadı!",
-      "tarih": "2026-12-30T21:38:27+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "chelsea-ipswich-i-4-golle-gecti",
-      "baslik": "Chelsea, Ipswich'i 4 golle geçti!",
-      "tarih": "2026-12-30T22:12:51+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "manchester-united-kazanmaya-devam-ediyor",
-      "baslik": "Manchester United kazanmaya devam ediyor!",
-      "tarih": "2026-12-30T21:33:28+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "karsta-katliam-gibi-kaza-otomobil-sarampole-yuvarlandi-3-olu-3-yarali",
-      "baslik": "Karsta katliam gibi kaza! Otomobil şarampole yuvarlandı: 3 ölü, 3 yaralı",
-      "tarih": "2026-12-30T22:08:30+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "televizyonlar-duvarlardan-kayboluyor-yeni-mobilya-tasarimi-dikkat-ceki",
-      "baslik": "Televizyonlar duvarlardan kayboluyor! Yeni mobilya tasarımı dikkat çekiyor",
-      "tarih": "2026-12-30T20:32:12+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "yok-veri-portali-erisime-acildi-turk-yuksekogretiminin-verileri-tek-ad",
-      "baslik": "YÖK Veri Portalı erişime açıldı! Türk yükseköğretiminin verileri tek adreste",
-      "tarih": "2026-12-30T20:22:48+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "egitime-kar-engeli-31-aralik-persembe-gunu-hangi-illerde-okullar-tatil",
-      "baslik": "Eğitime kar engeli! 31 Aralık Perşembe günü hangi illerde okullar tatil edildi?",
-      "tarih": "2026-12-30T19:37:26+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "eyupsultan-da-hafriyat-kamyonu-devrildi",
-      "baslik": "Eyüpsultan’da hafriyat kamyonu devrildi",
-      "tarih": "2026-12-30T19:38:03+00:00",
-      "kategori": "Yaşam"
     }
   ]
 }
