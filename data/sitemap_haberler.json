@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-01T13:49:05.031634+00:00",
+  "guncelleme": "2027-01-01T15:39:19.967286+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "emine-erdogan-rize-kultur-ve-sanat-merkezi-ni-ziyaret-etti",
+      "baslik": "Emine Erdoğan Rize Kültür ve Sanat Merkezi’ni ziyaret etti!",
+      "tarih": "2027-01-01T15:29:43+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "psg-den-kenan-yildiz-a-cilgin-teklif-maasi-dudak-ucuklatacak",
+      "baslik": "PSG’den Kenan Yıldız’a çılgın teklif! Maaşı dudak uçuklatacak",
+      "tarih": "2027-01-01T15:34:44+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-da-ernest-muci-ye-dev-talip-transfer-karari-ortaya-cikti",
+      "baslik": "Trabzonspor’da Ernest Muçi’ye dev talip! Transfer kararı ortaya çıktı",
+      "tarih": "2027-01-01T14:12:57+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "fenerbahce-de-kojo-oppong-dan-super-kupa-hedefi",
+      "baslik": "Fenerbahçe'de Kojo Oppong'dan Süper Kupa hedefi!",
+      "tarih": "2027-01-01T15:05:05+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "paolo-galbiati-barcelona-nin-basina-gecti",
+      "baslik": "Paolo Galbiati, Barcelona'nın başına geçti!",
+      "tarih": "2027-01-01T15:08:11+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "bolu-da-2-katli-evde-yangin",
+      "baslik": "Bolu’da 2 katlı evde yangın!",
+      "tarih": "2027-01-01T15:24:42+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "roketsan-2026-yi-kuresel-basari-ve-rekorlarla-kapatti",
+      "baslik": "ROKETSAN 2026’yı küresel başarı ve rekorlarla kapattı!",
+      "tarih": "2027-01-01T15:22:07+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "sanliurfa-da-otomobil-sarampole-uctu-4-yarali",
+      "baslik": "Şanlıurfa’da otomobil şarampole uçtu: 4 yaralı",
+      "tarih": "2027-01-01T15:21:59+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "amasya-da-425-konutluk-toki-projesinde-son-viraj-yuzde-88-i-tamamlandi",
+      "baslik": "Amasya'da 425 konutluk TOKİ projesinde son viraj: Yüzde 88'i tamamlandı!",
+      "tarih": "2027-01-01T15:19:44+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "van-5-7-ve-5-4-ile-sallanmisti-muradiye-de-okullar-bir-hafta-daha-tati",
+      "baslik": "Van 5,7 ve 5,4 ile sallanmıştı: Muradiye'de okullar bir hafta daha tatil edildi",
+      "tarih": "2027-01-01T14:56:30+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "baskan-erdogan-bahceli-nin-dogum-gununu-kutladi",
       "baslik": "Başkan Erdoğan Bahçeli'nin doğum gününü kutladı",
@@ -1740,66 +1800,6 @@
       "slug": "balikesir-de-otomobil-sarampole-yuvarlandi-1-olu-3-yarali",
       "baslik": "Balıkesir'de otomobil şarampole yuvarlandı: 1 ölü, 3 yaralı",
       "tarih": "2026-12-30T16:27:28+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "baskan-erdogan-dan-ahmet-turk-e-taziye-telefonu",
-      "baslik": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
-      "tarih": "2026-12-30T17:17:29+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "mhp-lideri-bahceli-den-ahmet-turk-e-taziye-telefonu",
-      "baslik": "MHP lideri Bahçeli'den Ahmet Türk'e taziye telefonu",
-      "tarih": "2026-12-30T16:46:53+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "14-ilde-yeni-bitkilendirme-calismalari-gerceklestirildi-bakan-kurum-du",
-      "baslik": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
-      "tarih": "2026-12-30T15:55:27+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "rafael-leao-nun-guvenlik-sefi-sasirtti-futbolcu-kadar-maasi-var-dikkat",
-      "baslik": "Rafael Leao’nun güvenlik şefi şaşırttı! Futbolcu kadar maaşı var! Dikkat çeken Ronaldo detayı...",
-      "tarih": "2026-12-30T16:33:26+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "genclerbirligi-morten-bjorlo-yu-acikladi",
-      "baslik": "Gençlerbirliği, Morten Bjorlo'yu açıkladı!",
-      "tarih": "2026-12-30T17:00:14+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "fenerbahce-de-devre-arasi-hazirliklari-devam-ediyor",
-      "baslik": "Fenerbahçe'de devre arası hazırlıkları devam ediyor!",
-      "tarih": "2026-12-30T16:53:54+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "ediz-gurel-2026-dunya-hizli-ve-yildirim-satranc-sampiyonasi-nda-finald",
-      "baslik": "Ediz Gürel, 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda finalde",
-      "tarih": "2026-12-30T16:11:17+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "gorev-basinda-kalp-krizi-gecirmisti-polis-memuru-9-gunluk-yasam-mucade",
-      "baslik": "Görev başında kalp krizi geçirmişti: Polis memuru 9 günlük yaşam mücadelesini kaybetti",
-      "tarih": "2026-12-30T17:06:46+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "bakan-ciftci-van-da-depremzedelerle-bir-araya-geldi-bolgeye-190-milyon",
-      "baslik": "Bakan Çiftçi, Van'da depremzedelerle bir araya geldi: Bölgeye 190 milyon lira kaynak aktarıldı",
-      "tarih": "2026-12-30T16:39:32+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "parkeye-rakip-cikti-evlerde-yeni-zemin-trendi-dikkat-cekiyor",
-      "baslik": "Parkeye rakip çıktı! Evlerde yeni zemin trendi dikkat çekiyor",
-      "tarih": "2026-12-30T16:37:12+00:00",
       "kategori": "Yaşam"
     }
   ]
