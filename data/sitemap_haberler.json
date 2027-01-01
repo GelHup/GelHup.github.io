@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-01T01:56:15.121471+00:00",
+  "guncelleme": "2027-01-01T03:45:10.177490+00:00",
   "toplam": 656,
   "haberler": [
+    {
+      "slug": "i-stanbul-da-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatildi",
+      "baslik": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
+      "tarih": "2027-01-01T03:22:31+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "turkiye-gazze-icin-tek-yurek-merhametin-kalbi-i-stanbul-da-atacak",
+      "baslik": "Türkiye Gazze için tek yürek! Merhametin kalbi İstanbul'da atacak",
+      "tarih": "2026-12-31T18:57:38+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "denizli-de-yurek-burkan-yangin-oglunu-kurtarmaya-calisan-baba-hayatini",
+      "baslik": "Denizli'de yürek burkan yangın: Oğlunu kurtarmaya çalışan baba hayatını kaybetti",
+      "tarih": "2027-01-01T02:47:59+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-ran-bender-abbas-havalimani-nin-vuruldugu-iddialarini-yalanladi",
+      "baslik": "İran, Bender Abbas Havalimanı'nın vurulduğu iddialarını yalanladı",
+      "tarih": "2027-01-01T01:17:52+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "trump-imzaladi-kanada-menseli-binek-araclarin-vergisi-artirildi",
+      "baslik": "Trump imzaladı: Kanada menşeli binek araçların vergisi artırıldı!",
+      "tarih": "2027-01-01T01:14:32+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "moskova-2027-ye-buyuk-havai-fisek-gosterileri-yapmadan-girdi",
+      "baslik": "Moskova 2027'ye büyük havai fişek gösterileri yapmadan girdi",
+      "tarih": "2027-01-01T01:01:23+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "patlama-iddialari-sonrasi-tahran-dan-aciklama-dogrulanmamis-haberlere-",
+      "baslik": "Patlama iddiaları sonrası Tahran'dan açıklama: Doğrulanmamış haberlere itibar etmeyin",
+      "tarih": "2027-01-01T01:15:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "galata-koprusu-nde-gazze-yuruyusu-icin-vatandaslar-camilerde-toplaniyo",
+      "baslik": "Galata Köprüsü'nde Gazze yürüyüşü için vatandaşlar camilerde toplanıyor",
+      "tarih": "2027-01-01T03:40:54+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yeni-yilin-ilk-saatlerinde-aci-olay-cikan-yanginda-oglunu-kurtarmaya-c",
+      "baslik": "Yeni yılın ilk saatlerinde acı olay! Çıkan yangında oğlunu kurtarmaya çalışan baba hayatını kaybetti",
+      "tarih": "2027-01-01T02:18:40+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "toplam-kac-togg-uretildi-bakan-kacir-verileri-paylasti",
+      "baslik": "Toplam kaç Togg üretildi? Bakan Kacır verileri paylaştı",
+      "tarih": "2026-12-31T21:33:06+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "i-letisim-baskani-duran-dan-yeni-yil-mesaji-2027-dunyaya-baris-ve-huzu",
       "baslik": "İletişim Başkanı Duran'dan yeni yıl mesajı: 2027 dünyaya barış ve huzur getirsin",
@@ -1741,66 +1801,6 @@
       "baslik": "Milli Piyango'da en çok çıkan rakamlar hangileri? Büyük ikramiyede 11 kez görülen o rakam!",
       "tarih": "2026-12-30T06:41:00+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "saglik-bakanligi-personel-alacak",
-      "baslik": "Sağlık Bakanlığı personel alacak",
-      "tarih": "2026-12-29T23:03:45+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "oyun-bozan-tayfun-envantere-girdi",
-      "baslik": "Oyun bozan Tayfun envantere girdi",
-      "tarih": "2026-12-29T20:06:14+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "turkiye-gucune-guc-katti",
-      "baslik": "Türkiye gücüne güç kattı",
-      "tarih": "2026-12-29T20:02:55+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "a-takimi-30-yilla-yargilaniyor",
-      "baslik": "A takımı 30 yılla yargılanıyor",
-      "tarih": "2026-12-29T19:50:34+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "8-cerrah-dolandiricilik-ve-rusvetten-tutuklandi",
-      "baslik": "8 cerrah dolandırıcılık ve rüşvetten tutuklandı",
-      "tarih": "2026-12-29T19:48:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "cakal-vicdani",
-      "baslik": "Çakal vicdanı",
-      "tarih": "2026-12-29T19:23:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "siyasetsizlesme",
-      "baslik": "Siyasetsizleşme",
-      "tarih": "2026-12-29T19:23:11+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "t-c-seri-k-i-cra-dai-resi",
-      "baslik": "T.C. SERİK İCRA DAİRESİ",
-      "tarih": "2026-12-29T21:04:28+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "savasan-golcu-ariyorum",
-      "baslik": "Savaşan golcü arıyorum!",
-      "tarih": "2026-12-29T21:59:12+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "madrid-in-prensi",
-      "baslik": "Madrid’in prensi",
-      "tarih": "2026-12-29T22:03:45+00:00",
-      "kategori": "Spor"
     }
   ]
 }
