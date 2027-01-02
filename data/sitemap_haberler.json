@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-02T12:29:17.161802+00:00",
+  "guncelleme": "2027-01-02T13:37:14.258753+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "turkiye-den-abd-i-srail-ve-i-ran-a-ateskes-ve-diplomasi-cagrisi",
+      "baslik": "Türkiye'den ABD, İsrail ve İran'a ateşkes ve diplomasi çağrısı",
+      "tarih": "2027-01-02T13:28:30+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "iban-la-para-gonderirken-dikkat-atm-den-eft-fast-ve-havale-ucretleri-d",
+      "baslik": "IBAN'la para gönderirken dikkat! ATM'den EFT, FAST ve havale ücretleri değişti",
+      "tarih": "2027-01-02T13:08:22+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fenerbahce-de-jayden-oosterwolde-gelismesi-roma-gelismesini-duyurdular",
+      "baslik": "Fenerbahçe’de Jayden Oosterwolde gelişmesi! Roma gelişmesini duyurdular...",
+      "tarih": "2027-01-02T12:53:24+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "duzce-de-feci-kaza-devrilen-traktor-hayattan-kopardi",
+      "baslik": "Düzce'de feci kaza: Devrilen traktör hayattan kopardı!",
+      "tarih": "2027-01-02T13:27:00+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "gokceada-ve-bozcaada-feribot-seferlerine-firtina-engeli",
+      "baslik": "Gökçeada ve Bozcaada feribot seferlerine 'fırtına' engeli!",
+      "tarih": "2027-01-02T13:22:27+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "dmm-den-i-ran-sinirinda-yogun-hareketlilik-iddialarina-yalanlama",
+      "baslik": "DMM'den \"İran sınırında yoğun hareketlilik\" iddialarına yalanlama",
+      "tarih": "2027-01-02T13:17:25+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "mugla-da-saganak-alarmi-cadde-ve-sokaklar-su-altinda-kaldi",
+      "baslik": "Muğla'da sağanak alarmı: Cadde ve sokaklar su altında kaldı!",
+      "tarih": "2027-01-02T13:03:37+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "tek-kurusluk-elektrik-harcamiyor-anahtari-muhtardan-alan-cuvaliyla-bur",
+      "baslik": "Tek kuruşluk elektrik harcamıyor! Anahtarı muhtardan alan çuvalıyla buraya koşuyor",
+      "tarih": "2027-01-02T12:49:17+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "ordu-da-korkutan-kaza-minibus-hafif-ticari-araca-ve-elektrik-diregine-",
+      "baslik": "Ordu'da korkutan kaza: Minibüs hafif ticari araca ve elektrik direğine çarptı! 3 yaralı",
+      "tarih": "2027-01-02T12:46:41+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "dagda-yururken-karsisina-eski-bir-ayakkabi-cikti-i-nceleme-sonucunda-3",
+      "baslik": "Dağda yürürken karşısına eski bir ayakkabı çıktı! İnceleme sonucunda 3 bin 400 yıllık olduğu anlaşıldı",
+      "tarih": "2027-01-02T12:44:36+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "mhp-lideri-devlet-bahceli-i-tidal-ve-diplomasi-hakim-kilinmali",
       "baslik": "MHP lideri Devlet Bahçeli: İtidal ve diplomasi hakim kılınmalı",
@@ -1741,66 +1801,6 @@
       "baslik": "Kütahya’da feci olay: Patlayan tüp, 1 kişiyi canından etti!",
       "tarih": "2026-12-31T14:56:19+00:00",
       "kategori": "Yaşam"
-    },
-    {
-      "slug": "cumhurbaskani-yardimcisi-yilmaz-dan-yeni-yil-mesaji",
-      "baslik": "Cumhurbaşkanı Yardımcısı Yılmaz'dan yeni yıl mesajı!",
-      "tarih": "2026-12-31T13:21:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bahceli-den-yeni-yil-mesaji-2027-yilinin-butun-insanliga-baris-ve-esen",
-      "baslik": "Bahçeli'den yeni yıl mesajı! '2027 yılının bütün insanlığa barış ve esenlik getirmesini diliyorum'",
-      "tarih": "2026-12-31T13:17:50+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "baskan-erdogan-mehmetciklerin-yeni-yilini-kutladi",
-      "baslik": "Başkan Erdoğan Mehmetçiklerin yeni yılını kutladı",
-      "tarih": "2026-12-31T12:53:00+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-altin-fiyatlarinda-yon-ne-olacak-i-ste-2027-icin-kritik-se",
-      "baslik": "SON DAKİKA | Altın fiyatlarında yön ne olacak? İşte 2027 için kritik seviyeler...",
-      "tarih": "2026-12-31T13:41:22+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kars-harakani-havalimani-nin-yeni-pisti-hizmete-acildi",
-      "baslik": "Kars Harakani Havalimanı'nın yeni pisti hizmete açıldı",
-      "tarih": "2026-12-31T13:16:17+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "sanayi-urunleri-icin-tarife-kontenjani-belirlendi",
-      "baslik": "Sanayi ürünleri için tarife kontenjanı belirlendi",
-      "tarih": "2026-12-31T13:13:16+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "tui-k-kasim-ayi-ithalat-ve-ihracat-verilerini-duyurdu",
-      "baslik": "TÜİK, kasım ayı ithalat ve ihracat verilerini duyurdu",
-      "tarih": "2026-12-31T13:06:17+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "sakarya-universitesi-67-akademik-personel-alacak",
-      "baslik": "Sakarya Üniversitesi 67 akademik personel alacak",
-      "tarih": "2026-12-31T13:01:01+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "galatasaray-a-super-lig-den-surpriz-transfer-o-isim-gelmeye-can-atiyor",
-      "baslik": "Galatasaray'a Süper Lig'den sürpriz transfer! O isim gelmeye can atıyor...",
-      "tarih": "2026-12-31T13:00:10+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "omer-faruk-yurtseven-2029-a-kadar-paok-ta",
-      "baslik": "Ömer Faruk Yurtseven, 2029'a kadar PAOK'ta!",
-      "tarih": "2026-12-31T13:42:05+00:00",
-      "kategori": "Spor"
     }
   ]
 }
