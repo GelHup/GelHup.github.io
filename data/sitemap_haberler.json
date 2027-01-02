@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-02T13:37:14.258753+00:00",
+  "guncelleme": "2027-01-02T15:23:15.468237+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "son-daki-ka-bakan-fidan-dan-mevkidaslariyla-acil-toplanti",
+      "baslik": "SON DAKİKA | Bakan Fidan'dan mevkidaşlarıyla acil toplantı!",
+      "tarih": "2027-01-02T14:22:40+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "son-daki-ka-i-letisim-baskani-duran-saldirilari-derin-endiseyle-takip-",
+      "baslik": "SON DAKİKA | İletişim Başkanı Duran: Saldırıları derin endişeyle takip ediyoruz!",
+      "tarih": "2027-01-02T14:17:27+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "organize-tarim-bolgelerinde-yeni-donem-2027-de-11-otb-nin-daha-altyapi",
+      "baslik": "Organize tarım bölgelerinde yeni dönem! 2027'de 11 OTB'nin daha altyapısı tamamlanacak",
+      "tarih": "2027-01-02T13:30:09+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kasimpasa-nin-yeni-teknik-direktoru-nicky-hayen-oldu",
+      "baslik": "Kasımpaşa'nın yeni teknik direktörü Nicky Hayen oldu!",
+      "tarih": "2027-01-02T15:07:51+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "marco-asensio-icin-uc-oyuncu-feda-edilecek-i-spanya-temsilcisi-gemiler",
+      "baslik": "Marco Asensio için üç oyuncu feda edilecek! İspanya temsilcisi gemileri yaktı",
+      "tarih": "2027-01-02T14:49:15+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-dan-transfer-iddialarina-iliskin-aciklama",
+      "baslik": "Trabzonspor'dan transfer iddialarına ilişkin açıklama!",
+      "tarih": "2027-01-02T14:37:25+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "2027-nin-ilk-derbisini-kazanan-fenerbahce-tarfin",
+      "baslik": "2027'nin ilk derbisini kazanan Fenerbahçe Tarfin!",
+      "tarih": "2027-01-02T14:34:55+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "brighton-manchester-united-i-4-golle-yikti",
+      "baslik": "Brighton, Manchester United'ı 4 golle yıktı!",
+      "tarih": "2027-01-02T14:30:24+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "atletico-madrid-rayo-vallecano-deplasmaninda-kazandi",
+      "baslik": "Atletico Madrid, Rayo Vallecano deplasmanında kazandı!",
+      "tarih": "2027-01-02T15:04:16+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-un-yeni-yildizi-richarlison-imzayi-atti-fenerbahce-macinda",
+      "baslik": "Trabzonspor'un yeni yıldızı Richarlison imzayı attı! Fenerbahçe maçında oynayacak mı?",
+      "tarih": "2027-01-02T13:39:08+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "turkiye-den-abd-i-srail-ve-i-ran-a-ateskes-ve-diplomasi-cagrisi",
       "baslik": "Türkiye'den ABD, İsrail ve İran'a ateşkes ve diplomasi çağrısı",
@@ -1740,66 +1800,6 @@
       "slug": "ak-parti-den-i-srail-in-suriye-deki-saldirilarina-kinama-bu-saldirilar",
       "baslik": "AK Parti'den İsrail’in Suriye’deki saldırılarına kınama! \"Bu saldırılar derhal durdurulmalı\"",
       "tarih": "2026-12-31T15:46:00+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "disisleri-nden-i-srail-in-suriye-deki-saldirilarina-kinama",
-      "baslik": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
-      "tarih": "2026-12-31T15:14:22+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-memisoglu-duyurdu-80-bin-243-saglik-calisani-gorev-basinda",
-      "baslik": "Bakan Memişoğlu duyurdu: 80 bin 243 sağlık çalışanı görev başında!",
-      "tarih": "2026-12-31T15:08:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-ciftci-den-yeni-yil-mesaji-gorevli-personele-telsizden-seslendi",
-      "baslik": "Bakan Çiftçi’den yeni yıl mesajı: Görevli personele telsizden seslendi!",
-      "tarih": "2026-12-31T14:54:03+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "petrolde-yuzde-5-lik-yukselis-orta-dogu-da-artan-arz-endiseleri-etkili",
-      "baslik": "Petrolde yüzde 5'lik yükseliş! Orta Doğu'da artan arz endişeleri etkili oldu",
-      "tarih": "2026-12-31T13:55:53+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "marco-asensio-da-buyuk-surpriz-i-spanyollar-fenerbahce-nin-yildizi-ici",
-      "baslik": "Marco Asensio'da büyük sürpriz! İspanyollar Fenerbahçe'nin yıldızı için transferi duyurdu...",
-      "tarih": "2026-12-31T15:10:29+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "trabzonspor-umut-nayir-in-transferini-acikladi-i-ste-bonservis-ucreti",
-      "baslik": "Trabzonspor, Umut Nayir'in transferini açıkladı! İşte bonservis ücreti...",
-      "tarih": "2026-12-31T14:52:37+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "super-lig-de-guncellenen-harcama-limitleri-aciklandi",
-      "baslik": "Süper Lig'de güncellenen harcama limitleri açıklandı!",
-      "tarih": "2026-12-31T14:26:05+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "arsenal-den-max-dowman-a-uzun-sureli-sozlesme",
-      "baslik": "Arsenal'den Max Dowman'a uzun süreli sözleşme!",
-      "tarih": "2026-12-31T14:07:45+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "sanliurfa-da-uc-otomobil-carpisti-2-olu-6-yarali",
-      "baslik": "Şanlıurfa'da üç otomobil çarpıştı! 2 ölü, 6 yaralı",
-      "tarih": "2026-12-31T15:25:28+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kutahya-da-feci-olay-patlayan-tup-1-kisiyi-canindan-etti",
-      "baslik": "Kütahya’da feci olay: Patlayan tüp, 1 kişiyi canından etti!",
-      "tarih": "2026-12-31T14:56:19+00:00",
       "kategori": "Yaşam"
     }
   ]
