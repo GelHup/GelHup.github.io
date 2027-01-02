@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-02T06:33:05.186079+00:00",
+  "guncelleme": "2027-01-02T07:42:33.489655+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "son-daki-ka-1-milyon-tl-nin-32-gunluk-faiz-getirisi-belli-oldu-hangi-b",
+      "baslik": "SON DAKİKA | 1 milyon TL'nin 32 günlük faiz getirisi belli oldu! Hangi banka ne kadar kazandırıyor? İşte en yüksek getiri...",
+      "tarih": "2027-01-02T07:14:55+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "borcunu-gec-odeyenleri-ilgilendiriyor-merkez-bankasi-2027-temerrut-fai",
+      "baslik": "Borcunu geç ödeyenleri ilgilendiriyor! Merkez Bankası 2027 temerrüt faiz oranını açıkladı",
+      "tarih": "2027-01-02T07:03:03+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "gram-altinda-yeni-savas-soku-mu-abd-nin-saldirisi-sonrasi-gozler-bu-ta",
+      "baslik": "Gram altında yeni savaş şoku mu? ABD'nin saldırısı sonrası gözler bu tarihte",
+      "tarih": "2027-01-02T06:38:11+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fenerbahce-den-enciso-icin-astronomik-teklif-kanarya-kesenin-agzini-ac",
+      "baslik": "Fenerbahçe'den Enciso için astronomik teklif! Kanarya kesenin ağzını açtı...",
+      "tarih": "2027-01-02T07:31:34+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "george-ilenikhena-galatasaray-icin-gemileri-yakti-suudi-arabistan-da-b",
+      "baslik": "George Ilenikhena, Galatasaray için gemileri yaktı! Suudi Arabistan'da büyük kriz...",
+      "tarih": "2027-01-02T06:34:57+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "trabzonspor-da-richarlison-plani-fenerbahce-derbisinde-oynayacak-mi",
+      "baslik": "Trabzonspor’da Richarlison planı! Fenerbahçe derbisinde oynayacak mı?",
+      "tarih": "2027-01-01T19:52:49+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "mirac-kandili-ne-zaman-hangi-gun-diyanet-2027-mirac-kandili-tarihi-bel",
+      "baslik": "Miraç Kandili ne zaman, hangi gün? Diyanet 2027 Miraç Kandili tarihi belli oldu",
+      "tarih": "2027-01-02T07:23:11+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "bag-evindeki-yangin-bir-can-aldi-57-yasindaki-hasan-kodaloglu-hayatini",
+      "baslik": "Bağ evindeki yangın bir can aldı: 57 yaşındaki Hasan Kodaloğlu hayatını kaybetti",
+      "tarih": "2027-01-02T06:59:22+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "beykoz-da-gecekondu-yangini-1-yarali",
+      "baslik": "Beykoz'da gecekondu yangını: 1 yaralı",
+      "tarih": "2027-01-02T06:54:43+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "manisa-daki-ova-evinde-sir-olay-asli-beytekin-in-olumunde-erkek-arkada",
+      "baslik": "Manisa'daki ova evinde sır olay: Aslı Beytekin'in ölümünde erkek arkadaşa gözaltı!",
+      "tarih": "2027-01-02T06:34:26+00:00",
+      "kategori": "Yaşam"
+    },
     {
       "slug": "i-thal-edilecek-urunlere-siki-denetim-oyuncaktan-tibbi-cihaza-resmi-ga",
       "baslik": "İthal edilecek ürünlere sıkı denetim! Oyuncaktan tıbbi cihaza...Resmi Gazete'de yayımlandı",
@@ -1740,66 +1800,6 @@
       "slug": "hububat-uretiminde-kritik-surec-yagislar-ekilisleri-olumlu-etkiledi-ma",
       "baslik": "Hububat üretiminde kritik süreç! Yağışlar ekilişleri olumlu etkiledi, maliyetler belirleyici olacak",
       "tarih": "2026-12-31T08:09:10+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "milli-savunma-bakani-yasar-guler-den-yeni-yil-mesaji-ordumuzun-her-sar",
-      "baslik": "Milli Savunma Bakanı Yaşar Güler'den yeni yıl mesajı: Ordumuzun her şartta göreve hazır olmasını sağlayacağız",
-      "tarih": "2026-12-31T07:35:56+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "enerji-ithalati-faturasi-artti",
-      "baslik": "Enerji ithalatı faturası arttı",
-      "tarih": "2026-12-31T07:45:24+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "calisanlar-icin-hayati-duzenleme-bu-cihaz-artik-zorunlu-olacak",
-      "baslik": "Çalışanlar için hayati düzenleme: Bu cihaz artık zorunlu olacak!",
-      "tarih": "2026-12-31T07:36:42+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "muayene-ucretlerinde-yuzde-50-indirim-firsati-i-ste-hastane-randevusun",
-      "baslik": "Muayene ücretlerinde yüzde 50 indirim fırsatı! İşte hastane randevusunda önemli detay",
-      "tarih": "2026-12-31T07:31:46+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "konya-antalya-guzergahinda-seyahat-suresi-20-dakika-kisaldi",
-      "baslik": "Konya-Antalya güzergahında seyahat süresi 20 dakika kısaldı",
-      "tarih": "2026-12-31T07:25:45+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "arac-sahiplerini-de-ilgilendiriyor-otomobilde-geri-cagirma-kurallari-d",
-      "baslik": "Araç sahiplerini de ilgilendiriyor! Otomobilde geri çağırma kuralları değişti: İşte yeni düzenlemenin detayları...",
-      "tarih": "2026-12-31T07:21:40+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "petrol-2027-ye-yukselisle-giriyor-orta-dogu-da-cifte-gerilim-fiyatlari",
-      "baslik": "Petrol 2027'ye yükselişle giriyor! Orta Doğu'da çifte gerilim fiyatları uçurdu",
-      "tarih": "2026-12-31T07:05:13+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kredi-karti-borcunun-asgarisini-odeyenler-dikkat-yarindan-itibaren-hes",
-      "baslik": "Kredi kartı borcunun asgarisini ödeyenler dikkat! Yarından itibaren hesaplar değişiyor: İşte yeni faiz tablosu...",
-      "tarih": "2026-12-31T07:04:15+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bitcoin-yeniden-yukselise-gecti-yilin-son-gununde-51-bin-dolari-asti",
-      "baslik": "Bitcoin yeniden yükselişe geçti! Yılın son gününde 51 bin doları aştı",
-      "tarih": "2026-12-31T06:56:22+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bu-ilaclari-kullananlar-dikkat-geri-odeme-ve-tedavi-kriterlerinde-degi",
-      "baslik": "Bu ilaçları kullananlar dikkat! Geri ödeme ve tedavi kriterlerinde değişiklik! 11 ilaç daha SGK'nın geri ödeme listesinde...",
-      "tarih": "2026-12-31T06:45:19+00:00",
       "kategori": "Ekonomi"
     }
   ]
