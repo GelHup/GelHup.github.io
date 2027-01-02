@@ -66129,6 +66129,176 @@
       "durum": "onaylandi",
       "begeni": 6,
       "sahte": true
+    },
+    {
+      "id": "1798854418046779",
+      "haber_slug": "nyt-duyurdu-abd-saldirilarda-i-ranli-ust-duzey-4-ismi-aldi",
+      "ad": "Merve D.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2027-01-02T02:08:16+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046908",
+      "haber_slug": "nyt-duyurdu-abd-saldirilarda-i-ranli-ust-duzey-4-ismi-aldi",
+      "ad": "İbrahim Ö.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2027-01-02T02:47:16+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046117",
+      "haber_slug": "nyt-duyurdu-abd-saldirilarda-i-ranli-ust-duzey-4-ismi-aldi",
+      "ad": "Ali R.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2027-01-02T01:44:16+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046202",
+      "haber_slug": "irak-ta-hasdi-sabi-karargahina-fuze-saldirisi",
+      "ad": "Hasan T.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2027-01-02T01:48:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046986",
+      "haber_slug": "irak-ta-hasdi-sabi-karargahina-fuze-saldirisi",
+      "ad": "Cansu M.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2027-01-02T01:09:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046454",
+      "haber_slug": "irak-ta-hasdi-sabi-karargahina-fuze-saldirisi",
+      "ad": "Murat E.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2027-01-02T02:07:03+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046956",
+      "haber_slug": "2027-her-alanda-sifir-atik-yili-olacak",
+      "ad": "Ömer F.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2027-01-01T05:12:47+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046378",
+      "haber_slug": "e-ticaret-buyumesi-5-trilyon-tl-yi-asti",
+      "ad": "Ömer F.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2027-01-01T05:10:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 5,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046538",
+      "haber_slug": "e-ticaret-buyumesi-5-trilyon-tl-yi-asti",
+      "ad": "Murat E.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2027-01-01T05:49:46+00:00",
+      "durum": "onaylandi",
+      "begeni": 2,
+      "sahte": true
+    },
+    {
+      "id": "179885441804688",
+      "haber_slug": "tahran-da-kritik-guvenlik-zirvesi-turkiye-dahil-6-ulke-bir-araya-geliy",
+      "ad": "Büşra N.",
+      "metin": "Önemli bir konu.",
+      "tarih": "2027-01-01T19:03:34+00:00",
+      "durum": "onaylandi",
+      "begeni": 3,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046372",
+      "haber_slug": "tuzla-da-silah-imalathanesine-baskin-103-ruhsatsiz-tabanca-ele-geciril",
+      "ad": "Ayşe B.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2027-01-01T14:22:33+00:00",
+      "durum": "onaylandi",
+      "begeni": 0,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046969",
+      "haber_slug": "talha-apartmani-faciasinda-ikinci-tutuklama-sorusturmada-yapi-denetim-",
+      "ad": "Murat E.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2027-01-01T14:55:57+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046411",
+      "haber_slug": "bozcaada-feribot-seferlerine-firtina-engeli-8-sefer-iptal-edildi",
+      "ad": "Mehmet D.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2027-01-01T13:43:21+00:00",
+      "durum": "onaylandi",
+      "begeni": 7,
+      "sahte": true
+    },
+    {
+      "id": "179885441804662",
+      "haber_slug": "baskan-erdogan-dan-mhp-genel-baskani-bahceli-ye-dogum-gunu-tebrigi-79-",
+      "ad": "Ahmet Y.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2027-01-01T13:54:20+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "179885441804610",
+      "haber_slug": "baskan-erdogan-rize-valiligi-nde-vali-baydas-ile-gorustu",
+      "ad": "Emine C.",
+      "metin": "Bu haberi paylaşıyorum.",
+      "tarih": "2027-01-01T13:22:31+00:00",
+      "durum": "onaylandi",
+      "begeni": 4,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046253",
+      "haber_slug": "baskan-erdogan-rize-valiligi-nde-vali-baydas-ile-gorustu",
+      "ad": "Hatice G.",
+      "metin": "GelHup'tan takip ediyorum.",
+      "tarih": "2027-01-01T13:02:31+00:00",
+      "durum": "onaylandi",
+      "begeni": 1,
+      "sahte": true
+    },
+    {
+      "id": "1798854418046864",
+      "haber_slug": "baskan-erdogan-rize-valiligi-nde-vali-baydas-ile-gorustu",
+      "ad": "Fatma K.",
+      "metin": "Faydalı bilgi, teşekkürler.",
+      "tarih": "2027-01-01T12:57:31+00:00",
+      "durum": "onaylandi",
+      "begeni": 6,
+      "sahte": true
     }
   ]
 }

@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-02T00:33:14.760352+00:00",
+  "guncelleme": "2027-01-02T01:46:58.076021+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "nyt-duyurdu-abd-saldirilarda-i-ranli-ust-duzey-4-ismi-aldi",
+      "baslik": "NYT duyurdu! ABD, saldırılarda İranlı üst düzey 4 ismi aldı",
+      "tarih": "2027-01-02T01:34:16+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "irak-ta-hasdi-sabi-karargahina-fuze-saldirisi",
+      "baslik": "Irak'ta Haşdi Şabi karargahına füze saldırısı",
+      "tarih": "2027-01-02T00:43:03+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "2027-her-alanda-sifir-atik-yili-olacak",
+      "baslik": "2027 her alanda Sıfır Atık yılı olacak",
+      "tarih": "2027-01-01T04:01:47+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "e-ticaret-buyumesi-5-trilyon-tl-yi-asti",
+      "baslik": "E-ticaret büyümesi 5 trilyon TL’yi aştı",
+      "tarih": "2027-01-01T04:01:46+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tahran-da-kritik-guvenlik-zirvesi-turkiye-dahil-6-ulke-bir-araya-geliy",
+      "baslik": "Tahran'da kritik güvenlik zirvesi! Türkiye dahil 6 ülke bir araya geliyor",
+      "tarih": "2027-01-01T17:50:34+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tuzla-da-silah-imalathanesine-baskin-103-ruhsatsiz-tabanca-ele-geciril",
+      "baslik": "Tuzla'da silah imalathanesine baskın: 103 ruhsatsız tabanca ele geçirildi!",
+      "tarih": "2027-01-01T14:02:33+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "talha-apartmani-faciasinda-ikinci-tutuklama-sorusturmada-yapi-denetim-",
+      "baslik": "Talha Apartmanı faciasında ikinci tutuklama: Soruşturmada yapı denetim sorumlusu cezaevine gönderildi",
+      "tarih": "2027-01-01T13:55:57+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bozcaada-feribot-seferlerine-firtina-engeli-8-sefer-iptal-edildi",
+      "baslik": "Bozcaada feribot seferlerine fırtına engeli! 8 sefer iptal edildi",
+      "tarih": "2027-01-01T13:06:21+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-dan-mhp-genel-baskani-bahceli-ye-dogum-gunu-tebrigi-79-",
+      "baslik": "Başkan Erdoğan'dan MHP Genel Başkanı Bahçeli'ye doğum günü tebriği! 79. yaşa 79 kırmızı gül jesti",
+      "tarih": "2027-01-01T12:37:20+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "baskan-erdogan-rize-valiligi-nde-vali-baydas-ile-gorustu",
+      "baslik": "Başkan Erdoğan, Rize Valiliği'nde Vali Baydaş ile görüştü",
+      "tarih": "2027-01-01T12:25:31+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "abd-i-ran-gerilimi-yeniden-alevlendi-trump-tan-ilk-aciklama-tahran-in-",
       "baslik": "ABD-İran gerilimi yeniden alevlendi! Trump'tan ilk açıklama: Tahran'ın enerji altyapısını yok etme tehdidi",
@@ -1695,12 +1755,6 @@
       "kategori": "Yaşam"
     },
     {
-      "slug": "bakan-kacir-duyurdu-ankara-ve-corum-da-iki-yeni-osb-acildi",
-      "baslik": "Bakan Kacır duyurdu: Ankara ve Çorum’da iki yeni OSB açıldı",
-      "tarih": "2026-12-30T10:30:24+00:00",
-      "kategori": "Gündem"
-    },
-    {
       "slug": "sigara-ve-tutun-urunlerinde-vergi-duzenlemesi-oranlar-yeniden-belirlen",
       "baslik": "Sigara ve tütün ürünlerinde vergi düzenlemesi! Oranlar yeniden belirlendi",
       "tarih": "2026-12-31T02:23:54+00:00",
@@ -1746,60 +1800,6 @@
       "slug": "bakan-gurlek-1000-h-kim-ve-savci-yardimcisi-alinacak",
       "baslik": "Bakan Gürlek: 1000 hâkim ve savcı yardımcısı alınacak",
       "tarih": "2026-12-31T01:11:15+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bursa-da-3-aracli-zincirleme-kaza-2-yarali",
-      "baslik": "Bursa’da 3 araçlı zincirleme kaza: 2 yaralı",
-      "tarih": "2026-12-31T01:17:24+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "abd-basini-duyurdu-trump-i-ran-gundemiyle-kabinesini-topladi",
-      "baslik": "ABD basını duyurdu! Trump İran gündemiyle kabinesini topladı",
-      "tarih": "2026-12-30T22:13:26+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-turkiye-nin-s-400-hamlesi-sonrasi-abd-den-f-35-mesaji",
-      "baslik": "SON DAKİKA... Türkiye'nin S-400 hamlesi sonrası ABD'den F-35 mesajı",
-      "tarih": "2026-12-30T23:10:55+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "kiev-de-nukleer-guvenlik-merkezine-yakin-noktada-patlama-enkaz-altinda",
-      "baslik": "Kiev'de Nükleer Güvenlik Merkezine yakın noktada patlama: Enkaz altında insanların olduğu bildiriliyor",
-      "tarih": "2026-12-30T18:56:03+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "trump-yeni-yil-oncesi-buyuk-takasi-duyurdu-putin-barisi-gormek-istiyor",
-      "baslik": "Trump yeni yıl öncesi büyük takası duyurdu! 'Putin barışı görmek istiyor'",
-      "tarih": "2026-12-30T15:47:43+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "tom-barrack-tan-s-400-ve-f-35-aciklamasi",
-      "baslik": "Tom Barrack'tan S-400 ve F-35 açıklaması",
-      "tarih": "2026-12-30T23:07:18+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "geri-sayim-basladi-milli-piyango-kuyrugu-uzadi",
-      "baslik": "Geri sayım başladı, Milli Piyango kuyruğu uzadı",
-      "tarih": "2026-12-30T21:07:21+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kacir-2026-yilini-degerlendirdi-tam-bagimsizlik-yolunda-ilerleme",
-      "baslik": "Bakan Kacır 2026 yılını değerlendirdi: Tam bağımsızlık yolunda ilerlemek için durmaksızın çalıştık",
-      "tarih": "2026-12-30T20:57:30+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kurum-2026-da-sehirlerimize-i-lbank-ile-28-milyar-245-milyon-lir",
-      "baslik": "Bakan Kurum: 2026'da şehirlerimize İLBANK ile 28 milyar 245 milyon lira yatırım gerçekleştirdik",
-      "tarih": "2026-12-30T13:35:44+00:00",
       "kategori": "Gündem"
     }
   ]
