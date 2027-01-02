@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-02T01:46:58.076021+00:00",
+  "guncelleme": "2027-01-02T03:36:05.842376+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "bursa-da-kaza-minibus-ile-hafif-ticari-arac-carpisti-yaralilar-var",
+      "baslik": "Bursa’da kaza! Minibüs ile hafif ticari araç çarpıştı: Yaralılar var",
+      "tarih": "2027-01-02T02:29:09+00:00",
+      "kategori": "Yaşam"
+    },
+    {
+      "slug": "i-ran-ordusu-abd-uslerine-yonelik-fecr-i-ha-operasyonu-baslatti",
+      "baslik": "İran ordusu, ABD üslerine yönelik \"Fecr İHA Operasyonu\" başlattı",
+      "tarih": "2027-01-02T01:58:52+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "bassavciliktan-fatma-betul-sayan-kaya-hakkindaki-avm-iddiasina-yalanla",
+      "baslik": "Başsavcılıktan Fatma Betül Sayan Kaya hakkındaki AVM iddiasına yalanlama! Soruşturma başlatıldı",
+      "tarih": "2027-01-02T02:40:22+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "belediye-degil-sanki-sahil-guvenlik-mugla-da-190-milyonluk-sasirtan-ih",
+      "baslik": "Belediye değil sanki sahil güvenlik! Muğla'da 190 milyonluk şaşırtan ihale",
+      "tarih": "2027-01-01T08:53:37+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bilal-erdogan-dan-siyonistlere-net-mesaj-filistin-i-yok-edemeyeceksini",
+      "baslik": "Bilal Erdoğan'dan siyonistlere net mesaj: Filistin'i yok edemeyeceksiniz",
+      "tarih": "2027-01-01T08:26:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "otelere-yolculuk-mirac",
+      "baslik": "Ötelere yolculuk: Miraç",
+      "tarih": "2027-01-01T04:06:20+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "azgin-kislar-icinde-keskin-baharlar",
+      "baslik": "Azgın kışlar içinde keskin baharlar...",
+      "tarih": "2027-01-01T04:05:35+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "abd-akdeniz-de-neyin-pesinde",
+      "baslik": "ABD, Akdeniz’de neyin peşinde?",
+      "tarih": "2027-01-01T04:05:18+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "yeni-senenin-zorluklari",
+      "baslik": "Yeni senenin zorlukları",
+      "tarih": "2027-01-01T04:05:01+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "oyun-kuran-turkiye",
+      "baslik": "Oyun kuran Türkiye",
+      "tarih": "2027-01-01T04:01:30+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "nyt-duyurdu-abd-saldirilarda-i-ranli-ust-duzey-4-ismi-aldi",
       "baslik": "NYT duyurdu! ABD, saldırılarda İranlı üst düzey 4 ismi aldı",
@@ -1741,66 +1801,6 @@
       "baslik": "Rrahmani operasyonu hızlandı",
       "tarih": "2026-12-30T22:00:46+00:00",
       "kategori": "Spor"
-    },
-    {
-      "slug": "2026-nin-son-gunu-mesajlari-en-guzel-anlamli-kisa-ve-duygusal-2027-yen",
-      "baslik": "2026’nın son günü mesajları! En güzel, anlamlı, kısa ve duygusal 2027 yeni yıl ve yılbaşı mesajları",
-      "tarih": "2026-12-31T03:25:35+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "son-daki-ka-erzurum-da-otobus-sarampole-devrildi-olu-ve-yaralilar-var",
-      "baslik": "SON DAKİKA | Erzurum'da otobüs şarampole devrildi! ölü ve yaralılar var",
-      "tarih": "2026-12-31T03:03:16+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "sigara-ve-tutun-urunlerinde-vergi-duzenlemesi-oranlar-yeniden-belirlen",
-      "baslik": "Sigara ve tütün ürünlerinde vergi düzenlemesi! Oranlar yeniden belirlendi",
-      "tarih": "2026-12-31T02:23:54+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yargi-teskilatinda-kadro-hareketliligi-1000-hakim-ve-savci-yardimcisi-",
-      "baslik": "Yargı teşkilatında kadro hareketliliği: 1000 hakim ve savcı yardımcısı alınacak!",
-      "tarih": "2026-12-31T00:26:21+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yok-veri-portali-acildi-i-l-il-universite-ogrencisi-sayilari-419-bin-y",
-      "baslik": "YÖK Veri Portalı açıldı: İl il üniversite öğrencisi sayıları, 419 bin yabancı öğrencinin ülkeleri ve en çok mezun veren bölümler",
-      "tarih": "2026-12-30T20:27:49+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "dezenformasyona-9-dilde-kalkan-2026-bilancosu-aciklandi",
-      "baslik": "Dezenformasyona 9 dilde kalkan! 2026 bilançosu açıklandı",
-      "tarih": "2026-12-30T19:16:47+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "abd-nin-kuba-hamlesinde-145-kilometrelik-sir-i-srail-kobalt-rezervleri",
-      "baslik": "ABD'nin Küba hamlesinde 145 kilometrelik sır! İsrail, kobalt rezervleri ve Tayvan detayı",
-      "tarih": "2026-12-30T18:00:38+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-kurum-acikladi-14-sehirde-2-milyon-metrekareyi-askin-alan-fidanl",
-      "baslik": "Bakan Kurum açıkladı! 14 şehirde 2 milyon metrekareyi aşkın alan fidanlarla buluştu",
-      "tarih": "2026-12-30T16:37:13+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-fidan-dan-diplomasi-trafigi-arap-birligi-genel-sekreteri-fehmi-i",
-      "baslik": "Bakan Fidan'dan diplomasi trafiği! Arap Birliği Genel Sekreteri Fehmi ile görüştü",
-      "tarih": "2026-12-30T15:19:04+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "bakan-gurlek-1000-h-kim-ve-savci-yardimcisi-alinacak",
-      "baslik": "Bakan Gürlek: 1000 hâkim ve savcı yardımcısı alınacak",
-      "tarih": "2026-12-31T01:11:15+00:00",
-      "kategori": "Gündem"
     }
   ]
 }
