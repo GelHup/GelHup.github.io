@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-01T23:23:44.911281+00:00",
+  "guncelleme": "2027-01-02T00:33:14.760352+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "abd-i-ran-gerilimi-yeniden-alevlendi-trump-tan-ilk-aciklama-tahran-in-",
+      "baslik": "ABD-İran gerilimi yeniden alevlendi! Trump'tan ilk açıklama: Tahran'ın enerji altyapısını yok etme tehdidi",
+      "tarih": "2027-01-02T00:16:15+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "gazze-yeni-yila-katliamla-uyandi-katil-i-srail-in-saldirilarinda-20-fi",
+      "baslik": "Gazze yeni yıla katliamla uyandı! Katil İsrail'in saldırılarında 20 Filistinli hayatını kaybetti",
+      "tarih": "2027-01-01T17:18:14+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "abd-de-siber-guvenlik-endiseleri-artiyor-5-eyalette-ohal-ilan-edildi-a",
+      "baslik": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
+      "tarih": "2027-01-01T16:39:04+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "teror-devleti-i-srail-de-ic-savas-korkusu-tel-aviv-i-saran-tehlike-ank",
+      "baslik": "Terör devleti İsrail'de iç savaş korkusu! Tel Aviv'i saran tehlike anketlere de yansıdı",
+      "tarih": "2027-01-01T15:32:44+00:00",
+      "kategori": "Dünya"
+    },
+    {
+      "slug": "i-ran-in-farkli-noktalarinda-pes-pese-patlamalar-trump-esine-az-rastla",
+      "baslik": "İran'ın farklı noktalarında peş peşe patlamalar! Trump: Eşine az rastlanır bir saldırı gerçekleştirdik",
+      "tarih": "2027-01-02T00:19:14+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "guney-kibris-ta-i-srail-alarmi-rum-basinindan-carpici-analiz-sessiz-is",
+      "baslik": "Güney Kıbrıs'ta İsrail alarmı! Rum basınından çarpıcı analiz: Sessiz işgal",
+      "tarih": "2027-01-01T20:14:21+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-gurlek-ten-comez-e-geppetto-seni-tanisaydi-pinokyo-yu-yapmaktan-",
+      "baslik": "Bakan Gürlek’ten Çömez’e: Geppetto seni tanısaydı Pinokyo’yu yapmaktan imtina ederdi",
+      "tarih": "2027-01-01T22:40:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "vali-demiryurek-in-sosyal-medya-hesabina-erisim-engeli-getirildigi-idd",
+      "baslik": "Vali Demiryürek'in sosyal medya hesabına erişim engeli getirildiği iddiasına ilişkin açıklama",
+      "tarih": "2027-01-01T21:53:06+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "polisten-kacarken-2-araca-carpti-ehliyetsiz-surucu-ve-arac-sahibine-42",
+      "baslik": "Polisten kaçarken 2 araca çarptı! Ehliyetsiz sürücü ve araç sahibine 421 bin lira ceza",
+      "tarih": "2027-01-01T19:06:16+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "bakan-bayraktar-dan-yeni-yilin-ilk-talimatlari-aramaya-israrla-inatla-",
+      "baslik": "Bakan Bayraktar'dan yeni yılın ilk talimatları: Aramaya ısrarla, inatla ve kararlılıkla devam edeceğiz",
+      "tarih": "2027-01-01T09:28:56+00:00",
+      "kategori": "Gündem"
+    },
     {
       "slug": "bakan-gurlek-ten-i-yi-partili-comez-e-pinokyo-gondermesi",
       "baslik": "Bakan Gürlek'ten İYİ Partili Çömez’e \"Pinokyo\" göndermesi",
@@ -1741,66 +1801,6 @@
       "baslik": "Bakan Kurum: 2026'da şehirlerimize İLBANK ile 28 milyar 245 milyon lira yatırım gerçekleştirdik",
       "tarih": "2026-12-30T13:35:44+00:00",
       "kategori": "Gündem"
-    },
-    {
-      "slug": "mardin-i-saganak-vurdu-cadde-ve-sokaklar-gole-dondu-bazi-is-yerlerini-",
-      "baslik": "Mardin’i sağanak vurdu! Cadde ve sokaklar göle döndü, bazı iş yerlerini su bastı",
-      "tarih": "2026-12-30T19:31:48+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "kars-ta-egitime-1-gun-ara-verildi",
-      "baslik": "Kars'ta eğitime 1 gün ara verildi",
-      "tarih": "2026-12-30T19:18:10+00:00",
-      "kategori": "Yaşam"
-    },
-    {
-      "slug": "rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi",
-      "baslik": "Rusya ile Ukrayna arasında geçici ateşkes başladı",
-      "tarih": "2026-12-30T22:28:45+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "trump-kuba-saldirisi-konusunda-kongre-ye-resmi-bildirimde-bulundu",
-      "baslik": "Trump, Küba saldırısı konusunda Kongre’ye resmi bildirimde bulundu",
-      "tarih": "2026-12-30T22:06:00+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "hurmuz-bogazi-nda-bir-petrol-tankeri-mayina-carparak-alev-aldi",
-      "baslik": "Hürmüz Boğazı'nda bir petrol tankeri mayına çarparak alev aldı",
-      "tarih": "2026-12-30T20:43:36+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "ukrayna-dan-rusya-nin-askeri-hava-ussune-saldiri-savas-ucaklari-hedef-",
-      "baslik": "Ukrayna'dan Rusya'nın askeri hava üssüne saldırı: Savaş uçakları hedef alındı",
-      "tarih": "2026-12-30T20:07:29+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-srail-de-katil-netanyahu-ya-son-uyari-denizalti-sorusturmasinda-ifad",
-      "baslik": "İsrail'de katil Netanyahu'ya son uyarı! Denizaltı soruşturmasında ifade verecek: Milyarlarca dolarlık rüşvet ve yolsuzluk iddiası!",
-      "tarih": "2026-12-30T19:53:47+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "husiler-suudi-arabistan-i-hedef-aldi-firlatilan-muhimmat-cazan-bolgesi",
-      "baslik": "Husiler, Suudi Arabistan'ı hedef aldı: Fırlatılan mühimmat Cazan bölgesine düştü",
-      "tarih": "2026-12-30T16:34:26+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "i-ran-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu",
-      "baslik": "İran, tüm havalimanlarının yeniden hizmete açıldığını duyurdu",
-      "tarih": "2026-12-30T16:08:37+00:00",
-      "kategori": "Dünya"
-    },
-    {
-      "slug": "katil-i-srail-ordusu-lubnan-da-otobusu-vurdu",
-      "baslik": "Katil İsrail ordusu Lübnan'da otobüsü vurdu",
-      "tarih": "2026-12-30T15:15:57+00:00",
-      "kategori": "Dünya"
     }
   ]
 }
