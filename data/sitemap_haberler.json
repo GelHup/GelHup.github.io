@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-02T04:37:14.193906+00:00",
+  "guncelleme": "2027-01-02T06:33:05.186079+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "i-thal-edilecek-urunlere-siki-denetim-oyuncaktan-tibbi-cihaza-resmi-ga",
+      "baslik": "İthal edilecek ürünlere sıkı denetim! Oyuncaktan tıbbi cihaza...Resmi Gazete'de yayımlandı",
+      "tarih": "2027-01-02T06:03:36+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "son-daki-ka-petrolde-yukselis-hizlandi-hurmuz-bogazi-endisesi-fiyatlar",
+      "baslik": "SON DAKİKA | Petrolde yükseliş hızlandı! Hürmüz Boğazı endişesi fiyatları tetikledi:Brent ne kadar oldu?",
+      "tarih": "2027-01-02T05:46:07+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "engelli-vatandasa-mujde-otv-siz-aracta-limit-artti",
+      "baslik": "Engelli vatandaşa müjde! ÖTV’siz araçta limit arttı",
+      "tarih": "2027-01-01T23:48:08+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "tavukta-uretici-sanayici-restlesmesi",
+      "baslik": "Tavukta üretici-sanayici restleşmesi!",
+      "tarih": "2027-01-01T23:36:07+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "kiralik-konutta-kura-bu-yil-cekiliyor",
+      "baslik": "Kiralık konutta kura bu yıl çekiliyor",
+      "tarih": "2027-01-01T23:02:48+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "hedef-100-bin-varile-ulasmak",
+      "baslik": "Hedef 100 bin varile ulaşmak",
+      "tarih": "2027-01-01T23:01:10+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "i-stanbul-un-enflasyonu-aralikta-yuzde-1-73-artti",
+      "baslik": "İstanbul’un enflasyonu aralıkta yüzde 1.73 arttı",
+      "tarih": "2027-01-01T22:59:43+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "emekliler-icin-teklif-hafta-basinda-meclis-e-sunulacak",
+      "baslik": "Emekliler için teklif hafta başında Meclis’e sunulacak",
+      "tarih": "2027-01-01T22:56:58+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "fenerbahce-den-folarin-balogun-cikarmasi-i-ste-teklif-edilen-bonservis",
+      "baslik": "Fenerbahçe’den Folarin Balogun çıkarması! İşte teklif edilen bonservis",
+      "tarih": "2027-01-01T20:36:42+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "murat-ozbostan-dan-victor-osimhen-sozleri-galatasaray-nasil-yararlanac",
+      "baslik": "Murat Özbostan’dan Victor Osimhen sözleri! ‘Galatasaray nasıl yararlanacak'",
+      "tarih": "2027-01-01T18:59:27+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "i-ki-basbakan-yeni-yila-i-stanbul-da-girdi",
       "baslik": "İki başbakan yeni yıla İstanbul'da girdi",
@@ -1741,66 +1801,6 @@
       "baslik": "Bu ilaçları kullananlar dikkat! Geri ödeme ve tedavi kriterlerinde değişiklik! 11 ilaç daha SGK'nın geri ödeme listesinde...",
       "tarih": "2026-12-31T06:45:19+00:00",
       "kategori": "Ekonomi"
-    },
-    {
-      "slug": "aym-uyeligine-sukran-dogan-secildi",
-      "baslik": "AYM üyeliğine Şükran Doğan seçildi",
-      "tarih": "2026-12-31T06:34:16+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "son-daki-ka-s-400-turkiye-den-ayrildi-f35-yolu-acildi-i-lk-6-ucak-sonb",
-      "baslik": "SON DAKİKA… S-400 Türkiye’den ayrıldı F35 yolu açıldı… İlk 6 uçak sonbaharda teslim edilecek!",
-      "tarih": "2026-12-31T05:59:08+00:00",
-      "kategori": "Gündem"
-    },
-    {
-      "slug": "yatirimciya-vergi-avantaji-0-stopaj-uzatildi",
-      "baslik": "Yatırımcıya vergi avantajı: %0 stopaj uzatıldı",
-      "tarih": "2026-12-31T05:49:22+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "kirsal-kalkinma-desteklerinde-yeni-donem-hibe-oranlari-yuzde-70-e-kada",
-      "baslik": "Kırsal kalkınma desteklerinde yeni dönem! Hibe oranları yüzde 70'e kadar çıkacak",
-      "tarih": "2026-12-31T05:42:24+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "akaryakit-fiyatlarina-6-aylik-otv-freni-benzin-ve-motorinde-yeni-fiyat",
-      "baslik": "Akaryakıt fiyatlarına 6 aylık ÖTV freni! Benzin ve motorinde yeni fiyatlar belli oldu",
-      "tarih": "2026-12-31T05:33:56+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "fed-den-yeni-faiz-artisi-sinyali-tamami-destekliyor-25-baz-puanin-uzer",
-      "baslik": "Fed'den yeni faiz artışı sinyali! Tamamı destekliyor, 25 baz puanın üzeri gündemde",
-      "tarih": "2026-12-31T05:14:18+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "altay-bayindir-geri-donuyor-i-spanya-da-buyuk-sok-yasadi",
-      "baslik": "Altay Bayındır geri dönüyor! İspanya'da büyük şok yaşadı...",
-      "tarih": "2026-12-31T05:48:57+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "emre-belozoglu-istedi-fenerbahce-harekete-gecti-i-talya-ya-golcu-cikar",
-      "baslik": "Emre Belözoğlu istedi, Fenerbahçe harekete geçti! İtalya'ya golcü çıkarması...",
-      "tarih": "2026-12-30T20:02:08+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-in-yildizi-ayrilmiyor-once-besinci-sampiyonluk",
-      "baslik": "Galatasaray’ın yıldızı ayrılmıyor! “Önce beşinci şampiyonluk”",
-      "tarih": "2026-12-30T19:39:51+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "n-golo-kante-nin-sicacik-tatili-fransiz-yildiz-tercihiyle-yine-gonulle",
-      "baslik": "N’Golo Kante’nin sıcacık tatili! Fransız yıldız tercihiyle yine gönüllere dokundu",
-      "tarih": "2026-12-30T19:51:53+00:00",
-      "kategori": "Spor"
     }
   ]
 }
