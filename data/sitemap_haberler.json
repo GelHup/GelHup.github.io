@@ -1,7 +1,67 @@
 {
-  "guncelleme": "2027-01-02T11:22:25.115312+00:00",
+  "guncelleme": "2027-01-02T12:29:17.161802+00:00",
   "toplam": 657,
   "haberler": [
+    {
+      "slug": "mhp-lideri-devlet-bahceli-i-tidal-ve-diplomasi-hakim-kilinmali",
+      "baslik": "MHP lideri Devlet Bahçeli: İtidal ve diplomasi hakim kılınmalı",
+      "tarih": "2027-01-02T12:21:07+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "vali-demiryurek-in-sosyal-medya-hesabina-erisim-engeli-getirildigi-idd",
+      "baslik": "Vali Demiryürek'in sosyal medya hesabına erişim engeli getirildiği iddiasına ilişkin açıklama!",
+      "tarih": "2027-01-02T12:14:30+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "tahran-buyukelciligi-nden-i-ran-daki-turk-vatandaslarina-guvenlik-duyu",
+      "baslik": "Tahran Büyükelçiliği'nden İran'daki Türk vatandaşlarına güvenlik duyurusu!",
+      "tarih": "2027-01-02T12:01:55+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dmm-den-aciklama-geldi-turkiye-nin-i-ran-hudut-kapilarinda-yogun-harek",
+      "baslik": "DMM'den açıklama geldi! 'Türkiye'nin İran hudut kapılarında yoğun hareketlilik yaşandığı iddiası asılsızdır'",
+      "tarih": "2027-01-02T11:34:44+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "dmm-den-abd-ve-i-srail-turk-hava-sahasini-kullandi-iddiasina-yalanlama",
+      "baslik": "DMM'den 'ABD ve İsrail Türk hava sahasını kullandı' iddiasına yalanlama!",
+      "tarih": "2027-01-02T11:31:08+00:00",
+      "kategori": "Gündem"
+    },
+    {
+      "slug": "12-turk-ucagi-bolgede-bakan-uraloglu-duyurdu-hava-ulasiminda-gerekli-t",
+      "baslik": "12 Türk uçağı bölgede! Bakan Uraloğlu duyurdu: \"Hava ulaşımında gerekli tedbirleri aldık\"",
+      "tarih": "2027-01-02T12:14:01+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ak-partili-i-zmir-de-otopark-ucretlerine-zam-yok-2027-de-de-ayni-tarif",
+      "baslik": "AK Partili İzmir'de otopark ücretlerine zam yok! 2027'de de aynı tarife uygulanacak",
+      "tarih": "2027-01-02T11:30:59+00:00",
+      "kategori": "Ekonomi"
+    },
+    {
+      "slug": "ipswich-town-un-yeni-teknik-direktoru-rafael-benitez",
+      "baslik": "Ipswich Town'un yeni teknik direktörü Rafael Benitez!",
+      "tarih": "2027-01-02T11:50:49+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "i-stanbul-basaksehir-arda-unyay-i-kadrosuna-katti",
+      "baslik": "İstanbul Başakşehir, Arda Ünyay'ı kadrosuna kattı!",
+      "tarih": "2027-01-02T11:15:10+00:00",
+      "kategori": "Spor"
+    },
+    {
+      "slug": "real-madrid-de-sakatlanan-endrick-sezonu-kapatti",
+      "baslik": "Real Madrid'de sakatlanan Endrick, sezonu kapattı!",
+      "tarih": "2027-01-02T10:53:33+00:00",
+      "kategori": "Spor"
+    },
     {
       "slug": "abd-ve-i-srail-in-saldirilari-irak-a-sicradi-hasdi-sabi-kararg-hlari-v",
       "baslik": "ABD ve İsrail’in saldırıları Irak’a sıçradı! Haşdi Şabi karargâhları vuruldu",
@@ -1740,66 +1800,6 @@
       "slug": "omer-faruk-yurtseven-2029-a-kadar-paok-ta",
       "baslik": "Ömer Faruk Yurtseven, 2029'a kadar PAOK'ta!",
       "tarih": "2026-12-31T13:42:05+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "bakir-fiyatlarinda-2027-alarmi-ing-den-arz-daralmasi-ve-yukselis-uyari",
-      "baslik": "Bakır fiyatlarında 2027 alarmı! ING'den arz daralması ve yükseliş uyarısı",
-      "tarih": "2026-12-31T12:24:00+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "i-ran-a-yeni-saldiri-iddiasi-petrolu-ucurdu-brent-ve-wti-da-yuzde-6-ya",
-      "baslik": "İran'a yeni saldırı iddiası petrolü uçurdu! Brent ve WTI'da yüzde 6'ya yakın yükseliş",
-      "tarih": "2026-12-31T12:13:15+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "yurt-disi-yatirimcilar-hisse-ve-tahvile-yoneldi",
-      "baslik": "Yurt dışı yatırımcılar hisse ve tahvile yöneldi",
-      "tarih": "2026-12-31T12:06:01+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "merkez-bankasi-rezervlerinde-toparlanma-6-haftanin-zirvesine-cikti",
-      "baslik": "Merkez Bankası rezervlerinde toparlanma: 6 haftanın zirvesine çıktı",
-      "tarih": "2026-12-31T11:59:21+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "avrupa-nin-lng-ithalatinda-tarihi-rekor-aralik-ayinda-14-5-milyon-tona",
-      "baslik": "Avrupa'nın LNG ithalatında tarihi rekor! Aralık ayında 14,5 milyon tona ulaştı",
-      "tarih": "2026-12-31T11:53:31+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "otv-siz-aracta-sevindirici-gelisme-artik-zorunlu-degil-iki-kisi-ve-ayn",
-      "baslik": "ÖTV'siz araçta sevindirici gelişme! Artık zorunlu değil, iki kişi ve aynı şehir şartı değişti",
-      "tarih": "2026-12-31T11:37:58+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bakanlik-devreye-girdi-3-gumruk-kapisinda-es-zamanli-operasyon-235-kil",
-      "baslik": "Bakanlık devreye girdi! 3 gümrük kapısında eş zamanlı operasyon! 235 kilo yasaklı madde ele geçirildi",
-      "tarih": "2026-12-31T11:37:42+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "bankalarin-kredi-hacmi-30-trilyon-109-3-milyar-lira",
-      "baslik": "Bankaların kredi hacmi 30 trilyon 109,3 milyar lira",
-      "tarih": "2026-12-31T11:35:05+00:00",
-      "kategori": "Ekonomi"
-    },
-    {
-      "slug": "ozan-kabak-in-yeni-takimi-herkesi-sasirtacak-bonservis-bedeli-acikland",
-      "baslik": "Ozan Kabak'ın yeni takımı herkesi şaşırtacak! Bonservis bedeli açıklandı...",
-      "tarih": "2026-12-31T12:01:29+00:00",
-      "kategori": "Spor"
-    },
-    {
-      "slug": "galatasaray-icin-dev-takas-iddiasi-sara-singo-ve-baris-alper-ihtimali",
-      "baslik": "Galatasaray için dev takas iddiası! Sara, Singo ve Barış Alper ihtimali...",
-      "tarih": "2026-12-31T07:02:22+00:00",
       "kategori": "Spor"
     }
   ]
